@@ -1,0 +1,1107 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-24T14:53:11.862Z",
+  "title": "Design System: Universal History & Learning Timeline",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Cool Ground",
+        "canonical": "#EEF1F5",
+        "oklch": "oklch(95.7% 0.006 255.5)",
+        "tonalRamp": [
+          "#090B0E",
+          "#232528",
+          "#404245",
+          "#5F6165",
+          "#808286",
+          "#A2A5A9",
+          "#C6C9CD",
+          "#ECEFF3"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Chart White",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#F6F7F9",
+        "oklch": "oklch(97.6% 0.003 264.5)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#A4A5A7",
+          "#C8C9CB",
+          "#EDEEF0"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Chart Ink",
+        "canonical": "#16181D",
+        "oklch": "oklch(20.9% 0.010 268.2)",
+        "tonalRamp": [
+          "#090B10",
+          "#23252A",
+          "#404248",
+          "#5F6167",
+          "#808289",
+          "#A2A5AC",
+          "#C6C9D0",
+          "#EBEEF6"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#4D5463",
+        "oklch": "oklch(44.5% 0.026 265.5)",
+        "tonalRamp": [
+          "#060B16",
+          "#1F2532",
+          "#3B4250",
+          "#5A6171",
+          "#7B8293",
+          "#9DA5B6",
+          "#C1C9DB",
+          "#E7EFFF"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink Quiet",
+        "canonical": "#646B79",
+        "oklch": "oklch(52.7% 0.024 264.3)",
+        "tonalRamp": [
+          "#070B15",
+          "#1F2531",
+          "#3C424F",
+          "#5A616F",
+          "#7B8291",
+          "#9EA5B4",
+          "#C1C9D9",
+          "#E7EFFF"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#DDE2E9",
+        "oklch": "oklch(91.1% 0.011 256.7)",
+        "tonalRamp": [
+          "#080B10",
+          "#22252A",
+          "#3E4248",
+          "#5D6268",
+          "#7E8389",
+          "#A1A5AC",
+          "#C5CAD0",
+          "#EAEFF6"
+        ]
+      },
+      "line-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#EBEEF2",
+        "oklch": "oklch(94.8% 0.006 255.5)",
+        "tonalRamp": [
+          "#090B0E",
+          "#232528",
+          "#404245",
+          "#5F6165",
+          "#808286",
+          "#A2A5A9",
+          "#C6C9CD",
+          "#ECEFF3"
+        ]
+      },
+      "focus": {
+        "role": "tertiary",
+        "displayName": "Focus Blue",
+        "canonical": "#2456E8",
+        "oklch": "oklch(51.9% 0.227 264.7)",
+        "tonalRamp": [
+          "#000036",
+          "#02007B",
+          "#0521B7",
+          "#1D4DDF",
+          "#4176FF",
+          "#78A2FF",
+          "#AFC9FF",
+          "#E7EFFF"
+        ]
+      },
+      "science": {
+        "role": "secondary",
+        "displayName": "Science Blue",
+        "canonical": "#2C64E3",
+        "oklch": "oklch(54.4% 0.202 263.3)",
+        "tonalRamp": [
+          "#00042E",
+          "#001867",
+          "#002EA8",
+          "#1E54D1",
+          "#3E78F9",
+          "#75A3FF",
+          "#AECAFF",
+          "#E6EFFF"
+        ]
+      },
+      "languages": {
+        "role": "secondary",
+        "displayName": "Language Green",
+        "canonical": "#13955F",
+        "oklch": "oklch(59.2% 0.133 158.4)",
+        "tonalRamp": [
+          "#001006",
+          "#002E19",
+          "#005030",
+          "#007448",
+          "#1D9A63",
+          "#4DBE85",
+          "#75E3A8",
+          "#C3FFDB"
+        ]
+      },
+      "geography": {
+        "role": "secondary",
+        "displayName": "Geography Ochre",
+        "canonical": "#B97C0A",
+        "oklch": "oklch(63.4% 0.132 74.0)",
+        "tonalRamp": [
+          "#130900",
+          "#352000",
+          "#5B3A00",
+          "#845700",
+          "#AF7400",
+          "#D69737",
+          "#FCBB5F",
+          "#FFEBD2"
+        ]
+      },
+      "wars": {
+        "role": "secondary",
+        "displayName": "Wars Red",
+        "canonical": "#E0422F",
+        "oklch": "oklch(60.7% 0.198 30.4)",
+        "tonalRamp": [
+          "#1F0000",
+          "#4C0200",
+          "#7F0800",
+          "#B61000",
+          "#E0422F",
+          "#FF745F",
+          "#FFB3A6",
+          "#FFE9E5"
+        ]
+      },
+      "art": {
+        "role": "secondary",
+        "displayName": "Art Magenta",
+        "canonical": "#D0428F",
+        "oklch": "oklch(60.3% 0.192 351.0)",
+        "tonalRamp": [
+          "#1D000E",
+          "#48002B",
+          "#79004C",
+          "#AA166E",
+          "#D14390",
+          "#FA69B4",
+          "#FFACD2",
+          "#FFE7F1"
+        ]
+      },
+      "philosophy": {
+        "role": "secondary",
+        "displayName": "Ideas Violet",
+        "canonical": "#7653D6",
+        "oklch": "oklch(54.9% 0.192 291.1)",
+        "tonalRamp": [
+          "#0E002B",
+          "#2B0065",
+          "#49179D",
+          "#6741C3",
+          "#8665EA",
+          "#A791FF",
+          "#C9C0FF",
+          "#EEECFF"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Mastered Green",
+        "canonical": "#13955F",
+        "oklch": "oklch(59.2% 0.133 158.4)",
+        "tonalRamp": [
+          "#001006",
+          "#002E19",
+          "#005030",
+          "#007448",
+          "#1D9A63",
+          "#4DBE85",
+          "#75E3A8",
+          "#C3FFDB"
+        ]
+      },
+      "warn": {
+        "role": "tertiary",
+        "displayName": "Review Amber",
+        "canonical": "#B86E00",
+        "oklch": "oklch(60.6% 0.136 65.3)",
+        "tonalRamp": [
+          "#150800",
+          "#381E00",
+          "#603700",
+          "#8B5200",
+          "#B86E01",
+          "#DE913B",
+          "#FFB971",
+          "#FFEBD7"
+        ]
+      },
+      "bad": {
+        "role": "tertiary",
+        "displayName": "Difficult Red",
+        "canonical": "#D93A2B",
+        "oklch": "oklch(58.7% 0.198 29.6)",
+        "tonalRamp": [
+          "#1F0000",
+          "#4D0000",
+          "#800200",
+          "#B70A02",
+          "#E04132",
+          "#FF7461",
+          "#FFB3A6",
+          "#FFE9E5"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#0D1430",
+        "oklch": "oklch(20.3% 0.056 270.2)",
+        "tonalRamp": [
+          "#040822",
+          "#1B2340",
+          "#364060",
+          "#556082",
+          "#7581A5",
+          "#97A4C9",
+          "#BBC8EF",
+          "#E8EEFF"
+        ]
+      },
+      "scrim": {
+        "role": "neutral",
+        "displayName": "Scrim",
+        "canonical": "rgba(16, 19, 26, 0.38)",
+        "oklch": "oklch(18.7% 0.015 266.8)",
+        "tonalRamp": [
+          "#080B12",
+          "#22252D",
+          "#3E424A",
+          "#5D616A",
+          "#7E828C",
+          "#A1A5AF",
+          "#C5C9D3",
+          "#EAEEF9"
+        ]
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Cool Ground (dark theme)",
+        "canonical": "#0D1015",
+        "oklch": "oklch(17.2% 0.012 260.6)",
+        "tonalRamp": [
+          "#080B10",
+          "#22252B",
+          "#3E4248",
+          "#5D6168",
+          "#7E8389",
+          "#A1A5AC",
+          "#C5C9D1",
+          "#EAEFF6"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Chart White (dark theme)",
+        "canonical": "#161A21",
+        "oklch": "oklch(21.7% 0.015 261.6)",
+        "tonalRamp": [
+          "#080B12",
+          "#21252D",
+          "#3E424A",
+          "#5C616A",
+          "#7D838C",
+          "#A0A5AF",
+          "#C4C9D3",
+          "#E9EFF9"
+        ]
+      },
+      "surface-2-dark": {
+        "role": "neutral",
+        "displayName": "Wash (dark theme)",
+        "canonical": "#1C212A",
+        "oklch": "oklch(24.7% 0.019 262.1)",
+        "tonalRamp": [
+          "#070B13",
+          "#20252E",
+          "#3D424C",
+          "#5B616C",
+          "#7C838E",
+          "#9FA5B1",
+          "#C3C9D6",
+          "#E8EFFC"
+        ]
+      },
+      "ink-dark": {
+        "role": "primary",
+        "displayName": "Chart Ink (dark theme)",
+        "canonical": "#EEF1F6",
+        "oklch": "oklch(95.7% 0.007 260.7)",
+        "tonalRamp": [
+          "#090B0E",
+          "#232529",
+          "#404246",
+          "#5F6166",
+          "#808287",
+          "#A2A5AA",
+          "#C6C9CE",
+          "#ECEFF4"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink Soft (dark theme)",
+        "canonical": "#B0B8C6",
+        "oklch": "oklch(78.1% 0.022 261.8)",
+        "tonalRamp": [
+          "#060B14",
+          "#1F2530",
+          "#3C424E",
+          "#5A626E",
+          "#7B8390",
+          "#9EA5B3",
+          "#C1CAD8",
+          "#E7EFFE"
+        ]
+      },
+      "ink-3-dark": {
+        "role": "neutral",
+        "displayName": "Ink Quiet (dark theme)",
+        "canonical": "#8E97A7",
+        "oklch": "oklch(67.4% 0.026 262.1)",
+        "tonalRamp": [
+          "#060B16",
+          "#1E2532",
+          "#3B4250",
+          "#596270",
+          "#7A8392",
+          "#9CA5B6",
+          "#C0CADB",
+          "#E6EFFF"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Rule (dark theme)",
+        "canonical": "#2B313C",
+        "oklch": "oklch(31.2% 0.021 262.5)",
+        "tonalRamp": [
+          "#070B14",
+          "#1F2530",
+          "#3C424E",
+          "#5B616E",
+          "#7B8390",
+          "#9EA5B3",
+          "#C2C9D8",
+          "#E7EFFD"
+        ]
+      },
+      "line-2-dark": {
+        "role": "neutral",
+        "displayName": "Faint Rule (dark theme)",
+        "canonical": "#222833",
+        "oklch": "oklch(27.6% 0.022 262.5)",
+        "tonalRamp": [
+          "#060B15",
+          "#1F2530",
+          "#3C424E",
+          "#5A616E",
+          "#7B8390",
+          "#9EA5B3",
+          "#C1CAD8",
+          "#E7EFFE"
+        ]
+      },
+      "focus-dark": {
+        "role": "tertiary",
+        "displayName": "Focus Blue (dark theme)",
+        "canonical": "#8DB0FF",
+        "oklch": "oklch(76.3% 0.120 265.4)",
+        "tonalRamp": [
+          "#010036",
+          "#081C5E",
+          "#223C81",
+          "#405DA5",
+          "#5F7FCA",
+          "#81A3F1",
+          "#B0C9FF",
+          "#E7EFFF"
+        ]
+      },
+      "science-dark": {
+        "role": "secondary",
+        "displayName": "Science Blue (dark theme)",
+        "canonical": "#6F9BFF",
+        "oklch": "oklch(70.3% 0.155 264.8)",
+        "tonalRamp": [
+          "#000036",
+          "#02126E",
+          "#173792",
+          "#345AB8",
+          "#537DDE",
+          "#78A2FF",
+          "#AFC9FF",
+          "#E7EFFF"
+        ]
+      },
+      "languages-dark": {
+        "role": "secondary",
+        "displayName": "Language Green (dark theme)",
+        "canonical": "#3DC48B",
+        "oklch": "oklch(73.4% 0.143 161.0)",
+        "tonalRamp": [
+          "#000F07",
+          "#002E1B",
+          "#004F33",
+          "#00744C",
+          "#009A67",
+          "#38C087",
+          "#65E6AB",
+          "#C2FFDE"
+        ]
+      },
+      "geography-dark": {
+        "role": "secondary",
+        "displayName": "Geography Ochre (dark theme)",
+        "canonical": "#E2AE3F",
+        "oklch": "oklch(77.9% 0.138 82.7)",
+        "tonalRamp": [
+          "#120A00",
+          "#322200",
+          "#563D00",
+          "#7D5B00",
+          "#A77A00",
+          "#CF9C26",
+          "#F5C054",
+          "#FFECCA"
+        ]
+      },
+      "wars-dark": {
+        "role": "secondary",
+        "displayName": "Wars Red (dark theme)",
+        "canonical": "#FF6D5B",
+        "oklch": "oklch(71.2% 0.182 29.4)",
+        "tonalRamp": [
+          "#1F0000",
+          "#4D0000",
+          "#810100",
+          "#B12016",
+          "#DA4B3B",
+          "#FF7462",
+          "#FFB3A7",
+          "#FFE9E5"
+        ]
+      },
+      "art-dark": {
+        "role": "secondary",
+        "displayName": "Art Magenta (dark theme)",
+        "canonical": "#F06DB0",
+        "oklch": "oklch(71.1% 0.176 350.6)",
+        "tonalRamp": [
+          "#1D000F",
+          "#48002C",
+          "#79004D",
+          "#A4256E",
+          "#CC4C90",
+          "#F470B3",
+          "#FFACD2",
+          "#FFE7F1"
+        ]
+      },
+      "philosophy-dark": {
+        "role": "secondary",
+        "displayName": "Ideas Violet (dark theme)",
+        "canonical": "#A68CFF",
+        "oklch": "oklch(71.3% 0.164 292.1)",
+        "tonalRamp": [
+          "#0F002B",
+          "#2C0064",
+          "#48248F",
+          "#6648B5",
+          "#876BDB",
+          "#A890FF",
+          "#CABFFF",
+          "#EEECFF"
+        ]
+      },
+      "ok-dark": {
+        "role": "tertiary",
+        "displayName": "Mastered Green (dark theme)",
+        "canonical": "#3DC48B",
+        "oklch": "oklch(73.4% 0.143 161.0)",
+        "tonalRamp": [
+          "#000F07",
+          "#002E1B",
+          "#004F33",
+          "#00744C",
+          "#009A67",
+          "#38C087",
+          "#65E6AB",
+          "#C2FFDE"
+        ]
+      },
+      "warn-dark": {
+        "role": "tertiary",
+        "displayName": "Review Amber (dark theme)",
+        "canonical": "#E9A23B",
+        "oklch": "oklch(76.4% 0.142 72.2)",
+        "tonalRamp": [
+          "#140800",
+          "#362000",
+          "#5C3A00",
+          "#855600",
+          "#B17300",
+          "#DB9529",
+          "#FFBA5D",
+          "#FFEBD3"
+        ]
+      },
+      "bad-dark": {
+        "role": "tertiary",
+        "displayName": "Difficult Red (dark theme)",
+        "canonical": "#FF6D5B",
+        "oklch": "oklch(71.2% 0.182 29.4)",
+        "tonalRamp": [
+          "#1F0000",
+          "#4D0000",
+          "#810100",
+          "#B12016",
+          "#DA4B3B",
+          "#FF7462",
+          "#FFB3A7",
+          "#FFE9E5"
+        ]
+      },
+      "night-dark": {
+        "role": "neutral",
+        "displayName": "Night (dark theme)",
+        "canonical": "#0A0F24",
+        "oklch": "oklch(17.7% 0.044 271.2)",
+        "tonalRamp": [
+          "#05091D",
+          "#1D243A",
+          "#39415A",
+          "#58607B",
+          "#78819D",
+          "#9BA4C1",
+          "#BEC8E7",
+          "#E8EEFF"
+        ]
+      },
+      "scrim-dark": {
+        "role": "neutral",
+        "displayName": "Scrim (dark theme)",
+        "canonical": "rgba(0, 0, 0, 0.55)",
+        "oklch": "oklch(0.0% 0.000 0.0)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "spec": "700, 28px, 1.12, -0.015em, balanced wrapping",
+        "purpose": "the event title in the detail sheet and the round-complete heading; 26px under 560px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "spec": "700, 20px",
+        "purpose": "section heads in the sheet, the rail's \"Filters\", list-view era heads, modal titles. A Small aside in Ink Quiet often sits on the same baseline (\"Why it mattered · historical trajectory\"). The wordmark uses this size and weight at 1.1 line height and -0.01em."
+      },
+      "title": {
+        "displayName": "Title",
+        "spec": "600, 16px, 1.25",
+        "purpose": "list-row titles, facet heads, the rating question, grade names, the review-session label."
+      },
+      "body": {
+        "displayName": "Body",
+        "spec": "400, 16px, 1.5",
+        "purpose": "the interface default."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "spec": "400, 16px, 1.6; 1.65 in sheet sections",
+        "purpose": "summary, clue and \"why it mattered\", capped at 62 to 66ch."
+      },
+      "action": {
+        "displayName": "Action",
+        "spec": "500, 16px",
+        "purpose": "button labels, menu items, search text, the date line under the sheet title."
+      },
+      "label": {
+        "displayName": "Label",
+        "spec": "500, 14px",
+        "purpose": "chips, era chips, segmented options, tags, small buttons, tooltips."
+      },
+      "small": {
+        "displayName": "Small",
+        "spec": "400, 14px",
+        "purpose": "counts, asides, the status line, the readout, sub-labels; usually Ink Quiet."
+      },
+      "tile": {
+        "displayName": "Tile",
+        "spec": "600, 14px, 1.1, -0.005em",
+        "purpose": "pictogram captions on the chart, up to two lines within 124px; peek and link-chip titles share the weight."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "spec": "400, 12px, 1.3",
+        "purpose": "dates under captions and in the peek, save notices. Under-captions on the chart use 600; axis and mini-chart labels use 500."
+      },
+      "plate": {
+        "displayName": "Plate",
+        "spec": "600, 12px, 0.09em, uppercase",
+        "purpose": "row keys (SCIENCE, LANGUAGE, GEOGRAPHY, WARS, ART, IDEAS). Era names painted across the top of the chart use the same weight and size at 1.4px tracking."
+      }
+    },
+    "shadows": [
+      {
+        "name": "plate",
+        "value": "0 1px 2px rgba(22,24,29,.06), 0 10px 24px -14px rgba(22,24,29,.28)",
+        "purpose": "Resting plates (chart, mini chart), a hovered or active tile, an open tally. CSS --shadow."
+      },
+      {
+        "name": "plate-dark",
+        "value": "0 1px 2px rgba(0,0,0,.4), 0 12px 28px -14px rgba(0,0,0,.8)",
+        "purpose": "Plate shadow in the dark theme."
+      },
+      {
+        "name": "float",
+        "value": "0 2px 6px rgba(22,24,29,.08), 0 28px 60px -24px rgba(22,24,29,.45)",
+        "purpose": "Everything that opens over content: menus, suggestions, peek, note, sheet, modals, toast, mobile drawer. CSS --shadow-lg."
+      },
+      {
+        "name": "float-dark",
+        "value": "0 2px 6px rgba(0,0,0,.5), 0 30px 60px -24px rgba(0,0,0,.9)",
+        "purpose": "Float shadow in the dark theme."
+      },
+      {
+        "name": "thumb",
+        "value": "0 1px 3px rgba(22,24,29,.14)",
+        "purpose": "The selected option of a segmented control."
+      },
+      {
+        "name": "knob",
+        "value": "0 1px 2px rgba(0,0,0,.25)",
+        "purpose": "The toggle knob."
+      },
+      {
+        "name": "ink-ring",
+        "value": "0 0 0 2px var(--c), var(--shadow)",
+        "purpose": "Active tile, tiles linked to the hovered one, an open tally; --c is the row ink."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 4px color-mix(in oklab, var(--focus) 18%, transparent)",
+        "purpose": "Focused search and text fields, replacing the outline."
+      }
+    ],
+    "motion": [
+      {
+        "name": "e-pop",
+        "value": "cubic-bezier(.3,1.35,.6,1)",
+        "purpose": "Mild overshoot (Playful archetype): arrivals, presses, hover lift, toggle knob, celebrations. Never navigation."
+      },
+      {
+        "name": "e-out",
+        "value": "cubic-bezier(.2,0,0,1)",
+        "purpose": "Navigation and state changes (Corporate smoothness): aperture, menus, rail drawer, settle, section rise."
+      },
+      {
+        "name": "e-in",
+        "value": "cubic-bezier(.3,0,1,1)",
+        "purpose": "Exits: aperture close, tile out, flip out, toast out."
+      },
+      {
+        "name": "e-io",
+        "value": "cubic-bezier(.65,0,.35,1)",
+        "purpose": "Symmetric moves: the wrong-guess shake."
+      },
+      {
+        "name": "t1",
+        "value": "150ms",
+        "purpose": "Hover, press and colour transitions; tooltip in."
+      },
+      {
+        "name": "t2",
+        "value": "250ms",
+        "purpose": "Menus, toggles, disclosure chevrons, small rises."
+      },
+      {
+        "name": "t3",
+        "value": "400ms",
+        "purpose": "Drawer slide, row-key moves, empty-state note, progress bar."
+      },
+      {
+        "name": "aperture-open",
+        "value": "480ms cubic-bezier(.2,0,0,1)",
+        "purpose": "Sheet opens as clip-path circle(22px → cover) centred on the clicked pictogram."
+      },
+      {
+        "name": "aperture-close",
+        "value": "300ms cubic-bezier(.3,0,1,1)",
+        "purpose": "Sheet irises back into the tile; the scrim fades over the same 300ms."
+      },
+      {
+        "name": "pictogram-flight",
+        "value": "560ms cubic-bezier(.5,0,.2,1)",
+        "purpose": "Pictogram flies from its tile to the hero, arcing 70px up and tilting -8° at midflight."
+      },
+      {
+        "name": "tile-pop",
+        "value": "300ms cubic-bezier(.3,1.35,.6,1)",
+        "purpose": "Tile contents enter from 0.55 scale and 12px low; 22ms stagger per tile, capped at 420ms."
+      },
+      {
+        "name": "tile-out",
+        "value": "180ms cubic-bezier(.3,0,1,1)",
+        "purpose": "Leaving tile contents shrink to 0.6 and fade."
+      },
+      {
+        "name": "tile-settle",
+        "value": "360ms cubic-bezier(.2,0,0,1)",
+        "purpose": "Tiles glide to new positions after a view change."
+      },
+      {
+        "name": "view-pan-zoom",
+        "value": "560ms exponential ease-out (1 - 2^(-10t))",
+        "purpose": "Animated pans, zooms, presets and era jumps."
+      },
+      {
+        "name": "scale-morph",
+        "value": "760ms exponential ease-out (1 - 2^(-10t))",
+        "purpose": "Log ↔ linear switch interpolates between the two time mappings."
+      },
+      {
+        "name": "tally-count",
+        "value": "260ms cubic-bezier(.3,1.35,.6,1)",
+        "purpose": "Tally marks count in, 28ms apart, first 12 staggered."
+      },
+      {
+        "name": "count-symbol-pop",
+        "value": "320ms cubic-bezier(.3,1.35,.6,1)",
+        "purpose": "In-numbers symbols pop in, 12ms apart (first 36), after 260ms."
+      },
+      {
+        "name": "peek-in",
+        "value": "260ms cubic-bezier(.3,1.35,.6,1)",
+        "purpose": "Peek grows from 0.6 out of its tally; rows rise 30ms apart."
+      },
+      {
+        "name": "menu-in",
+        "value": "250ms cubic-bezier(.2,0,0,1)",
+        "purpose": "Menus and suggestions: fade, 0.96 scale, 4px drop from the anchor corner."
+      },
+      {
+        "name": "section-rise",
+        "value": "360ms cubic-bezier(.2,0,0,1)",
+        "purpose": "Sheet sections rise 10px on first open, 50ms apart after 140ms."
+      },
+      {
+        "name": "flip",
+        "value": "160ms cubic-bezier(.3,0,1,1) out / 300ms cubic-bezier(.3,1.35,.6,1) in",
+        "purpose": "Reveal: the title card folds shut on X and reopens with the answer."
+      },
+      {
+        "name": "hero-art-in",
+        "value": "640ms cubic-bezier(.3,1.35,.6,1) 120ms",
+        "purpose": "Hero pictogram grows from 0.4 scale and -8°."
+      },
+      {
+        "name": "burst",
+        "value": "640ms cubic-bezier(.2,0,0,1)",
+        "purpose": "Mastered celebration: 14 rounded squares flung 62–108px."
+      },
+      {
+        "name": "toast",
+        "value": "360ms cubic-bezier(.3,1.35,.6,1) in / 200ms cubic-bezier(.3,0,1,1) out / 4200ms dwell",
+        "purpose": "Status messages."
+      },
+      {
+        "name": "shake",
+        "value": "360ms cubic-bezier(.65,0,.35,1)",
+        "purpose": "Wrong date guess."
+      },
+      {
+        "name": "breathe",
+        "value": "2.4s–2.6s ease-in-out infinite",
+        "purpose": "Due marks and the today ring."
+      },
+      {
+        "name": "pictogram-idle",
+        "value": "0.22s–17s loops, paused at rest",
+        "purpose": "spin, orbit, bob, walk, twinkle, flick, sway, rise, pulse, wave, flag, wag, drop, swing, flap, rock, flip, grow, hammer, prop, draw; offsets of -0.7s steps. Runs on hover/focus, in the hero, link chips, peek items and list rows."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "All animations and transitions collapse to 0.01ms; idle pictograms, habitat motes and breathing marks stop; aperture, flight, flip and burst are skipped in script."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "laptop",
+        "value": "1180px",
+        "purpose": "max-width: wordmark subtitle and long import label drop; rail narrows to 268px."
+      },
+      {
+        "name": "tablet",
+        "value": "900px",
+        "purpose": "max-width: rail becomes an off-canvas drawer; search moves to its own row; gutters tighten to 14/12px."
+      },
+      {
+        "name": "phone",
+        "value": "560px",
+        "purpose": "max-width: pictograms 36px; two-row header; key column 76px with glyph-only row keys; grades stack."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Chart Ink pill for the one primary action in a region (Review, Reveal, Start review); squashes to 0.96 on press.",
+      "html": "<button class=\"ds-btn-primary\"><svg class=\"ds-ico\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M16.2 10.8A6.3 6.3 0 1 1 14.4 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M15.2 1.9v3.7h-3.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><span>Review</span><span class=\"ds-badge\">3</span></button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--line,#DDE2E9);border-radius:999px;background:var(--surface,#FFFFFF);color:var(--ink,#16181D);font:500 16px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);white-space:nowrap;cursor:pointer;transition:background 150ms cubic-bezier(.2,0,0,1),border-color 150ms cubic-bezier(.2,0,0,1),scale 150ms cubic-bezier(.3,1.35,.6,1);background:var(--ink,#16181D);border-color:var(--ink,#16181D);color:var(--surface,#FFFFFF)} .ds-btn-primary:hover{background:color-mix(in oklab,var(--ink,#16181D) 86%,var(--surface,#FFFFFF))} .ds-btn-primary:active{scale:.96} .ds-btn-primary:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} .ds-btn-primary .ds-ico{width:20px;height:20px;flex:none} .ds-badge{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 7px;border-radius:999px;background:var(--bad,#D93A2B);color:#FFFFFF;font-size:14px;font-weight:600}"
+    },
+    {
+      "name": "Button and Study Toggle",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "White pill with a 1px Rule border; the pressed toggle (Study mode on) wears a 14% Ideas Violet tint and a violet border.",
+      "html": "<div class=\"ds-btn-row\"><button class=\"ds-btn\"><svg class=\"ds-ico\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"4\" width=\"11\" height=\"13.5\" rx=\"2.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M6.5 2.5h8a3 3 0 0 1 3 3v9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M6.2 9a2 2 0 1 1 2.8 1.8c-.6.3-1 .7-1 1.4M8 14.6v.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><span>Study mode</span></button><button class=\"ds-btn\" aria-pressed=\"true\"><svg class=\"ds-ico\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"4\" width=\"11\" height=\"13.5\" rx=\"2.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M6.5 2.5h8a3 3 0 0 1 3 3v9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M6.2 9a2 2 0 1 1 2.8 1.8c-.6.3-1 .7-1 1.4M8 14.6v.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><span>Study mode</span></button><button class=\"ds-btn ds-btn-sm\">Close <kbd class=\"ds-kbd\">Esc</kbd></button></div>",
+      "css": ".ds-btn-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--line,#DDE2E9);border-radius:999px;background:var(--surface,#FFFFFF);color:var(--ink,#16181D);font:500 16px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);white-space:nowrap;cursor:pointer;transition:background 150ms cubic-bezier(.2,0,0,1),border-color 150ms cubic-bezier(.2,0,0,1),scale 150ms cubic-bezier(.3,1.35,.6,1)} .ds-btn:hover{border-color:var(--ink-3,#646B79)} .ds-btn:active{scale:.96} .ds-btn:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} .ds-btn .ds-ico{width:20px;height:20px;flex:none} .ds-btn[aria-pressed=true]{background:color-mix(in oklab,var(--philosophy,#7653D6) 14%,var(--surface,#FFFFFF));border-color:var(--philosophy,#7653D6);color:var(--ink,#16181D)} .ds-btn-sm{height:34px;padding:0 12px;font-size:14px} .ds-kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border:1px solid var(--line,#DDE2E9);border-bottom-width:2px;border-radius:6px;font:500 12px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);color:var(--ink-3,#646B79);background:var(--surface,#FFFFFF)}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "A 42px Wash pill with a magnifier and a \"/\" key hint; on focus it turns white with a Focus Blue border and an 18% halo.",
+      "html": "<div class=\"ds-search\" role=\"search\"><svg class=\"ds-search-ico\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"7\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M11 11l3.5 3.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg><input class=\"ds-search-input\" type=\"search\" placeholder=\"Search events, places, ideas…\" aria-label=\"Search the timeline\"><kbd class=\"ds-search-kbd\">/</kbd></div>",
+      "css": ".ds-search{position:relative;max-width:560px;width:100%} .ds-search-input{width:100%;height:42px;padding:0 44px 0 42px;border:1px solid var(--line,#DDE2E9);border-radius:999px;background:var(--surface-2,#F6F7F9);color:var(--ink,#16181D);font:400 16px/1.5 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);transition:border-color 150ms,background 150ms,box-shadow 150ms} .ds-search-input::placeholder{color:var(--ink-3,#646B79);opacity:1} .ds-search-input:hover{border-color:var(--ink-3,#646B79)} .ds-search-input:focus{background:var(--surface,#FFFFFF);border-color:var(--focus,#2456E8);box-shadow:0 0 0 4px color-mix(in oklab,var(--focus,#2456E8) 18%,transparent);outline:0} .ds-search-ico{position:absolute;left:15px;top:12px;width:18px;height:18px;color:var(--ink-3,#646B79);pointer-events:none} .ds-search-kbd{position:absolute;right:12px;top:11px;display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border:1px solid var(--line,#DDE2E9);border-bottom-width:2px;border-radius:6px;font:500 12px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);color:var(--ink-3,#646B79);background:var(--surface,#FFFFFF)}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "nav",
+      "refersTo": "segmented",
+      "description": "Faint Rule pill track with 34px pill options; the selected one becomes a white thumb. Zoom presets, scale, zoom steps and the Timeline/List switch.",
+      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Zoom level\"><button aria-pressed=\"true\">Cosmic &amp; geological</button><button aria-pressed=\"false\">Prehistory &amp; ancient</button><button aria-pressed=\"false\">Modern &amp; granular</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--line-2,#EBEEF2)} .ds-seg button{height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2,#4D5463);font:500 14px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);white-space:nowrap;cursor:pointer;transition:background 150ms cubic-bezier(.2,0,0,1),color 150ms,box-shadow 150ms} .ds-seg button:hover{color:var(--ink,#16181D)} .ds-seg button:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} .ds-seg button[aria-pressed=true]{background:var(--surface,#FFFFFF);color:var(--ink,#16181D);box-shadow:0 1px 3px rgba(22,24,29,.14)}"
+    },
+    {
+      "name": "Filter and Era Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "34px filter chips and 32px era chips; selection fills with Chart Ink; an empty chip goes dashed; review chips lead with a status dot.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">All <span class=\"ds-n\">129</span></button><button class=\"ds-chip\" aria-pressed=\"false\"><span class=\"ds-dot\" style=\"--dc:var(--bad,#D93A2B)\"></span>Due for review <span class=\"ds-n\">4</span></button><button class=\"ds-chip\" aria-pressed=\"false\" data-empty><span class=\"ds-dot\" style=\"--dc:var(--ok,#13955F)\"></span>Mastered <span class=\"ds-n\">0</span></button></div><div class=\"ds-chips\" style=\"margin-top:10px\"><button class=\"ds-era\">Antiquity</button><button class=\"ds-era\" aria-current=\"true\">Middle Ages</button><button class=\"ds-era\">Early Modern</button></div>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:6px} .ds-chip{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--line,#DDE2E9);border-radius:999px;background:var(--surface,#FFFFFF);color:var(--ink,#16181D);font:500 14px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);white-space:nowrap;cursor:pointer;transition:background 150ms,border-color 150ms,color 150ms,scale 150ms cubic-bezier(.3,1.35,.6,1)} .ds-chip:hover{border-color:var(--ink-3,#646B79)} .ds-chip:active{scale:.95} .ds-chip:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} .ds-chip .ds-n{font-weight:400;color:var(--ink-3,#646B79)} .ds-chip[aria-pressed=true]{background:var(--ink,#16181D);color:var(--surface,#FFFFFF);border-color:var(--ink,#16181D)} .ds-chip[aria-pressed=true] .ds-n{color:inherit;opacity:.7} .ds-chip[data-empty]:not([aria-pressed=true]){color:var(--ink-3,#646B79);border-style:dashed} .ds-dot{width:10px;height:10px;border-radius:50%;background:var(--dc)} .ds-era{flex:none;height:32px;padding:0 14px;border:1px solid var(--line,#DDE2E9);border-radius:999px;background:var(--surface,#FFFFFF);color:var(--ink-2,#4D5463);font:500 14px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);cursor:pointer;transition:background 150ms,color 150ms,border-color 150ms,scale 150ms cubic-bezier(.3,1.35,.6,1)} .ds-era:hover{color:var(--ink,#16181D);border-color:var(--ink-3,#646B79)} .ds-era:active{scale:.95} .ds-era:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} .ds-era[aria-current=true]{background:var(--ink,#16181D);border-color:var(--ink,#16181D);color:var(--surface,#FFFFFF)}"
+    },
+    {
+      "name": "Domain Tag",
+      "kind": "chip",
+      "refersTo": "tag-domain",
+      "description": "A 30px pill with the domain pictogram on a 12% tint of its ink and Chart Ink text; plain tags (place, scope, era) sit on Wash.",
+      "html": "<div class=\"ds-tags\"><span class=\"ds-tag\" style=\"--tc:var(--wars,#E0422F)\"><svg class=\"ds-pg\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g transform=\"rotate(40 24 24)\"><rect x=\"22.5\" y=\"3\" width=\"3\" height=\"30\" rx=\"1.5\"/><rect class=\"ds-s\" x=\"17\" y=\"31\" width=\"14\" height=\"3\" rx=\"1.5\"/><rect class=\"ds-k\" x=\"22.5\" y=\"34\" width=\"3\" height=\"9\" rx=\"1.5\"/></g><g transform=\"rotate(-40 24 24)\"><rect x=\"22.5\" y=\"3\" width=\"3\" height=\"30\" rx=\"1.5\"/><rect class=\"ds-s\" x=\"17\" y=\"31\" width=\"14\" height=\"3\" rx=\"1.5\"/><rect class=\"ds-k\" x=\"22.5\" y=\"34\" width=\"3\" height=\"9\" rx=\"1.5\"/></g></svg>Wars &amp; Revolts</span><span class=\"ds-tag\" style=\"--tc:var(--philosophy,#7653D6)\"><svg class=\"ds-pg\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect class=\"ds-s\" x=\"22.8\" y=\"6\" width=\"2.4\" height=\"34\" rx=\"1.2\"/><rect class=\"ds-s\" x=\"14\" y=\"40\" width=\"20\" height=\"3\" rx=\"1.5\"/><g class=\"ds-a-sway\"><rect x=\"6\" y=\"9\" width=\"36\" height=\"2.4\" rx=\"1.2\"/><path class=\"ds-ln ds-k\" d=\"M9 11L4 24M9 11L14 24M39 11L34 24M39 11L44 24\" stroke-width=\"1.2\"/><path d=\"M3 24H15C15 28 12 30 9 30S3 28 3 24Z\"/><path d=\"M33 24H45C45 28 42 30 39 30S33 28 33 24Z\"/></g><circle cx=\"24\" cy=\"6\" r=\"2.6\"/></svg>Philosophy &amp; Religion</span><span class=\"ds-tag ds-plain\">Europe</span><span class=\"ds-tag ds-plain\">Global impact</span></div>",
+      "css": ".ds-pg{display:block;width:100%;height:100%;overflow:visible;fill:currentColor;--pg-s:color-mix(in oklab,currentColor 68%,#000);--pg-l:color-mix(in oklab,currentColor 32%,var(--surface,#FFFFFF));--pg-k:var(--ink,#16181D);--pg-w:var(--surface,#FFFFFF)} .ds-pg .ds-s{fill:var(--pg-s)} .ds-pg .ds-l{fill:var(--pg-l)} .ds-pg .ds-k{fill:var(--pg-k)} .ds-pg .ds-w{fill:var(--pg-w)} .ds-pg .ds-ln,.ds-pg .ds-rg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round} .ds-pg .ds-ln.ds-s,.ds-pg .ds-rg.ds-s{stroke:var(--pg-s)} .ds-pg .ds-ln.ds-l,.ds-pg .ds-rg.ds-l{stroke:var(--pg-l)} .ds-pg .ds-ln.ds-k,.ds-pg .ds-rg.ds-k{stroke:var(--pg-k)} .ds-pg .ds-ln.ds-w,.ds-pg .ds-rg.ds-w{stroke:var(--pg-w)} .ds-pg [class*=\"ds-a-\"]{transform-box:fill-box;transform-origin:center;animation-play-state:paused} .ds-pg .ds-a-spin{animation:ds-pg-spin 9s linear infinite paused} .ds-pg .ds-a-bob{animation:ds-pg-bob 3.2s ease-in-out infinite paused} .ds-pg .ds-a-tw{animation:ds-pg-tw 2.4s ease-in-out infinite paused} .ds-pg .ds-a-sway{transform-origin:50% 100%;animation:ds-pg-sway 4s ease-in-out infinite paused} .ds-pg .ds-a-wave{animation:ds-pg-wave 3s ease-in-out infinite paused} .ds-pg .ds-a-pulse{animation:ds-pg-pulse 3s ease-in-out infinite paused} .ds-pg .ds-a-flap{transform-origin:50% 100%;animation:ds-pg-flap 1s ease-in-out infinite paused} .ds-pg .ds-d1{animation-delay:-.7s} .ds-pg .ds-d2{animation-delay:-1.4s} .ds-pg .ds-d3{animation-delay:-2.1s} @keyframes ds-pg-spin{to{rotate:360deg}} @keyframes ds-pg-bob{50%{translate:0 -1.8px}} @keyframes ds-pg-tw{50%{opacity:.35;scale:.72}} @keyframes ds-pg-sway{0%,100%{rotate:-4deg}50%{rotate:4deg}} @keyframes ds-pg-wave{0%,100%{translate:-1.5px 0}50%{translate:1.5px 0}} @keyframes ds-pg-pulse{50%{scale:1.08}} @keyframes ds-pg-flap{50%{scale:1 .55}} @media (prefers-reduced-motion:reduce){.ds-pg [class*=\"ds-a-\"]{animation:none!important}} .ds-tags{display:flex;flex-wrap:wrap;gap:6px} .ds-tag{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px 0 6px;border-radius:999px;background:color-mix(in oklab,var(--tc,var(--ink-3,#646B79)) 12%,var(--surface,#FFFFFF));color:var(--ink,#16181D);font:500 14px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif)} .ds-tag .ds-pg{width:20px;height:20px;color:var(--tc)} .ds-tag.ds-plain{padding:0 12px;background:var(--surface-2,#F6F7F9)}"
+    },
+    {
+      "name": "Domain Row",
+      "kind": "custom",
+      "refersTo": "pictogram-tile",
+      "description": "Signature chart row: a 9% ink band, a frozen row key left of a 1px rule, pictogram tiles that lift onto a white pill on hover and start their idle motion, a status mark and a tally of one dot per event with a \"10\" token per ten.",
+      "html": "<div class=\"ds-chart\"><div class=\"ds-row\" style=\"--c:var(--science,#2C64E3)\"><span class=\"ds-rowkey\"><svg class=\"ds-pg\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g class=\"ds-a-spin\"><ellipse class=\"ds-rg\" stroke-width=\"2.2\" cx=\"24\" cy=\"24\" rx=\"20\" ry=\"7.5\"/><ellipse class=\"ds-rg\" stroke-width=\"2.2\" cx=\"24\" cy=\"24\" rx=\"20\" ry=\"7.5\" transform=\"rotate(60 24 24)\"/><ellipse class=\"ds-rg\" stroke-width=\"2.2\" cx=\"24\" cy=\"24\" rx=\"20\" ry=\"7.5\" transform=\"rotate(-60 24 24)\"/></g><circle class=\"ds-s\" cx=\"24\" cy=\"24\" r=\"4.4\"/></svg><b>Science</b></span><button class=\"ds-tile\" style=\"left:168px;top:14px\"><span class=\"ds-sym\"><svg class=\"ds-pg\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><circle class=\"ds-l\" cx=\"40\" cy=\"8\" r=\"4.4\"/><g class=\"ds-a-tw\"><circle class=\"ds-k\" cx=\"33.5\" cy=\"8\" r=\"1.1\"/></g><g class=\"ds-a-tw ds-d2\"><circle class=\"ds-k\" cx=\"46\" cy=\"8\" r=\"1.1\"/></g><g transform=\"rotate(-30 22 26)\"><rect x=\"4\" y=\"22\" width=\"30\" height=\"7\" rx=\"2.5\"/><rect class=\"ds-s\" x=\"32\" y=\"21\" width=\"6\" height=\"9\" rx=\"2\"/><rect class=\"ds-s\" x=\"1\" y=\"23.5\" width=\"4\" height=\"4\" rx=\"1.5\"/></g><path class=\"ds-ln ds-s\" d=\"M22 30L14 44M24 30V44M26 30L34 44\" stroke-width=\"2.2\"/></svg></span><span class=\"ds-txt\"><span class=\"ds-title\">Galileo's telescope</span><span class=\"ds-date\">1609</span></span><span class=\"ds-mark\" aria-label=\"Mastered\"></span></button><button class=\"ds-tile ds-active\" style=\"left:350px;top:14px\"><span class=\"ds-sym\"><svg class=\"ds-pg\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g class=\"ds-a-pulse\"><path d=\"M24 3L27.3 16.1L38.8 9.2L31.9 20.7L45 24L31.9 27.3L38.8 38.8L27.3 31.9L24 45L20.7 31.9L9.2 38.8L16.1 27.3L3 24L16.1 20.7L9.2 9.2L20.7 16.1Z\"/></g><circle class=\"ds-l\" cx=\"24\" cy=\"24\" r=\"6\"/><g class=\"ds-a-tw\"><circle class=\"ds-s\" cx=\"7\" cy=\"9\" r=\"1.8\"/></g><g class=\"ds-a-tw ds-d2\"><circle class=\"ds-s\" cx=\"41\" cy=\"40\" r=\"1.6\"/></g><g class=\"ds-a-tw ds-d3\"><circle class=\"ds-s\" cx=\"42\" cy=\"8\" r=\"1.3\"/></g><g class=\"ds-a-tw ds-d1\"><circle class=\"ds-s\" cx=\"6\" cy=\"40\" r=\"1.2\"/></g></svg></span><span class=\"ds-txt\"><span class=\"ds-title\">Big Bang</span><span class=\"ds-date\">13.8 Ga</span></span></button><button class=\"ds-tally\" style=\"left:200px;top:72px\" aria-label=\"13 events here\"><i class=\"ds-t\">10</i><i></i><i></i><i></i></button></div></div>",
+      "css": ".ds-pg{display:block;width:100%;height:100%;overflow:visible;fill:currentColor;--pg-s:color-mix(in oklab,currentColor 68%,#000);--pg-l:color-mix(in oklab,currentColor 32%,var(--surface,#FFFFFF));--pg-k:var(--ink,#16181D);--pg-w:var(--surface,#FFFFFF)} .ds-pg .ds-s{fill:var(--pg-s)} .ds-pg .ds-l{fill:var(--pg-l)} .ds-pg .ds-k{fill:var(--pg-k)} .ds-pg .ds-w{fill:var(--pg-w)} .ds-pg .ds-ln,.ds-pg .ds-rg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round} .ds-pg .ds-ln.ds-s,.ds-pg .ds-rg.ds-s{stroke:var(--pg-s)} .ds-pg .ds-ln.ds-l,.ds-pg .ds-rg.ds-l{stroke:var(--pg-l)} .ds-pg .ds-ln.ds-k,.ds-pg .ds-rg.ds-k{stroke:var(--pg-k)} .ds-pg .ds-ln.ds-w,.ds-pg .ds-rg.ds-w{stroke:var(--pg-w)} .ds-pg [class*=\"ds-a-\"]{transform-box:fill-box;transform-origin:center;animation-play-state:paused} .ds-pg .ds-a-spin{animation:ds-pg-spin 9s linear infinite paused} .ds-pg .ds-a-bob{animation:ds-pg-bob 3.2s ease-in-out infinite paused} .ds-pg .ds-a-tw{animation:ds-pg-tw 2.4s ease-in-out infinite paused} .ds-pg .ds-a-sway{transform-origin:50% 100%;animation:ds-pg-sway 4s ease-in-out infinite paused} .ds-pg .ds-a-wave{animation:ds-pg-wave 3s ease-in-out infinite paused} .ds-pg .ds-a-pulse{animation:ds-pg-pulse 3s ease-in-out infinite paused} .ds-pg .ds-a-flap{transform-origin:50% 100%;animation:ds-pg-flap 1s ease-in-out infinite paused} .ds-pg .ds-d1{animation-delay:-.7s} .ds-pg .ds-d2{animation-delay:-1.4s} .ds-pg .ds-d3{animation-delay:-2.1s} @keyframes ds-pg-spin{to{rotate:360deg}} @keyframes ds-pg-bob{50%{translate:0 -1.8px}} @keyframes ds-pg-tw{50%{opacity:.35;scale:.72}} @keyframes ds-pg-sway{0%,100%{rotate:-4deg}50%{rotate:4deg}} @keyframes ds-pg-wave{0%,100%{translate:-1.5px 0}50%{translate:1.5px 0}} @keyframes ds-pg-pulse{50%{scale:1.08}} @keyframes ds-pg-flap{50%{scale:1 .55}} @media (prefers-reduced-motion:reduce){.ds-pg [class*=\"ds-a-\"]{animation:none!important}} .ds-chart{position:relative;width:100%;max-width:560px;border-radius:20px;background:var(--surface,#FFFFFF);box-shadow:0 1px 2px rgba(22,24,29,.06),0 10px 24px -14px rgba(22,24,29,.28);overflow:hidden;font-family:var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);font-variant-numeric:tabular-nums} .ds-row{position:relative;height:112px;background:color-mix(in srgb,var(--c) 9%,transparent)} .ds-row::before{content:\"\";position:absolute;left:146px;top:0;bottom:0;width:1px;background:var(--line,#DDE2E9)} .ds-rowkey{position:absolute;left:8px;top:40px;display:flex;align-items:center;gap:8px;height:32px;padding:0 12px 0 4px;border-radius:999px;background:color-mix(in oklab,var(--surface,#FFFFFF) 90%,transparent);color:var(--c)} .ds-rowkey .ds-pg{width:26px;height:26px} .ds-rowkey b{color:var(--ink,#16181D);font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase} .ds-tile{position:absolute;display:flex;align-items:center;gap:6px;height:44px;padding:2px 10px 2px 2px;border:0;border-radius:999px;background:transparent;color:var(--ink,#16181D);text-align:left;cursor:pointer;font-family:inherit;transition:background 150ms cubic-bezier(.2,0,0,1),box-shadow 150ms cubic-bezier(.2,0,0,1),translate 150ms cubic-bezier(.3,1.35,.6,1)} .ds-sym{flex:none;width:40px;height:40px;color:var(--c);transition:scale 120ms cubic-bezier(.3,1.35,.6,1),rotate 120ms cubic-bezier(.3,1.35,.6,1)} .ds-txt{display:flex;flex-direction:column;min-width:0;max-width:124px} .ds-title{font-size:14px;line-height:1.1;font-weight:600;letter-spacing:-.005em} .ds-date{font-size:12px;line-height:1.3;color:var(--ink-3,#646B79);white-space:nowrap} .ds-tile:hover,.ds-tile:focus-visible{background:var(--surface,#FFFFFF);box-shadow:0 1px 2px rgba(22,24,29,.06),0 10px 24px -14px rgba(22,24,29,.28);translate:0 -2px} .ds-tile:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:1px} .ds-tile:hover .ds-sym,.ds-tile:focus-visible .ds-sym{scale:1.12;rotate:-4deg} .ds-tile:hover .ds-pg [class*=\"ds-a-\"],.ds-tile:focus-visible .ds-pg [class*=\"ds-a-\"]{animation-play-state:running} .ds-tile.ds-active{background:var(--surface,#FFFFFF);box-shadow:0 0 0 2px var(--c),0 1px 2px rgba(22,24,29,.06),0 10px 24px -14px rgba(22,24,29,.28)} .ds-mark{position:absolute;top:-2px;left:28px;width:16px;height:16px;border-radius:50%;border:2.5px solid var(--surface,#FFFFFF);background:var(--ok,#13955F)} .ds-tally{position:absolute;display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:26px;height:26px;padding:0 7px;border:0;border-radius:999px;background:transparent;color:var(--c);cursor:pointer;transition:background 150ms} .ds-tally i{flex:none;width:7px;height:7px;border-radius:50%;background:currentColor;transition:scale 150ms cubic-bezier(.3,1.35,.6,1);animation:ds-count 260ms cubic-bezier(.3,1.35,.6,1) backwards} .ds-tally i:nth-child(2){animation-delay:28ms} .ds-tally i:nth-child(3){animation-delay:56ms} .ds-tally i:nth-child(4){animation-delay:84ms} .ds-tally i.ds-t{width:auto;height:14px;margin:0 2px;padding:0 4px;border-radius:7px;background:var(--c);color:var(--surface,#FFFFFF);font:700 10px/14px var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);font-style:normal;letter-spacing:.02em} .ds-tally:hover{background:color-mix(in oklab,var(--c) 14%,var(--surface,#FFFFFF))} .ds-tally:hover i{scale:1.18} .ds-tally:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} @keyframes ds-count{from{opacity:0;scale:.3;translate:0 6px}} @media (prefers-reduced-motion:reduce){.ds-tally i{animation:none}.ds-tile,.ds-sym{transition:none}}"
+    },
+    {
+      "name": "In Numbers Count",
+      "kind": "custom",
+      "refersTo": "count-symbol",
+      "description": "Isotype count in the detail sheet: one 30px symbol per unit in the domain ink, a partial unit clipped to its fraction, an uncertain unit at 38%, empty slots in Rule grey.",
+      "html": "<figure class=\"ds-count\" style=\"--c:var(--wars,#E0422F)\" aria-label=\"Soldiers killed: 8.5 to 10 million\"><div class=\"ds-crow\"><div class=\"ds-clab\"><b>Soldiers killed</b><span>8.5–10</span></div><div class=\"ds-cells\"><span class=\"ds-cs\" style=\"--i:0\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:1\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:2\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:3\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:4\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:5\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:6\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs\" style=\"--i:7\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs ds-part\" style=\"--i:8;--p:50%\"><svg class=\"ds-bgs\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg><svg class=\"ds-fg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span><span class=\"ds-cs ds-maybe\" style=\"--i:9;--p:100%\"><svg class=\"ds-bgs\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg><svg class=\"ds-fg\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 15C6 7 18 7 18 15Z\"/><path class=\"ds-s\" d=\"M1 15.5C5 13.6 19 13.6 23 15.5C19 17.4 5 17.4 1 15.5Z\"/></svg></span></div></div><figcaption>Each helmet = 1 million soldiers · estimates run from about 8.5 to 10 million</figcaption></figure>",
+      "css": ".ds-count{margin:0;display:grid;gap:12px;font-family:var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);font-variant-numeric:tabular-nums} .ds-crow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:start} .ds-clab b{display:block;font-weight:600;font-size:14px;line-height:1.3;color:var(--ink,#16181D)} .ds-clab span{font-size:14px;color:var(--ink-3,#646B79)} .ds-cells{display:flex;flex-wrap:wrap;gap:3px} .ds-cs{position:relative;width:30px;height:30px;color:var(--c);animation:ds-cs-pop 320ms cubic-bezier(.3,1.35,.6,1) backwards;animation-delay:calc(var(--i) * 12ms + 260ms)} .ds-cs svg{position:absolute;inset:0;width:100%;height:100%;fill:currentColor;overflow:visible} .ds-cs svg .ds-s{fill:color-mix(in oklab,currentColor 68%,#000)} .ds-cs svg .ds-w{fill:var(--surface,#FFFFFF)} .ds-cs svg .ds-ln{fill:none;stroke:currentColor;stroke-linecap:round} .ds-cs .ds-bgs{color:var(--line,#DDE2E9)} .ds-cs.ds-maybe .ds-fg{opacity:.38} .ds-cs.ds-part .ds-fg,.ds-cs.ds-maybe .ds-fg{clip-path:inset(0 calc(100% - var(--p)) 0 0)} .ds-count figcaption{font-size:14px;color:var(--ink-3,#646B79)} @keyframes ds-cs-pop{from{opacity:0;scale:.3;translate:0 6px}} @media (prefers-reduced-motion:reduce){.ds-cs{animation:none}}"
+    },
+    {
+      "name": "Recall Grade",
+      "kind": "custom",
+      "refersTo": "grade-button",
+      "description": "Three 64px grade buttons on a Wash panel; a dot and border in the grade colour, the current grade tinted 12%, the number key in the corner.",
+      "html": "<section class=\"ds-rate\" aria-label=\"Rate your recall\"><h3>How well did you know it? <span>Not studied yet</span></h3><div class=\"ds-grade\" role=\"group\" aria-label=\"Rate this card\"><button style=\"--gc:var(--bad,#D93A2B)\"><span>Difficult</span><small>Back tomorrow</small><kbd>1</kbd></button><button style=\"--gc:var(--warn,#B86E00)\"><span>Review soon</span><small>In a few days</small><kbd>2</kbd></button><button style=\"--gc:var(--ok,#13955F)\" aria-current=\"true\"><span>Mastered</span><small>A week or more</small><kbd>3</kbd></button></div></section>",
+      "css": ".ds-rate{display:grid;gap:12px;padding:18px;border-radius:20px;background:var(--surface-2,#F6F7F9);font-family:var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);color:var(--ink,#16181D)} .ds-rate h3{margin:0;font-size:16px;font-weight:600} .ds-rate h3 span{margin-left:10px;font-size:14px;font-weight:400;color:var(--ink-3,#646B79)} .ds-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px} .ds-grade button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:64px;padding:10px 14px;border:2px solid transparent;border-radius:12px;background:var(--surface,#FFFFFF);color:var(--ink,#16181D);text-align:left;font:600 16px/1.25 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);cursor:pointer;transition:border-color 150ms,background 150ms,scale 150ms cubic-bezier(.3,1.35,.6,1)} .ds-grade button::before{content:\"\";width:12px;height:12px;margin-bottom:4px;border-radius:50%;background:var(--gc)} .ds-grade small{font-size:14px;font-weight:400;color:var(--ink-3,#646B79)} .ds-grade kbd{position:absolute;right:10px;top:10px;display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border:1px solid var(--line,#DDE2E9);border-bottom-width:2px;border-radius:6px;font:500 12px/1 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);color:var(--ink-3,#646B79);background:var(--surface,#FFFFFF)} .ds-grade button:hover{border-color:color-mix(in oklab,var(--gc) 50%,transparent)} .ds-grade button:active{scale:.95} .ds-grade button:focus-visible{outline:2.5px solid var(--focus,#2456E8);outline-offset:2px} .ds-grade button[aria-current=true]{border-color:var(--gc);background:color-mix(in oklab,var(--gc) 12%,var(--surface,#FFFFFF))}"
+    },
+    {
+      "name": "Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Chart Ink pill with white Body text and the Float shadow; rises 16px from 0.94 scale on the overshoot curve, stays 4.2s, drops out on --e-in.",
+      "html": "<div class=\"ds-toast\" role=\"status\">Rated “Mastered”. Next review in 7 days.</div>",
+      "css": ".ds-toast{display:flex;align-items:center;gap:10px;width:fit-content;max-width:min(560px,calc(100vw - 24px));margin-inline:auto;padding:12px 18px;border-radius:999px;background:var(--ink,#16181D);color:var(--surface,#FFFFFF);font:400 16px/1.5 var(--font, Jost, Futura, 'Century Gothic', 'Avenir Next', ui-sans-serif, system-ui, sans-serif);box-shadow:0 2px 6px rgba(22,24,29,.08),0 28px 60px -24px rgba(22,24,29,.45);animation:ds-toast-in 360ms cubic-bezier(.3,1.35,.6,1)} @keyframes ds-toast-in{from{opacity:0;translate:0 16px;scale:.94}} @media (prefers-reduced-motion:reduce){.ds-toast{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Isotype Wall Chart",
+    "overview": "History is drawn as a classroom wall chart in the Isotype tradition. Six horizontal rows, one per domain, each belong to a saturated ink, and every event stands in its row as a flat, friendly pictogram at its true moment. The eye reads time left to right and subject top to bottom, then counts, compares and recalls. Quantities are never bars or big numerals; they are repeated symbols, so a crowded century becomes a row of dots and nine million soldiers become nine helmets.\n\nThe material is crisp chart white laid on a cool blue-grey ground, with soft shadows only where something lifts or floats. One geometric face, Jost, letters everything from the 28px event title down to the tracked capitals on the chart plate. Density is that of a printed plate: up to five lanes of 40px pictograms per row, captions that step around each other, a frozen key column on the left and a whole-history mini chart underneath. The controls around the plate are quiet white pills with ink-black selection, so the six inks stay the loudest thing on screen.\n\nMotion follows the LottieFiles motion-design skill the user asked for: Playful for pictograms, feedback and celebrations (a mild overshoot, pictograms that bob, sway and twinkle once touched), Corporate smoothness for navigation (pans, zooms, menus, panels). Opening an event is a portal aperture: a circle irises open from the pictogram into the detail sheet while the pictogram flies up to land as the hero. The world refuses the starfield scroller, the parchment strip, the pastel SaaS card list and the old library card catalogue.",
+    "keyCharacteristics": [
+      "Six domain rows, each a pale band of its own ink, read against one time axis (logarithmic or linear).",
+      "Every event has its own pictogram, drawn on a 48-unit grid in four tones of its domain ink.",
+      "Counts are repeated symbols: tallies of dots and \"10\" tokens, rows of unit symbols, a dotted mini chart.",
+      "Chart-white plates on a cool ground; shadows only for lift and float.",
+      "One typeface, tabular numerals, tracked capitals reserved for plate lettering.",
+      "Pill controls with ink-black selection; the domain inks colour marks, never words.",
+      "Still at rest, playful on contact, smooth in navigation; reduced motion strips the decoration."
+    ],
+    "rules": [
+      {
+        "name": "The Arrivals Overshoot Rule",
+        "body": "`--e-pop` (`cubic-bezier(.3,1.35,.6,1)`, a mild overshoot) is reserved for things arriving, answering a touch or being celebrated: tiles popping in, tally marks counting up, the peek, the hero pictogram, the reveal flip, the toast, presses, the hover lift and the toggle knob. Navigation moves on `--e-out` (`cubic-bezier(.2,0,0,1)`) or `--e-io` (`cubic-bezier(.65,0,.35,1)`); exits leave on `--e-in` (`cubic-bezier(.3,0,1,1)`). Nothing that navigates bounces.",
+        "section": "overview"
+      },
+      {
+        "name": "The Still At Rest Rule",
+        "body": "Pictogram idle motion is declared paused. It plays only while a tile is hovered or focused, inside the hero and the round-complete card, and on hover in link chips, peek items and list rows. A chart full of pictograms is quiet until you touch one, and reduced motion removes the idle motion entirely.",
+        "section": "overview"
+      },
+      {
+        "name": "The Ink Owns Its Row Rule",
+        "body": "Each domain ink belongs to one subject and appears wherever that subject does, in fixed doses: 7% for a link-chip hover wash, 9% for the row band (11% dark), 12% for tags and the rail's glyph tiles, 13% for the hero field, 14% for a hovered tally, 30% for duration spans, full strength for pictograms, tally marks, count symbols, the domain toggle, threads and the active-tile ring. A thread is drawn in the ink of the row it lands in.",
+        "section": "colors"
+      },
+      {
+        "name": "The Marks, Not Words Rule",
+        "body": "Domain inks colour marks, never running text. Row keys put the ink on the glyph and set the word in Chart Ink. In the light theme ochre (3.5:1) and green (3.8:1) would fail as text anyway.",
+        "section": "colors"
+      },
+      {
+        "name": "The Study Violet Rule",
+        "body": "Study state is the one borrower of a domain ink: the pressed Study button (14% violet tint, violet border), the study bar (12% tint, 35% border), its checkboxes, the review progress bar and the \"Clue\" pill (16%). Celebration bursts are the only place all six inks appear together.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Jost sets everything: wordmark, titles, captions, axis labels and canvas lettering. Variety comes from weight (400 to 700) and size, never from a second family. The only other face is the system monospace inside the JSON code sample.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plate Lettering Rule",
+        "body": "Tracked capitals belong to the chart plate only: row keys and era names. Buttons, headings, chips and labels stay in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Numerals Rule",
+        "body": "The body sets tabular numerals for the whole app, so years, counts, ranges and axis labels align in columns. Don't switch a role to proportional figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Frozen Key Rule",
+        "body": "Row keys live in a frozen column left of a 1px Rule; tiles, tallies, era washes and threads are clipped to the right of it, so panning never slides content under a key.",
+        "section": "layout"
+      },
+      {
+        "name": "The No Collision Rule",
+        "body": "Nothing on the plate overlaps. A caption flips, drops under or disappears; a pictogram with no free lane joins its row's tally; neighbouring tallies merge until a clear 12 to 14px gap remains, because two counts that touch read as one.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ground, Plate, Float Rule",
+        "body": "Three levels only. Plates rest with the Plate shadow; anything that opens over content floats with the Float shadow; nothing sits between. Bands, washes and tints carry every other difference in depth.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Lift On Contact Rule",
+        "body": "A tile has no plate at rest. On hover or focus it rises 2px onto its own white pill with the Plate shadow while its pictogram grows to 1.12 and tilts -4°; selection adds the Ink Ring.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill Rule",
+        "body": "Every standalone control and token is a full pill. Multi-line rows and panels take the 8 or 12px container radius instead. No control has a square corner.",
+        "section": "shapes"
+      },
+      {
+        "name": "The 48-Unit Grid Rule",
+        "body": "Every event pictogram is drawn on the 48-unit grid in four tones of its domain ink, with round joins and no outlines around filled shapes. A new pictogram that needs a gradient, a stroke outline or a fifth colour is not on the grid.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Dots Count, Hatches Hide Rule",
+        "body": "A row of dots means a count. A hidden title or date is a crosshatch of 45° and -45° lines in the domain ink (40 to 45% opacity), never dots or a solid bar. A section waiting to be revealed is 135° Wash stripes with a dashed Rule border. A dashed outline means empty or droppable.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Transform Box Rule",
+        "body": "Tiles, tallies, row keys, the today marker and the tooltip are positioned with `transform`. The individual `scale` property composes after `transform`, so scaling one of those boxes also scales its offset and throws it across the plate. Animate their children (the tile pop, the tally count, the today ring) or use `translate` and opacity only. Boxes placed with left/top or auto margins (the peek, the toast) may scale.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do give every event its own pictogram on the 48-unit grid, in its domain ink plus shade, light tone, Chart Ink and paper.",
+      "Do show every quantity as repeated symbols: one dot per event with a \"10\" token per ten in tallies, one symbol per unit in \"In numbers\", partial units clipped, uncertain units at 38%, empty slots in Rule grey.",
+      "Do keep each domain ink in its row and in its doses: 9% band (11% dark), 12% tags, 13% hero, full strength for marks.",
+      "Do fill primary and selected states with Chart Ink (#16181D) and reverse their text to the plate colour.",
+      "Do keep pictograms still at rest and let them play on hover, on focus, in the hero, in link chips, peek items and list rows.",
+      "Do use `--e-pop` for arrivals, presses and celebrations, `--e-out` or `--e-io` for navigation, and `--e-in` for exits.",
+      "Do cap staggers (22ms per tile up to 420ms, 28ms per tally mark for the first 12, 12ms per count symbol for the first 36) so a crowded view never queues a long entrance.",
+      "Do open events through the portal aperture (480ms iris from the pictogram, 560ms flight to the hero) and close back into the tile.",
+      "Do mark focus with a 2.5px Focus Blue outline offset 2px; fields swap the outline for a Focus Blue border and the 4px halo.",
+      "Do keep sheet prose at 16px with 1.6 to 1.65 line height and 62 to 66ch."
+    ],
+    "donts": [
+      "Don't frame the app as a starfield scroller, a parchment strip, a pastel SaaS card list or a library card catalogue; a night sky belongs only in the hero habitat of cosmic events.",
+      "Don't set running text in a domain ink; light-theme ochre (3.5:1) and green (3.8:1) are for marks.",
+      "Don't draw a hidden title or date as dots or a solid bar; the card back is a crosshatch in the domain ink, because rows of dots read as a count.",
+      "Don't apply the individual `scale` property to a box positioned with `transform`; animate its children instead.",
+      "Don't let captions, tiles or tallies overlap; flip the caption, drop it under, go bare, or fold into the tally.",
+      "Don't add a second typeface, or tracked capitals anywhere outside the row keys and era names.",
+      "Don't use an emoji as an event's graphic; emoji appear only as place markers (flags, globes) in chips and tags.",
+      "Don't reverse white text out of a dark-theme ink or the dark alert red; those lifted colours are too light for white (2.8:1 on #FF6D5B).",
+      "Don't leave decorative motion running under reduced motion: idle pictograms, habitat motes, breathing marks, the aperture, the flight and bursts all switch off."
+    ]
+  }
+}
