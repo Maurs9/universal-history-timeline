@@ -50,7 +50,7 @@
    "chapter": null,
    "chapter_ro": null,
    "note": "Upright walking freed the hands. Hominins used them to strike sharp flakes from stone, perhaps to crack bones for marrow. Technology predates our own genus.",
-   "note_ro": "Mersul biped a eliberat mâinile. Hominizii le-au folosit ca să desprindă așchii tăioase din piatră, poate pentru a sparge oase și a ajunge la măduvă. Tehnologia e mai veche decât genul Homo.",
+   "note_ro": "Mersul biped a eliberat mâinile. Homininii le-au folosit ca să desprindă așchii tăioase din piatră, poate pentru a sparge oase și a ajunge la măduvă. Tehnologia e mai veche decât genul Homo.",
    "think": {
     "c": "evidence",
     "q": "How can archaeologists tell a deliberately struck stone flake from one broken by nature, and how sure can they be?",
@@ -61,8 +61,8 @@
    "id": "homo-erectus-dmanisi",
    "chapter": null,
    "chapter_ro": null,
-   "note": "Armed with better tools, Homo erectus walked out of Africa and reached the Caucasus. Spread across Eurasia, isolated populations would evolve into several different human species.",
-   "note_ro": "Cu unelte mai bune, Homo erectus a ieșit din Africa și a ajuns în Caucaz. Răspândite prin Eurasia, grupuri izolate aveau să evolueze în mai multe specii umane diferite.",
+   "note": "Carrying simple stone tools, early Homo erectus walked out of Africa and reached the Caucasus. Spread across Eurasia, isolated populations would evolve into several different human species.",
+   "note_ro": "Cu unelte simple de piatră, Homo erectus timpuriu a ieșit din Africa și a ajuns în Caucaz. Răspândite prin Eurasia, grupuri izolate aveau să evolueze în mai multe specii umane diferite.",
    "think": {
     "c": "continuity",
     "q": "Compared with the first toolmakers, what changed when Homo erectus reached the Caucasus, and what stayed much the same?",
@@ -97,20 +97,20 @@
    "id": "homo-sapiens",
    "chapter": null,
    "chapter_ro": null,
-   "note": "In Africa, another branch became us. Early Homo sapiens had faces much like ours, yet for some 200,000 years they had no obvious edge over their cousins.",
-   "note_ro": "În Africa, o altă ramură a devenit specia noastră. Primii Homo sapiens aveau chipuri asemănătoare cu ale noastre, dar timp de vreo 200.000 de ani nu au avut un avantaj clar față de verii lor.",
+   "note": "In Africa, another branch became us. Early Homo sapiens had faces much like ours, yet for a very long time they left few signs of any edge over their cousins.",
+   "note_ro": "În Africa, o altă ramură a devenit specia noastră. Primii Homo sapiens aveau chipuri asemănătoare cu ale noastre, dar foarte mult timp au lăsat puține semne că ar fi avut vreun avantaj față de verii lor.",
    "think": {
     "c": "significance",
-    "q": "For 200,000 years early Sapiens left few signs of being special. Does that change how significant their appearance seems? Why?",
-    "q_ro": "Timp de 200.000 de ani, primii Sapiens au lăsat puține semne că ar fi fost deosebiți. Schimbă asta importanța apariției lor? De ce?"
+    "q": "For a very long time early Sapiens left few signs of being special. Does that change how significant their appearance seems? Why?",
+    "q_ro": "Foarte mult timp, primii Sapiens au lăsat puține semne că ar fi fost deosebiți. Schimbă asta importanța apariției lor? De ce?"
    }
   },
   {
    "id": "blombos-ochre",
    "chapter": null,
    "chapter_ro": null,
-   "note": "Then something changed in how Sapiens thought. Patterned lines scratched into ochre at Blombos hint at symbols: marks that mean something beyond themselves. The Cognitive Revolution was stirring.",
-   "note_ro": "Apoi s-a schimbat ceva în felul în care gândea Sapiens. Liniile gravate pe ocru la Blombos sugerează simboluri: semne care înseamnă mai mult decât ele însele. Revoluția cognitivă începea să mocnească.",
+   "note": "Lines scratched into ochre at Blombos hint at symbols: marks that mean something beyond themselves. Harari speaks of a Cognitive Revolution; many archaeologists see these abilities building up more gradually.",
+   "note_ro": "Liniile gravate pe ocru la Blombos sugerează simboluri: semne care înseamnă mai mult decât ele însele. Harari vorbește despre o revoluție cognitivă; mulți arheologi văd aceste capacități formându-se treptat.",
    "think": {
     "c": "evidence",
     "q": "Can a few lines scratched on ochre prove symbolic thought? What else would you want to find before being convinced?",
@@ -145,8 +145,8 @@
    "id": "megafauna-australia",
    "chapter": null,
    "chapter_ro": null,
-   "note": "The newcomers met hippo-sized diprotodons, marsupial lions and giant flightless birds that had never faced humans. Within millennia most vanished; Harari argues Sapiens was largely to blame.",
-   "note_ro": "Nou-veniții au întâlnit diprotodoni cât hipopotamii, lei marsupiali și păsări uriașe nezburătoare care nu mai văzuseră oameni. În câteva milenii, cele mai multe au dispărut; Harari susține că vina e în mare parte a lui Sapiens.",
+   "note": "The newcomers met rhino-sized diprotodons, marsupial lions and giant flightless birds that had never faced humans. Within millennia most vanished; Harari argues Sapiens was largely to blame.",
+   "note_ro": "Nou-veniții au întâlnit diprotodoni cât rinocerii, lei marsupiali și păsări uriașe nezburătoare care nu mai văzuseră oameni. În câteva milenii, cele mai multe au dispărut; Harari susține că vina e în mare parte a lui Sapiens.",
    "think": {
     "c": "ethics",
     "q": "If humans wiped out Australia's giant animals, can we blame foragers who could not foresee it? What lesson matters today?",
@@ -290,11 +290,11 @@
    "chapter": null,
    "chapter_ro": null,
    "note": "Cyrus conquered Lydia, coins and all, and built an empire from the Aegean to Central Asia, claiming to rule for the good of all its peoples.",
-   "note_ro": "Cyrus a cucerit Lidia, cu monede cu tot, și a clădit un imperiu de la Marea Egee până în Asia Centrală, pretinzând că domnește spre binele tuturor popoarelor sale.",
+   "note_ro": "Cirus a cucerit Lidia, cu monede cu tot, și a clădit un imperiu de la Marea Egee până în Asia Centrală, pretinzând că domnește spre binele tuturor popoarelor sale.",
    "think": {
     "c": "evidence",
     "q": "The Cyrus Cylinder presents Cyrus as a tolerant liberator. How far can a ruler's own propaganda serve as evidence?",
-    "q_ro": "Cilindrul lui Cyrus îl prezintă ca pe un eliberator tolerant. În ce măsură poate propaganda unui conducător să servească drept dovadă?"
+    "q_ro": "Cilindrul lui Cirus îl prezintă ca pe un eliberator tolerant. În ce măsură poate propaganda unui conducător să servească drept dovadă?"
    }
   },
   {
@@ -362,7 +362,7 @@
    "chapter": null,
    "chapter_ro": null,
    "note": "Knowing they didn't know made Europeans hungry to explore and to take. A dozen years later, Cortés toppled the Aztec Empire with steel, horses, Indigenous allies and smallpox.",
-   "note_ro": "Conștienți că nu știu, europenii au devenit avizi să exploreze și să cucerească. Peste doar doisprezece ani, Cortés a doborât Imperiul Aztec cu oțel, cai, aliați indigeni și variolă.",
+   "note_ro": "Conștienți că nu știu, europenii au devenit avizi să exploreze și să cucerească. După doar doisprezece ani, Cortés a doborât Imperiul Aztec cu oțel, cai, aliați indigeni și variolă.",
    "think": {
     "c": "cause",
     "q": "A few hundred Spaniards toppled a vast empire. Which factors besides Spanish weapons best explain how this happened?",
