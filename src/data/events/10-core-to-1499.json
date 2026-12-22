@@ -3692,9 +3692,9 @@
   "short": "Dogs",
   "art": "dog",
   "date": {
-   "ka": 15
+   "ka": 15.8
   },
-  "label": "by c. 15,000 years ago (possibly much earlier)",
+  "label": "by c. 15,800 years ago (possibly much earlier)",
   "domains": [
    "science"
   ],
@@ -3712,7 +3712,7 @@
    "animals",
    "Bonn-Oberkassel"
   ],
-  "summary": "Grey wolves living near hunter-gatherers become the first domesticated animal. A dog buried with two people at Bonn-Oberkassel in Germany about 14,000 years ago is among the oldest undisputed finds.",
+  "summary": "Grey wolves living near hunter-gatherers become the first domesticated animal. DNA from remains in Britain and Turkey shows dogs living with people about 15,800 years ago, and one buried with two people at Bonn-Oberkassel in Germany about 14,000 years ago is among the oldest undisputed burials.",
   "clue": "A sick puppy is nursed for weeks, then buried beside two humans near Bonn.",
   "significance": "The first animal partnership, long before farming. Dogs helped with hunting, herding and guarding, and changed how people lived alongside other species.",
   "connections": [
@@ -3728,16 +3728,21 @@
     "publisher": "Wikipedia",
     "title": "Domestication of the dog",
     "url": "https://en.wikipedia.org/wiki/Domestication_of_the_dog"
+   },
+   {
+    "publisher": "Natural History Museum",
+    "title": "World's oldest genetic evidence for domestic dogs identified",
+    "url": "https://www.nhm.ac.uk/press-office/press-releases/world-s-oldest-genetic-evidence-for-domestic-dogs-identified-in-.html"
    }
   ],
   "i18n": {
    "ro": {
     "title": "Câinii devin însoțitorii noștri",
     "short": "Câinii",
-    "summary": "Lupii cenușii care trăiesc în preajma vânătorilor-culegători devin primul animal domesticit. Un câine îngropat împreună cu doi oameni la Bonn-Oberkassel, în Germania, acum circa 14.000 de ani, se numără printre cele mai vechi descoperiri incontestabile.",
+    "summary": "Lupii cenușii care trăiesc în preajma vânătorilor-culegători devin primul animal domesticit. ADN-ul din resturi găsite în Marea Britanie și în Turcia arată că acum circa 15.800 de ani câinii trăiau deja alături de oameni, iar unul îngropat împreună cu doi oameni la Bonn-Oberkassel, în Germania, acum circa 14.000 de ani, ține de cele mai vechi înmormântări incontestabile.",
     "clue": "Un cățel bolnav este îngrijit săptămâni la rând, apoi îngropat alături de doi oameni lângă Bonn.",
     "significance": "Primul parteneriat cu un animal, cu mult înainte de agricultură. Câinii au ajutat la vânătoare, la păstorit și la pază și au schimbat felul în care oamenii trăiau alături de alte specii.",
-    "label": "cel târziu acum c. 15.000 de ani (posibil mult mai devreme)",
+    "label": "cel târziu acum c. 15.800 de ani (posibil mult mai devreme)",
     "tags": [
      "domesticire",
      "animale",
@@ -4527,6 +4532,11 @@
     "publisher": "Wikipedia",
     "title": "Battle of Marathon",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+   },
+   {
+    "publisher": "World History Encyclopedia",
+    "title": "Battle of Marathon",
+    "url": "https://www.worldhistory.org/marathon/"
    }
   ],
   "i18n": {

@@ -1,0 +1,253 @@
+{
+ "id": "romania",
+ "title": "Romania: from the Dacians to today",
+ "title_ro": "România: de la daci până azi",
+ "intro": "Follow Romanian history from the Dacians to the European Union in four chapters. It is a story of lands ruled apart for centuries, of the empires around them, and of questions historians still argue over. The notes are our own short summaries.",
+ "intro_ro": "Urmărește istoria României de la daci la Uniunea Europeană, în patru capitole. Este povestea unor țări conduse separat timp de secole, a imperiilor din jur și a unor întrebări pe care istoricii încă le dezbat. Notele sunt rezumatele noastre scurte.",
+ "source": {
+  "title": "History of Romania",
+  "url": "https://en.wikipedia.org/wiki/History_of_Romania"
+ },
+ "steps": [
+  {
+   "id": "burebista",
+   "chapter": "Dacia and Rome",
+   "chapter_ro": "Dacia și Roma",
+   "note": "Our story starts between the Carpathians and the Danube, where Getae and Dacians lived in many tribes. In the age of Julius Caesar, Burebista joined them for a while into one power that Rome had to reckon with.",
+   "note_ro": "Povestea începe între Carpați și Dunăre, unde geții și dacii trăiau în numeroase triburi. Pe vremea lui Iulius Cezar, Burebista i-a unit pentru un timp într-o putere de care Roma trebuia să țină seama.",
+   "think": {
+    "c": "evidence",
+    "q": "What we know about Burebista comes largely from Greeks and Romans: a few writers and an inscription. What might outsiders have noticed, missed or exaggerated?",
+    "q_ro": "Ce știm despre Burebista vine în mare parte de la greci și romani: câțiva autori și o inscripție. Ce ar fi putut observa, scăpa din vedere sau exagera niște străini?"
+   }
+  },
+  {
+   "id": "dacian-wars",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Burebista’s realm broke up after his death, but more than a century later Decebalus led a strong Dacian kingdom. After two hard wars Trajan made much of it a Roman province: Latin, towns, roads and colonists from across the empire followed.",
+   "note_ro": "Regatul lui Burebista s-a destrămat după moartea lui, dar peste mai bine de un secol Decebal conducea un stat dac puternic. După două războaie grele, Traian a făcut dintr-o mare parte a lui provincie romană: au venit latina, orașele, drumurile și coloniști din tot imperiul.",
+   "think": {
+    "c": "perspective",
+    "q": "Trajan’s Column shows the war as Rome chose to remember it. How might a Dacian family have told the story of those years?",
+    "q_ro": "Columna lui Traian înfățișează războiul așa cum a vrut Roma să fie ținut minte. Cum ar fi povestit acei ani o familie de daci?"
+   }
+  },
+  {
+   "id": "aurelian-retreat",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Rome held the province for about 165 years, then withdrew behind the Danube. What followed is thinly documented. Romanian historians mostly argue that a Latin-speaking population stayed on; some scholars place the formation of Romanian mainly south of the river.",
+   "note_ro": "Roma a ținut provincia circa 165 de ani, apoi s-a retras dincolo de Dunăre. Ce a urmat este slab documentat. Istoricii români susțin în general că o populație de limbă latină a rămas pe loc; alți cercetători plasează formarea limbii române mai ales la sud de fluviu.",
+   "think": {
+    "c": "continuity",
+    "q": "For centuries after the withdrawal, written news of Romanians’ ancestors north of the Danube is scarce. What evidence could show continuity or migration, and where does each kind fall short?",
+    "q_ro": "Timp de secole după retragere, știrile scrise despre strămoșii românilor de la nord de Dunăre sunt rare. Ce dovezi ar putea arăta continuitatea sau migrația și ce limite are fiecare?"
+   }
+  },
+  {
+   "id": "posada-1330",
+   "chapter": "Principalities between empires",
+   "chapter_ro": "Principatele între imperii",
+   "note": "After a thousand years of migrating peoples and neighbouring powers, Romanian lordships stand out clearly in the sources. In 1330 Basarab I ambushed the Hungarian king’s army, and Wallachia became in practice a state of its own.",
+   "note_ro": "După un mileniu de migrații și de puteri vecine, formațiunile politice românești apar limpede în izvoare. În 1330, Basarab I a prins în ambuscadă armata regelui Ungariei, iar Țara Românească a devenit, în fapt, un stat de sine stătător.",
+   "think": {
+    "c": "cause",
+    "q": "Why might a separate Wallachia have emerged just as Mongol power was fading and Hungary’s kings were pushing south and east?",
+    "q_ro": "De ce s-o fi desprins Țara Românească tocmai când puterea mongolă slăbea, iar regii Ungariei înaintau spre sud și est?"
+   }
+  },
+  {
+   "id": "moldavia-founding",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "East of the mountains, Bogdan of Maramureș broke with the Hungarian crown and founded independent Moldavia. Transylvania stayed under that crown, and its Romanians, though numerous, would not count among its privileged “nations”.",
+   "note_ro": "La răsărit de munți, Bogdan din Maramureș s-a rupt de coroana ungară și a întemeiat Moldova independentă. Transilvania a rămas sub această coroană, iar românii de acolo, deși numeroși, nu aveau să fie socotiți printre „națiunile” privilegiate.",
+   "think": {
+    "c": "significance",
+    "q": "Romanians now lived in three lands with different rulers and laws. What difference might that make to how they saw themselves?",
+    "q_ro": "Românii trăiau acum în trei țări cu stăpâniri și legi diferite. Ce importanță ar fi putut avea asta pentru felul în care se vedeau?"
+   }
+  },
+  {
+   "id": "stephen-the-great",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The Ottomans now pressed north. Stephen the Great beat a far larger army at Vaslui, yet in later years paid tribute: survival meant fighting, bargaining and shifting alliances among Hungary, Poland and the sultan.",
+   "note_ro": "Otomanii apăsau acum spre nord. Ștefan cel Mare a învins la Vaslui o armată mult mai numeroasă, dar în anii de mai târziu a plătit tribut: supraviețuirea însemna luptă, negociere și alianțe schimbătoare cu Ungaria, Polonia și sultanul.",
+   "think": {
+    "c": "perspective",
+    "q": "Stephen was canonised in 1992. How might the saint and hero of today differ from the ruler his boyars, neighbours or enemies knew?",
+    "q_ro": "Ștefan a fost canonizat în 1992. Prin ce s-ar putea deosebi sfântul și eroul de azi de domnitorul cunoscut de boierii, vecinii sau dușmanii lui?"
+   }
+  },
+  {
+   "id": "neacsu-letter",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The oldest surviving letter in Romanian is a warning: a merchant of Câmpulung tells the mayor of Brașov about Ottoman moves. Its Cyrillic script shows a Latin language living inside an Orthodox written culture shaped by Slavonic.",
+   "note_ro": "Cea mai veche scrisoare păstrată în română este un avertisment: un negustor din Câmpulung îi scrie judelui Brașovului despre mișcările otomanilor. Alfabetul chirilic arată o limbă latină care trăia într-o cultură scrisă ortodoxă, modelată de slavonă.",
+   "think": {
+    "c": "evidence",
+    "q": "The letter is practical, not literary, and its writer handles the language with ease. What does that suggest about writing in Romanian before 1521?",
+    "q_ro": "Scrisoarea e practică, nu literară, iar autorul mânuiește limba cu ușurință. Ce sugerează asta despre scrisul în română dinainte de 1521?"
+   }
+  },
+  {
+   "id": "michael-the-brave",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In 1600 Michael the Brave held Wallachia, Transylvania and Moldavia at once, for a few months. His aims were those of a prince of his time; 19th-century writers came to see in it the first national union.",
+   "note_ro": "În 1600, Mihai Viteazul a stăpânit deodată Țara Românească, Transilvania și Moldova, pentru câteva luni. Țelurile lui erau cele ale unui domnitor al vremii; scriitorii secolului al XIX-lea au ajuns să vadă în fapta lui prima unire națională.",
+   "think": {
+    "c": "continuity",
+    "q": "How did the meaning of Michael’s rule over three lands change between 1600 and the 1800s, and why might a later age need such a forerunner?",
+    "q_ro": "Cum s-a schimbat sensul stăpânirii lui Mihai peste cele trei țări între 1600 și secolul al XIX-lea și de ce ar avea nevoie o epocă de mai târziu de un asemenea precursor?"
+   }
+  },
+  {
+   "id": "horea-revolt",
+   "chapter": "Making a modern nation",
+   "chapter_ro": "Nașterea României moderne",
+   "note": "National and social questions ran together. In Transylvania, Romanian serfs rose under Horea, Cloșca and Crișan against the mostly Hungarian nobility and serfdom itself. The revolt was crushed, but in 1785 Joseph II abolished personal serfdom there.",
+   "note_ro": "Problema națională și cea socială mergeau împreună. În Transilvania, iobagii români s-au răsculat sub Horea, Cloșca și Crișan împotriva nobilimii, în majoritate maghiară, și a iobăgiei. Răscoala a fost înăbușită, dar în 1785 Iosif al II-lea a desființat acolo iobăgia personală.",
+   "think": {
+    "c": "ethics",
+    "q": "The rising killed noble families, and Horea and Cloșca were broken on the wheel. How should we judge the violence of the revolt and of its punishment?",
+    "q_ro": "Răscoala a ucis și familii de nobili, iar Horea și Cloșca au fost trași pe roată. Cum ar trebui să judecăm violența revoltei și pe cea a pedepsei?"
+   }
+  },
+  {
+   "id": "revolution-1821",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In Wallachia and Moldavia the sultan had long appointed Phanariot princes, mostly Greeks from Constantinople. Tudor Vladimirescu’s rising failed and cost him his life, yet from 1822 native princes returned.",
+   "note_ro": "În Țara Românească și în Moldova, sultanul numise vreme îndelungată domni fanarioți, mai ales greci din Constantinopol. Răscoala lui Tudor Vladimirescu a eșuat și l-a costat viața, dar din 1822 domniile pământene au revenit.",
+   "think": {
+    "c": "cause",
+    "q": "Did native princes return because of Tudor’s rising, because of the Greek revolt, or both? How would you weigh the two?",
+    "q_ro": "Domniile pământene au revenit datorită răscoalei lui Tudor, datorită revoltei grecilor sau din ambele motive? Cum le-ai cântări?"
+   }
+  },
+  {
+   "id": "revolutions-1848",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In 1848 Romanians in all three lands asked for rights, social reform and national recognition. In Transylvania their demands collided with Hungary’s revolution, and the fighting and reprisals killed thousands on both sides.",
+   "note_ro": "În 1848, românii din toate cele trei țări au cerut drepturi, reforme sociale și recunoaștere națională. În Transilvania, revendicările lor s-au ciocnit de revoluția maghiară, iar luptele și represaliile au făcut mii de victime de ambele părți.",
+   "think": {
+    "c": "perspective",
+    "q": "For Hungarians, 1848 in Transylvania was a fight for liberty; many Romanians saw in it a threat to their own. Can both be true?",
+    "q_ro": "Pentru maghiari, 1848 în Transilvania a fost o luptă pentru libertate; mulți români au văzut în ea o amenințare la adresa propriei libertăți. Pot fi adevărate amândouă?"
+   }
+  },
+  {
+   "id": "small-union-1859",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In 1859 both assemblies chose Alexandru Ioan Cuza, a loophole the great powers had not closed. His state took over monastery lands and began land reform. Only a few years earlier, in 1855–1856, the long enslavement of the Roma had been abolished.",
+   "note_ro": "În 1859, ambele adunări l-au ales pe Alexandru Ioan Cuza, o portiță pe care marile puteri nu o închiseseră. Statul lui a secularizat averile mănăstirești și a început reforma agrară. Cu doar câțiva ani înainte, în 1855–1856, fusese abolită îndelungata robie a romilor.",
+   "think": {
+    "c": "ethics",
+    "q": "The Roma were freed with little or no land or support. Why is their enslavement so often left out of the national story, and what changes when it is told?",
+    "q_ro": "Romii au fost eliberați aproape fără pământ sau sprijin. De ce lipsește atât de des robia lor din povestea națională și ce se schimbă când este povestită?"
+   }
+  },
+  {
+   "id": "independence-war-1877",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Under Carol of Hohenzollern, Romania joined Russia’s war on the Ottomans, won recognised independence and in 1881 became a kingdom. It gained Northern Dobruja but lost southern Bessarabia, and most Jews stayed without citizenship until after the First World War.",
+   "note_ro": "Sub Carol de Hohenzollern, România a intrat în războiul Rusiei cu otomanii, și-a câștigat independența recunoscută și în 1881 a devenit regat. A primit Dobrogea de Nord, dar a pierdut sudul Basarabiei, iar cei mai mulți evrei au rămas fără cetățenie până după Primul Război Mondial.",
+   "think": {
+    "c": "significance",
+    "q": "Independence was proclaimed in 1877 and recognised, with conditions, in 1878–1880. Which date mattered more, and to whom?",
+    "q_ro": "Independența a fost proclamată în 1877 și recunoscută, cu condiții, în 1878–1880. Care dată a contat mai mult și pentru cine?"
+   }
+  },
+  {
+   "id": "peasant-revolt-1907",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The modern kingdom rested on a poor countryside. In 1907 peasants rose against leaseholders and great estates, at first with attacks on Jews in Moldavia too, and the army crushed them. The dead number from an official 419 to perhaps 11,000 or more.",
+   "note_ro": "Regatul modern se sprijinea pe un sat sărac. În 1907, țăranii s-au răsculat împotriva arendașilor și a marilor moșii, la început și cu atacuri asupra evreilor din Moldova, iar armata i-a zdrobit. Numărul morților variază de la cifra oficială de 419 până la 11.000 sau mai mult.",
+   "think": {
+    "c": "evidence",
+    "q": "Estimates of the dead differ more than twentyfold. Why might official records and later accounts disagree so much?",
+    "q_ro": "Estimările numărului de morți diferă de peste douăzeci de ori. De ce s-ar putea contrazice atât de mult documentele oficiale și relatările de mai târziu?"
+   }
+  },
+  {
+   "id": "great-union",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "War brought down Russia’s empire and Austria-Hungary, and in 1918 Bessarabia, Bukovina and Transylvania united with Romania. The country more than doubled in size, and over a quarter of its people belonged to minorities: Hungarians, Jews, Germans, Ukrainians and others.",
+   "note_ro": "Războiul a doborât Imperiul Rus și Austro-Ungaria, iar în 1918 Basarabia, Bucovina și Transilvania s-au unit cu România. Țara și-a mai mult decât dublat suprafața, iar peste un sfert dintre locuitorii ei erau minoritari: maghiari, evrei, germani, ucraineni și alții.",
+   "think": {
+    "c": "perspective",
+    "q": "1 December is Romania’s national day. How might a Transylvanian Hungarian or Saxon have viewed the assembly at Alba Iulia, and what did its resolution promise them?",
+    "q_ro": "1 Decembrie este ziua națională a României. Cum ar fi putut privi un maghiar sau un sas din Transilvania adunarea de la Alba Iulia și ce le promitea rezoluția ei?"
+   }
+  },
+  {
+   "id": "losses-1940",
+   "chapter": "War, dictatorship and Europe",
+   "chapter_ro": "Război, dictatură și Europa",
+   "note": "In 1940 Romania lost Bessarabia, Northern Bukovina, Northern Transylvania and Southern Dobruja. Antonescu’s dictatorship then joined Hitler’s war. It was responsible for the deaths of some 280,000–380,000 Romanian and Ukrainian Jews and about 11,000 deported Roma.",
+   "note_ro": "În 1940, România a pierdut Basarabia, nordul Bucovinei, nordul Transilvaniei și Cadrilaterul. Dictatura lui Antonescu a intrat apoi în războiul lui Hitler. Ea poartă răspunderea pentru moartea a circa 280.000–380.000 de evrei români și ucraineni și a aproximativ 11.000 de romi deportați.",
+   "think": {
+    "c": "ethics",
+    "q": "Some defend Antonescu as the man who fought to win back Bessarabia. Can such an aim be set against the killing of civilians? What must an honest account include?",
+    "q_ro": "Unii îl apără pe Antonescu drept omul care a luptat ca să recupereze Basarabia. Poate un asemenea scop să fie pus în balanță cu uciderea civililor? Ce trebuie să cuprindă o relatare cinstită?"
+   }
+  },
+  {
+   "id": "august-1944",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In August 1944 King Michael had Antonescu arrested, and Romania turned its army against Germany, later regaining Northern Transylvania. The Soviet army stayed, and with it came the pressure that put the communists in power.",
+   "note_ro": "În august 1944, regele Mihai a ordonat arestarea lui Antonescu, iar România a întors armele împotriva Germaniei și a recăpătat apoi nordul Transilvaniei. Armata sovietică a rămas însă, iar odată cu ea a venit presiunea care i-a adus pe comuniști la putere.",
+   "think": {
+    "c": "cause",
+    "q": "Did 23 August open the door to communism, or would the Soviet army have imposed it anyway? What would you need to know to decide?",
+    "q_ro": "A deschis 23 August ușa comunismului sau armata sovietică l-ar fi impus oricum? Ce ar trebui să știi ca să te pronunți?"
+   }
+  },
+  {
+   "id": "romania-republic-1947",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "With the king forced out came the one-party state: nationalisation, collective farms and the Securitate, with hundreds of thousands imprisoned, deported or sent to labour camps. It also brought industry and mass schooling, at a heavy cost in freedom and lives.",
+   "note_ro": "După alungarea regelui a venit statul cu partid unic: naționalizare, colectivizare și Securitate, cu sute de mii de oameni închiși, deportați sau trimiși în lagăre de muncă. Au venit și industrializarea și școala pentru toți, cu un preț greu în libertate și vieți.",
+   "think": {
+    "c": "continuity",
+    "q": "Communism changed where many Romanians lived and how they worked. Which changes outlasted 1989, and which ended with the regime?",
+    "q_ro": "Comunismul a schimbat locul în care trăiau mulți români și felul în care munceau. Care schimbări au supraviețuit anului 1989 și care au dispărut odată cu regimul?"
+   }
+  },
+  {
+   "id": "romanian-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "By the 1980s Nicolae Ceaușescu’s rule meant food queues, cold homes, a personality cult and demolished neighbourhoods. Protests that began in Timișoara brought it down in December 1989; over a thousand people died, most of them after he had fled.",
+   "note_ro": "În anii 1980, regimul lui Nicolae Ceaușescu însemna cozi la alimente, case reci, cult al personalității și cartiere demolate. Protestele pornite la Timișoara l-au răsturnat în decembrie 1989; au murit peste o mie de oameni, cei mai mulți după fuga lui.",
+   "think": {
+    "c": "evidence",
+    "q": "Much of the revolution was broadcast live, yet who fired on whom after 22 December is still disputed. Why does the footage not settle it?",
+    "q_ro": "Mare parte din revoluție s-a văzut în direct la televizor, dar și azi se discută cine în cine a tras după 22 decembrie. De ce nu lămuresc imaginile lucrurile?"
+   }
+  },
+  {
+   "id": "romania-eu",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The return to democracy was uneven, but Romania joined NATO in 2004 and the European Union in 2007, and millions have since worked abroad. From Dacians to Europe the line is not straight: each age argued anew over who belonged and what the past meant.",
+   "note_ro": "Întoarcerea la democrație a avut suișuri și coborâșuri, dar România a intrat în NATO în 2004 și în Uniunea Europeană în 2007, iar de atunci milioane de români au muncit în străinătate. De la daci la Europa drumul nu e drept: fiecare epocă a disputat din nou cine aparține țării și ce înseamnă trecutul.",
+   "think": {
+    "c": "significance",
+    "q": "Looking back over the whole path, which turning point changed ordinary lives most, and which is celebrated most? Are they the same?",
+    "q_ro": "Privind în urmă la tot traseul, care moment de răscruce a schimbat cel mai mult viețile oamenilor obișnuiți și care este cel mai sărbătorit? Sunt unul și același?"
+   }
+  }
+ ]
+}
