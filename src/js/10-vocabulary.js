@@ -38,7 +38,7 @@ const COUNTRY_SRC = 'RO Romania eu|MD Moldova eu|FR France eu|DE Germany eu|GB U
   'NP Nepal as|BD Bangladesh as|LK Sri Lanka as|CN China as|MN Mongolia as|KZ Kazakhstan as|UZ Uzbekistan as|JP Japan as|KR South Korea as|KP North Korea as|' +
   'TW Taiwan as|VN Vietnam as|KH Cambodia as|TH Thailand as|MM Myanmar as|LA Laos as|MY Malaysia as|SG Singapore as|ID Indonesia as|PH Philippines as|' +
   'EG Egypt af|LY Libya af|TN Tunisia af|DZ Algeria af|MA Morocco af|SD Sudan af|ET Ethiopia af|KE Kenya af|TZ Tanzania af|UG Uganda af|NG Nigeria af|' +
-  'GH Ghana af|ML Mali af|SN Senegal af|TD Chad af|CD DR Congo af|ZA South Africa af|ZW Zimbabwe af|MG Madagascar af|' +
+  'GH Ghana af|ML Mali af|SN Senegal af|TD Chad af|CD DR Congo af|RW Rwanda af|ZA South Africa af|ZW Zimbabwe af|MG Madagascar af|' +
   'US United States am|CA Canada am|MX Mexico am|GT Guatemala am|CU Cuba am|HT Haiti am|BS Bahamas am|CO Colombia am|VE Venezuela am|PE Peru am|' +
   'BR Brazil am|BO Bolivia am|CL Chile am|AR Argentina am|EC Ecuador am|PA Panama am|AU Australia oc|NZ New Zealand oc|PG Papua New Guinea oc|FJ Fiji oc|TO Tonga oc|WS Samoa oc|VU Vanuatu oc|SB Solomon Islands oc';
 const COUNTRIES = {}; const NAME_TO_CODE = {};
