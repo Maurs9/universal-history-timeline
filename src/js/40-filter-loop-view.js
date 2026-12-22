@@ -1,5 +1,5 @@
 /* ================= filtering ================= */
-let tokens = [], filterGen = 0;
+let query = null, filterGen = 0;
 function statusOf(e, now = Date.now()) { const p = progress[e.id]; if (!p) return 'new'; if (p.due <= now) return 'due'; return p.s; }
 function passes(e, skip, now) {
   const f = state.f;
@@ -16,11 +16,11 @@ function passes(e, skip, now) {
     const s = statusOf(e, now);
     if (f.status === 'due' || f.status === 'new' ? s !== f.status : progress[e.id]?.s !== f.status) return false;
   }
-  if (skip !== 'q' && tokens.length && !tokens.every(t => e._s.includes(t))) return false;
+  if (skip !== 'q' && query && !query.test(e)) return false;
   return true;
 }
 function computeFiltered() {
-  tokens = fold(state.f.q).split(/\s+/).filter(Boolean);
+  query = parseQuery(state.f.q);
   const now = Date.now(); filtered = events.filter(e => passes(e, null, now)); filterGen++;
 }
 const dueCount = () => { const now = Date.now(); let n = 0; for (const e of events) if (progress[e.id] && progress[e.id].due <= now) n++; return n; };

@@ -4,6 +4,16 @@ $('#scrim').addEventListener('click', () => setRail(false));
 $('#studyBtn').addEventListener('click', () => toggleStudy());
 $('#reviewBtn').addEventListener('click', startReview);
 $('#learnBtn').addEventListener('click', () => doAct('hub'));
+// on a phone the search field and the zoom controls stay folded away until asked for
+const topEl = $('.top');
+function openSearch() { topEl.classList.add('searching'); qEl.focus(); qEl.select(); }
+$('#searchBtn').addEventListener('click', openSearch);
+$('#searchClose').addEventListener('click', () => { if (qEl.value) runSearch(''); qEl.blur(); topEl.classList.remove('searching'); $('#searchBtn').focus(); });
+qEl.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== qEl) topEl.classList.remove('searching'); }, 150));
+$('#optsBtn').addEventListener('click', ev => {
+  const open = $('#main').classList.toggle('opts'); ev.currentTarget.setAttribute('aria-expanded', String(open));
+  if (open && !ev.detail) $('.presetseg button').focus(); // opened from the keyboard: the controls sit earlier in the tab order
+});
 moreBtn.addEventListener('click', () => setMenu(menuEl.hidden));
 document.addEventListener('pointerdown', ev => { if (!menuEl.hidden && !ev.target.closest('.menu-wrap')) setMenu(false); });
 menuEl.addEventListener('click', ev => {
@@ -263,7 +273,7 @@ document.addEventListener('keydown', ev => {
   }
   if (typing || document.querySelector('dialog.modal[open]')) return;
   const k = ev.key.length === 1 ? ev.key.toLowerCase() : ev.key, drawer = state.layout === 'drawer';
-  if (k === '/') { qEl.focus(); qEl.select(); }
+  if (k === '/') openSearch();
   else if (k === '?') $('#help').showModal();
   else if (k === 's') toggleStudy();
   else if (k === 'r') startReview();

@@ -41,9 +41,9 @@ function renderRail() {
   railEl.innerHTML = `<div class="rail-head"><h2>${t('filtersBtn')}</h2><button class="link" data-act="clear-filters" data-fk="clear">${t('reset')}</button>` +
     `<button class="btn sm" data-act="close-rail" aria-label="${t('closeFilters')}">${t('done')}</button></div>` +
     `<section class="facet"><h3>${t('fDomains')} <span>${t('fDomainsSub')}</span></h3><ul class="dom-list">${doms}</ul></section>` +
+    (PATHS.length ? `<section class="facet"><h3>${t('fPaths')} <span>${t('fPathsSub')}</span></h3><div class="path-list">${paths}</div></section>` : '') +
     `<section class="facet"><h3>${t('fTopics')} <span>${t('fTopicsSub')}</span>${f.topics.size ? `<button class="link" data-act="clear-topics">${t('clearSel')}</button>` : ''}</h3>${topics}</section>` +
     `<section class="facet"><h3>${t('fLens')} <span>${t(lens.sub)}</span>${LENS_KEYS.some(k => f[k].size) ? `<button class="link" data-act="clear-lens">${t('clearSel')}</button>` : ''}</h3>${lensTabs}<ol class="sap-list">${saps}</ol></section>` +
-    (PATHS.length ? `<section class="facet"><h3>${t('fPaths')} <span>${t('fPathsSub')}</span></h3><div class="path-list">${paths}</div></section>` : '') +
     `<section class="facet"><h3>${t('fReview')} <span>${t('fReviewSub')}</span></h3><div class="chips" role="radiogroup" aria-label="${t('fReviewAria')}">${stats}</div></section>` +
     `<section class="facet"><h3>${t('fPlaces')}</h3><div class="chips"><button class="chip" data-fk="pl-all" data-place="" aria-pressed="${!f.places.size}">${t('everywhere')}</button>` +
     `${chip('global', CONT.global.name, pc.global, '🌐')}</div><ul class="cont-list">${conts}</ul></section>` +
@@ -123,6 +123,7 @@ function renderChrome() {
   $('#reviewBtn').title = due ? t('reviewDueT', { n: due }) : t('reviewNoneT');
   const n = activeFilterCount(), pip = $('#filterPip'); pip.hidden = !n; pip.textContent = n;
   showLayout();
+  $('[data-act=study]').setAttribute('aria-checked', String(state.study.on));
   $$('[data-theme-set]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.themeSet === state.theme)));
   $$('[data-lang-set]').forEach(x => x.setAttribute(x.getAttribute('role') === 'menuitemradio' ? 'aria-checked' : 'aria-pressed', String(x.dataset.langSet === LANG)));
 }

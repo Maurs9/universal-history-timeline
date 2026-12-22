@@ -158,6 +158,8 @@ function doAct(act) {
       toast(t('exported')); break;
     case 'template': download('history-events-template.json', TEMPLATE); break;
     case 'help': $('#help').showModal(); break;
+    case 'welcome': openWelcome(moreBtn); break;
+    case 'study': toggleStudy(); break;
     case 'clear-custom':
       if (!customEvents.length) { toast(t('noImported')); break; }
       if (confirm(t('confirmClear', { n: customEvents.length }))) {
@@ -224,13 +226,15 @@ let sugIdx = -1, sugList = [];
 function renderSuggest() {
   const q = state.f.q.trim();
   if (!q || document.activeElement !== qEl) { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); qEl.removeAttribute('aria-activedescendant'); return; }
-  const fq = fold(q);
-  sugList = filtered.map(e => { const t = fold(e.title); return { e, s: t.startsWith(fq) ? 3 : t.includes(fq) ? 2 : 1 }; })
-    .sort((a, b) => b.s - a.s || a.e.y - b.e.y).slice(0, 8).map(x => x.e);
+  sugList = filtered.map(e => ({ e, s: query ? query.score(e) : 0 })).sort((a, b) => b.s - a.s || a.e.y - b.e.y).slice(0, 8).map(x => x.e);
   sugIdx = sugList.length ? 0 : -1;
-  sugEl.innerHTML = sugList.length ? sugList.map((e, i) => `<li role="option" id="sg-${i}" data-open="${esc(e.id)}" aria-selected="${i === sugIdx}" style="--c:var(--${DOMAIN[e.domains[0]].cv})">` +
-    `<span class="s-sym">${picto(artOf(e))}</span><span class="s-title">${esc(e.title)}</span><span class="s-date">${esc(fmtSpan(e))}</span></li>`).join('')
-    : `<li class="s-empty" role="option" aria-disabled="true">${t('sugEmpty')}</li>`;
+  const note = txt => `<li class="s-empty" role="presentation">${txt}</li>`;
+  const hiddenN = sugList.length ? 0 : events.filter(e => query?.test(e)).length;
+  sugEl.innerHTML = sugList.length ? (query?.corrected ? note(esc(t('sugFixed', { x: query.corrected }))) : '') +
+    sugList.map((e, i) => `<li role="option" id="sg-${i}" data-open="${esc(e.id)}" aria-selected="${i === sugIdx}" style="--c:var(--${DOMAIN[e.domains[0]].cv})">` +
+    `<span class="s-sym">${picto(artOf(e))}</span><span class="s-title">${hidesTitle() ? t('hiddenCard') : esc(e.title)}</span><span class="s-date">${hidesDate() ? '· · · ·' : esc(fmtSpan(e))}</span></li>`).join('')
+    : hiddenN ? note(esc(t('sugHidden', { n: hiddenN }))) + `<li role="option" id="sg-reset" class="s-act" data-reset>${t('resetFilters')}</li>`
+    : note(t('sugEmpty') + `<span class="s-eg">${t('sugTry').split('|').map(x => `<button type="button" class="chip" tabindex="-1" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</span>`);
   sugEl.hidden = false; qEl.setAttribute('aria-expanded', 'true');
   if (sugIdx >= 0) qEl.setAttribute('aria-activedescendant', 'sg-0'); else qEl.removeAttribute('aria-activedescendant');
 }
@@ -239,17 +243,21 @@ function moveSuggest(d) {
   $$('li', sugEl).forEach((li, i) => li.setAttribute('aria-selected', String(i === sugIdx)));
   qEl.setAttribute('aria-activedescendant', 'sg-' + sugIdx); $('#sg-' + sugIdx)?.scrollIntoView({ block: 'nearest' });
 }
-qEl.addEventListener('input', () => { state.f.q = qEl.value; computeFiltered(); invalidate('filter'); renderSuggest(); syncHash(); });
+qEl.addEventListener('input', () => runSearch(qEl.value));
 qEl.addEventListener('focus', renderSuggest);
 qEl.addEventListener('blur', () => setTimeout(() => { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); }, 120));
 qEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { ev.preventDefault(); moveSuggest(1); }
   else if (ev.key === 'ArrowUp') { ev.preventDefault(); moveSuggest(-1); }
-  else if (ev.key === 'Enter') { ev.preventDefault(); if (sugIdx >= 0) { const id = sugList[sugIdx].id; sugEl.hidden = true; openCard(id); } else if (filtered.length) fitTo(filtered); }
+  else if (ev.key === 'Enter') { ev.preventDefault(); if (sugIdx >= 0) { const id = sugList[sugIdx].id; sugEl.hidden = true; openCard(id); } else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters(); }
   else if (ev.key === 'Escape') { if (!sugEl.hidden) sugEl.hidden = true; else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
 });
+function runSearch(q) { qEl.value = state.f.q = q; computeFiltered(); invalidate('filter'); renderSuggest(); syncHash(); }
 sugEl.addEventListener('mousedown', ev => {
-  const li = ev.target.closest('[data-open]'); if (!li) return; ev.preventDefault();
+  ev.preventDefault();
+  const eg = ev.target.closest('[data-q]'); if (eg) return runSearch(eg.dataset.q);
+  if (ev.target.closest('[data-reset]')) { clearFilters(); computeFiltered(); return renderSuggest(); }
+  const li = ev.target.closest('[data-open]'); if (!li) return;
   openCard(li.dataset.open, { from: li.querySelector('.s-sym') }); sugEl.hidden = true;
 });
 

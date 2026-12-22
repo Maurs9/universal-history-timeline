@@ -48,10 +48,11 @@
     <input id="q" type="search" placeholder="Search events, places, ideas…" aria-label="Search the timeline" data-ia="placeholder:searchPh;aria-label:searchAria" autocomplete="off" spellcheck="false"
       role="combobox" aria-controls="suggest" aria-expanded="false" aria-autocomplete="list">
     <kbd aria-hidden="true">/</kbd>
+    <button type="button" class="s-close only-phone" id="searchClose" aria-label="Close search" data-ia="aria-label:searchClose">×</button>
     <ul class="suggest" id="suggest" role="listbox" aria-label="Matching events" data-ia="aria-label:suggestAria" hidden></ul>
   </div>
   <div class="actions">
-    <button class="btn only-narrow" id="filtersBtn" aria-controls="rail" aria-expanded="false"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M6 10h8M8.5 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-i="filtersBtn">Filters</span> <span class="badge" id="filterPip" hidden></span></button>
+    <button class="btn icon only-phone" id="searchBtn" aria-label="Search the timeline" data-ia="aria-label:searchAria"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.8 12.8 17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     <button class="btn" id="studyBtn" aria-pressed="false" title="Study mode: hide titles, dates or outcomes (S)" data-ia="title:studyTitle"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="11" height="13.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 2.5h8a3 3 0 0 1 3 3v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M6.2 9a2 2 0 1 1 2.8 1.8c-.6.3-1 .7-1 1.4M8 14.6v.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lbl" data-i="studyLbl">Study mode</span></button>
     <button class="btn primary" id="reviewBtn" title="Start a review session (R)"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.2 10.8A6.3 6.3 0 1 1 14.4 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.2 1.9v3.7h-3.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lbl" data-i="reviewLbl">Review</span><span class="badge" id="dueBadge" data-zero>0</span></button>
     <button class="btn" id="learnBtn" title="Learn: exercises and your progress (E)" data-ia="title:learnT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.5 1.8 7.5 10 11.5l8.2-4L10 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 9.4v4c0 1.4 2.2 2.6 5 2.6s5-1.2 5-2.6v-4M18.2 7.5v4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lbl" data-i="learnBtn">Learn</span></button>
@@ -78,6 +79,8 @@
         <button role="menuitemradio" data-theme-set="light" aria-checked="false" data-i="mLight">Light</button>
         <button role="menuitemradio" data-theme-set="dark" aria-checked="false" data-i="mDark">Dark</button>
         <hr>
+        <button role="menuitemcheckbox" class="only-phone" data-act="study" aria-checked="false" data-i="studyLbl">Study mode</button>
+        <button role="menuitem" data-act="welcome" data-i="mWelcome">Where to begin…</button>
         <button role="menuitem" data-act="help" data-i="mHelp">Shortcuts &amp; how it works</button>
         <hr>
         <button role="menuitem" data-act="clear-custom" class="danger" data-i="mClear">Remove imported events</button>
@@ -92,12 +95,13 @@
 
   <main class="stage" id="main">
     <div class="toolbar" role="toolbar" aria-label="Timeline controls" data-ia="aria-label:tbAria">
-      <div class="seg" role="group" aria-label="Zoom level" data-ia="aria-label:zoomLevel">
+      <button class="btn only-narrow" id="filtersBtn" aria-controls="rail" aria-expanded="false"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M6 10h8M8.5 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-i="filtersBtn">Filters</span> <span class="badge" id="filterPip" hidden></span></button>
+      <div class="seg presetseg" role="group" aria-label="Zoom level" data-ia="aria-label:zoomLevel">
         <button data-preset="cosmic" aria-pressed="false" title="Big History: 13.8 billion years on a log scale (1)" data-ia="title:pCosmicT" data-i="pCosmic">Cosmic<span class="long"> &amp; geological</span></button>
         <button data-preset="ancient" aria-pressed="false" title="12,500 BCE to 700 CE (2)" data-ia="title:pAncientT" data-i="pAncient">Prehistory<span class="long"> &amp; ancient</span></button>
         <button data-preset="modern" aria-pressed="false" title="1380 to today (3)" data-ia="title:pModernT" data-i="pModern">Modern<span class="long"> &amp; granular</span></button>
       </div>
-      <div class="seg" role="group" aria-label="Time scale" data-ia="aria-label:timeScale">
+      <div class="seg modeseg" role="group" aria-label="Time scale" data-ia="aria-label:timeScale">
         <button data-mode="log" aria-pressed="false" title="Each step left is ten times further back (L)" data-ia="title:logT" data-i="logL">Log<span class="long">arithmic</span></button>
         <button data-mode="lin" aria-pressed="false" title="Equal years get equal width (L)" data-ia="title:linT" data-i="linL">Linear</button>
       </div>
@@ -109,11 +113,12 @@
         <button data-zoom="in" aria-label="Zoom in" title="Zoom in (+)" data-ia="aria-label:zIn;title:zInT">+</button>
         <button data-zoom="fit" aria-label="Fit all matching events" title="Fit all matching events (F)" data-ia="aria-label:zFit;title:zFitT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
-      <div class="seg" role="group" aria-label="View" data-ia="aria-label:viewAria">
+      <div class="seg viewseg" role="group" aria-label="View" data-ia="aria-label:viewAria">
         <button data-view="drawer" aria-pressed="true" title="Timeline (V)" data-ia="title:vTimelineT" data-i="vTimeline">Timeline</button>
         <button data-view="index" aria-pressed="false" title="Chronological list (V)" data-ia="title:vListT" data-i="vList">List</button>
         <button data-view="map" aria-pressed="false" title="Map of where events happened (V)" data-ia="title:vMapT" data-i="vMap">Map</button>
       </div>
+      <button class="btn icon only-phone" id="optsBtn" aria-expanded="false" aria-label="Zoom, scale and eras" data-ia="aria-label:optsAria"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h8M15 6h2M3 14h2M9 14h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="13" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7" cy="14" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
     </div>
 
     <div class="studybar" id="studybar" hidden>
