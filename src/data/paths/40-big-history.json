@@ -1,0 +1,349 @@
+{
+ "id": "big-history",
+ "title": "Big History: eight thresholds of complexity",
+ "title_ro": "Big History: opt praguri ale complexității",
+ "intro": "This path follows the eight thresholds of increasing complexity described by historian David Christian and the Big History Project, from the Big Bang to today. At each one, just-right Goldilocks conditions and richer flows of energy let something new and more complex appear. The notes are our own short summaries; explore the full course on the Big History Project site.",
+ "intro_ro": "Acest traseu urmează cele opt praguri ale complexității crescânde descrise de istoricul David Christian și de Big History Project, de la Big Bang până azi. La fiecare prag, condiții „Goldilocks”, potrivite exact, și fluxuri de energie tot mai bogate permit apariția a ceva nou și mai complex. Notele sunt rezumatele noastre scurte; explorează cursul complet pe site-ul Big History Project.",
+ "source": {
+  "title": "Big History Project",
+  "url": "https://www.bighistoryproject.com/"
+ },
+ "steps": [
+  {
+   "id": "big-bang",
+   "chapter": "Threshold 1 · The Big Bang",
+   "chapter_ro": "Pragul 1 · Big Bangul",
+   "note": "Big History begins with the simplest possible universe: a hot, dense beginning that expands and cools into hydrogen and helium. Every later threshold is built from these raw materials.",
+   "note_ro": "Big History începe cu cel mai simplu univers posibil: un început fierbinte și dens care se extinde și se răcește, dând naștere hidrogenului și heliului. Toate pragurile următoare sunt clădite din aceste materii prime.",
+   "think": {
+    "c": "significance",
+    "q": "Why might David Christian begin the story of humanity with the origin of the universe rather than with the first humans?",
+    "q_ro": "De ce ar începe David Christian povestea omenirii cu originea universului, și nu cu primii oameni?"
+   }
+  },
+  {
+   "id": "cosmic-dawn",
+   "chapter": "Threshold 2 · Stars and galaxies",
+   "chapter_ro": "Pragul 2 · Stele și galaxii",
+   "note": "In the dark that followed, gravity pulled denser clouds of gas together until their cores grew hot enough to fuse hydrogen. Stars lit up as the first great flows of energy.",
+   "note_ro": "În întunericul care a urmat, gravitația a strâns norii de gaz mai denși până când nucleele lor s-au încins destul cât să fuzioneze hidrogenul. Stelele s-au aprins: primele mari fluxuri de energie.",
+   "think": {
+    "c": "cause",
+    "q": "Why did gravity and tiny unevenness in the early gas matter so much for the first stars and galaxies to form?",
+    "q_ro": "De ce au contat atât de mult gravitația și micile neuniformități ale gazului timpuriu pentru formarea primelor stele și galaxii?"
+   }
+  },
+  {
+   "id": "first-supernovae",
+   "chapter": "Threshold 3 · New chemical elements",
+   "chapter_ro": "Pragul 3 · Elemente chimice noi",
+   "note": "The biggest early stars burned fast. Their cores forged heavier atoms, and when they exploded they scattered carbon, oxygen and iron, giving the universe the ingredients for chemistry.",
+   "note_ro": "Cele mai mari stele timpurii au ars repede. În nucleele lor s-au format atomi mai grei, iar când au explodat au împrăștiat carbon, oxigen și fier, oferind universului ingredientele chimiei.",
+   "think": {
+    "c": "evidence",
+    "q": "Our bodies contain carbon, oxygen and iron. How can astronomers know these atoms were made inside long-dead stars?",
+    "q_ro": "Corpurile noastre conțin carbon, oxigen și fier. Cum pot ști astronomii că acești atomi s-au format în stele de mult stinse?"
+   }
+  },
+  {
+   "id": "solar-system",
+   "chapter": "Threshold 4 · The Sun and Earth",
+   "chapter_ro": "Pragul 4 · Soarele și Pământul",
+   "note": "Billions of years later, a gas cloud enriched by generations of dead stars collapsed into our Sun and planets. Earth formed at a Goldilocks distance, where water could stay liquid.",
+   "note_ro": "Miliarde de ani mai târziu, un nor de gaz îmbogățit de generații de stele moarte s-a prăbușit, formând Soarele și planetele. Pământul s-a format la o distanță „Goldilocks”, unde apa putea rămâne lichidă.",
+   "think": {
+    "c": "cause",
+    "q": "Which Goldilocks conditions made the early Earth, rather than Mars or Venus, a good home for complex chemistry?",
+    "q_ro": "Ce condiții „Goldilocks” au făcut din Pământul timpuriu, și nu din Marte sau Venus, un loc bun pentru o chimie complexă?"
+   }
+  },
+  {
+   "id": "earliest-life",
+   "chapter": "Threshold 5 · Life",
+   "chapter_ro": "Pragul 5 · Viața",
+   "note": "On the young Earth, liquid water, rich chemistry and steady energy let some molecules copy themselves. Life was a new kind of complexity: it adapts and evolves, drawing energy from its surroundings.",
+   "note_ro": "Pe Pământul tânăr, apa lichidă, chimia bogată și energia constantă au permis unor molecule să se copieze singure. Viața era un nou tip de complexitate: se adaptează și evoluează, extrăgând energie din jur.",
+   "think": {
+    "c": "evidence",
+    "q": "Fossil microbial mats can look like mineral patterns. What would convince you that a 3.5-billion-year-old rock records life?",
+    "q_ro": "Covoarele microbiene fosile pot semăna cu modele minerale. Ce te-ar convinge că o rocă veche de 3,5 miliarde de ani păstrează urme de viață?"
+   }
+  },
+  {
+   "id": "great-oxidation",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Some microbes learned to capture sunlight through photosynthesis. Their waste oxygen slowly built up in the air, transforming the planet and later fuelling more energy-hungry life.",
+   "note_ro": "Unele microorganisme au învățat să capteze lumina Soarelui prin fotosinteză. Oxigenul eliberat de ele s-a acumulat încet în aer, a transformat planeta și a alimentat apoi forme de viață mai avide de energie.",
+   "think": {
+    "c": "cause",
+    "q": "How could tiny cyanobacteria change the air, the oceans and the climate of an entire planet?",
+    "q_ro": "Cum au putut niște cianobacterii minuscule să schimbe aerul, oceanele și clima unei planete întregi?"
+   }
+  },
+  {
+   "id": "cambrian-explosion",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "With more oxygen to burn, cells could afford larger, cooperative bodies. In the Cambrian, animals with eyes, shells and limbs appeared in a burst of new body plans.",
+   "note_ro": "Cu mai mult oxigen la dispoziție, celulele și-au putut permite corpuri mai mari, cooperante. În Cambrian, animale cu ochi, cochilii și membre au apărut într-o explozie de noi planuri corporale.",
+   "think": {
+    "c": "continuity",
+    "q": "What changed, and what stayed the same, when life moved from single cells to animals with eyes and shells?",
+    "q_ro": "Ce s-a schimbat și ce a rămas la fel când viața a trecut de la celule singulare la animale cu ochi și cochilii?"
+   }
+  },
+  {
+   "id": "land-plants",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "For billions of years life had stayed in the water. Then plants crept onto bare rock, building soils and new habitats where animals would soon follow them onto land.",
+   "note_ro": "Timp de miliarde de ani, viața rămăsese în apă. Apoi plantele s-au întins pe roca goală, creând soluri și habitate noi, unde animalele aveau să le urmeze curând pe uscat.",
+   "think": {
+    "c": "significance",
+    "q": "Why could the greening of the continents count as one of the great turning points in Earth's history?",
+    "q_ro": "De ce ar putea înverzirea continentelor să fie socotită unul dintre marile puncte de cotitură din istoria Pământului?"
+   }
+  },
+  {
+   "id": "great-dying",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Complexity is fragile. About 252 million years ago, vast volcanic eruptions heated the planet and acidified the seas, wiping out most species. Life recovered, but along new paths.",
+   "note_ro": "Complexitatea e fragilă. Acum circa 252 de milioane de ani, erupții vulcanice uriașe au încălzit planeta și au acidifiat mările, distrugând majoritatea speciilor. Viața și-a revenit, dar pe căi noi.",
+   "think": {
+    "c": "continuity",
+    "q": "If complexity can collapse, what does the Great Dying suggest about how lasting Goldilocks conditions really are?",
+    "q_ro": "Dacă complexitatea se poate prăbuși, ce ne spune Marea Extincție despre cât de durabile sunt de fapt condițiile „Goldilocks”?"
+   }
+  },
+  {
+   "id": "chicxulub",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Another catastrophe opened a door. When an asteroid struck what is now Mexico, the dinosaurs vanished and small mammals spread into the empty niches, a lineage that leads to us.",
+   "note_ro": "O altă catastrofă a deschis o ușă. Când un asteroid a lovit actualul Mexic, dinozaurii au dispărut, iar micile mamifere s-au răspândit în nișele rămase libere, o linie care duce până la noi.",
+   "think": {
+    "c": "cause",
+    "q": "What if the asteroid had missed Earth? How might the story of mammals, and of humans, have been different?",
+    "q_ro": "Ce s-ar fi întâmplat dacă asteroidul ar fi ratat Pământul? Cum ar fi arătat altfel povestea mamiferelor și a oamenilor?"
+   }
+  },
+  {
+   "id": "control-of-fire",
+   "chapter": "Threshold 6 · Humans and collective learning",
+   "chapter_ro": "Pragul 6 · Oamenii și învățarea colectivă",
+   "note": "After millions of years as one ape among many, our ancestors tamed fire. Cooking released more energy from food, and humans began to reshape their surroundings.",
+   "note_ro": "După milioane de ani în care au fost doar una dintre multele maimuțe, strămoșii noștri au îmblânzit focul. Gătitul a scos mai multă energie din hrană, iar oamenii au început să-și modeleze mediul.",
+   "think": {
+    "c": "significance",
+    "q": "Why can taming fire be seen as the first time humans controlled an energy flow outside their own bodies?",
+    "q_ro": "De ce poate fi văzută îmblânzirea focului drept prima dată când oamenii au controlat un flux de energie din afara propriului corp?"
+   }
+  },
+  {
+   "id": "homo-sapiens",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In Africa a new species appeared. In time, its symbolic language let ideas be shared and stored, making possible collective learning, the heart of Threshold 6.",
+   "note_ro": "În Africa a apărut o specie nouă. Cu timpul, limbajul ei simbolic a permis împărtășirea și păstrarea ideilor, făcând posibilă învățarea colectivă, miezul Pragului 6.",
+   "think": {
+    "c": "evidence",
+    "q": "Skulls from Jebel Irhoud pair modern faces with older braincases. What can bones tell us about minds, and what can't they?",
+    "q_ro": "Craniile de la Jebel Irhoud combină fețe moderne cu cutii craniene mai vechi. Ce ne pot spune oasele despre minte și ce nu?"
+   }
+  },
+  {
+   "id": "blombos-ochre",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Collective learning leaves traces. At Blombos Cave people engraved patterns on ochre and wore shell beads, signs that symbols were being shared and passed on.",
+   "note_ro": "Învățarea colectivă lasă urme. În Peștera Blombos, oamenii au gravat modele pe ocru și au purtat mărgele din cochilii, semne că simbolurile erau împărtășite și transmise mai departe.",
+   "think": {
+    "c": "perspective",
+    "q": "The people of Blombos left no words. How might we try to understand what these patterns meant to them?",
+    "q_ro": "Oamenii de la Blombos n-au lăsat cuvinte. Cum am putea încerca să înțelegem ce însemnau aceste modele pentru ei?"
+   }
+  },
+  {
+   "id": "out-of-africa",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Armed with shared knowledge, small groups spread out of Africa across Asia and beyond. Unlike other animals, they adapted to new lands with new tools and ideas, not new bodies.",
+   "note_ro": "Înarmate cu cunoștințe comune, grupuri mici s-au răspândit din Africa prin Asia și mai departe. Spre deosebire de alte animale, s-au adaptat la ținuturi noi prin unelte și idei noi, nu prin corpuri noi.",
+   "think": {
+    "c": "cause",
+    "q": "How did collective learning, rather than biological change, let one species adapt to deserts, forests and ice?",
+    "q_ro": "Cum a permis învățarea colectivă, și nu schimbarea biologică, ca o singură specie să se adapteze la deșerturi, păduri și gheață?"
+   }
+  },
+  {
+   "id": "lion-man",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "As humans settled Europe, imagination took shape in mammoth ivory. The Lion-man shows minds sharing beings that never existed, ideas that could be taught and remembered.",
+   "note_ro": "Pe când oamenii se așezau în Europa, imaginația a prins formă în fildeș de mamut. Omul-leu arată minți care împart ființe ce n-au existat niciodată, idei care puteau fi învățate și ținute minte.",
+   "think": {
+    "c": "continuity",
+    "q": "What links a lion-headed figure carved 40,000 years ago to the stories and beliefs people still share today?",
+    "q_ro": "Ce leagă o figurină cu cap de leu, sculptată acum 40.000 de ani, de poveștile și credințele pe care oamenii le împărtășesc și azi?"
+   }
+  },
+  {
+   "id": "peopling-americas",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "During the last ice age people crossed from Asia into the Americas. Humans now lived on almost every continent, and their growing skill as hunters began to reshape whole ecosystems.",
+   "note_ro": "În ultima eră glaciară, oamenii au trecut din Asia în cele două Americi. Acum trăiau pe aproape toate continentele, iar priceperea lor tot mai mare la vânătoare a început să remodeleze ecosisteme întregi.",
+   "think": {
+    "c": "ethics",
+    "q": "Giant animals vanished as humans spread. How far should we judge ice-age hunters by today's ideas about extinction?",
+    "q_ro": "Animalele uriașe au dispărut pe măsură ce oamenii se răspândeau. Cât de mult îi putem judeca pe vânătorii erei glaciare după ideile de azi despre extincție?"
+   }
+  },
+  {
+   "id": "neolithic-revolution",
+   "chapter": "Threshold 7 · Agriculture",
+   "chapter_ro": "Pragul 7 · Agricultura",
+   "note": "As the ice retreated, a warmer, steadier climate created new Goldilocks conditions. In the Fertile Crescent people began farming, harvesting far more of the Sun's energy from each field.",
+   "note_ro": "Când gheața s-a retras, un climat mai cald și mai stabil a creat noi condiții „Goldilocks”. În Semiluna Fertilă oamenii au început să cultive pământul, recoltând mult mai multă energie solară de pe fiecare câmp.",
+   "think": {
+    "c": "perspective",
+    "q": "Farming often meant harder work and poorer diets. Would an early farmer have seen it as progress? Why or why not?",
+    "q_ro": "Agricultura însemna adesea muncă mai grea și hrană mai săracă. Ar fi văzut-o un fermier timpuriu drept progres? De ce da sau de ce nu?"
+   }
+  },
+  {
+   "id": "farming-many-cradles",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Farming was no single lucky invention. In China, Mexico and New Guinea people domesticated local plants on their own, as a warmer world pushed collective learning toward agriculture.",
+   "note_ro": "Agricultura n-a fost o invenție norocoasă unică. În China, Mexic și Noua Guinee, oamenii au domesticit singuri plante locale, pe măsură ce o lume mai caldă împingea învățarea colectivă spre agricultură.",
+   "think": {
+    "c": "significance",
+    "q": "Why does it matter that farming was invented independently in several places rather than just once?",
+    "q_ro": "De ce contează că agricultura a fost inventată independent în mai multe locuri, și nu o singură dată?"
+   }
+  },
+  {
+   "id": "cuneiform",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Farm surpluses fed villages, then cities and states that needed records. Writing in Sumer stored knowledge outside human memory, a powerful new tool for collective learning.",
+   "note_ro": "Surplusurile agricole au hrănit sate, apoi orașe și state care aveau nevoie de evidențe. Scrisul din Sumer a păstrat cunoașterea în afara memoriei umane, un nou instrument puternic al învățării colective.",
+   "think": {
+    "c": "evidence",
+    "q": "Most early cuneiform tablets record rations and debts. What can such dull documents reveal about life in the first cities?",
+    "q_ro": "Cele mai multe tăblițe cuneiforme timpurii consemnează rații și datorii. Ce pot dezvălui astfel de documente seci despre viața din primele orașe?"
+   }
+  },
+  {
+   "id": "silk-road",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Agrarian civilisations grew and connected. Han missions to Central Asia linked China to networks reaching Rome, so goods, ideas and germs could cross all of Afro-Eurasia.",
+   "note_ro": "Civilizațiile agrare au crescut și s-au conectat. Misiunile Han în Asia Centrală au legat China de rețele care ajungeau la Roma, astfel că bunuri, idei și microbi puteau traversa toată Afro-Eurasia.",
+   "think": {
+    "c": "perspective",
+    "q": "A Han envoy, a Parthian trader and a Roman buyer saw silk very differently. How might each have explained its value?",
+    "q_ro": "Un trimis Han, un negustor part și un cumpărător roman vedeau mătasea foarte diferit. Cum i-ar fi explicat fiecare valoarea?"
+   }
+  },
+  {
+   "id": "black-death",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Connection had a cost. Plague travelled the same routes as trade and killed perhaps a third of Europeans, a brutal case of the agrarian era's cycles of growth and collapse.",
+   "note_ro": "Conectarea avea un preț. Ciuma a călătorit pe aceleași drumuri ca negoțul și a ucis poate o treime dintre europeni, un exemplu brutal al ciclurilor de creștere și prăbușire din era agrară.",
+   "think": {
+    "c": "continuity",
+    "q": "Populations grew, crashed and recovered many times before 1500. Was the Black Death a break, or part of a pattern?",
+    "q_ro": "Populațiile au crescut, s-au prăbușit și și-au revenit de multe ori înainte de 1500. A fost Ciuma Neagră o ruptură sau parte dintr-un tipar?"
+   }
+  },
+  {
+   "id": "gutenberg",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "As populations recovered, information began to flow faster. Gutenberg's press made identical books cheaply, multiplying the reach of knowledge on the eve of the modern revolution.",
+   "note_ro": "Pe măsură ce populațiile își reveneau, informația a început să circule mai repede. Presa lui Gutenberg producea ieftin cărți identice, multiplicând răspândirea cunoașterii în pragul revoluției moderne.",
+   "think": {
+    "c": "significance",
+    "q": "Why might printing count as a speed-up of collective learning, not just a cheaper way to make books?",
+    "q_ro": "De ce ar putea fi tiparul o accelerare a învățării colective, nu doar o cale mai ieftină de a face cărți?"
+   }
+  },
+  {
+   "id": "columbus",
+   "chapter": "Threshold 8 · The modern revolution",
+   "chapter_ro": "Pragul 8 · Revoluția modernă",
+   "note": "Threshold 8 begins as the world's zones unite. Columbus's voyage joined Afro-Eurasia and the Americas, launching an exchange of crops, animals, people and deadly diseases.",
+   "note_ro": "Pragul 8 începe odată cu unirea zonelor lumii. Călătoria lui Columb a legat Afro-Eurasia de Americi, declanșând un schimb de plante, animale, oameni și boli ucigătoare.",
+   "think": {
+    "c": "perspective",
+    "q": "Taíno people, Spanish sailors and modern historians see 1492 very differently. Whose view should shape how we tell it?",
+    "q_ro": "Taínii, marinarii spanioli și istoricii de azi văd anul 1492 foarte diferit. Al cui punct de vedere ar trebui să modeleze povestea?"
+   }
+  },
+  {
+   "id": "steam-engine",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "A global economy hungered for power. Watt's steam engine tapped coal, the buried sunlight of ancient forests, giving humans far more energy than muscle, wind or water.",
+   "note_ro": "O economie globală avea nevoie de forță. Motorul cu abur al lui Watt a folosit cărbunele, lumina solară îngropată a pădurilor străvechi, oferind oamenilor mult mai multă energie decât mușchii, vântul sau apa.",
+   "think": {
+    "c": "cause",
+    "q": "Why did fossil fuels, 'buried sunlight', unleash growth that farming alone could never match?",
+    "q_ro": "De ce au declanșat combustibilii fosili, „lumina solară îngropată”, o creștere pe care agricultura singură n-ar fi putut-o egala?"
+   }
+  },
+  {
+   "id": "haber-bosch",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Fossil energy reshaped farming too. Making fertiliser from the nitrogen in the air fed billions more people, lifting an ancient limit on food while burning ever more coal and gas.",
+   "note_ro": "Energia fosilă a transformat și agricultura. Fabricarea îngrășămintelor din azotul aerului a hrănit miliarde de oameni în plus, ridicând o limită străveche a hranei, dar arzând tot mai mult cărbune și gaz.",
+   "think": {
+    "c": "ethics",
+    "q": "The same chemistry fed billions and supplied explosives for war. How should we judge a discovery with such double effects?",
+    "q_ro": "Aceeași chimie a hrănit miliarde de oameni și a furnizat explozivi pentru război. Cum ar trebui judecată o descoperire cu două fețe?"
+   }
+  },
+  {
+   "id": "keeling-curve",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "All that energy left a trace in the air. Keeling's measurements on Mauna Loa showed carbon dioxide rising year after year: humans had become a force acting on the whole planet.",
+   "note_ro": "Toată această energie a lăsat o urmă în aer. Măsurătorile lui Keeling de pe Mauna Loa au arătat dioxidul de carbon crescând an de an: oamenii deveniseră o forță care acționează asupra întregii planete.",
+   "think": {
+    "c": "evidence",
+    "q": "How can one long series of careful measurements on a single mountain change how the world sees its future?",
+    "q_ro": "Cum poate un singur șir lung de măsurători atente, făcute pe un munte, să schimbe felul în care lumea își vede viitorul?"
+   }
+  },
+  {
+   "id": "paris-agreement",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Can collective learning guide collective action? In Paris nearly every nation agreed to limit warming, hoping to keep the Goldilocks conditions that complex societies depend on.",
+   "note_ro": "Poate învățarea colectivă să ghideze acțiunea colectivă? La Paris, aproape toate națiunile au convenit să limiteze încălzirea, sperând să păstreze condițiile „Goldilocks” de care depind societățile complexe.",
+   "think": {
+    "c": "ethics",
+    "q": "Rich countries burned most fossil fuels first. How should the burden of cutting emissions be shared fairly?",
+    "q_ro": "Țările bogate au ars primele cea mai mare parte a combustibililor fosili. Cum ar trebui împărțită corect povara reducerii emisiilor?"
+   }
+  },
+  {
+   "id": "jwst",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The path ends where it began. Built through the collective learning of many nations, the Webb telescope looks back to Threshold 2, catching light from some of the first galaxies.",
+   "note_ro": "Traseul se încheie unde a început. Construit prin învățarea colectivă a multor națiuni, telescopul Webb privește înapoi spre Pragul 2, captând lumina unora dintre primele galaxii.",
+   "think": {
+    "c": "continuity",
+    "q": "From star-forged atoms to a telescope reading starlight: what thread of rising complexity links the first and last steps?",
+    "q_ro": "De la atomi forjați în stele la un telescop care citește lumina stelelor: ce fir al complexității crescânde leagă primul și ultimul pas?"
+   }
+  }
+ ]
+}

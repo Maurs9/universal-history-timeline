@@ -1,0 +1,373 @@
+{
+ "id": "silk-roads",
+ "title": "The Silk Roads: history from the heart of the world",
+ "title_ro": "Drumurile mătăsii: istoria din inima lumii",
+ "intro": "Inspired by Peter Frankopan's book The Silk Roads, this path moves the centre of world history to the lands between Europe and China. Follow silk, faiths, paper, plague, silver and oil along the routes that bound Eurasia together. The notes are our own short summaries; for the full story, read the book.",
+ "intro_ro": "Inspirat de cartea lui Peter Frankopan Drumurile mătăsii, acest traseu mută centrul istoriei lumii în ținuturile dintre Europa și China. Urmărește mătasea, credințele, hârtia, ciuma, argintul și petrolul de-a lungul drumurilor care au legat Eurasia. Notele sunt rezumatele noastre scurte; pentru întreaga poveste, citește cartea.",
+ "source": {
+  "title": "The Silk Roads: A New History of the World",
+  "url": "https://en.wikipedia.org/wiki/The_Silk_Roads"
+ },
+ "steps": [
+  {
+   "id": "buddha",
+   "chapter": "Roads of silk and faith",
+   "chapter_ro": "Drumurile mătăsii și ale credinței",
+   "note": "Long before silk moved west, ideas were already travelling. In northern India the Buddha taught a path out of suffering, a faith that would later ride the caravan routes across Asia.",
+   "note_ro": "Cu mult înainte ca mătasea să pornească spre vest, ideile călătoreau deja. În nordul Indiei, Buddha a propovăduit o cale de ieșire din suferință, o credință care avea să străbată Asia pe drumurile caravanelor.",
+   "think": {
+    "c": "significance",
+    "q": "Why might a teacher who wrote nothing down end up shaping cultures from Afghanistan to Japan?",
+    "q_ro": "De ce a ajuns un învățător care n-a lăsat nimic scris să modeleze culturi din Afganistan până în Japonia?"
+   }
+  },
+  {
+   "id": "ashoka",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Faith gained a royal patron. After a bloody war, the emperor Ashoka embraced Buddhism, carved edicts on rocks and pillars and sent envoys to spread its message beyond India.",
+   "note_ro": "Credința a câștigat un protector regal. După un război sângeros, împăratul Ashoka a îmbrățișat budismul, a gravat edicte pe stânci și coloane și a trimis soli să-i ducă mesajul dincolo de India.",
+   "think": {
+    "c": "evidence",
+    "q": "Ashoka's edicts speak in the emperor's own voice. What can such royal inscriptions tell us, and what might they hide?",
+    "q_ro": "Edictele lui Ashoka vorbesc cu vocea împăratului. Ce ne pot spune asemenea inscripții regale și ce ar putea ascunde?"
+   }
+  },
+  {
+   "id": "silk-road",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Faith and trade soon shared the roads. Han China sent missions into Central Asia seeking horses and allies, and Chinese silk began a long journey west, all the way to Rome.",
+   "note_ro": "Credința și negoțul au ajuns curând să împartă drumurile. China dinastiei Han a trimis misiuni în Asia Centrală după cai și aliați, iar mătasea chinezească a pornit într-o lungă călătorie spre vest, până la Roma.",
+   "think": {
+    "c": "cause",
+    "q": "The Han court wanted strong horses and allies against nomads. How did those needs end up linking China with Rome?",
+    "q_ro": "Curtea Han voia cai puternici și aliați împotriva nomazilor. Cum au ajuns aceste nevoi să lege China de Roma?"
+   }
+  },
+  {
+   "id": "cai-lun-paper",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "China held another treasure besides silk. Cai Lun's improved paper was cheap and light, a material that would one day carry texts, faiths and accounts across Eurasia.",
+   "note_ro": "China mai avea o comoară în afară de mătase. Hârtia îmbunătățită de Cai Lun era ieftină și ușoară, un material care avea să poarte cândva texte, credințe și socoteli prin toată Eurasia.",
+   "think": {
+    "c": "continuity",
+    "q": "Paper replaced bamboo strips and silk for writing. What changed, and what stayed the same, for those who kept records?",
+    "q_ro": "Hârtia a înlocuit fâșiile de bambus și mătasea ca suport de scris. Ce s-a schimbat și ce a rămas la fel pentru cei care țineau evidențe?"
+   }
+  },
+  {
+   "id": "sogdian-letters",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The roads were run by people, not just empires. Letters lost by Sogdian merchants, including a deserted wife's furious note from Dunhuang, reveal the families, debts and dangers of the trade.",
+   "note_ro": "Drumurile erau ținute în viață de oameni, nu doar de imperii. Scrisorile pierdute ale unor negustori sogdieni, printre care biletul furios al unei soții părăsite la Dunhuang, dezvăluie familiile, datoriile și primejdiile negoțului.",
+   "think": {
+    "c": "perspective",
+    "q": "A merchant's wife left stranded in Dunhuang wrote home in anger. How does her view change our picture of the Silk Road?",
+    "q_ro": "Soția unui negustor, lăsată fără sprijin la Dunhuang, a scris acasă plină de furie. Cum ne schimbă punctul ei de vedere imaginea Drumului Mătăsii?"
+   }
+  },
+  {
+   "id": "hijra",
+   "chapter": "Roads of revolution",
+   "chapter_ro": "Drumurile revoluției",
+   "note": "A revolution began in Arabia. Muhammad's move to Medina started the Islamic calendar, and within a century Muslim rule stretched from Spain to Central Asia, taking over the roads.",
+   "note_ro": "În Arabia a început o revoluție. Mutarea lui Mahomed la Medina a marcat începutul calendarului islamic, iar în mai puțin de un secol stăpânirea musulmană se întindea din Spania până în Asia Centrală, preluând drumurile.",
+   "think": {
+    "c": "cause",
+    "q": "How did a small community in Medina grow, within a century, into an empire spanning three continents?",
+    "q_ro": "Cum a crescut o mică comunitate din Medina, în mai puțin de un secol, într-un imperiu întins pe trei continente?"
+   }
+  },
+  {
+   "id": "xuanzang",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Older faiths still travelled too. The monk Xuanzang walked from China to India to fetch Buddhist texts, and his record describes the kingdoms along the way, just as Islam began to spread.",
+   "note_ro": "Și credințele mai vechi încă se mai deplasau. Călugărul Xuanzang a mers pe jos din China până în India după texte budiste, iar relatarea lui descrie regatele de pe drum, chiar când islamul începea să se răspândească.",
+   "think": {
+    "c": "evidence",
+    "q": "Xuanzang's record describes cities that have long vanished. How far can we trust a pilgrim's account as evidence?",
+    "q_ro": "Relatarea lui Xuanzang descrie orașe dispărute de mult. Cât ne putem baza pe mărturia unui pelerin?"
+   }
+  },
+  {
+   "id": "battle-of-talas",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The caliphate and Tang China kept expanding until they met in Central Asia. At Talas the Abbasids won, and tradition says captured papermakers took their craft to Samarkand.",
+   "note_ro": "Califatul și China Tang s-au extins până s-au întâlnit în Asia Centrală. La Talas au învins abbasizii, iar tradiția spune că meșteri hârtieri luați prizonieri și-au dus meșteșugul la Samarkand.",
+   "think": {
+    "c": "significance",
+    "q": "Talas was a fairly small battle. Why do historians still debate how much it really changed?",
+    "q_ro": "Talas a fost o bătălie destul de mică. De ce dezbat și azi istoricii cât de mult a contat cu adevărat?"
+   }
+  },
+  {
+   "id": "house-of-wisdom",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Paper made books cheaper across the Islamic world. In Abbasid Baghdad scholars translated Greek, Persian and Indian works and built on them; one result was algebra.",
+   "note_ro": "Hârtia a ieftinit cărțile în toată lumea islamică. În Bagdadul abbasid, învățații au tradus lucrări grecești, persane și indiene și au construit pe ele; unul dintre rezultate a fost algebra.",
+   "think": {
+    "c": "continuity",
+    "q": "How did Baghdad's translators both preserve older knowledge and change it?",
+    "q_ro": "Cum au reușit traducătorii din Bagdad să păstreze cunoașterea mai veche și, totodată, s-o schimbe?"
+   }
+  },
+  {
+   "id": "gunpowder",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "At the other end of the roads, Chinese alchemists seeking elixirs of life found a mixture that burned violently. Gunpowder would travel west and transform war.",
+   "note_ro": "La celălalt capăt al drumurilor, alchimiști chinezi care căutau elixiruri ale vieții au descoperit un amestec care ardea violent. Praful de pușcă avea să călătorească spre vest și să transforme războiul.",
+   "think": {
+    "c": "ethics",
+    "q": "Alchemists seeking long life found a recipe for killing. Are inventors responsible for how their discoveries are used?",
+    "q_ro": "Alchimiști care căutau viața lungă au găsit o rețetă a morții. Sunt inventatorii răspunzători de felul în care le sunt folosite descoperirile?"
+   }
+  },
+  {
+   "id": "mongol-empire",
+   "chapter": "Roads of heaven and hell",
+   "chapter_ro": "Drumurile raiului și ale iadului",
+   "note": "Then steppe nomads united most of Eurasia. Genghis Khan's conquests were brutal, yet the empire that followed protected trade and moved goods, people and ideas across a continent.",
+   "note_ro": "Apoi nomazii stepei au unit cea mai mare parte a Eurasiei. Cuceririle lui Ginghis Han au fost brutale, dar imperiul care a urmat a protejat negoțul și a purtat bunuri, oameni și idei de-a lungul unui continent.",
+   "think": {
+    "c": "ethics",
+    "q": "The Mongols killed millions yet made the roads safer for trade. How should we weigh destruction against connection?",
+    "q_ro": "Mongolii au ucis milioane de oameni, dar au făcut drumurile mai sigure pentru negoț. Cum cântărim distrugerea față de conectare?"
+   }
+  },
+  {
+   "id": "marco-polo",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Under Mongol rule, a Venetian could reach the court of Kublai Khan. Marco Polo's account of China's cities and wealth fired European imaginations for centuries.",
+   "note_ro": "Sub stăpânirea mongolă, un venețian putea ajunge la curtea lui Kubilai Han. Relatarea lui Marco Polo despre orașele și bogăția Chinei a aprins imaginația europenilor timp de secole.",
+   "think": {
+    "c": "evidence",
+    "q": "Polo's book was dictated in prison to a romance writer and copied many times. What problems does that raise for historians?",
+    "q_ro": "Cartea lui Polo a fost dictată în închisoare unui autor de romane cavalerești și copiată de multe ori. Ce probleme ridică asta pentru istorici?"
+   }
+  },
+  {
+   "id": "ibn-battuta",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The Islamic world was just as connected. Ibn Battuta travelled from Morocco to India and China, finding Muslim scholars, judges and merchants almost everywhere he went.",
+   "note_ro": "Lumea islamică era la fel de conectată. Ibn Battuta a călătorit din Maroc până în India și China, găsind aproape peste tot învățați, judecători și negustori musulmani.",
+   "think": {
+    "c": "perspective",
+    "q": "How might Ibn Battuta's view of the world differ from that of a European traveller like Marco Polo?",
+    "q_ro": "Cum ar putea să difere felul în care vedea lumea Ibn Battuta de cel al unui călător european ca Marco Polo?"
+   }
+  },
+  {
+   "id": "black-death",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The same roads carried disease. Plague spread from Central Asia to the Black Sea, then on to Europe and the Middle East, killing perhaps a third of their people.",
+   "note_ro": "Aceleași drumuri au purtat și boala. Ciuma s-a răspândit din Asia Centrală la Marea Neagră, apoi mai departe în Europa și Orientul Mijlociu, ucigând poate o treime din locuitori.",
+   "think": {
+    "c": "cause",
+    "q": "Why did the connections that brought wealth also make the Black Death so fast and so deadly?",
+    "q_ro": "De ce legăturile care aduceau bogăție au făcut Ciuma Neagră atât de rapidă și de ucigătoare?"
+   }
+  },
+  {
+   "id": "zheng-he",
+   "chapter": "Roads of gold and silver",
+   "chapter_ro": "Drumurile aurului și argintului",
+   "note": "As Mongol power faded, Ming China looked to the sea. Zheng He's huge fleets sailed to India, Arabia and East Africa, then the voyages abruptly stopped.",
+   "note_ro": "Pe măsură ce puterea mongolă se stingea, China dinastiei Ming a privit spre mare. Flotele uriașe ale lui Zheng He au navigat până în India, Arabia și Africa de Est, apoi călătoriile s-au oprit brusc.",
+   "think": {
+    "c": "cause",
+    "q": "Why might the Ming court have ended such powerful voyages, and what if they had continued?",
+    "q_ro": "De ce ar fi pus capăt curtea Ming unor expediții atât de puternice și ce s-ar fi întâmplat dacă ar fi continuat?"
+   }
+  },
+  {
+   "id": "constantinople",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In the west, the Ottomans took Constantinople and stood astride the routes between Europe and Asia, giving Europeans more reason to seek other ways to eastern riches.",
+   "note_ro": "În vest, otomanii au cucerit Constantinopolul și au ajuns să stăpânească drumurile dintre Europa și Asia, dându-le europenilor încă un motiv să caute alte căi spre bogățiile Orientului.",
+   "think": {
+    "c": "perspective",
+    "q": "For Ottomans 1453 was a triumph, for Byzantine Greeks a catastrophe. How does viewpoint shape how it is remembered?",
+    "q_ro": "Pentru otomani, 1453 a fost un triumf; pentru grecii bizantini, o catastrofă. Cum modelează punctul de vedere felul în care e amintit?"
+   }
+  },
+  {
+   "id": "columbus",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Columbus sailed west to reach Asia and found lands unknown to Europeans instead. American gold and silver would soon pour into the economies of Eurasia.",
+   "note_ro": "Columb a navigat spre vest ca să ajungă în Asia și a găsit în schimb ținuturi necunoscute europenilor. Aurul și argintul american aveau să se reverse curând în economiile Eurasiei.",
+   "think": {
+    "c": "significance",
+    "q": "Columbus was looking for Asia. Why does his mistake matter so much for the history of the Silk Roads?",
+    "q_ro": "Columb căuta Asia. De ce contează atât de mult greșeala lui pentru istoria drumurilor mătăsii?"
+   }
+  },
+  {
+   "id": "vasco-da-gama",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Six years later the Portuguese reached India by sailing around Africa. Europeans now had a sea route to the spice markets of the East, bypassing the old middlemen.",
+   "note_ro": "Șase ani mai târziu, portughezii au ajuns în India ocolind Africa pe mare. Europenii aveau acum o rută maritimă spre piețele de mirodenii ale Orientului, fără vechii intermediari.",
+   "think": {
+    "c": "continuity",
+    "q": "Did the sea route replace the old overland roads, or join an older network? What really changed?",
+    "q_ro": "A înlocuit ruta maritimă vechile drumuri pe uscat sau s-a alăturat unei rețele mai vechi? Ce s-a schimbat cu adevărat?"
+   }
+  },
+  {
+   "id": "atlantic-slave-trade",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The new routes had a terrible cost. Plantations in the Americas were worked by millions of enslaved Africans, shipped across the Atlantic in brutal conditions.",
+   "note_ro": "Noile rute au avut un preț teribil. Plantațiile din Americi au fost lucrate de milioane de africani înrobiți, transportați peste Atlantic în condiții brutale.",
+   "think": {
+    "c": "ethics",
+    "q": "How should societies today remember, and respond to, wealth built on the Atlantic slave trade?",
+    "q_ro": "Cum ar trebui societățile de azi să-și amintească bogăția clădită pe comerțul atlantic cu sclavi și ce ar trebui să facă în privința ei?"
+   }
+  },
+  {
+   "id": "manila-galleon",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Much American silver ended up in China. Spanish galleons carried it from Mexico to Manila and returned with silk and porcelain, linking Asia, the Americas and Europe in one trade.",
+   "note_ro": "Mult argint american a ajuns în China. Galioanele spaniole îl duceau din Mexic la Manila și se întorceau cu mătase și porțelan, legând Asia, Americile și Europa într-un singur comerț.",
+   "think": {
+    "c": "evidence",
+    "q": "What could Chinese porcelain dug up in Mexico, or Spanish coins found in China, prove about trade?",
+    "q_ro": "Ce ar putea dovedi despre negoț porțelanul chinezesc dezgropat în Mexic sau monedele spaniole găsite în China?"
+   }
+  },
+  {
+   "id": "voc",
+   "chapter": "Roads of empire",
+   "chapter_ro": "Drumurile imperiului",
+   "note": "Europeans then organised trade on a new scale. The Dutch East India Company, owned by shareholders, raised armies and fought rivals to control the spice trade.",
+   "note_ro": "Europenii au organizat apoi negoțul la o scară nouă. Compania Olandeză a Indiilor de Est, deținută de acționari, ridica armate și lupta cu rivalii pentru controlul comerțului cu mirodenii.",
+   "think": {
+    "c": "significance",
+    "q": "Why was a company with shareholders, an army and the power to make war a new kind of force in Asia?",
+    "q_ro": "De ce era o companie cu acționari, armată și dreptul de a purta război un nou tip de forță în Asia?"
+   }
+  },
+  {
+   "id": "wealth-of-nations",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Not everyone admired such companies. Adam Smith attacked trading monopolies like Britain's East India Company and argued that freer trade made nations richer.",
+   "note_ro": "Nu toată lumea admira astfel de companii. Adam Smith a criticat monopolurile comerciale precum Compania Britanică a Indiilor de Est și a susținut că un comerț mai liber îmbogățește națiunile.",
+   "think": {
+    "c": "perspective",
+    "q": "How might an East India Company shareholder and a weaver in Bengal each have judged Smith's arguments?",
+    "q_ro": "Cum ar fi judecat argumentele lui Smith un acționar al Companiei Indiilor de Est și un țesător din Bengal?"
+   }
+  },
+  {
+   "id": "great-game",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "By the 19th century Britain and Russia were rivals for the heart of Asia. In this Great Game, spies, mapmakers and wars in Afghanistan decided who held the old roads.",
+   "note_ro": "În secolul al XIX-lea, Marea Britanie și Rusia își disputau inima Asiei. În acest Mare Joc, spionii, cartografii și războaiele din Afganistan decideau cine stăpânea vechile drumuri.",
+   "think": {
+    "c": "perspective",
+    "q": "The British called it the Great Game. How might Afghans or Central Asians have described the same contest?",
+    "q_ro": "Britanicii l-au numit Marele Joc. Cum ar fi descris aceeași rivalitate afganii sau locuitorii Asiei Centrale?"
+   }
+  },
+  {
+   "id": "persian-oil-1908",
+   "chapter": "Roads of black gold and war",
+   "chapter_ro": "Drumurile aurului negru și ale războiului",
+   "note": "Soon the prize lay underground. When oil was struck in Persia, Britain gained fuel for a navy switching from coal, and the region became central to world power.",
+   "note_ro": "Curând, miza s-a mutat sub pământ. Când s-a găsit petrol în Persia, Marea Britanie a obținut combustibil pentru o flotă care renunța la cărbune, iar regiunea a devenit centrală pentru puterea mondială.",
+   "think": {
+    "c": "cause",
+    "q": "How did the switch from coal to oil turn Persia into a prize for distant empires?",
+    "q_ro": "Cum a transformat trecerea de la cărbune la petrol Persia într-o pradă râvnită de imperii îndepărtate?"
+   }
+  },
+  {
+   "id": "ww1",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Rivalries over empire, resources and routes helped drag Europe into war. The fighting reached Ottoman lands, where oil, railways and the Middle East became strategic prizes.",
+   "note_ro": "Rivalitățile pentru imperii, resurse și drumuri au contribuit la târârea Europei în război. Luptele au ajuns pe pământurile otomane, unde petrolul, căile ferate și Orientul Mijlociu au devenit mize strategice.",
+   "think": {
+    "c": "significance",
+    "q": "Why could a war fought largely in Europe be a turning point for the Middle East and Central Asia?",
+    "q_ro": "De ce ar putea un război purtat mai ales în Europa să fie un punct de cotitură pentru Orientul Mijlociu și Asia Centrală?"
+   }
+  },
+  {
+   "id": "russian-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The war broke old empires. In Russia revolution brought the Bolsheviks to power, and the new Soviet state soon ruled the old Silk Road cities of Central Asia.",
+   "note_ro": "Războiul a sfărâmat vechile imperii. În Rusia, revoluția i-a adus la putere pe bolșevici, iar noul stat sovietic a ajuns curând să stăpânească vechile orașe ale Drumului Mătăsii din Asia Centrală.",
+   "think": {
+    "c": "continuity",
+    "q": "Did Soviet rule in Central Asia break with the old Russian Empire, or continue it in a new form?",
+    "q_ro": "A rupt stăpânirea sovietică din Asia Centrală cu vechiul Imperiu Rus sau l-a continuat într-o formă nouă?"
+   }
+  },
+  {
+   "id": "ww2",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Another war followed, and again Eurasia's resources were at stake. Hitler's drive east aimed at Soviet grain and Caucasus oil, at a devastating human cost.",
+   "note_ro": "A urmat un alt război, și din nou resursele Eurasiei erau în joc. Ofensiva lui Hitler spre est viza grânele sovietice și petrolul din Caucaz, cu un cost uman devastator.",
+   "think": {
+    "c": "ethics",
+    "q": "Nazi plans treated people in the East as obstacles to grain and oil. What does this warn us about resources and lives?",
+    "q_ro": "Planurile naziste îi tratau pe oamenii din Est ca pe niște obstacole în calea grânelor și a petrolului. Ce avertisment ne dă asta despre resurse și vieți?"
+   }
+  },
+  {
+   "id": "prc-1949",
+   "chapter": "New Silk Roads",
+   "chapter_ro": "Noile drumuri ale mătăsii",
+   "note": "After the war, Communist victory created the People's Republic of China. After decades of upheaval it opened to the world and rose to become a great economic power.",
+   "note_ro": "După război, victoria comuniștilor a dus la crearea Republicii Populare Chineze. După decenii de frământări, ea s-a deschis spre lume și a devenit o mare putere economică.",
+   "think": {
+    "c": "evidence",
+    "q": "Histories written in Beijing and in Taipei tell 1949 differently. How would you test which claims are reliable?",
+    "q_ro": "Istoriile scrise la Beijing și la Taipei povestesc anul 1949 diferit. Cum ai verifica ce afirmații sunt de încredere?"
+   }
+  },
+  {
+   "id": "berlin-wall",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "When the Berlin Wall fell, the Soviet Union soon followed. New states emerged in Central Asia along the old routes, with oil, gas and pipelines to bargain over.",
+   "note_ro": "După căderea Zidului Berlinului, Uniunea Sovietică s-a prăbușit curând. În Asia Centrală, de-a lungul vechilor drumuri, au apărut state noi, cu petrol, gaze și conducte pentru care să negocieze.",
+   "think": {
+    "c": "continuity",
+    "q": "After 1991, did Central Asia return to its old role as a crossroads, or become something new?",
+    "q_ro": "După 1991, s-a întors Asia Centrală la vechiul rol de răscruce sau a devenit ceva nou?"
+   }
+  },
+  {
+   "id": "belt-and-road",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Today the roads are being rebuilt. China's Belt and Road Initiative funds railways, ports and pipelines across Eurasia and beyond, reviving the old idea of the Silk Roads.",
+   "note_ro": "Astăzi drumurile sunt reconstruite. Inițiativa Centura și Drumul a Chinei finanțează căi ferate, porturi și conducte în Eurasia și dincolo de ea, reînviind vechea idee a drumurilor mătăsii.",
+   "think": {
+    "c": "ethics",
+    "q": "Belt and Road loans build ports and railways but can leave heavy debts. Who should bear the risks, and why?",
+    "q_ro": "Împrumuturile Centura și Drumul construiesc porturi și căi ferate, dar pot lăsa datorii grele. Cine ar trebui să poarte riscurile și de ce?"
+   }
+  }
+ ]
+}
