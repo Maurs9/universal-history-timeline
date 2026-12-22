@@ -41,6 +41,7 @@ function grade(id, s) {
   Object.assign(p, { s, ivl, due: ts + ivl * DAY, fs: { S: +fs.S.toFixed(3), D: +fs.D.toFixed(3), last: ts }, n: (p.n || 0) + 1, h: [[ts, s], ...(p.h || [])].slice(0, 12) });
   progress[id] = p;
   if (!store.set('progress', progress)) toast(t('saveFail'));
+  logActivity('review', id, s !== 'difficult');
   return p;
 }
 function relDays(ts) {

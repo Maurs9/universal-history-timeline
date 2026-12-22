@@ -36,7 +36,7 @@ function openCard(id, { push = true, from = null } = {}) {
   if (pullEl.open && push && pull.id && pull.id !== id) pull.trail.push(pull.id);
   const fresh = !pullEl.open;
   if (fresh) pull.trail = [];
-  pull.id = id; pull.revealed = !studying() || !!(pull.path && PATH[pull.path.id]?.steps[pull.path.i]?.id === id); pull.guess = ''; pull.fresh = null; pull.lock = false; pull.mode = 'intro';
+  pull.id = id; pull.revealed = !studying() || !!pull.session?.learn?.has(id) || !!(pull.path && PATH[pull.path.id]?.steps[pull.path.i]?.id === id); pull.guess = ''; pull.fresh = null; pull.lock = false; pull.mode = 'intro';
   state.active = id; state.hover = null;
   renderPull();
   if (fresh) {
@@ -57,7 +57,7 @@ function openCard(id, { push = true, from = null } = {}) {
     }
   }
   pullBody.scrollTop = 0;
-  (pullBody.querySelector('[data-act=reveal]') || pullBar.querySelector('.close'))?.focus({ preventScroll: true });
+  (pull.session?.learn?.has(id) ? pullBody : pullBody.querySelector('[data-act=reveal]') || pullBar.querySelector('.close'))?.focus({ preventScroll: true });
   focusOn(e); invalidate('cards', 'canvas');
   syncHash(true);
 }
@@ -118,23 +118,25 @@ function titleBlock(e, h) {
   const reveal = (h.t || h.d || h.o) ? `<div class="reveal-row"><button class="btn primary" data-act="reveal">${t('reveal')} <kbd>${t('kSpace')}</kbd></button><span>${t('recallFirst')}</span></div>` : '';
   return `<div class="title-card" id="titleCard">${title}${date}${body}${guess}${result}${reveal}</div>`;
 }
-function rateHTML(e, hidden) {
+function rateHTML(e, hidden, learn) {
   const p = progress[e.id], hist = (p?.h || []).slice(0, 6);
   const next = !p ? t('notStudied') : p.due <= Date.now() ? t('dueNow') : t('nextReview', { w: relDays(p.due) });
   const grades = GRADES.map(([k], i) => `<button data-grade="${k}" ${p?.s === k ? 'aria-current="true"' : ''} ${hidden ? 'disabled' : ''}><span>${gName(k)}</span><small>${hidden ? gSub(k) : t('gBack', { w: relDays(gradePreview(e.id, k)) })}</small><kbd>${i + 1}</kbd></button>`).join('');
   const history = hist.length ? hist.map(([ts, s], i) => `<span class="hdot${i === 0 && pull.fresh === ts ? ' fresh' : ''}" style="--gc:var(--${s === 'mastered' ? 'ok' : s === 'review' ? 'warn' : 'bad'})">${shortDate(ts)} · ${gName(s)}</span>`).join('') : '';
-  return `<section class="rate" aria-label="${t('rateAria')}"><div class="rate-top"><h3>${hidden ? t('rateFirst') : t('howWell')}</h3><p>${esc(next)}</p></div>` +
+  return `<section class="rate" aria-label="${t('rateAria')}"><div class="rate-top"><h3>${hidden ? t('rateFirst') : learn ? t('hbRateNew') : t('howWell')}</h3><p>${esc(next)}</p></div>` +
     `<div class="grade" role="group" aria-label="${t('rateCard')}">${grades}</div>${history ? `<div class="history"><span>${t('yourReviews')}</span>${history}</div>` : ''}</section>`;
 }
 function renderPull() {
   const e = byId.get(pull.id); if (!e) return;
   const h = hideFlags(), hidden = h.t || h.d || h.o, s = pull.session, inSession = s && s.queue[s.i] === e.id, d0 = DOMAIN[e.domains[0]];
+  // a new event is read before it is rated, so its rating comes after "why it mattered"
+  const learn = !!(inSession && s.learn?.has(e.id)), rate = `<div style="--k:1">${rateHTML(e, hidden, learn)}</div>`;
   const PTH = pull.path && PATH[pull.path.id], onPath = PTH && PTH.steps[pull.path.i].id === e.id, pi = pull.path?.i ?? 0;
   pullBar.innerHTML = (pull.trail.length ? `<button class="btn sm" data-act="back" title="${t('backT')}">${t('back')}</button>` : '') +
     (PTH ? onPath ? `<span class="session">${t('pathOf', { i: pi + 1, n: PTH.steps.length })}</span><span class="progress path" aria-hidden="true"><i style="transform:scaleX(${((pi + 1) / PTH.steps.length).toFixed(3)})"></i></span>` +
       `<button class="btn sm" data-act="path-prev" ${pi ? '' : 'disabled'} aria-label="${t('pathPrev')}">←</button><button class="btn sm primary" data-act="path-next">${pi + 1 < PTH.steps.length ? t('pathNext') + ' →' : t('pathFinish')}</button>`
       : `<button class="btn sm" data-act="path-resume">${t('pathResume', { i: pi + 1, n: PTH.steps.length })}</button>` : '') +
-    (s ? inSession ? `<span class="session">${t('reviewOf', { i: s.i + 1, n: s.queue.length })}</span><span class="progress" aria-hidden="true"><i style="transform:scaleX(${(s.i / s.queue.length).toFixed(3)})"></i></span>` +
+    (s ? inSession ? `<span class="session">${t(learn ? 'hbLearnOf' : 'reviewOf', { i: s.i + 1, n: s.queue.length })}</span><span class="progress" aria-hidden="true"><i style="transform:scaleX(${(s.i / s.queue.length).toFixed(3)})"></i></span>` +
       `<button class="btn sm" data-act="skip">${t('skip')}</button>` : `<button class="btn sm" data-act="resume">${t('resume', { i: s.i + 1, n: s.queue.length })}</button>` : '') +
     (s || onPath ? '' : `<button class="btn sm icon" data-act="copy-link" title="${t('copyLinkEv')}" aria-label="${t('copyLinkEv')}"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.5 3.5 0 0 0 5 0l2.6-2.6a3.5 3.5 0 0 0-5-5L9.8 5.2M11.5 8.5a3.5 3.5 0 0 0-5 0l-2.6 2.6a3.5 3.5 0 0 0 5 5l1.3-1.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>`) +
     `<button class="btn sm close" data-act="close">${t('close')} <kbd>Esc</kbd></button>`;
@@ -157,8 +159,8 @@ function renderPull() {
   pullBody.innerHTML = `<div class="${enter}">` +
     (onPath ? pathNoteHTML(PTH, pi) : '') +
     `<article class="hero" style="--c:var(--${d0.cv});--k:0">${heroScene(e)}<div class="hero-body"><div class="tags">${tagsHTML(e)}</div>${duringHTML(e, h)}${titleBlock(e, h)}</div></article>` +
-    `<div style="--k:1">${rateHTML(e, hidden)}</div>${numbers}` +
-    `<section class="sect" style="--k:3"><h3>${t('whyMattered')} <span>${t('trajectory')}</span></h3>${why}</section>` +
+    `${learn ? '' : rate}${numbers}` +
+    `<section class="sect" style="--k:3"><h3>${t('whyMattered')} <span>${t('trajectory')}</span></h3>${why}</section>${learn ? rate : ''}` +
     `<section class="sect" style="--k:4"><h3>${t('explain')}</h3><p class="prompt">${esc(PROMPTS()[hashIdx(e.id) % PROMPTS().length])}</p>` +
     `<textarea class="note-in" id="noteIn" placeholder="${t('notePh')}" aria-label="${t('noteAria')}">${esc(notes[e.id] || '')}</textarea><span class="note-saved" id="noteSaved" aria-live="polite"></span></section>` +
     `<section class="sect" style="--k:5"><h3>${t('connected')}</h3>${linkHTML}</section>` +
@@ -209,14 +211,15 @@ function onGrade(s) {
     toast(t('ratedToast', { g: gName(s), w: relDays(p.due) }));
   }
 }
-function startReview() {
-  const now = Date.now(); let note = '';
-  let q = filtered.filter(e => progress[e.id] && progress[e.id].due <= now);
-  if (!q.length) { q = filtered.filter(e => !progress[e.id]); if (q.length) note = t('rvNew'); }
-  if (!q.length) { q = filtered.slice(); if (q.length) note = t('rvFree'); }
+// with a list, reviews exactly those events in that order; those in "learn" are shown open, to be read and then rated
+function startReview(list, learn) {
+  const now = Date.now(), given = Array.isArray(list); let note = ''; // the header button passes its click event
+  let q = given ? list : filtered.filter(e => progress[e.id] && progress[e.id].due <= now);
+  if (!given && !q.length) { q = filtered.filter(e => !progress[e.id]); if (q.length) note = t('rvNew'); }
+  if (!given && !q.length) { q = filtered.slice(); if (q.length) note = t('rvFree'); }
   if (!q.length) { toast(t('rvNone')); return; }
-  q = shuffle(q).slice(0, 20);
-  pull.path = null; pull.session = { queue: q.map(e => e.id), i: 0, tally: { difficult: 0, review: 0, mastered: 0 } };
+  if (!given) q = shuffle(q).slice(0, 20);
+  pull.path = null; pull.session = { queue: q.map(e => e.id), i: 0, tally: { difficult: 0, review: 0, mastered: 0 }, learn };
   openCard(q[0].id, { push: false });
   if (note) toast(note);
 }

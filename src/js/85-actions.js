@@ -154,7 +154,7 @@ function doAct(act) {
     case 'wikidata': openWikidata(); break;
     case 'order-quiz': orderFiltered(); break;
     case 'export':
-      download(`history-timeline-${new Date().toISOString().slice(0, 10)}.json`, { schema: 'uhlt/1', exported: new Date().toISOString(), events: events.map(exportShape), progress, notes });
+      download(`history-timeline-${new Date().toISOString().slice(0, 10)}.json`, { schema: 'uhlt/1', exported: new Date().toISOString(), custom: customEvents.map(e => e.id), events: events.map(exportShape), progress, notes, activity, paths: pathAt });
       toast(t('exported')); break;
     case 'template': download('history-events-template.json', TEMPLATE); break;
     case 'help': $('#help').showModal(); break;
@@ -165,7 +165,7 @@ function doAct(act) {
       } break;
     case 'reset-progress':
       if (confirm(t('confirmReset'))) {
-        progress = {}; notes = {}; store.del('progress'); store.del('notes'); invalidate('filter', 'content', 'index'); toast(t('progressReset'));
+        progress = {}; notes = {}; activity = []; pathAt = {}; ['progress', 'notes', 'activity', 'paths', 'hubDay'].forEach(store.del); invalidate('filter', 'content', 'index'); toast(t('progressReset'));
       } break;
     case 'review': case 'review-again': startReview(); break;
     case 'clear-filters': clearFilters(); break;
@@ -185,12 +185,14 @@ async function importFiles(files) {
   for (const file of files) {
     let data;
     try { data = JSON.parse(await file.text()); } catch (err) { issues.push(`${file.name}: ${t('impBadJson')} (${err.message})`); continue; }
-    const hasProgress = data && typeof data === 'object' && !Array.isArray(data) && (data.progress || data.notes);
-    if (hasProgress) {
-      Object.entries(data.progress || {}).forEach(([k, v]) => { if (v && typeof v === 'object' && v.s && isFinite(v.due)) { progress[k] = v; prog++; } });
-      if (data.notes && typeof data.notes === 'object') Object.assign(notes, data.notes);
+    const hasProgress = data && typeof data === 'object' && !Array.isArray(data) && (data.progress || data.notes || data.activity || data.paths);
+    if (hasProgress) prog += mergeRecord(data, file.name);
+    let list = Array.isArray(data) ? data : Array.isArray(data?.events) ? data.events : null;
+    // a backup holds the whole catalogue: take back only what was imported, so built-in events keep their later corrections
+    if (list && hasProgress && data.exported) {
+      const own = Array.isArray(data.custom) && new Set(data.custom);
+      list = list.filter(r => own ? own.has(slug(r?.id)) : !seedMap.has(slug(r?.id)));
     }
-    const list = Array.isArray(data) ? data : Array.isArray(data?.events) ? data.events : null;
     if (!list) { if (!hasProgress) issues.push(`${file.name}: ${t('impNoList')}`); continue; }
     list.forEach((raw, i) => {
       try {
@@ -206,6 +208,7 @@ async function importFiles(files) {
   store.set('progress', progress); store.set('notes', notes);
   buildCatalog(); if (motionOK()) popUntil = performance.now() + 900;
   invalidate('filter', 'content', 'index');
+  if (hubEl.open) renderHub();
   const parts = [];
   if (added) parts.push(t('impAdded', { n: added })); if (updated) parts.push(t('impUpdated', { n: updated }));
   if (same) parts.push(t('impSame', { n: same })); if (prog) parts.push(t('impProg', { n: prog }));

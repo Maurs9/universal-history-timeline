@@ -267,6 +267,7 @@ document.addEventListener('keydown', ev => {
   else if (k === '?') $('#help').showModal();
   else if (k === 's') toggleStudy();
   else if (k === 'r') startReview();
+  else if (k === 'e') openHub();
   else if (k === 'p' && drawer) togglePeriods();
   else if (k === 'l') setMode(state.view.mode === 'log' ? 'lin' : 'log');
   else if (k === 'v') setLayout({ drawer: 'index', index: 'map', map: 'drawer' }[state.layout]);

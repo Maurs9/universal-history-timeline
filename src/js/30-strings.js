@@ -54,9 +54,9 @@ const I18N = {
     datesHidden: 'Dates hidden while you study', today: 'Today', todayLc: 'today',
     peekAria: 'Overlapping events', peekHead: '{n} events here', zIn: 'Zoom in',
     studyOn: 'Study mode on: titles are hidden. Open a pictogram to test yourself.', studyOff: 'Study mode off: everything is visible again.',
-    exported: 'Exported every event plus your ratings and notes.', noImported: 'There are no imported events to remove.',
+    exported: 'Saved a file with every event, your ratings, notes, activity and path places.', noImported: 'There are no imported events to remove.',
     confirmClear: v => `Remove ${v.n} imported event${v.n === 1 ? '' : 's'}? The built-in events and your progress stay.`, cleared: 'Imported events removed.',
-    confirmReset: 'Erase every rating and note on this device? This cannot be undone.', progressReset: 'Learning progress reset.',
+    confirmReset: 'Erase every rating, note, answer and path place on this device? This cannot be undone.', progressReset: 'Learning progress reset.',
     impBadJson: 'not valid JSON', impNoList: 'expected an array of events, or an object with an "events" array', impItem: 'item {n}',
     impAdded: '{n} added', impUpdated: '{n} updated', impSame: '{n} already in the timeline', impProg: '{n} review records merged', impNothing: 'Nothing was imported',
     impSkipped: '{n} skipped', impSession: 'kept for this session only because browser storage is full',
@@ -138,9 +138,9 @@ const I18N = {
     datesHidden: 'Datele sunt ascunse cât timp înveți', today: 'Azi', todayLc: 'azi',
     peekAria: 'Evenimente suprapuse', peekHead: v => `${nEv(v.n, true)} aici`, zIn: 'Mărește',
     studyOn: 'Modul studiu e pornit: titlurile sunt ascunse. Deschide o pictogramă ca să te testezi.', studyOff: 'Modul studiu e oprit: totul e din nou vizibil.',
-    exported: 'Am exportat toate evenimentele, plus evaluările și notițele tale.', noImported: 'Nu există evenimente importate de șters.',
+    exported: 'Am salvat un fișier cu toate evenimentele, evaluările, notițele, activitatea și locurile din trasee.', noImported: 'Nu există evenimente importate de șters.',
     confirmClear: v => `Ștergi ${nEv(v.n, true)} ${v.n === 1 ? 'importat' : 'importate'}? Evenimentele predefinite și progresul tău rămân.`, cleared: 'Evenimentele importate au fost șterse.',
-    confirmReset: 'Ștergi toate evaluările și notițele de pe acest dispozitiv? Acțiunea nu poate fi anulată.', progressReset: 'Progresul a fost resetat.',
+    confirmReset: 'Ștergi toate evaluările, notițele, răspunsurile și locurile din trasee de pe acest dispozitiv? Acțiunea nu poate fi anulată.', progressReset: 'Progresul a fost resetat.',
     impBadJson: 'JSON invalid', impNoList: 'se aștepta o listă de evenimente sau un obiect cu o listă „events”', impItem: 'elementul {n}',
     impAdded: '{n} adăugate', impUpdated: '{n} actualizate', impSame: '{n} deja în cronologie', impProg: 'înregistrări de recapitulare îmbinate: {n}', impNothing: 'Nu s-a importat nimic',
     impSkipped: '{n} omise', impSession: 'păstrate doar pentru această sesiune, deoarece stocarea browserului e plină',
@@ -208,6 +208,7 @@ const I18N = {
       <dt><kbd>L</kbd> · <kbd>V</kbd></dt><dd>Comută scara logaritmică/liniară · trece pe rând prin cronologie, listă și hartă</dd>
       <dt><kbd>P</kbd></dt><dd>Arată sau ascunde perioadele (imperii, dinastii, state)</dd>
       <dt><kbd>S</kbd> · <kbd>R</kbd></dt><dd>Comută modul studiu · începe o recapitulare</dd>
+      <dt><kbd>E</kbd></dt><dd>Deschide „Învață”: sesiunea de azi, exercițiile și progresul</dd>
       <dt><kbd>Spațiu</kbd></dt><dd>Dezvăluie un card ascuns</dd>
       <dt><kbd>Backspace</kbd></dt><dd>Înapoi la evenimentul anterior pe care l-ai urmat</dd>
     </dl>
@@ -221,6 +222,8 @@ const I18N = {
       <li><b>Gândire istorică.</b> Fiecare pas al unui traseu pune o întrebare construită pe cele șase concepte de gândire istorică ale lui Peter Seixas: semnificație, dovezi, continuitate și schimbare, cauză și consecință, perspectivă și dimensiunea etică.</li>
       <li><b>Test de cronologie.</b> La sfârșitul unui capitol de traseu, după o recapitulare sau din meniul ⋯, pune cinci evenimente în ordine și verifică-te; datele apar abia după verificare.</li>
       <li><b>Intercalare.</b> Recapitulările amestecă cardurile din epoci și domenii diferite.</li>
+      <li><b>Un plan zilnic.</b> <i>Învață</i> alcătuiește o sesiune de vreo zece minute: recapitulările scadente, câteva evenimente noi pe care le citești și le evaluezi, apoi un exercițiu. Tot acolo vezi ce știi pe epoci și domenii, unde ai ajuns în fiecare traseu și poți salva o copie de rezervă a progresului.</li>
+      <li><b>Exerciții.</b> În <i>Învață → Exersează</i> alegi mai întâi din ce exersezi (tot, filtrele actuale, o epocă sau greșelile recente), apoi exercițiul.</li>
     </ul>
     <h3>Adaugă-ți propriile evenimente</h3>
     <p><b>Importă din Wikidata</b> (meniul ⋯) caută în baza de date deschisă Wikidata bătălii, tratate, revoluții, cutremure, epidemii și altele, după țară și ani, și adaugă ce bifezi, cu linkuri Wikipedia în engleză și română. Are nevoie de internet; rezultatele sunt atât de bune cât sunt intrările din Wikidata, așa că verifică-le. Sau folosește <b>Încarcă JSON propriu</b> (sau trage un fișier .json oriunde). Importurile se salvează pe acest dispozitiv și se îmbină după <code>id</code>, deci un import repetat actualizează evenimentele. <b>Descarcă șablonul JSON</b> îți oferă un exemplu comentat. Textele în română se pun în <code>"i18n": { "ro": { … } }</code>. Un eveniment minimal:</p>
