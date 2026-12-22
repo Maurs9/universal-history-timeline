@@ -306,7 +306,7 @@
   ],
   "summary": "Photosynthesising cyanobacteria release so much oxygen that it begins to build up in the atmosphere, rusting the seas and helping trigger severe glaciations.",
   "clue": "Tiny blue-green microbes flood the planet with a reactive gas: the one you are breathing now.",
-  "significance": "Created the oxygen-rich world that complex, energy-hungry life depends on, plus the ozone layer that later shielded life on land. It is the first case of living things changing the global climate.",
+  "significance": "Created the oxygen-rich world that complex, energy-hungry life depends on, plus the ozone layer that later shielded life on land. It is one of the most dramatic cases of living things changing the global climate.",
   "connections": [
    {
     "id": "cambrian-explosion",
@@ -334,7 +334,7 @@
     "short": "Oxigenul crește",
     "summary": "Cianobacteriile fotosintetizante eliberează atât de mult oxigen încât acesta începe să se acumuleze în atmosferă, făcând mările să ruginească și contribuind la declanșarea unor glaciațiuni severe.",
     "clue": "Microbi minusculi albastru-verzui inundă planeta cu un gaz reactiv: cel pe care îl respiri acum.",
-    "significance": "A creat lumea bogată în oxigen de care depinde viața complexă, mare consumatoare de energie, precum și stratul de ozon care avea să protejeze mai târziu viața de pe uscat. Este primul caz în care ființele vii au schimbat clima globală.",
+    "significance": "A creat lumea bogată în oxigen de care depinde viața complexă, mare consumatoare de energie, precum și stratul de ozon care avea să protejeze mai târziu viața de pe uscat. Este unul dintre cele mai dramatice cazuri în care ființele vii au schimbat clima globală.",
     "label": "acum c. 2,4 miliarde de ani",
     "tags": [
      "atmosferă",
@@ -370,7 +370,7 @@
    "fossils"
   ],
   "summary": "Within roughly 20 million years most major animal body plans appear in the fossil record: eyes, shells, jointed legs and the first true predators.",
-  "clue": "Eyes, shells and jaws appear in a geological instant; Canada's Burgess Shale is its famous snapshot.",
+  "clue": "Eyes, shells and jointed legs appear in a geological instant; Canada's Burgess Shale is its famous snapshot.",
   "significance": "Set the basic blueprints (phyla) of animal life that still exist today, including the chordate line that leads to fish, dinosaurs and humans.",
   "connections": [
    {
@@ -398,7 +398,7 @@
     "title": "Explozia cambriană",
     "short": "Explozia cambriană",
     "summary": "În aproximativ 20 de milioane de ani, în registrul fosil apar cele mai multe dintre marile planuri de organizare ale animalelor: ochi, cochilii, picioare articulate și primii prădători adevărați.",
-    "clue": "Ochii, cochiliile și maxilarele apar într-o clipă geologică, surprinsă într-un instantaneu celebru de șisturile de la Burgess, din Canada.",
+    "clue": "Ochii, cochiliile și picioarele articulate apar într-o clipă geologică, surprinsă într-un instantaneu celebru de șisturile de la Burgess, din Canada.",
     "significance": "A stabilit tiparele de bază (încrengăturile) ale vieții animale, care există și astăzi, inclusiv linia cordatelor, din care descind peștii, dinozaurii și oamenii.",
     "label": "acum c. 539 de milioane de ani",
     "tags": [
@@ -483,9 +483,9 @@
    "ro": {
     "title": "Marea Extincție",
     "short": "Marea Extincție",
-    "summary": "Erupții masive în provincia vulcanică a Siberiei (Siberian Traps) eliberează gaze cu efect de seră care încălzesc și acidifică oceanele. Aproximativ 80–90% dintre speciile marine dispar la sfârșitul Permianului.",
+    "summary": "Erupții masive din trapele siberiene, o uriașă provincie vulcanică, eliberează gaze cu efect de seră care încălzesc și acidifică oceanele. Aproximativ 80–90% dintre speciile marine dispar la sfârșitul Permianului.",
     "clue": "Cea mai gravă dispariție în masă din istoria Pământului, provocată de erupții în ceea ce este azi Siberia.",
-    "significance": "Cea mai cumplită criză prin care a trecut viața a refăcut din temelii ecosistemele și a deschis calea ascensiunii dinozaurilor. Este totodată cel mai clar echivalent antic al unei încălziri rapide determinate de carbon.",
+    "significance": "Cea mai cumplită criză prin care a trecut viața a refăcut din temelii ecosistemele și a deschis calea ascensiunii dinozaurilor. Este totodată cel mai clar precedent din trecutul îndepărtat al unei încălziri rapide provocate de carbon.",
     "label": "acum c. 252 de milioane de ani",
     "tags": [
      "extincție",
@@ -712,8 +712,8 @@
    "ro": {
     "title": "Primele unelte de piatră (Lomekwi 3)",
     "short": "Unelte de piatră",
-    "summary": "Nuclee și fragmente de piatră cioplită descoperite la vest de Lacul Turkana, în Kenya, sunt cele mai vechi unelte de piatră cunoscute, mai vechi decât genul Homo însuși.",
-    "clue": "Cineva de lângă Lacul Turkana lovește un bolovan cu altul – și începe tehnologia.",
+    "summary": "Nuclee și fragmente de piatră cioplită descoperite la vest de lacul Turkana, în Kenya, sunt cele mai vechi unelte de piatră cunoscute, mai vechi decât genul Homo însuși.",
+    "clue": "Cineva de lângă lacul Turkana lovește o piatră de alta – și începe tehnologia.",
     "significance": "Începutul tehnologiei: prelungirea corpului prin obiecte fabricate. Toate uneltele de mai târziu, de la plug la microcip, se trag din acest obicei.",
     "label": "acum c. 3,3 milioane de ani",
     "tags": [
@@ -860,9 +860,9 @@
    "ro": {
     "title": "Peștera cu Oase: oamenii moderni în Europa",
     "short": "Peștera cu Oase",
-    "summary": "O mandibulă din Peștera cu Oase, situată în Carpații din sud-vestul României, se numără printre cele mai vechi fosile de oameni moderni din Europa. ADN-ul său dezvăluie un strămoș neandertalian cu doar patru până la șase generații în urmă.",
-    "clue": "O mandibulă dintr-o grotă carpatică poartă ADN-ul unui stră-străbunic neandertalian.",
-    "significance": "Dovadă directă că oamenii moderni nou-veniți s-au încrucișat cu neandertalienii în Europa, ceea ce explică în parte de ce majoritatea oamenilor care trăiesc azi poartă puțin ADN neandertalian.",
+    "summary": "O mandibulă din Peștera cu Oase, situată în Carpații din sud-vestul României, se numără printre cele mai vechi fosile de oameni moderni din Europa. ADN-ul său dezvăluie un strămoș neanderthalian cu doar patru până la șase generații în urmă.",
+    "clue": "O mandibulă dintr-o grotă carpatică poartă ADN-ul unui stră-străbunic neanderthalian.",
+    "significance": "Dovadă directă că oamenii moderni nou-veniți s-au încrucișat cu neanderthalienii în Europa, ceea ce explică în parte de ce majoritatea oamenilor care trăiesc azi poartă puțin ADN neanderthalian.",
     "label": "acum c. 42.000–37.000 de ani",
     "tags": [
      "evoluția umană",
@@ -897,7 +897,7 @@
   ],
   "summary": "Lions, horses, rhinos and mammoths are drawn with shading and perspective on the walls of a cave above the Ardèche gorge, later sealed by a rockfall for millennia.",
   "clue": "Charcoal lions hunt across the walls of an Ardèche cave that a rockfall sealed for tens of thousands of years.",
-  "significance": "Proves that sophisticated figurative art is as old as modern humans in Europe. Imagination and symbolism were not late inventions but part of our toolkit from the start.",
+  "significance": "Shows that Europe’s early modern humans were already making sophisticated figurative art. Imagination and symbolism were part of the human toolkit long before farming or writing.",
   "connections": [
    {
     "id": "gobekli-tepe",
@@ -925,7 +925,7 @@
     "short": "Peștera Chauvet",
     "summary": "Lei, cai, rinoceri și mamuți sunt desenați cu umbre și perspectivă pe pereții unei peșteri de deasupra cheilor Ardèche, pe care o prăbușire de stânci avea s-o sigileze apoi timp de milenii.",
     "clue": "Lei desenați cu cărbune vânează pe pereții unei grote din Ardèche, pe care o prăbușire de stânci a sigilat-o timp de zeci de mii de ani.",
-    "significance": "Dovedește că arta figurativă sofisticată este la fel de veche ca prezența oamenilor moderni în Europa. Imaginația și simbolismul nu au fost invenții târzii, ci au făcut parte din zestrea noastră încă de la început.",
+    "significance": "Arată că primii oameni moderni din Europa creau deja artă figurativă sofisticată. Imaginația și gândirea simbolică au făcut parte din zestrea omenirii cu mult înaintea agriculturii și a scrierii.",
     "label": "acum c. 36.000 de ani",
     "tags": [
      "artă rupestră",
@@ -1023,7 +1023,7 @@
    "ritual",
    "Neolithic"
   ],
-  "summary": "Hunter-gatherers raise massive T-shaped limestone pillars carved with foxes, boars and vultures on a hill in southeastern Anatolia: the oldest known monumental site.",
+  "summary": "Hunter-gatherers raise massive T-shaped limestone pillars carved with foxes, boars and vultures on a hill in southeastern Anatolia: one of the oldest known monumental sites.",
   "clue": "Carved T-shaped pillars on an Anatolian hilltop, raised by people who did not yet farm.",
   "significance": "Upended the idea that monuments came only after farming and cities. Shared ritual may have helped draw people to settle, and to domesticate the wild wheat growing nearby.",
   "connections": [
@@ -1056,7 +1056,7 @@
    "ro": {
     "title": "Göbekli Tepe",
     "short": "Göbekli Tepe",
-    "summary": "Pe o colină din sud-estul Anatoliei, vânători-culegători înalță stâlpi masivi de calcar în formă de T, pe care sunt sculptate vulpi, mistreți și vulturi: cel mai vechi sit monumental cunoscut.",
+    "summary": "Pe o colină din sud-estul Anatoliei, vânători-culegători înalță stâlpi masivi de calcar în formă de T, pe care sunt sculptate vulpi, mistreți și vulturi: unul dintre cele mai vechi situri monumentale cunoscute.",
     "clue": "Stâlpi sculptați în formă de T pe vârful unui deal din Anatolia, înălțați de oameni care încă nu practicau agricultura.",
     "significance": "A răsturnat ideea că monumentele au apărut abia după agricultură și orașe. Ritualurile comune ar fi putut contribui la atragerea oamenilor spre o viață sedentară și la domesticirea grâului sălbatic care creștea în apropiere.",
     "label": "c. 9500 î.Hr.",
@@ -1723,7 +1723,7 @@
    "epic",
    "Iliad"
   ],
-  "summary": "The Iliad and the Odyssey, long performed by oral poets, are fixed in writing using the new Greek alphabet.",
+  "summary": "The Iliad and the Odyssey, long performed by oral poets, are fixed in writing using the new Greek alphabet, probably around this time; exactly when is debated.",
   "clue": "An oral poem about the wrath of Achilles is fixed in a brand-new alphabet.",
   "significance": "Foundational texts of European literature. They shaped Greek identity and education and, through Rome, influenced storytelling for nearly three thousand years.",
   "connections": [
@@ -1751,7 +1751,7 @@
    "ro": {
     "title": "Epopeile lui Homer sunt puse în scris",
     "short": "Homer",
-    "summary": "Iliada și Odiseea, interpretate multă vreme de poeți ai tradiției orale, sunt fixate în scris cu ajutorul noului alfabet grecesc.",
+    "summary": "Iliada și Odiseea, interpretate multă vreme de poeți ai tradiției orale, sunt fixate în scris cu ajutorul noului alfabet grecesc, probabil în această perioadă; momentul exact este disputat.",
     "clue": "Un poem oral despre mânia lui Ahile este fixat într-un alfabet cu totul nou.",
     "significance": "Texte fondatoare ale literaturii europene. Au modelat identitatea și educația grecilor și, prin intermediul Romei, au influențat arta povestirii timp de aproape trei mii de ani.",
     "label": "c. 750–700 î.Hr.",
@@ -1860,7 +1860,7 @@
    "democracy",
    "Athens"
   ],
-  "summary": "Cleisthenes reorganises Athenian citizens into ten new tribes and gives the citizen assembly real power: a system the Athenians called dēmokratia.",
+  "summary": "Cleisthenes reorganises Athenian citizens into ten new tribes and gives the citizen assembly real power: the start of what Athenians came to call dēmokratia.",
   "clue": "An Athenian reformer regroups citizens into ten tribes and hands power to the assembly.",
   "significance": "The first well-documented democracy. Though limited to adult male citizens, it introduced ideas such as rule by vote and equality before the law that revolutions revived 2,300 years later.",
   "connections": [
@@ -1894,7 +1894,7 @@
    "ro": {
     "title": "Clistene întemeiază democrația ateniană",
     "short": "Democrația",
-    "summary": "Clistene îi reorganizează pe cetățenii atenieni în zece triburi noi și dă adunării cetățenilor o putere reală: un sistem pe care atenienii l-au numit dēmokratia.",
+    "summary": "Clistene îi reorganizează pe cetățenii atenieni în zece triburi noi și dă adunării cetățenilor o putere reală: începutul a ceea ce atenienii aveau să numească dēmokratia.",
     "clue": "Un reformator atenian îi regrupează pe cetățeni în zece triburi și încredințează puterea adunării.",
     "significance": "Prima democrație bine documentată. Deși limitată la cetățenii bărbați adulți, a introdus idei precum conducerea prin vot și egalitatea în fața legii, pe care revoluțiile le-au readus la viață 2300 de ani mai târziu.",
     "label": "508/507 î.Hr.",
@@ -2004,7 +2004,7 @@
   ],
   "summary": "Gladiators led by the Thracian Spartacus break out of a school in Capua, grow into an army of tens of thousands of enslaved people and defeat several Roman armies before Crassus crushes them.",
   "clue": "A Thracian gladiator escapes a training school in Capua and leads an army of the enslaved.",
-  "significance": "The largest slave uprising Rome faced. It exposed the Republic's dependence on slavery and became an enduring symbol of resistance for later revolutionaries.",
+  "significance": "Rome’s most famous slave uprising, and the one that threatened Italy itself. It exposed the Republic's dependence on slavery and became an enduring symbol of resistance for later revolutionaries.",
   "connections": [
    {
     "id": "haitian-revolution",
@@ -2032,7 +2032,7 @@
     "short": "Spartacus",
     "summary": "Gladiatori conduși de tracul Spartacus evadează dintr-o școală din Capua, ajung să formeze o armată de zeci de mii de sclavi și înfrâng mai multe armate romane înainte ca Crassus să-i zdrobească.",
     "clue": "Un gladiator trac evadează dintr-o școală de antrenament din Capua și conduce o armată de sclavi.",
-    "significance": "Cea mai mare răscoală a sclavilor cu care s-a confruntat Roma. A scos la iveală dependența Republicii de sclavie și a devenit un simbol durabil al rezistenței pentru revoluționarii de mai târziu.",
+    "significance": "Cea mai cunoscută răscoală a sclavilor din istoria Romei, care a amenințat însăși Italia. A scos la iveală dependența Republicii de sclavie și a devenit un simbol durabil al rezistenței pentru revoluționarii de mai târziu.",
     "label": "73–71 î.Hr.",
     "tags": [
      "sclavie",
@@ -2072,7 +2072,7 @@
   ],
   "summary": "Emperor Trajan defeats King Decebalus in two campaigns and makes gold-rich Dacia a Roman province. Trajan's Column in Rome records the war in a spiralling frieze.",
   "clue": "A Roman emperor defeats King Decebalus; a column in Rome tells the story in a spiral.",
-  "significance": "Roman colonisation of Dacia is central to the origins of the Romanian people and language, the main Romance language of Eastern Europe.",
+  "significance": "Romanian historians mostly see Roman colonisation here as the root of the Romanian people and of Romanian, the main Romance language of Eastern Europe; how continuous that story was is still debated.",
   "connections": [
    {
     "id": "neacsu-letter",
@@ -2105,7 +2105,7 @@
     "short": "Războaiele dacice",
     "summary": "Împăratul Traian îl înfrânge pe regele Decebal în două campanii și transformă Dacia, bogată în aur, în provincie romană. Columna lui Traian din Roma înfățișează războiul într-o friză dispusă în spirală.",
     "clue": "Un împărat roman îl înfrânge pe regele Decebal; o columnă din Roma spune povestea în spirală.",
-    "significance": "Colonizarea romană a Daciei este esențială pentru originile poporului român și ale limbii române, principala limbă romanică din Europa de Est.",
+    "significance": "Istoricii români văd de regulă în colonizarea romană a Daciei rădăcina poporului român și a limbii române, principala limbă romanică din Europa de Est; cât de neîntreruptă a fost această continuitate rămâne disputat.",
     "label": "101–106 d.Hr.",
     "tags": [
      "Roma",
@@ -2239,8 +2239,8 @@
   "art": "dome",
   "i18n": {
    "ro": {
-    "title": "Se încheie construcția Hagiei Sofia",
-    "short": "Hagia Sofia",
+    "title": "Se încheie construcția bisericii Sfânta Sofia",
+    "short": "Sfânta Sofia",
     "summary": "Marea biserică a împăratului Iustinian din Constantinopol este terminată în mai puțin de șase ani, iar cupola sa uriașă pare să plutească pe un inel de ferestre.",
     "clue": "Biserica lui Iustinian, a cărei cupolă uriașă pare să plutească pe un inel de lumină.",
     "significance": "A deținut timp de aproape un mileniu cel mai mare spațiu interior din lume și a modelat arhitectura bizantină și, mai târziu, pe cea otomană. Biserică, moschee, muzeu și din nou moschee, ea consemnează în piatră schimbările de putere.",
@@ -2495,7 +2495,7 @@
    "Silk Road",
    "steppe"
   ],
-  "summary": "Temüjin unites the Mongol tribes and is proclaimed Genghis Khan. His successors build the largest contiguous land empire in history, from Korea to Hungary.",
+  "summary": "Temüjin unites the Mongol tribes and is proclaimed Genghis Khan. His successors build the largest contiguous land empire in history, from Korea to eastern Europe.",
   "clue": "A steppe leader named Temüjin unites the tribes and takes a new title meaning 'universal ruler'.",
   "significance": "Devastating conquest also linked Eurasia: trade, technologies and ideas, and later the plague, moved along routes the Mongols secured.",
   "connections": [
@@ -2523,7 +2523,7 @@
    "ro": {
     "title": "Ginghis-Han întemeiază Imperiul Mongol",
     "short": "Imperiul Mongol",
-    "summary": "Temüjin unește triburile mongole și este proclamat Ginghis-Han. Urmașii săi construiesc cel mai întins imperiu cu teritoriu continuu din istorie, din Coreea până în Ungaria.",
+    "summary": "Temüjin unește triburile mongole și este proclamat Ginghis-Han. Urmașii săi construiesc cel mai întins imperiu cu teritoriu continuu din istorie, din Coreea până în Europa de Est.",
     "clue": "Un conducător al stepei pe nume Temüjin unește triburile și ia un nou titlu care înseamnă „conducător universal”.",
     "significance": "Cucerirea devastatoare a legat totodată Eurasia: comerțul, tehnologiile și ideile, iar mai târziu ciuma, au circulat pe rutele pe care mongolii le făcuseră sigure.",
     "label": "1206",
@@ -3391,7 +3391,7 @@
    "ro": {
     "title": "Pești cu picioare se îndreaptă spre uscat",
     "short": "Pești cu picioare",
-    "summary": "Tiktaalik roseae, descoperit pe insula Ellesmere, în Arctica canadiană, avea branhii și solzi, dar și gât și înotătoare robuste, asemănătoare unor încheieturi. Se situează între pești și primele animale cu patru membre.",
+    "summary": "Tiktaalik roseae, descoperit pe insula Ellesmere, în Arctica canadiană, avea branhii și solzi, dar și gât, precum și înotătoare robuste, cu oase asemănătoare celor de la încheietura mâinii. Se situează între pești și primele animale cu patru membre.",
     "clue": "O fosilă din Arctica canadiană are înotătoare cu oase de încheietură și un gât care se putea roti.",
     "significance": "Ieșirea pe uscat a dus la apariția amfibienilor, reptilelor, păsărilor și mamiferelor. Oasele brațului tău – un os deasupra cotului, două sub cot, apoi încheietura – își au originea în înotătoare ca acestea.",
     "label": "c. 375 de milioane de ani în urmă",
@@ -4447,7 +4447,7 @@
     "id": "ashoka",
     "rel": "led_to",
     "note": "Ashoka adopted Buddhism and sent missionaries across Asia.",
-    "note_ro": "Așoka a adoptat budismul și a trimis misionari în toată Asia."
+    "note_ro": "Ashoka a adoptat budismul și a trimis misionari în toată Asia."
    }
   ],
   "sources": [
@@ -4667,19 +4667,19 @@
     "id": "buddha",
     "rel": "caused_by",
     "note": "Remorseful after the bloody Kalinga war, Ashoka embraced the Buddha's teaching.",
-    "note_ro": "Îndurerat de sângerosul război din Kalinga, Așoka a îmbrățișat învățătura lui Buddha."
+    "note_ro": "Îndurerat de sângerosul război din Kalinga, Ashoka a îmbrățișat învățătura lui Buddha."
    },
    {
     "id": "udhr",
     "rel": "related",
     "note": "Ashoka's edicts urged tolerance and care for all, echoing universal rights.",
-    "note_ro": "Edictele lui Așoka cereau toleranță și grijă pentru toți, ecou al drepturilor universale."
+    "note_ro": "Edictele lui Ashoka cereau toleranță și grijă pentru toți, ecou al drepturilor universale."
    },
    {
     "id": "edict-of-milan",
     "rel": "related",
     "note": "Ashoka and Constantine each lifted a minority faith into an imperial religion.",
-    "note_ro": "Așoka și Constantin au transformat fiecare o credință minoritară în religie imperială."
+    "note_ro": "Ashoka și Constantin au transformat fiecare o credință minoritară în religie imperială."
    }
   ],
   "sources": [
@@ -4845,7 +4845,7 @@
    "Han dynasty",
    "writing materials"
   ],
-  "summary": "Cai Lun, an official at the Han court, presents a way of making paper from tree bark, hemp, rags and old fishing nets. Paper becomes cheap enough to replace bamboo strips and silk.",
+  "summary": "Cai Lun, an official at the Han court, presents a way of making paper from tree bark, hemp, rags and old fishing nets. Over the following centuries cheap paper replaces bamboo strips and silk.",
   "clue": "A Han court official makes writing sheets from bark, rags and old fishing nets.",
   "significance": "Paper spread across Asia and the Islamic world to Europe, making books, bureaucracy and later printing possible.",
   "connections": [
@@ -4884,7 +4884,7 @@
    "ro": {
     "title": "Cai Lun perfecționează fabricarea hârtiei",
     "short": "Hârtia",
-    "summary": "Cai Lun, un dregător de la curtea Han, prezintă o metodă de a face hârtie din scoarță de copac, cânepă, zdrențe și plase vechi de pescuit. Hârtia devine suficient de ieftină pentru a înlocui fâșiile de bambus și mătasea.",
+    "summary": "Cai Lun, un dregător de la curtea Han, prezintă o metodă de a face hârtie din scoarță de copac, cânepă, zdrențe și plase vechi de pescuit. În secolele următoare, hârtia ieftină înlocuiește fâșiile de bambus și mătasea.",
     "clue": "Un dregător de la curtea Han face foi de scris din scoarță, zdrențe și plase vechi de pescuit.",
     "significance": "Hârtia s-a răspândit prin Asia și lumea islamică până în Europa, făcând posibile cărțile, birocrația și, mai târziu, tiparul.",
     "label": "105 d.Hr.",
@@ -5069,7 +5069,7 @@
    "Muhammad",
    "Medina"
   ],
-  "summary": "The Prophet Muhammad and his followers migrate from Mecca to Medina. The Hijra marks year one of the Islamic calendar, and within a century Islam spreads from Spain to Central Asia.",
+  "summary": "The Prophet Muhammad and his followers migrate from Mecca to Medina. The Hijra marks year one of the Islamic calendar, and within about a century Muslim rule stretches from Spain to Central Asia.",
   "clue": "A migration from Mecca to Medina starts the count of years in a calendar still used today.",
   "significance": "Islam became one of the world's major religions and Arabic a language of science and scholarship, the world that later produced the House of Wisdom.",
   "connections": [
@@ -5102,7 +5102,7 @@
    "ro": {
     "title": "Hegira și ascensiunea islamului",
     "short": "Hegira",
-    "summary": "Profetul Mahomed și adepții săi se strămută de la Mecca la Medina. Hegira marchează primul an al calendarului islamic, iar în decurs de un secol islamul se răspândește din Spania până în Asia Centrală.",
+    "summary": "Profetul Mahomed și adepții săi se strămută de la Mecca la Medina. Hegira marchează primul an al calendarului islamic, iar în circa un secol stăpânirea musulmană se întinde din Spania până în Asia Centrală.",
     "clue": "O migrație de la Mecca la Medina marchează începutul numărătorii anilor într-un calendar folosit și astăzi.",
     "significance": "Islamul a devenit una dintre marile religii ale lumii, iar araba, o limbă a științei și a erudiției – lumea din care avea să se nască mai târziu Casa Înțelepciunii.",
     "label": "622 d.Hr.",
@@ -5413,7 +5413,7 @@
    "ro": {
     "title": "Pelerinajul lui Mansa Musa la Mecca",
     "short": "Mansa Musa",
-    "summary": "Conducătorul Imperiului Mali traversează Sahara în pelerinaj spre Mecca, cu o caravană uriașă. Se spune că darurile sale în aur, făcute la Cairo, au scăzut acolo valoarea metalului timp de ani de zile.",
+    "summary": "Conducătorul Imperiului Mali traversează Sahara în pelerinaj spre Mecca, cu o caravană uriașă. Se spune că aurul pe care l-a dăruit la Cairo a făcut să scadă acolo valoarea metalului ani de-a rândul.",
     "clue": "Un conducător vest-african dăruiește atât de mult aur la Cairo, încât prețul acestuia scade acolo.",
     "significance": "A pus statul Mali și Timbuktu pe hărțile europene și arabe; Atlasul catalan din 1375 îl înfățișează ținând o pepită de aur. Timbuktu a devenit un centru al învățăturii islamice.",
     "label": "1324–1325",
@@ -6443,7 +6443,7 @@
    "Homo erectus",
    "Georgia"
   ],
-  "summary": "Fossils from Dmanisi in Georgia, about 1.8 million years old, are the oldest well-dated human remains outside Africa. Their five skulls held small brains, and their owners made simple stone tools; most researchers class them as early Homo erectus.",
+  "summary": "Fossils from Dmanisi in Georgia, about 1.8 million years old, are among the oldest well-dated human remains outside Africa. Their five skulls held small brains, and their owners made simple stone tools; most researchers class them as early Homo erectus.",
   "clue": "Five skulls found beneath the ruins of a medieval town in Georgia show that members of our genus had reached the Caucasus nearly 2 million years ago.",
   "significance": "Shows that human ancestors spread beyond Africa early, before large brains or advanced tools; Homo erectus went on to reach China and Java. The wide variation among the skulls suggests that several proposed early Homo species may be one.",
   "connections": [
@@ -6484,7 +6484,7 @@
     "title": "Oamenii timpurii ajung în Eurasia (Dmanisi)",
     "short": "Oamenii din Dmanisi",
     "label": "acum c. 1,8 milioane de ani",
-    "summary": "Fosilele de la Dmanisi, în Georgia, vechi de aproximativ 1,8 milioane de ani, sunt cele mai vechi rămășițe umane bine datate din afara Africii. Cele cinci cranii aveau creiere mici, iar posesorii lor făceau unelte simple de piatră; majoritatea cercetătorilor îi încadrează la Homo erectus timpuriu.",
+    "summary": "Fosilele de la Dmanisi, în Georgia, vechi de aproximativ 1,8 milioane de ani, se numără printre cele mai vechi rămășițe umane bine datate din afara Africii. Cele cinci cranii aveau creiere mici, iar posesorii lor făceau unelte simple de piatră; majoritatea cercetătorilor îi încadrează la Homo erectus timpuriu.",
     "clue": "Cinci cranii găsite sub ruinele unui oraș medieval din Georgia arată că membrii genului nostru ajunseseră în Caucaz acum aproape 2 milioane de ani.",
     "significance": "Arată că strămoșii oamenilor s-au răspândit în afara Africii devreme, înainte de apariția creierelor mari sau a uneltelor avansate; Homo erectus a ajuns apoi până în China și Java. Marea variație dintre cranii sugerează că mai multe specii timpurii de Homo propuse ar putea fi, de fapt, una singură.",
     "tags": [
@@ -7805,7 +7805,7 @@
   "end": {
    "year": -44
   },
-  "label": "c. 82–44 BCE",
+  "label": "c. 82–44 BCE (start date debated)",
   "domains": [
    "wars"
   ],
@@ -7822,9 +7822,9 @@
    "kingdom",
    "Deceneus"
   ],
-  "summary": "Burebista brings the Geto-Dacian tribes under a single rule and extends his power from the middle Danube to the Black Sea's Greek cities. He was assassinated in 44 BCE, the same year as Julius Caesar.",
+  "summary": "Burebista brings the Geto-Dacian tribes under a single rule and extends his power from the middle Danube to the Black Sea's Greek cities. He was killed in an aristocratic plot around 44 BCE, about the time Julius Caesar was assassinated.",
   "clue": "A king north of the lower Danube, advised by the high priest Deceneus, builds a realm stretching to the Greek ports of the Black Sea.",
-  "significance": "The first large state north of the lower Danube. Rome saw it as a threat, and Caesar was reportedly planning a campaign against it when both rulers were killed.",
+  "significance": "The first large state known north of the lower Danube. Burebista backed Pompey against Caesar, who was planning a campaign against him when Caesar was assassinated.",
   "connections": [
    {
     "id": "dacian-wars",
@@ -7856,10 +7856,10 @@
    "ro": {
     "title": "Burebista unifică triburile dacilor",
     "short": "Burebista",
-    "label": "c. 82–44 î.Hr.",
-    "summary": "Burebista adună triburile geto-dacice sub o singură conducere și își întinde stăpânirea de la Dunărea mijlocie până la cetățile grecești de la Marea Neagră. A fost asasinat în 44 î.Hr., în același an cu Iulius Cezar.",
+    "label": "c. 82–44 î.Hr. (începutul domniei e disputat)",
+    "summary": "Burebista adună triburile geto-dacice sub o singură conducere și își întinde stăpânirea de la Dunărea mijlocie până la cetățile grecești de la Marea Neagră. A fost ucis într-un complot al aristocrației în jurul anului 44 î.Hr., cam în aceeași vreme în care a fost asasinat Iulius Cezar.",
     "clue": "Un rege de la nord de Dunărea de Jos, sfătuit de marele preot Deceneu, făurește un regat care ajunge până la porturile grecești ale Mării Negre.",
-    "significance": "Primul stat mare de la nord de Dunărea de Jos. Roma l-a privit ca pe o amenințare, iar Cezar ar fi pregătit o campanie împotriva lui când ambii conducători au fost uciși.",
+    "significance": "Primul stat mare cunoscut la nord de Dunărea de Jos. Burebista l-a sprijinit pe Pompei împotriva lui Cezar, care pregătea o campanie împotriva dacilor când a fost asasinat.",
     "tags": [
      "Dacia",
      "geto-daci",
@@ -8055,9 +8055,9 @@
    "Basarab I",
    "Charles I of Hungary"
   ],
-  "summary": "Retreating through a narrow Carpathian pass, the army of King Charles I Robert of Hungary is ambushed by the forces of Basarab I. The king barely escapes, and Wallachia frees itself from Hungarian overlordship.",
+  "summary": "Retreating through a narrow Carpathian pass, the army of King Charles I Robert of Hungary is ambushed by the forces of Basarab I. The king barely escapes, and Wallachia frees itself, in practice, from Hungarian overlordship.",
   "clue": "A Hungarian king's army, trapped in a wooded gorge on the way home, is crushed by archers and falling rocks from the slopes above.",
-  "significance": "It secured Wallachia as an independent principality, the first of the medieval Romanian states, ruled by Basarab's dynasty.",
+  "significance": "It secured Wallachia as an independent principality, the first of the two Romanian principalities, ruled by Basarab's dynasty.",
   "connections": [
    {
     "id": "moldavia-founding",
@@ -8096,9 +8096,9 @@
     "title": "Bătălia de la Posada: Țara Românească își câștigă independența",
     "short": "Bătălia de la Posada",
     "label": "9–12 noiembrie 1330",
-    "summary": "În retragere printr-un defileu îngust din Carpați, armata regelui Carol Robert de Anjou este prinsă în ambuscadă de oastea lui Basarab I. Regele scapă cu greu, iar Țara Românească se eliberează de suzeranitatea maghiară.",
+    "summary": "În retragere printr-un defileu îngust din Carpați, armata regelui Carol Robert de Anjou este prinsă în ambuscadă de oastea lui Basarab I. Regele scapă cu greu, iar Țara Românească se eliberează, în fapt, de suzeranitatea maghiară.",
     "clue": "Armata unui rege maghiar, prinsă într-o vale împădurită la întoarcere, este zdrobită de arcași și de pietrele prăvălite de pe versanți.",
-    "significance": "A consolidat Țara Românească drept principat independent, primul dintre statele medievale românești, condus de dinastia Basarabilor.",
+    "significance": "A consolidat Țara Românească drept principat independent, primul dintre cele două principate românești, condus de dinastia Basarabilor.",
     "tags": [
      "Țara Românească",
      "ambuscadă",
@@ -8177,7 +8177,7 @@
     "short": "Întemeierea Moldovei",
     "label": "c. 1359",
     "summary": "Bogdan, voievod din Maramureș, trece Carpații, îi alungă pe urmașii lui Dragoș, care domneau ca vasali ai Ungariei, și face Moldova independentă. Campaniile regelui Ludovic I nu reușesc s-o readucă sub stăpânire maghiară.",
-    "clue": "Un nobil răzvrătit din Maramureș trece munții în țara legendei zimbrului și refuză să se supună regelui maghiar.",
+    "clue": "Un nobil răzvrătit din Maramureș trece munții în țara legendei bourului și refuză să se supună regelui maghiar.",
     "significance": "A creat al doilea principat medieval românesc, care a durat până la unirea cu Țara Românească din 1859. Tradiția românească îl numește Descălecatul Moldovei.",
     "tags": [
      "Moldova",
@@ -8215,7 +8215,7 @@
   ],
   "summary": "Prince Mircea of Wallachia fights Sultan Bayezid I's invading army in marshy ground at Rovine. Both the date and the result are debated: the Ottomans suffered heavy losses, but Mircea soon lost his throne for a time.",
   "clue": "A Wallachian prince meets a sultan nicknamed 'the Thunderbolt' among marshes; historians still argue over the year and who really won.",
-  "significance": "It slowed the Ottoman advance north of the Danube. Mircea regained power and kept Wallachia autonomous, accepting tribute late in his reign but never becoming an Ottoman province.",
+  "significance": "It slowed the Ottoman advance north of the Danube. Mircea regained power and kept Wallachia autonomous, agreeing to pay tribute late in his reign but never becoming an Ottoman province.",
   "connections": [
    {
     "id": "constantinople",
@@ -8704,7 +8704,7 @@
     "title": "Pelerinajul lui Xuanzang în India",
     "short": "Xuanzang",
     "label": "629–645 d.Hr.",
-    "summary": "Încălcând o interdicție imperială de a călători, călugărul chinez Xuanzang părăsește Chang'anul în 629 și traversează Bazinul Tarim, munții Tian Shan, Samarkandul și Bactria până în India, unde studiază ani la rând la mănăstirea Nalanda. Se întoarce în 645 cu 657 de texte budiste și își petrece restul vieții traducându-le.",
+    "summary": "Încălcând o interdicție imperială de a călători, călugărul chinez Xuanzang părăsește orașul Chang'an în 629 și traversează Bazinul Tarim, munții Tian Shan, Samarkandul și Bactria până în India, unde studiază ani la rând la mănăstirea Nalanda. Se întoarce în 645 cu 657 de texte budiste și își petrece restul vieții traducându-le.",
     "clue": "Un călugăr fuge din China dinastiei Tang împotriva poruncii împăratului și se întoarce după 16 ani cu sute de scrieri sfinte încărcate pe animale de povară.",
     "significance": "Traducerile lui au transformat budismul chinez, iar relatarea sa, „Însemnări despre ținuturile apusene din vremea marilor Tang”, rămâne o sursă esențială pentru Asia Centrală și India secolului al VII-lea, folosită de arheologi pentru a localiza situri pierdute. Călătoria lui a inspirat mai târziu romanul „Călătorie spre Apus”.",
     "tags": [
@@ -8955,7 +8955,7 @@
   ],
   "summary": "Leaving Tangier in 1325 for the pilgrimage to Mecca, Ibn Battuta keeps travelling for some 29 years, covering roughly 117,000 km across the Middle East, East Africa, the steppe, India, the Maldives, Southeast Asia and, by his account, China. He serves as a judge in Delhi, visits Mali in 1352–1353, and in 1355 dictates his Rihla to the scholar Ibn Juzayy.",
   "clue": "A young Moroccan sets off for Mecca and comes home almost three decades later, having judged cases in Delhi and Malé.",
-  "significance": "His Rihla is a unique portrait of the 14th-century Islamic world, a network of shared faith, law and Arabic learning that let a scholar find work and welcome from Morocco to Sumatra. It records cities, trade and customs, including the Black Death, that no other source describes so vividly.",
+  "significance": "His Rihla is a unique portrait of the 14th-century Islamic world, a network of shared faith, law and Arabic learning that let a scholar find work and welcome from Morocco to Sumatra. It records cities, trade and customs in vivid detail, including scenes of the Black Death that he witnessed himself.",
   "connections": [
    {
     "id": "hijra",
@@ -9008,7 +9008,7 @@
     "label": "1325–1354",
     "summary": "Plecat din Tanger în 1325 în pelerinaj la Mecca, Ibn Battuta continuă să călătorească vreme de aproape 29 de ani, parcurgând circa 117.000 km prin Orientul Mijlociu, Africa de Est, stepă, India, Maldive, Asia de Sud-Est și, după propria relatare, China. Este judecător la Delhi, vizitează Mali în 1352–1353, iar în 1355 îi dictează cărturarului Ibn Juzayy cartea sa, „Rihla”.",
     "clue": "Un tânăr marocan pleacă spre Mecca și se întoarce acasă după aproape trei decenii, după ce a judecat procese la Delhi și la Malé.",
-    "significance": "„Rihla” este un portret unic al lumii islamice din secolul al XIV-lea, o rețea de credință, drept și cultură arabă comune care îi permitea unui învățat să găsească slujbă și ospitalitate din Maroc până în Sumatra. Cartea descrie orașe, comerț și obiceiuri, inclusiv Ciuma Neagră, cum nu o face nicio altă sursă.",
+    "significance": "„Rihla” este un portret unic al lumii islamice din secolul al XIV-lea, o rețea de credință, drept și cultură arabă comune care îi permitea unui învățat să găsească slujbă și ospitalitate din Maroc până în Sumatra. Cartea descrie în amănunțime orașe, comerț și obiceiuri, inclusiv scene din timpul Ciumei Negre la care a fost martor.",
     "tags": [
      "Rihla",
      "lumea islamică",
