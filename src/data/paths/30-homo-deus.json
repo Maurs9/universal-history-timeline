@@ -61,8 +61,8 @@
    "id": "library-alexandria",
    "chapter": null,
    "chapter_ro": null,
-   "note": "Documents pile up and must be organised. Alexandria tried to collect every book in the world, inventing catalogues and editors: bureaucracy in the service of knowledge.",
-   "note_ro": "Documentele se adună și trebuie organizate. Alexandria a încercat să strângă toate cărțile lumii, inventând cataloage și editori: birocrație în slujba cunoașterii.",
+   "note": "Documents pile up and must be organised. Alexandria tried to collect every book in the world, developing catalogues and careful editing of texts: bureaucracy in the service of knowledge.",
+   "note_ro": "Documentele se adună și trebuie organizate. Alexandria a încercat să strângă toate cărțile lumii, perfecționând cataloagele și editarea atentă a textelor: birocrație în slujba cunoașterii.",
    "think": {
     "c": "significance",
     "q": "Why does the loss of the Library of Alexandria still haunt us? What does it teach about where and how knowledge is kept?",
@@ -73,12 +73,12 @@
    "id": "edict-of-milan",
    "chapter": "Holy books and print",
    "chapter_ro": "Cărți sfinte și tipar",
-   "note": "Scribes copy errors, so some traditions sought an infallible book. Once Rome tolerated Christianity, bishops fixed which texts counted as scripture, and the church interpreted them.",
-   "note_ro": "Scribii copiază și greșeli, așa că unele tradiții au căutat o carte infailibilă. După ce Roma a tolerat creștinismul, episcopii au stabilit ce texte sunt Scriptură, iar Biserica le interpreta.",
+   "note": "Scribes copy errors, so some traditions sought an infallible book. After Rome tolerated Christianity, church leaders gradually settled which texts counted as scripture, and the church interpreted them.",
+   "note_ro": "Scribii copiază și greșeli, așa că unele tradiții au căutat o carte infailibilă. După ce Roma a tolerat creștinismul, ierarhii bisericii au stabilit treptat ce texte sunt Scriptură, iar Biserica le interpreta.",
    "think": {
     "c": "cause",
-    "q": "Once Christianity was legal, bishops fixed the canon. Why might tolerance lead to stricter rules about which texts count?",
-    "q_ro": "După ce creștinismul a devenit legal, episcopii au fixat canonul. De ce ar putea toleranța să ducă la reguli mai stricte despre ce texte contează?"
+    "q": "Once Christianity was legal, bishops gradually settled the canon. Why might tolerance lead to stricter rules about which texts count?",
+    "q_ro": "După ce creștinismul a devenit legal, episcopii au definitivat treptat canonul. De ce ar putea toleranța să ducă la reguli mai stricte despre ce texte contează?"
    }
   },
   {
@@ -145,8 +145,8 @@
    "id": "transatlantic-cable",
    "chapter": null,
    "chapter_ro": null,
-   "note": "A cable under the ocean joined Europe and America in minutes instead of weeks. Markets, newspapers and governments began to react to the same news together.",
-   "note_ro": "Un cablu pe fundul oceanului a legat Europa de America în minute, nu în săptămâni. Piețele, ziarele și guvernele au început să reacționeze împreună la aceleași știri.",
+   "note": "A cable under the ocean cut the time for news between Europe and America from about ten days to minutes. Markets, newspapers and governments began to react to the same news together.",
+   "note_ro": "Un cablu pe fundul oceanului a redus drumul știrilor dintre Europa și America de la circa zece zile la câteva minute. Piețele, ziarele și guvernele au început să reacționeze împreună la aceleași știri.",
    "think": {
     "c": "perspective",
     "q": "Who gained most from news crossing the Atlantic in minutes: bankers, governments or readers? Who was left outside the network?",
@@ -253,8 +253,8 @@
    "id": "www",
    "chapter": null,
    "chapter_ro": null,
-   "note": "In the same months, the Web linked documents across a global network of computers. Anyone could now publish to the world, without printers or broadcasters.",
-   "note_ro": "În aceleași luni, Web-ul a legat documente într-o rețea globală de calculatoare. Oricine putea acum publica pentru întreaga lume, fără tipografi sau posturi de radio și televiziune.",
+   "note": "Around the same time, the Web linked documents across a global network of computers. Anyone could now publish to the world, without printers or broadcasters.",
+   "note_ro": "Cam în aceeași perioadă, Web-ul a legat documente într-o rețea globală de calculatoare. Oricine putea acum publica pentru întreaga lume, fără tipografi sau posturi de radio și televiziune.",
    "think": {
     "c": "significance",
     "q": "The Web was released free of patents. How did that choice shape who could publish, and does it still matter today?",
@@ -374,7 +374,7 @@
    "chapter": null,
    "chapter_ro": null,
    "note": "Plague, the third, was pushed back by vaccines and global cooperation. Smallpox, which had killed hundreds of millions, became the first human disease wiped out.",
-   "note_ro": "Ciuma, al treilea dușman, a fost împinsă înapoi prin vaccinuri și cooperare globală. Variola, care ucisese sute de milioane de oameni, a devenit prima boală umană eradicată.",
+   "note_ro": "Molimele, al treilea dușman, au fost împinse înapoi prin vaccinuri și cooperare globală. Variola, care ucisese sute de milioane de oameni, a devenit prima boală umană eradicată.",
    "think": {
     "c": "evidence",
     "q": "How could the WHO be sure smallpox was gone from the whole planet? What kinds of evidence would such a claim require?",

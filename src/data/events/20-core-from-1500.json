@@ -582,7 +582,7 @@
   ],
   "summary": "Enslaved people in the French colony of Saint-Domingue rise up, defeat French, Spanish and British forces and declare the independent republic of Haiti.",
   "clue": "The richest colony in the Caribbean becomes the first nation founded by formerly enslaved people.",
-  "significance": "The only successful large-scale slave revolt in history. It forced abolition onto the world's agenda and led France to sell Louisiana to the United States.",
+  "significance": "Often called the only successful large-scale slave revolt in history. It forced abolition onto the world's agenda and helped persuade Napoleon to sell Louisiana to the United States.",
   "connections": [],
   "sources": [
    {
@@ -603,7 +603,7 @@
     "short": "Revoluția Haitiană",
     "summary": "Sclavii din colonia franceză Saint-Domingue se răscoală, înfrâng forțele franceze, spaniole și britanice și proclamă republica independentă Haiti.",
     "clue": "Cea mai bogată colonie din Caraibe devine prima națiune întemeiată de foști sclavi.",
-    "significance": "Singura răscoală de sclavi de mare amploare încununată de succes din istorie. A impus abolirea sclaviei pe agenda internațională și a determinat Franța să vândă Louisiana Statelor Unite.",
+    "significance": "Numită adesea singura mare răscoală de sclavi din istorie încununată de succes. A impus abolirea sclaviei pe agenda internațională și a contribuit la hotărârea lui Napoleon de a vinde Louisiana Statelor Unite.",
     "label": "1791–1804",
     "tags": [
      "sclavie",
@@ -713,7 +713,7 @@
    "Rosetta Stone"
   ],
   "summary": "Using the Rosetta Stone's parallel Greek, Demotic and hieroglyphic texts, Jean-François Champollion shows that hieroglyphs combine sound signs and meaning signs.",
-  "clue": "A trilingual decree found in 1799 lets a French scholar read Egyptian writing again.",
+  "clue": "A decree in three scripts, found in 1799, lets a French scholar read Egyptian writing again.",
   "significance": "Reopened 3,000 years of Egyptian records to direct reading and founded modern Egyptology. A model for every later decipherment.",
   "connections": [],
   "sources": [
@@ -734,7 +734,7 @@
     "title": "Champollion descifrează hieroglifele",
     "short": "Champollion",
     "summary": "Folosind textele paralele – în greacă, în demotică și în hieroglife – de pe Piatra de la Rosetta, Jean-François Champollion arată că hieroglifele combină semne fonetice cu semne ideografice.",
-    "clue": "Un decret trilingv descoperit în 1799 îi permite unui cărturar francez să citească din nou scrierea egipteană.",
+    "clue": "Un decret în trei scrieri, descoperit în 1799, îi permite unui cărturar francez să citească din nou scrierea egipteană.",
     "significance": "A făcut din nou posibilă lectura directă a 3.000 de ani de documente egiptene și a întemeiat egiptologia modernă. Un model pentru toate descifrările ulterioare.",
     "label": "1822",
     "tags": [
@@ -778,7 +778,7 @@
    "Springtime of Nations"
   ],
   "summary": "A wave of uprisings, the 'Springtime of Nations', sweeps France, the German and Italian states, the Habsburg lands and the Romanian principalities of Wallachia and Moldavia.",
-  "clue": "Barricades go up in Paris, Vienna, Berlin, Pest and Bucharest within the same year.",
+  "clue": "Crowds take to the streets in Paris, Vienna, Berlin, Pest and Bucharest within the same year.",
   "significance": "Most revolts were crushed, but they ended serfdom in the Habsburg Empire and seeded the national unifications of Italy, Germany and Romania.",
   "connections": [
    {
@@ -806,7 +806,7 @@
     "title": "Revoluțiile de la 1848",
     "short": "Revoluțiile din 1848",
     "summary": "Un val de revolte, „Primăvara popoarelor”, cuprinde Franța, statele germane și italiene, teritoriile habsburgice și principatele românești Țara Românească și Moldova.",
-    "clue": "Se ridică baricade la Paris, Viena, Berlin, Pesta și București în același an.",
+    "clue": "Mulțimile ies în stradă la Paris, Viena, Berlin, Pesta și București în același an.",
     "significance": "Cele mai multe revolte au fost înăbușite, dar au pus capăt iobăgiei în Imperiul Habsburgic și au pregătit unificările naționale ale Italiei, Germaniei și României.",
     "label": "1848–1849",
     "tags": [
@@ -867,8 +867,8 @@
   "sources": [
    {
     "publisher": "Darwin Online",
-    "title": "On the Origin of Species (full text)",
-    "url": "http://darwin-online.org.uk/"
+    "title": "Darwin Online: the complete work of Charles Darwin",
+    "url": "https://darwin-online.org.uk/"
    },
    {
     "publisher": "Wikipedia",
@@ -1996,7 +1996,7 @@
   ],
   "summary": "A 6.5 m infrared space telescope, built by NASA with ESA and CSA, begins observing galaxies that formed only a few hundred million years after the Big Bang.",
   "clue": "A gold-mirrored infrared telescope parked 1.5 million km away sees galaxies from the universe's infancy.",
-  "significance": "Closes the loop of this timeline: human-made instruments now observe the first chapters of cosmic history directly, testing models of how the first stars and galaxies formed.",
+  "significance": "Closes the loop of this timeline: human-made instruments now observe the first chapters of cosmic history directly, testing models of how the first stars and galaxies formed. By January 2026 Webb had confirmed a galaxy seen just 280 million years after the Big Bang.",
   "connections": [],
   "sources": [
    {
@@ -2008,6 +2008,11 @@
     "publisher": "Wikipedia",
     "title": "James Webb Space Telescope",
     "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+   },
+   {
+    "publisher": "Space Telescope Science Institute (2026)",
+    "title": "NASA Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
+    "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107"
    }
   ],
   "art": "jwst",
@@ -2017,7 +2022,7 @@
     "short": "Telescopul Webb",
     "summary": "Un telescop spațial în infraroșu de 6,5 m, construit de NASA împreună cu ESA și CSA, începe să observe galaxii formate la doar câteva sute de milioane de ani după Big Bang.",
     "clue": "Un observator în infraroșu cu oglindă aurită, plasat la 1,5 milioane de km distanță, vede galaxii din copilăria universului.",
-    "significance": "Închide cercul acestei cronologii: instrumentele create de om observă acum direct primele capitole ale istoriei cosmice, testând modelele despre formarea primelor stele și galaxii.",
+    "significance": "Închide cercul acestei cronologii: instrumentele create de om observă acum direct primele capitole ale istoriei cosmice, testând modelele despre formarea primelor stele și galaxii. Până în ianuarie 2026, Webb confirmase o galaxie văzută la doar 280 de milioane de ani după Big Bang.",
     "label": "Lansat în dec. 2021, date științifice din iulie 2022",
     "tags": [
      "astronomie",
@@ -2198,8 +2203,8 @@
    {
     "id": "bauhaus",
     "rel": "led_to",
-    "note": "Impressionism's break with academic art opened the path to modern design.",
-    "note_ro": "Ruptura impresionismului cu arta academică a deschis drumul designului modern."
+    "note": "Impressionism's break with academic art was an early step toward the modern movements behind the Bauhaus.",
+    "note_ro": "Ruptura impresionismului cu arta academică a fost un prim pas spre curentele moderne din care s-a născut Bauhaus."
    }
   ],
   "sources": [
@@ -2259,7 +2264,7 @@
    "architecture"
   ],
   "summary": "Walter Gropius opens a school in Weimar that unites art, craft and industrial production; the Nazis force it to close in 1933.",
-  "clue": "A Weimar school says form follows function, then its teachers scatter across the world after 1933.",
+  "clue": "A Weimar school joins craft workshops to industrial design, then its teachers scatter across the world after 1933.",
   "significance": "Shaped modern architecture, furniture, typography and product design worldwide, from steel-tube chairs to the glass office tower.",
   "connections": [
    {
@@ -2287,7 +2292,7 @@
     "title": "Înființarea Bauhausului",
     "short": "Bauhaus",
     "summary": "Walter Gropius deschide la Weimar o școală care unește arta, meșteșugul și producția industrială; naziștii o obligă să se închidă în 1933.",
-    "clue": "O școală din Weimar susține că forma urmează funcția, apoi profesorii ei se risipesc prin lume după 1933.",
+    "clue": "O școală din Weimar unește atelierele meșteșugărești cu designul industrial, apoi profesorii ei se risipesc prin lume după 1933.",
     "significance": "A modelat în întreaga lume arhitectura modernă, mobilierul, tipografia și designul de produs, de la scaunele din țeavă de oțel la turnurile de birouri din sticlă.",
     "label": "1919–1933",
     "tags": [
@@ -3469,8 +3474,8 @@
    {
     "id": "bauhaus",
     "rel": "related",
-    "note": "Utzon's modernism grew from principles the Bauhaus championed.",
-    "note_ro": "Modernismul lui Utzon a pornit din principiile susținute de Bauhaus."
+    "note": "Utzon carried the modernism the Bauhaus helped establish toward freer, more organic forms.",
+    "note_ro": "Utzon a dus modernismul, pe care Bauhaus ajutase să-l impună, spre forme mai libere și mai organice."
    },
    {
     "id": "endless-column",
@@ -3710,7 +3715,7 @@
    "ro": {
     "title": "Genomul uman este secvențiat",
     "short": "Genomul uman",
-    "summary": "Proiectul Genomului Uman, un program internațional, finalizează o secvență de referință a celor aproximativ 3 miliarde de „litere” ale ADN-ului din cromozomii umani, la 50 de ani după descoperirea dublului helix.",
+    "summary": "Proiectul Genomului Uman, un program internațional, finalizează o secvență de referință a celor aproximativ 3 miliarde de „litere” ale ADN-ului din cromozomii umani, la 50 de ani după descoperirea dublei elice.",
     "clue": "Circa 3 miliarde de litere din „manualul de instrucțiuni” al corpului nostru, citite de un proiect internațional.",
     "significance": "A făcut posibile medicina genetică, testele genetice de ascendență și noi studii despre evoluția umană, inclusiv cercetările de ADN antic asupra neandertalienilor și a primilor europeni.",
     "label": "2003 (secvență completă, fără lacune, în 2022)",
@@ -3898,9 +3903,9 @@
    "medicine",
    "vaccines"
   ],
-  "summary": "A new coronavirus, SARS-CoV-2, spreads worldwide from early 2020. Lockdowns close schools and borders, and vaccines are developed in under a year. WHO ended the global health emergency in May 2023.",
+  "summary": "A new coronavirus, SARS-CoV-2, first identified in Wuhan, China, in late 2019, spreads worldwide in 2020. Lockdowns close schools and borders, and vaccines are developed in under a year. WHO ended the global health emergency in May 2023.",
   "clue": "A new coronavirus closes schools and borders worldwide; vaccines arrive in under a year.",
-  "significance": "One of the deadliest pandemics of modern times. It sped up remote work and mRNA vaccine technology and tested public-health systems everywhere.",
+  "significance": "One of the deadliest pandemics of modern times: about 7 million deaths were reported, but WHO estimates 22.1 million excess deaths in 2020–2023. It sped up remote work and mRNA vaccine technology and tested public-health systems everywhere.",
   "connections": [
    {
     "id": "black-death",
@@ -3925,15 +3930,20 @@
     "publisher": "Wikipedia",
     "title": "COVID-19 pandemic",
     "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+   },
+   {
+    "publisher": "World Health Organization",
+    "title": "World health statistics 2026: a visual summary",
+    "url": "https://www.who.int/data/stories/world-health-statistics-2026--a-visual-summary"
    }
   ],
   "i18n": {
    "ro": {
     "title": "Pandemia de COVID-19",
     "short": "COVID-19",
-    "summary": "Un nou coronavirus, SARS-CoV-2, se răspândește în toată lumea de la începutul lui 2020. Măsurile de izolare duc la închiderea școlilor și a granițelor, iar vaccinurile sunt dezvoltate în mai puțin de un an. OMS a declarat încheiată urgența sanitară globală în mai 2023.",
+    "summary": "Un nou coronavirus, SARS-CoV-2, identificat întâi la Wuhan, în China, la sfârșitul lui 2019, se răspândește în toată lumea în 2020. Măsurile de izolare duc la închiderea școlilor și a granițelor, iar vaccinurile sunt dezvoltate în mai puțin de un an. OMS a declarat încheiată urgența sanitară globală în mai 2023.",
     "clue": "Un nou coronavirus închide școli și granițe în toată lumea; vaccinurile apar în mai puțin de un an.",
-    "significance": "Una dintre cele mai letale pandemii din epoca modernă. A accelerat extinderea muncii la distanță și dezvoltarea vaccinurilor cu ARNm și a pus la încercare sistemele de sănătate publică de pretutindeni.",
+    "significance": "Una dintre cele mai letale pandemii din epoca modernă: au fost raportate circa 7 milioane de decese, dar OMS estimează 22,1 milioane de decese în exces în 2020–2023. A accelerat extinderea muncii la distanță și dezvoltarea vaccinurilor cu ARNm și a pus la încercare sistemele de sănătate publică de pretutindeni.",
     "label": "2020–2023",
     "tags": [
      "pandemie",
@@ -5013,7 +5023,7 @@
   ],
   "summary": "Romania joins NATO on 29 March 2004, with six other Central and Eastern European states in the alliance's largest enlargement, and the European Union on 1 January 2007, together with Bulgaria.",
   "clue": "Within two decades of a violent 1989 revolution, a Black Sea country enters a Western military alliance and, three years later, a bloc of then 27 states.",
-  "significance": "It anchored Romania in the West after four decades of communism. EU membership brought open markets, development funds and free movement, which millions of Romanians have used to work abroad.",
+  "significance": "It anchored Romania in the West after four decades of communism. EU membership brought open markets, development funds and free movement, which millions of Romanians have used to work abroad. Romania became a full member of the Schengen Area on 1 January 2025.",
   "connections": [
    {
     "id": "romanian-revolution",
@@ -5038,6 +5048,11 @@
     "publisher": "European Union",
     "title": "Romania – EU country",
     "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/romania_en"
+   },
+   {
+    "publisher": "European Commission",
+    "title": "Bulgaria and Romania join the Schengen area",
+    "url": "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en"
    }
   ],
   "art": "eu-stars",
@@ -5047,7 +5062,7 @@
     "short": "NATO și UE",
     "summary": "România aderă la NATO pe 29 martie 2004, alături de alte șase state din Europa Centrală și de Est, în cea mai mare extindere a Alianței, și la Uniunea Europeană la 1 ianuarie 2007, împreună cu Bulgaria.",
     "clue": "La mai puțin de două decenii după o revoluție violentă din 1989, o țară de la Marea Neagră intră într-o alianță militară occidentală și, trei ani mai târziu, într-un bloc ce număra atunci 27 de state.",
-    "significance": "A ancorat România în Occident după patru decenii de comunism. Calitatea de membru al UE a adus piețe deschise, fonduri de dezvoltare și libera circulație, de care milioane de români s-au folosit pentru a lucra în străinătate.",
+    "significance": "A ancorat România în Occident după patru decenii de comunism. Calitatea de membru al UE a adus piețe deschise, fonduri de dezvoltare și libera circulație, de care milioane de români s-au folosit pentru a lucra în străinătate. România a devenit membru deplin al spațiului Schengen la 1 ianuarie 2025.",
     "label": "29 martie 2004 (NATO); 1 ianuarie 2007 (UE)",
     "tags": [
      "NATO",
@@ -5088,7 +5103,7 @@
   ],
   "summary": "At Saint-Dié in Lorraine, Martin Waldseemüller and Matthias Ringmann print a huge wall map on 12 woodcut sheets that shows the lands reached by Columbus and others as a separate continent, labelled 'America' after Amerigo Vespucci. One copy of perhaps 1,000 survives.",
   "clue": "Twelve woodcut sheets printed in Lorraine christen a new continent after a Florentine navigator, in Latin feminine form; the only surviving copy is in Washington.",
-  "significance": "It gave two continents their name and treated them as a new part of the world rather than a corner of Asia, years before Europeans first saw the Pacific in 1513. The Library of Congress bought the sole surviving copy in 2003.",
+  "significance": "It gave two continents their name and treated them as a new part of the world rather than a corner of Asia, before any European had sighted the Pacific from the American side, in 1513. The Library of Congress bought the sole surviving copy in 2003.",
   "connections": [
    {
     "id": "columbus",
@@ -5129,7 +5144,7 @@
     "label": "1507",
     "summary": "La Saint-Dié, în Lorena, Martin Waldseemüller și Matthias Ringmann tipăresc o uriașă hartă de perete pe 12 foi gravate în lemn, care înfățișează pământurile atinse de Columb și de alții drept un continent separat, numit „America” după Amerigo Vespucci. Din cele circa 1.000 de exemplare s-a păstrat unul singur.",
     "clue": "Douăsprezece foi gravate în lemn, tipărite în Lorena, botează un nou continent după un navigator florentin, într-o formă latină feminină; singurul exemplar păstrat se află la Washington.",
-    "significance": "A dat numele a două continente și le-a tratat ca pe o parte nouă a lumii, nu ca pe un colț al Asiei, cu ani înainte ca europenii să vadă pentru prima dată Pacificul, în 1513. Biblioteca Congresului SUA a cumpărat singurul exemplar păstrat în 2003.",
+    "significance": "A dat numele a două continente și le-a tratat ca pe o parte nouă a lumii, nu ca pe un colț al Asiei, înainte ca vreun european să zărească Pacificul dinspre America, în 1513. Biblioteca Congresului SUA a cumpărat singurul exemplar păstrat în 2003.",
     "tags": [
      "cartografie",
      "Amerigo Vespucci",
@@ -5452,7 +5467,7 @@
   ],
   "summary": "European traders, chiefly Portuguese, British, French, Spanish and Dutch, buy captives from African rulers and merchants and ship them across the Atlantic to labour on plantations and in mines in the Americas. About 12.5 million people are forced aboard; some 1.8 million die at sea.",
   "clue": "Over three and a half centuries, about 12.5 million Africans are forced onto ships for the Middle Passage to Brazil, the Caribbean and North America.",
-  "significance": "The forced labour of enslaved people produced the sugar, tobacco and cotton that enriched Europe and the Americas and helped finance early capitalism, while devastating many African societies. Resistance and abolition movements ended the trade by the 1860s, but its legacy of racism and inequality endures.",
+  "significance": "The forced labour of enslaved people produced the sugar, tobacco and cotton that enriched Europe and the Americas and helped finance early capitalism, while devastating many African societies. Resistance and abolition movements ended the trade by the 1860s, but its legacy of racism and inequality endures. In March 2026 the UN General Assembly, on a resolution led by Ghana, declared the trafficking and racialised chattel enslavement of Africans the gravest crime against humanity (123 votes to 3, with 52 abstentions).",
   "connections": [
    {
     "id": "columbus",
@@ -5489,6 +5504,11 @@
     "title": "The transatlantic slave trade",
     "publisher": "National Museums Liverpool (International Slavery Museum)",
     "url": "https://www.liverpoolmuseums.org.uk/history-of-slavery/transatlantic-slave-trade"
+   },
+   {
+    "publisher": "UN News (2026)",
+    "title": "General Assembly resolution on the slave trade, 25 March 2026",
+    "url": "https://news.un.org/en/story/2026/03/1167199"
    }
   ],
   "art": "triangle-trade",
@@ -5514,7 +5534,7 @@
     "label": "c. 1500–1867",
     "summary": "Negustori europeni, mai ales portughezi, britanici, francezi, spanioli și olandezi, cumpără captivi de la conducători și negustori africani și îi transportă peste Atlantic pentru a munci pe plantații și în mine în Americi. Circa 12,5 milioane de oameni sunt urcați cu forța pe corăbii; aproximativ 1,8 milioane mor pe mare.",
     "clue": "Timp de trei secole și jumătate, circa 12,5 milioane de africani sunt urcați cu forța pe corăbii pentru „Pasajul de Mijloc” spre Brazilia, Caraibe și America de Nord.",
-    "significance": "Munca forțată a oamenilor înrobiți a produs zahărul, tutunul și bumbacul care au îmbogățit Europa și Americile și au ajutat la finanțarea capitalismului timpuriu, devastând totodată multe societăți africane. Rezistența și mișcările aboliționiste au pus capăt acestui comerț până în anii 1860, dar moștenirea sa de rasism și inegalitate persistă.",
+    "significance": "Munca forțată a oamenilor înrobiți a produs zahărul, tutunul și bumbacul care au îmbogățit Europa și Americile și au ajutat la finanțarea capitalismului timpuriu, devastând totodată multe societăți africane. Rezistența și mișcările aboliționiste au pus capăt acestui comerț până în anii 1860, dar moștenirea sa de rasism și inegalitate persistă. În martie 2026, printr-o rezoluție inițiată de Ghana, Adunarea Generală a ONU a declarat traficul cu africani înrobiți și sclavia rasială la care au fost supuși cea mai gravă crimă împotriva umanității (123 de voturi pentru, 3 împotrivă și 52 de abțineri).",
     "tags": [
      "sclavie",
      "Pasajul de Mijloc",
@@ -6878,7 +6898,7 @@
     "title": "Mendel descoperă legile eredității",
     "short": "Mazărea lui Mendel",
     "label": "1865",
-    "summary": "Gregor Mendel, călugăr augustinian din Brno, prezintă opt ani de încrucișări pe circa 28.000 de plante de mazăre: trăsături precum culoarea semințelor se transmit ca unități distincte, în proporții previzibile, cum ar fi 3:1. Publică rezultatele în 1866.",
+    "summary": "Gregor Mendel, călugăr augustinian din Brno, prezintă rezultatele a opt ani de încrucișări pe circa 28.000 de plante de mazăre: trăsături precum culoarea semințelor se transmit ca unități distincte, în proporții previzibile, cum ar fi 3:1. Publică rezultatele în 1866.",
     "clue": "Un călugăr din Brno numără semințe verzi și galbene în grădina mănăstirii și găsește mereu raportul 3:1.",
     "significance": "Ignorate timp de 35 de ani, legile sale au fost redescoperite în 1900 și au devenit baza geneticii. Au fost combinate cu selecția naturală a lui Darwin în anii 1930–1940 și explicate prin ADN în 1953.",
     "tags": [
@@ -8495,7 +8515,7 @@
    "Belgian model",
    "Carol I"
   ],
-  "summary": "Modelled on Belgium's 1831 constitution, Romania's first modern constitution is promulgated by the new prince, Carol of Hohenzollern-Sigmaringen. It sets up a constitutional monarchy with civil liberties, but limits the vote by wealth and citizenship to Christians.",
+  "summary": "Modelled on Belgium's 1831 constitution, Romania's first modern constitution is promulgated by the new prince, Carol of Hohenzollern-Sigmaringen. It sets up a constitutional monarchy with civil liberties, but weights the vote by wealth and lets only Christians be naturalised.",
   "clue": "A German prince, newly arrived in Bucharest, swears to a liberal charter copied largely from Belgium's.",
   "significance": "With amendments it governed Romania until 1923 and gave it a stable dynasty, a parliament and guaranteed liberties, though with a narrow electorate.",
   "connections": [
@@ -8536,7 +8556,7 @@
     "title": "Constituția din 1866",
     "short": "Constituția din 1866",
     "label": "1 iulie 1866",
-    "summary": "Inspirată din constituția Belgiei din 1831, prima constituție modernă a României este promulgată de noul domnitor, Carol de Hohenzollern-Sigmaringen. Ea instituie o monarhie constituțională cu libertăți civile, dar limitează votul după avere și cetățenia la creștini.",
+    "summary": "Inspirată din constituția Belgiei din 1831, prima constituție modernă a României este promulgată de noul domnitor, Carol de Hohenzollern-Sigmaringen. Ea instituie o monarhie constituțională cu libertăți civile, dar leagă votul de avere și permite naturalizarea numai creștinilor.",
     "clue": "Un principe german, abia sosit la București, jură pe o lege fundamentală liberală copiată în mare parte după cea belgiană.",
     "significance": "Cu modificări, a guvernat România până în 1923 și i-a dat o dinastie stabilă, un parlament și libertăți garantate, deși cu un corp electoral restrâns.",
     "tags": [
@@ -8793,7 +8813,7 @@
  },
  {
   "id": "babes",
-  "title": "Victor Babeș and the first bacteriology treatise",
+  "title": "Victor Babeș and a pioneering bacteriology treatise",
   "short": "Babeș bacteriology",
   "icon": "🦠",
   "date": {
@@ -8819,7 +8839,7 @@
    "rabies",
    "Victor Cornil"
   ],
-  "summary": "In Paris, Victor Babeș and Victor Cornil publish Les bactéries, the first treatise of bacteriology, describing the bacteria behind many infectious diseases. Babeș later founds an institute in Bucharest that offers rabies vaccination.",
+  "summary": "In Paris, Victor Babeș and Victor Cornil publish Les bactéries, one of the first treatises of bacteriology, describing the bacteria behind many infectious diseases. Babeș later founds an institute in Bucharest that offers rabies vaccination.",
   "clue": "A Vienna-born Romanian pathologist co-writes in Paris a pioneering textbook on germs, and gives his name to a genus of tick-borne parasites.",
   "significance": "It helped turn germ theory into a systematic science of disease. The parasite genus Babesia and the 'Babeș-Negri bodies' of rabies keep his name in medicine.",
   "connections": [
@@ -8857,10 +8877,10 @@
   "art": "bacteria-rods",
   "i18n": {
    "ro": {
-    "title": "Victor Babeș și primul tratat de bacteriologie",
+    "title": "Victor Babeș și un tratat de pionierat în bacteriologie",
     "short": "Tratatul lui Babeș",
     "label": "1885",
-    "summary": "La Paris, Victor Babeș și Victor Cornil publică „Les bactéries”, primul tratat de bacteriologie, care descrie bacteriile ce cauzează multe boli infecțioase. Babeș întemeiază apoi la București un institut care oferă vaccinare antirabică.",
+    "summary": "La Paris, Victor Babeș și Victor Cornil publică „Les bactéries”, unul dintre primele tratate de bacteriologie, care descrie bacteriile ce cauzează multe boli infecțioase. Babeș întemeiază apoi la București un institut care oferă vaccinare antirabică.",
     "clue": "Un tânăr patolog român născut la Viena scrie la Paris, împreună cu un coleg, un manual de pionierat despre microbi și dă numele unui gen de paraziți transmiși de căpușe.",
     "significance": "A contribuit la transformarea teoriei germenilor într-o știință sistematică a bolilor. Genul de paraziți Babesia și „corpusculii Babeș-Negri” din turbare îi păstrează numele în medicină.",
     "tags": [
@@ -9205,7 +9225,8 @@
    "RO",
    "MD",
    "UA",
-   "HU"
+   "HU",
+   "BG"
   ],
   "scope": "regional",
   "topics": [
@@ -10676,8 +10697,8 @@
    {
     "id": "zheng-he",
     "rel": "related",
-    "note": "Its maritime branch is promoted with the memory of Zheng He's peaceful voyages.",
-    "note_ro": "Ramura maritimă este promovată prin amintirea călătoriilor pașnice ale lui Zheng He."
+    "note": "Its maritime branch is promoted with the memory of Zheng He's voyages, presented as peaceful.",
+    "note_ro": "Ramura maritimă este promovată prin amintirea călătoriilor lui Zheng He, prezentate drept pașnice."
    },
    {
     "id": "prc-1949",
