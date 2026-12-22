@@ -1,5 +1,5 @@
 /* ================= learning paths: a guided walk through linked events ================= */
-const PATHS = /*@paths*/.map(p => ({ ...p, art: { sapiens: 'lion-man', science: 'flask', 'homo-deus': 'ai-brain', 'big-history': 'bang', 'silk-roads': 'silk-bale' }[p.id] || 'footprint' }));
+const PATHS = /*@paths*/.map(p => ({ ...p, art: { sapiens: 'lion-man', science: 'flask', 'homo-deus': 'ai-brain', 'big-history': 'bang', 'silk-roads': 'silk-bale', rights: 'scales' }[p.id] || 'footprint' }));
 const PATH = Object.fromEntries(PATHS.map(p => [p.id, p]));
 const BIG_SIX = { significance: '★', evidence: '⌕', continuity: '⇄', cause: '→', perspective: '◐', ethics: '⚖' };
 // the last step of a chapter of three or more steps gets an ordering quiz

@@ -1,0 +1,229 @@
+{
+ "id": "rights",
+ "title": "Rights, law and freedom: a long struggle",
+ "title_ro": "Drepturi, lege și libertate: o luptă lungă",
+ "intro": "How did rules handed down by rulers give way to rights that belong to everyone? This path runs from Hammurabi's stele to South Africa's first election open to all. It is no straight line: each widening left someone out, and gains were often reversed.",
+ "intro_ro": "Cum au făcut loc regulile impuse de conducători unor drepturi care aparțin tuturor? Traseul merge de la stela lui Hammurabi la primele alegeri din Africa de Sud deschise tuturor. Nu e o linie dreaptă: fiecare lărgire a lăsat pe cineva pe dinafară, iar câștigurile au fost adesea anulate.",
+ "source": {
+  "title": "Universal Declaration of Human Rights",
+  "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+ },
+ "steps": [
+  {
+   "id": "hammurabi",
+   "chapter": "Law before rights",
+   "chapter_ro": "Legea înaintea drepturilor",
+   "note": "This story starts with law, which is not yet the same as rights. Hammurabi's stele set rules out for all to see, but penalties depended on rank: nobles, commoners and the enslaved were not equal.",
+   "note_ro": "Povestea începe cu legea, care nu înseamnă încă drepturi. Stela lui Hammurabi punea regulile la vedere, dar pedepsele depindeau de rang: nobilii, oamenii de rând și sclavii nu erau egali.",
+   "think": {
+    "c": "continuity",
+    "q": "Hammurabi's laws were public but unequal. Which features of that code would you still expect of a law today, and which would you reject?",
+    "q_ro": "Legile lui Hammurabi erau publice, dar inegale. Ce trăsături ale acestui cod ai cere și azi unei legi și pe care le-ai respinge?"
+   }
+  },
+  {
+   "id": "athenian-democracy",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In Athens, decisions no longer came only from rulers and great families: citizens voted on them. But a citizen was an adult free man of citizen descent. Women, slaves and resident foreigners had no vote.",
+   "note_ro": "La Atena, hotărârile nu mai veneau doar de la conducători și de la marile familii: le votau cetățenii. Cetățean era însă numai bărbatul adult și liber, din familie de cetățeni. Femeile, sclavii și străinii stabiliți în oraș nu votau.",
+   "think": {
+    "c": "perspective",
+    "q": "How might the same vote in the assembly have looked to a citizen farmer, a citizen's wife and a slave working in the silver mines?",
+    "q_ro": "Cum ar fi văzut același vot din adunare un țăran cetățean, soția unui cetățean și un sclav din minele de argint?"
+   }
+  },
+  {
+   "id": "spartacus",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Athens and Rome rested partly on slave labour, and ancient law treated enslaved people as property. Spartacus's great revolt was crushed, and some 6,000 captured rebels were crucified along the Appian Way.",
+   "note_ro": "Atena și Roma se sprijineau în parte pe munca sclavilor, iar dreptul antic îi trata pe aceștia ca pe niște bunuri. Marea răscoală a lui Spartacus a fost înăbușită, iar circa 6.000 de răsculați prinși au fost răstigniți de-a lungul Via Appia.",
+   "think": {
+    "c": "evidence",
+    "q": "What we know about Spartacus comes from Greek and Roman writers, several of them born long after the revolt. What can they tell us about the rebels' aims, and what can't they?",
+    "q_ro": "Ce știm despre Spartacus vine de la autori greci și romani, unii născuți mult după răscoală. Ce ne pot spune despre țelurile răsculaților și ce nu?"
+   }
+  },
+  {
+   "id": "magna-carta",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Almost thirteen centuries later, English barons made a king accept that he too was bound by law. The charter mainly protected free men, not the many unfree peasants, and the pope annulled it within weeks. Reissues kept it alive.",
+   "note_ro": "Aproape treisprezece secole mai târziu, baronii englezi l-au silit pe rege să accepte că și el este supus legii. Carta îi proteja mai ales pe oamenii liberi, nu pe numeroșii țărani neliberi, iar papa a anulat-o în câteva săptămâni. Reeditările au ținut-o în viață.",
+   "think": {
+    "c": "significance",
+    "q": "A settlement that failed within months is still quoted eight centuries later. What makes a document matter: what it did then, or what people later did with it?",
+    "q_ro": "Un acord care a eșuat în câteva luni este citat și după opt secole. Ce face important un document: ce a realizat atunci sau ce au făcut oamenii cu el mai târziu?"
+   }
+  },
+  {
+   "id": "atlantic-slave-trade",
+   "chapter": "Rights of man, and who was left out",
+   "chapter_ro": "Drepturile omului și cei lăsați pe dinafară",
+   "note": "Modern talk of liberty grew up alongside a vast forced migration: about 12.5 million Africans were loaded onto ships into slavery, and some 1.8 million of them died on the crossing.",
+   "note_ro": "Discursul modern despre libertate a crescut alături de o uriașă strămutare forțată: circa 12,5 milioane de africani au fost urcați pe corăbii spre sclavie, iar aproximativ 1,8 milioane au murit în timpul traversării.",
+   "think": {
+    "c": "evidence",
+    "q": "Historians have traced tens of thousands of slaving voyages through shipping records. What can such numbers show, and what can they never show?",
+    "q_ro": "Istoricii au reconstituit zeci de mii de călătorii ale corăbiilor cu sclavi din registrele vremii. Ce pot arăta asemenea cifre și ce nu vor arăta niciodată?"
+   }
+  },
+  {
+   "id": "us-declaration",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In 1776 thirteen colonies declared that all men are created equal. The words travelled far, but at home they did not reach enslaved people, Indigenous nations or women.",
+   "note_ro": "În 1776, treisprezece colonii au proclamat că toți oamenii sunt creați egali. Cuvintele au ajuns departe, dar acasă nu i-au cuprins pe sclavi, popoarele indigene și femeile.",
+   "think": {
+    "c": "ethics",
+    "q": "Many signers, Jefferson among them, held people in slavery. Does that make their words empty, or can words outgrow their authors?",
+    "q_ro": "Mulți semnatari, printre care Jefferson, aveau sclavi. Le golește asta cuvintele de sens sau pot cuvintele să-și depășească autorii?"
+   }
+  },
+  {
+   "id": "french-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "France proclaimed the Rights of Man and of the Citizen. Women still got no vote, and Olympe de Gouges, who wrote a Declaration of the Rights of Woman, was guillotined in 1793 for her political writings.",
+   "note_ro": "Franța a proclamat drepturile omului și ale cetățeanului. Femeile tot n-au primit drept de vot, iar Olympe de Gouges, autoarea unei Declarații a drepturilor femeii, a fost ghilotinată în 1793 pentru scrierile ei politice.",
+   "think": {
+    "c": "cause",
+    "q": "Debt, hunger and new ideas all played a part in 1789. What do you think turned complaints into a claim of rights?",
+    "q_ro": "Datoriile, foametea și ideile noi au contat toate în 1789. Ce crezi că a transformat nemulțumirile într-o revendicare de drepturi?"
+   }
+  },
+  {
+   "id": "haitian-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The enslaved people of Saint-Domingue took those rights for themselves. France abolished slavery in 1794, Napoleon tried to bring it back, and Haiti won independence in 1804. In 1825 France made it pay dearly for recognition.",
+   "note_ro": "Sclavii din Saint-Domingue și-au luat singuri aceste drepturi. Franța a abolit sclavia în 1794, Napoleon a încercat s-o reintroducă, iar Haiti și-a câștigat independența în 1804. În 1825, Franța l-a silit să plătească scump pentru recunoaștere.",
+   "think": {
+    "c": "perspective",
+    "q": "The United States withheld recognition from Haiti until 1862. Why might slaveholding societies have seen its success as so dangerous?",
+    "q_ro": "Statele Unite au recunoscut Haiti abia în 1862. De ce ar fi văzut societățile care țineau sclavi succesul lui ca pe un mare pericol?"
+   }
+  },
+  {
+   "id": "us-civil-war",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In the United States slavery ended only through civil war. About four million people became free, but once Reconstruction collapsed in 1877, segregation and barriers to voting lasted for most of another century.",
+   "note_ro": "În Statele Unite, sclavia s-a încheiat abia printr-un război civil. Circa patru milioane de oameni au devenit liberi, dar după prăbușirea Reconstrucției, în 1877, segregarea și piedicile la vot au mai durat aproape un secol.",
+   "think": {
+    "c": "continuity",
+    "q": "The 13th Amendment abolished slavery in 1865. What changed for freed people at once, and what barely changed?",
+    "q_ro": "Al 13-lea Amendament a abolit sclavia în 1865. Ce s-a schimbat imediat pentru cei eliberați și ce aproape deloc?"
+   }
+  },
+  {
+   "id": "revolutions-1848",
+   "chapter": "A wider circle, unevenly",
+   "chapter_ro": "Un cerc mai larg, dar inegal",
+   "note": "In 1848 crowds from Paris to Bucharest demanded constitutions and an end to old servitudes. Most revolts were crushed, yet serfdom fell in the Habsburg lands, and the enslaved Roma of the Romanian principalities were freed by 1856.",
+   "note_ro": "În 1848, mulțimi de la Paris la București au cerut constituții și sfârșitul vechilor servituți. Cele mai multe revolte au fost înăbușite, dar iobăgia a căzut în Imperiul Habsburgic, iar romii robi din principatele române au fost eliberați până în 1856.",
+   "think": {
+    "c": "perspective",
+    "q": "How might a Paris worker, a Transylvanian serf and an enslaved Roma family in Wallachia each have answered: what should 1848 change?",
+    "q_ro": "Cum ar fi răspuns un muncitor din Paris, un iobag din Transilvania și o familie de romi robi din Țara Românească la întrebarea: ce ar trebui să schimbe anul 1848?"
+   }
+  },
+  {
+   "id": "constitution-1866",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Romania's 1866 constitution guaranteed civil liberties, but tied the vote to wealth and opened naturalisation only to Christians, leaving most Jews without citizenship until after the First World War.",
+   "note_ro": "Constituția României din 1866 garanta libertăți civile, dar lega votul de avere și permitea naturalizarea numai creștinilor, lăsându-i pe cei mai mulți evrei fără cetățenie până după Primul Război Mondial.",
+   "think": {
+    "c": "evidence",
+    "q": "A constitution lists liberties. What other evidence would you need to know who actually enjoyed them in 1866?",
+    "q_ro": "O constituție enumeră libertăți. De ce alte dovezi ai avea nevoie ca să afli cine se bucura efectiv de ele în 1866?"
+   }
+  },
+  {
+   "id": "berlin-conference",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Rights often stopped at Europe's shores. Diplomats in Berlin set rules for claiming African land with no African present, and in Leopold II's Congo forced labour and atrocities followed.",
+   "note_ro": "Drepturile se opreau adesea la țărmurile Europei. La Berlin, diplomații au stabilit regulile de revendicare a pământurilor africane fără ca vreun african să fie de față, iar în Congoul lui Leopold al II-lea au urmat munca forțată și atrocitățile.",
+   "think": {
+    "c": "ethics",
+    "q": "Delegates spoke of civilisation and free trade while planning for lands whose people had no voice. How should we judge fine words used that way?",
+    "q_ro": "Delegații vorbeau despre civilizație și comerț liber în timp ce hotărau soarta unor ținuturi ai căror locuitori nu aveau niciun cuvânt de spus. Cum să judecăm vorbele frumoase folosite astfel?"
+   }
+  },
+  {
+   "id": "nz-suffrage",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Those left out organised. In 1893 petitions helped New Zealand's women, Māori women included, win the vote; standing for parliament took until 1919. Romanian women voted on equal terms with men only from 1946.",
+   "note_ro": "Cei lăsați pe dinafară s-au organizat. În 1893, petițiile le-au ajutat pe femeile din Noua Zeelandă, inclusiv pe femeile maori, să obțină dreptul de vot; dreptul de a candida la parlament a venit abia în 1919. Româncele au votat în condiții egale cu bărbații abia din 1946.",
+   "think": {
+    "c": "cause",
+    "q": "Why might women have won the national vote first in a small, distant colony rather than in Britain or France?",
+    "q_ro": "De ce ar fi obținut femeile dreptul de vot la nivel național mai întâi într-o colonie mică și îndepărtată, și nu în Marea Britanie sau în Franța?"
+   }
+  },
+  {
+   "id": "indian-independence",
+   "chapter": "Universal rights, still unfinished",
+   "chapter_ro": "Drepturi universale, o operă neîncheiată",
+   "note": "Two world wars shook the empires. In 1947 India won independence after decades of mass non-violent resistance, but Partition killed hundreds of thousands, perhaps more than a million, and uprooted over ten million people.",
+   "note_ro": "Două războaie mondiale au zguduit imperiile. În 1947, India și-a câștigat independența după decenii de rezistență nonviolentă de masă, dar împărțirea țării a ucis sute de mii de oameni, poate peste un milion, și a dezrădăcinat peste zece milioane.",
+   "think": {
+    "c": "cause",
+    "q": "Mass non-violent resistance and a war-weakened Britain both mattered in 1947. How would you weigh them?",
+    "q_ro": "Atât rezistența nonviolentă de masă, cât și slăbirea Marii Britanii în război au contat în 1947. Cum le-ai cântări?"
+   }
+  },
+  {
+   "id": "udhr",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "A year later, with the atrocities of the Second World War fresh in mind, the UN proclaimed rights for everyone. The text was not binding, and eight states abstained, among them the Soviet Union, Saudi Arabia and South Africa.",
+   "note_ro": "Un an mai târziu, cu atrocitățile celui de-al Doilea Război Mondial încă vii în memorie, ONU a proclamat drepturi pentru toți. Textul nu avea forță obligatorie, iar opt state s-au abținut, între ele Uniunea Sovietică, Arabia Saudită și Africa de Sud.",
+   "think": {
+    "c": "significance",
+    "q": "No court could enforce the Declaration. How can a text without force still change what states do?",
+    "q_ro": "Nicio instanță nu putea impune Declarația. Cum poate un text fără putere de constrângere să schimbe totuși ce fac statele?"
+   }
+  },
+  {
+   "id": "ghana-independence",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Colonised peoples claimed those promises too. Ghana won independence in 1957, and 1960 brought 17 more African states. Freedom from empire did not guarantee freedom at home: Nkrumah's government soon jailed opponents without trial.",
+   "note_ro": "Și popoarele colonizate au revendicat aceste promisiuni. Ghana a devenit independentă în 1957, iar în 1960 au urmat 17 state africane. Eliberarea de imperiu nu garanta însă libertatea acasă: guvernul lui Nkrumah a ajuns curând să-și închidă opozanții fără proces.",
+   "think": {
+    "c": "perspective",
+    "q": "How might a supporter of Nkrumah and an imprisoned opponent have each judged Ghana's first years of freedom?",
+    "q_ro": "Cum ar fi judecat primii ani de libertate ai Ghanei un susținător al lui Nkrumah și un opozant închis?"
+   }
+  },
+  {
+   "id": "romanian-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Under communist rule, rights written into constitutions meant little against the secret police. In 1989 those regimes fell across Europe; in Romania the break was violent, with over a thousand dead, and the first years after it were turbulent.",
+   "note_ro": "În regimurile comuniste, drepturile scrise în constituții contau puțin în fața poliției politice. În 1989, aceste regimuri au căzut în toată Europa; în România ruptura a fost violentă, cu peste o mie de morți, iar primii ani de după au fost tulburi.",
+   "think": {
+    "c": "evidence",
+    "q": "Much about December 1989 is still disputed. What kinds of evidence would settle who gave the orders to shoot?",
+    "q_ro": "Multe lucruri despre decembrie 1989 sunt încă disputate. Ce fel de dovezi ar putea stabili cine a dat ordinele de a trage?"
+   }
+  },
+  {
+   "id": "mandela",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Apartheid denied South Africa's Black majority a vote in running their country. In 1994 everyone could vote, and Mandela became president. The law changed, deep inequality remained, and the story of rights is still being written.",
+   "note_ro": "Apartheidul îi refuza majorității negre din Africa de Sud dreptul de a vota pentru conducerea propriei țări. În 1994 au putut vota toți, iar Mandela a devenit președinte. Legea s-a schimbat, inegalitățile adânci au rămas, iar povestea drepturilor încă se scrie.",
+   "think": {
+    "c": "ethics",
+    "q": "South Africa's Truth and Reconciliation Commission could grant amnesty for full confessions. Can truth without punishment be a kind of justice?",
+    "q_ro": "Comisia pentru Adevăr și Reconciliere din Africa de Sud putea acorda amnistie în schimbul mărturisirii complete. Poate fi adevărul fără pedeapsă o formă de dreptate?"
+   }
+  }
+ ]
+}
