@@ -351,7 +351,7 @@
   ],
   "summary": "Miguel de Cervantes publishes the first part of Don Quixote in 1605: a country gentleman, his head full of chivalric romances, rides out as a knight with his neighbour Sancho Panza as squire. The second part follows in 1615, after someone else had published a fake sequel.",
   "clue": "A man who has read too many tales of knights takes windmills for giants.",
-  "significance": "It is often called the first modern novel: its characters change as they talk and suffer, and it keeps asking how far the stories we read shape what we see. It mocked the romances of its day and outlived them, was translated into nearly every written language, and gave Spanish its nickname, the language of Cervantes.",
+  "significance": "It is often called the first modern novel: its characters change as they talk and suffer, and it keeps asking how far the stories we read shape what we see. It mocked the romances of its day and outlived them, was translated into a great many languages, and gave Spanish its nickname, the language of Cervantes.",
   "connections": [
    {
     "id": "gutenberg",
@@ -392,7 +392,7 @@
     "label": "1605 și 1615",
     "summary": "Miguel de Cervantes publică în 1605 prima parte din Don Quijote: un mic nobil de țară, cu capul plin de romane cavalerești, pornește ca un cavaler rătăcitor, avându-l ca scutier pe vecinul său Sancho Panza. A doua parte apare în 1615, după ce altcineva publicase o continuare falsă.",
     "clue": "Un om care a citit prea multe povești cu cavaleri ia morile de vânt drept uriași.",
-    "significance": "Este socotit adesea primul roman modern: personajele sale se schimbă pe măsură ce vorbesc și suferă, iar cartea întreabă mereu cât ne modelează poveștile pe care le citim ceea ce vedem. A luat în râs romanele vremii și le-a supraviețuit, a fost tradusă în aproape toate limbile scrise și a dat spaniolei supranumele de limba lui Cervantes.",
+    "significance": "Este socotit adesea primul roman modern: personajele sale se schimbă pe măsură ce vorbesc și suferă, iar cartea întreabă mereu cât ne modelează poveștile pe care le citim ceea ce vedem. A luat în râs romanele vremii și le-a supraviețuit, a fost tradusă în foarte multe limbi și a dat spaniolei supranumele de limba lui Cervantes.",
     "tags": [
      "Cervantes",
      "roman",
@@ -855,7 +855,7 @@
   ],
   "summary": "After Napoleon's defeat, the European powers meet in Vienna to redraw the map. Austria, Britain, Russia and Prussia, soon joined by France, take the main decisions; the Final Act is signed in June 1815, days before Waterloo.",
   "clue": "Victors and the vanquished dance and bargain while redrawing the map after a great war.",
-  "significance": "It built a balance of power and the habit of great powers consulting one another, the Concert of Europe, which helped avoid a general European war until 1914. It did so largely without asking the peoples concerned, restoring monarchs that the national and liberal movements of 1848 would challenge. It also condemned the slave trade and opened the Danube and Rhine to navigation.",
+  "significance": "It built a balance of power and the habit of great powers consulting one another, the Concert of Europe, which helped avoid a general European war until 1914. It did so largely without asking the peoples concerned, restoring monarchs that the national and liberal movements of 1848 would challenge. It also condemned the slave trade and laid down freedom of navigation on international rivers such as the Rhine.",
   "connections": [
    {
     "id": "french-revolution",
@@ -896,7 +896,7 @@
     "label": "1814–1815",
     "summary": "După înfrângerea lui Napoleon, puterile europene se reunesc la Viena ca să redeseneze harta. Austria, Marea Britanie, Rusia și Prusia, cărora li se alătură curând Franța, iau deciziile principale; Actul final este semnat în iunie 1815, cu câteva zile înainte de Waterloo.",
     "clue": "Învingători și învinși dansează și se târguiesc în timp ce redesenează harta după un mare război.",
-    "significance": "A construit un echilibru de putere și obișnuința marilor puteri de a se consulta, „concertul european”, care a ajutat la evitarea unui război european general până în 1914. A făcut-o în mare măsură fără a întreba popoarele, readucând monarhi pe care mișcările naționale și liberale de la 1848 aveau să-i conteste. A condamnat și comerțul cu sclavi și a deschis Dunărea și Rinul navigației.",
+    "significance": "A construit un echilibru de putere și obișnuința marilor puteri de a se consulta, „concertul european”, care a ajutat la evitarea unui război european general până în 1914. A făcut-o în mare măsură fără a întreba popoarele, readucând monarhi pe care mișcările naționale și liberale de la 1848 aveau să-i conteste. A condamnat și comerțul cu sclavi și a stabilit libertatea navigației pe râurile internaționale, precum Rinul.",
     "tags": [
      "diplomație",
      "echilibru de putere",
@@ -1495,8 +1495,7 @@
    "wars"
   ],
   "places": [
-   "RO",
-   "MD"
+   "RO"
   ],
   "scope": "national",
   "topics": [
@@ -1511,7 +1510,7 @@
   ],
   "summary": "In Moldavia (December 1855) and Wallachia (February 1856), laws free the last enslaved Roma, those owned by private landlords and boyars. Slaves of the state and of monasteries had been freed in the 1840s. The slavery had lasted about five centuries.",
   "clue": "People who had been bought, sold and given as dowry become legally free in two neighbouring principalities.",
-  "significance": "Perhaps around a quarter of a million people became legally free. Owners received compensation; the freed received no land or means, and many stayed dependent or left. Prejudice and poverty outlived the law. Romania has marked 20 February since 2011 as the day commemorating the emancipation of the Roma.",
+  "significance": "Counting both stages, perhaps around a quarter of a million people became legally free. Owners received compensation; the freed received no land or means, and many stayed dependent or left. Prejudice and poverty outlived the law. Romania has marked 20 February since 2011 as the day commemorating the emancipation of the Roma.",
   "connections": [
    {
     "id": "slavery-abolition-1833",
@@ -1563,7 +1562,7 @@
     "label": "1855–1856",
     "summary": "În Moldova (decembrie 1855) și în Țara Românească (februarie 1856), legi speciale îi eliberează pe ultimii robi romi, cei aflați în stăpânirea particularilor, mai ales a boierilor. Robii statului și ai mănăstirilor fuseseră eliberați în anii 1840. Robia durase aproximativ cinci secole.",
     "clue": "Oameni care puteau fi vânduți, cumpărați și dați ca zestre devin liberi prin lege în două principate vecine.",
-    "significance": "Poate în jur de un sfert de milion de oameni au devenit liberi în fața legii. Stăpânii au primit despăgubiri; cei eliberați nu au primit pământ sau mijloace de trai și mulți au rămas dependenți ori au plecat. Prejudecățile și sărăcia au supraviețuit legii. Din 2011, România marchează la 20 februarie Ziua dezrobirii romilor.",
+    "significance": "Socotind ambele etape, poate în jur de un sfert de milion de oameni au devenit liberi în fața legii. Stăpânii au primit despăgubiri; cei eliberați nu au primit pământ sau mijloace de trai și mulți au rămas dependenți ori au plecat. Prejudecățile și sărăcia au supraviețuit legii. Din 2011, România marchează la 20 februarie Ziua dezrobirii romilor.",
     "tags": [
      "romi",
      "robie",
@@ -2015,7 +2014,7 @@
   ],
   "summary": "Nazi Germany and its allies and collaborators systematically murder about six million Jews: by mass shootings, in ghettos and camps, and in gas chambers at sites such as Auschwitz-Birkenau and Treblinka. Roma, people with disabilities, Poles, Soviet prisoners of war and others are also persecuted and killed. Persecution had begun in 1933.",
   "clue": "A state turns its offices, railways and camps to the murder of a whole people across a continent.",
-  "significance": "It destroyed Jewish communities that had lived in Europe for centuries. It gave the world the word 'genocide' its legal weight: the Nuremberg trials, the 1948 Genocide Convention and the Universal Declaration of Human Rights all answered it. Remembering it, and refusing denial, remains a public duty in many countries.",
+  "significance": "It destroyed Jewish communities that had lived in Europe for centuries. It gave the new word 'genocide' its legal weight: the Nuremberg trials, the 1948 Genocide Convention and the Universal Declaration of Human Rights all answered it. Remembering it, and refusing denial, remains a public duty in many countries.",
   "connections": [
    {
     "id": "ww2",
@@ -2103,9 +2102,9 @@
    "Antonescu",
    "deportation"
   ],
-  "summary": "Under Ion Antonescu's government, allied with Nazi Germany, Romanian soldiers, police and officials kill and deport Jews. In the Iași pogrom of June 1941 thousands are shot or die in sealed trains. From 1941, Jews from Bessarabia and Bukovina, and in 1942 about 25,000 Roma, are deported to Transnistria, where many die of hunger, disease and shootings.",
+  "summary": "Under Ion Antonescu's government, allied with Nazi Germany, Romanian soldiers, gendarmes, police and officials kill and deport Jews. In the Iași pogrom of June 1941 thousands are shot or die in sealed trains. From 1941, Jews from Bessarabia and Bukovina, and in 1942 about 25,000 Roma, are deported to Transnistria, where many die of hunger, disease and shootings.",
   "clue": "A wartime government allied with Germany runs its own massacres and deportations, beginning with a city's Jews in June.",
-  "significance": "Between 280,000 and 380,000 Romanian and Ukrainian Jews were killed or died in areas under Romanian administration, according to the international commission chaired by Elie Wiesel (2004), and about 11,000 of the deported Roma died. From 1942 Antonescu stopped plans to send Jews to German camps, so most Jews of the Old Kingdom survived. The Jews of northern Transylvania, then under Hungary, were deported to Auschwitz in 1944. The commission, set up by the Romanian state, concluded that direct responsibility falls on the Antonescu government.",
+  "significance": "Between 280,000 and 380,000 Romanian and Ukrainian Jews were killed or died in areas under Romanian administration, according to the international commission chaired by Elie Wiesel (2004), and about 11,000 of the deported Roma died. Antonescu agreed in 1942 to send Jews to German death camps but then went back on it, so most Jews of the Old Kingdom survived. The Jews of northern Transylvania, then under Hungary, were deported to Auschwitz in 1944. The commission, set up by the Romanian state, concluded that direct responsibility falls on the Romanian state led by Antonescu.",
   "connections": [
    {
     "id": "holocaust",
@@ -2146,7 +2145,7 @@
     "label": "1941–1944",
     "summary": "Sub guvernul lui Ion Antonescu, aliat cu Germania nazistă, militari, jandarmi, polițiști și funcționari români ucid și deportează evrei. În pogromul de la Iași, din iunie 1941, mii de oameni sunt împușcați sau mor în trenuri sigilate. Din 1941, evreii din Basarabia și Bucovina, iar în 1942 circa 25.000 de romi sunt deportați în Transnistria, unde mulți mor de foame, de boli și împușcați.",
     "clue": "Un guvern aliat cu Germania în război organizează propriile masacre și deportări, începând în iunie cu evreii unui oraș.",
-    "significance": "Între 280.000 și 380.000 de evrei români și ucraineni au fost uciși sau au murit în zonele aflate sub administrație românească, potrivit comisiei internaționale conduse de Elie Wiesel (2004), iar circa 11.000 dintre romii deportați au murit. Din 1942, Antonescu a oprit planurile de trimitere a evreilor în lagărele germane, așa că majoritatea evreilor din Vechiul Regat au supraviețuit. Evreii din nordul Transilvaniei, aflat atunci sub Ungaria, au fost deportați la Auschwitz în 1944. Comisia, înființată de statul român, a conchis că responsabilitatea directă revine guvernului Antonescu.",
+    "significance": "Între 280.000 și 380.000 de evrei români și ucraineni au fost uciși sau au murit în zonele aflate sub administrație românească, potrivit comisiei internaționale conduse de Elie Wiesel (2004), iar circa 11.000 dintre romii deportați au murit. În 1942, Antonescu a acceptat trimiterea evreilor în lagărele morții germane, dar apoi a revenit asupra hotărârii, așa că majoritatea evreilor din Vechiul Regat au supraviețuit. Evreii din nordul Transilvaniei, aflat atunci sub Ungaria, au fost deportați la Auschwitz în 1944. Comisia, înființată de statul român, a conchis că responsabilitatea directă revine statului român condus de Antonescu.",
     "tags": [
      "pogromul de la Iași",
      "Transnistria",
@@ -3153,6 +3152,7 @@
   ],
   "places": [
    "KZ",
+   "RU",
    "global"
   ],
   "scope": "global",
