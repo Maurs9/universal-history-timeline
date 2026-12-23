@@ -3440,8 +3440,8 @@
    {
     "id": "indian-independence",
     "rel": "caused_by",
-    "note": "India's success inspired Nkrumah's push for African independence.",
-    "note_ro": "Succesul Indiei l-a inspirat pe Nkrumah în lupta pentru independența africană."
+    "note": "Gandhi's nonviolent campaign in India inspired Nkrumah's 'positive action' strategy.",
+    "note_ro": "Campania nonviolentă a lui Gandhi din India a inspirat strategia „acțiunii pozitive” a lui Nkrumah."
    },
    {
     "id": "mandela",
@@ -3460,6 +3460,10 @@
     "publisher": "Wikipedia",
     "title": "Year of Africa",
     "url": "https://en.wikipedia.org/wiki/Year_of_Africa"
+   },
+   {
+    "title": "Stanford King Institute: Kwame Nkrumah",
+    "url": "https://kinginstitute.stanford.edu/nkrumah-kwame"
    }
   ],
   "i18n": {
