@@ -8,7 +8,7 @@ const yOf = (u, mode) => SCALES[mode].from(u);
 
 /* ================= state ================= */
 const state = {
-  theme: 'auto', layout: 'drawer', lang: null, region: 'world', mapAll: false, periods: true,
+  theme: 'auto', cal: 'ce', layout: 'drawer', lang: null, region: 'world', mapAll: false, periods: true,
   view: { mode: 'log', u0: SCALES.log.min, u1: SCALES.log.max },
   study: { on: false, title: true, date: false, outcome: false },
   f: { domains: new Set(DOMAINS.map(d => d.key)), places: new Set(), scopes: new Set(), topics: new Set(), sapiens: new Set(), nexus: new Set(), big: new Set(), silk: new Set(), status: 'all', q: '' },
@@ -18,6 +18,7 @@ const state = {
 function loadPrefs() {
   const p = plain(store.get('prefs', null)), texts = v => arr(v).filter(x => typeof x === 'string');
   if (['auto', 'light', 'dark'].includes(p.theme)) state.theme = p.theme;
+  if (['ce', 'he'].includes(p.cal)) state.cal = p.cal;
   if (LANGS.includes(p.lang)) state.lang = p.lang;
   if (LENSES[p.lens]) state.lens = p.lens;
   if (['index', 'drawer', 'map'].includes(p.layout)) state.layout = p.layout;
@@ -42,7 +43,7 @@ let prefTimer = 0;
 function writePrefs() {
   clearTimeout(prefTimer); prefTimer = 0;
   store.set('prefs', {
-    theme: state.theme, lang: state.lang, layout: state.layout, region: state.region, mapAll: state.mapAll, periods: state.periods, view: state.view, study: state.study, openConts: [...state.openConts],
+    theme: state.theme, cal: state.cal, lang: state.lang, layout: state.layout, region: state.region, mapAll: state.mapAll, periods: state.periods, view: state.view, study: state.study, openConts: [...state.openConts],
     f: { domains: [...state.f.domains], places: [...state.f.places], scopes: [...state.f.scopes], topics: [...state.f.topics], ...Object.fromEntries(LENS_KEYS.map(k => [k, [...state.f[k]]])), status: state.f.status }, lens: state.lens,
   });
 }

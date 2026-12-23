@@ -19,7 +19,7 @@ document.addEventListener('pointerdown', ev => { if (!menuEl.hidden && !ev.targe
 menuEl.addEventListener('click', ev => {
   const b = ev.target.closest('button'); if (!b) return;
   setMenu(false); moreBtn.focus();
-  if (b.dataset.themeSet) { state.theme = b.dataset.themeSet; savePrefs(); applyTheme(); } else if (b.dataset.langSet) setLang(b.dataset.langSet, true); else doAct(b.dataset.act);
+  if (b.dataset.themeSet) { state.theme = b.dataset.themeSet; savePrefs(); applyTheme(); } else if (b.dataset.calSet) setCal(b.dataset.calSet, true); else if (b.dataset.langSet) setLang(b.dataset.langSet, true); else doAct(b.dataset.act);
 });
 menuEl.addEventListener('keydown', ev => {
   const items = $$('button', menuEl), i = items.indexOf(document.activeElement);
@@ -96,7 +96,8 @@ function showTip(el) {
 }
 drawerEl.addEventListener('pointerdown', ev => {
   if (ev.pointerType === 'mouse' && ev.button !== 0) return;
-  if (ev.target.closest('.zoombar, .note, .peek')) return;
+  if (ev.target.closest('.zoombar, .note, .peek, .tour-hud')) return;
+  if (typeof pauseTour === 'function') pauseTour();
   ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
   if (ptrs.size === 2) {
     const [a, b] = [...ptrs.values()];
@@ -137,6 +138,7 @@ drawerEl.addEventListener('scroll', () => { if (drawerEl.scrollLeft || drawerEl.
 drawerEl.addEventListener('pointerleave', () => { if (!drag) tipEl.hidden = true; });
 drawerEl.addEventListener('wheel', ev => {
   if (ev.target.closest('.peek')) return;
+  if (typeof pauseTour === 'function') pauseTour();
   ev.preventDefault(); tipEl.hidden = true;
   const k = ev.deltaMode === 1 ? 16 : ev.deltaMode === 2 ? GEO.w : 1, dx = ev.deltaX * k, dy = ev.deltaY * k, x = localX(ev);
   if (ev.ctrlKey) zoomAt(x, Math.exp(dy * .01));
@@ -189,6 +191,7 @@ cardsEl.addEventListener('keydown', ev => {
 let ovDrag = null;
 function leftEdgeTo(y, animate) { const v = state.view, span = v.u1 - v.u0, u = uOf(Math.min(y, NOW), v.mode); setView({ mode: v.mode, u0: u, u1: u + span }, animate); }
 ovEl.addEventListener('pointerdown', ev => {
+  if (typeof pauseTour === 'function') pauseTour();
   const x = ev.clientX - ovEl.getBoundingClientRect().left, [a, b] = MINI.win;
   try { ovEl.setPointerCapture(ev.pointerId); } catch {}
   if (state.layout === 'index') setLayout('drawer');
@@ -285,7 +288,9 @@ document.addEventListener('keydown', ev => {
   else if (/^[123]$/.test(k)) { if (state.layout === 'index') setLayout('drawer'); setView(PRESETS[['cosmic', 'ancient', 'modern'][+k - 1]](), true, true); }
   else if ((k === '+' || k === '=') && drawer) zoomAt(GEO.w / 2, .6, true);
   else if ((k === '-' || k === '_') && drawer) zoomAt(GEO.w / 2, 1.7, true);
+  else if (k === ' ' && typeof tourState !== 'undefined' && tourState.playing) pauseTour();
   else if (k === 'Escape' && railEl.classList.contains('open')) setRail(false);
+  else if (k === 'Escape' && typeof tourState !== 'undefined' && tourState.open) stopTour();
   else return;
   ev.preventDefault();
 });
@@ -320,6 +325,8 @@ function setLang(l, announce = false) {
   const changed = l !== LANG;
   LANG = l; state.lang = l; savePrefs();
   applyStatic(); renderEras();
+  if (typeof peekEl !== 'undefined') peekEl.setAttribute('aria-label', t('peekAria'));
+  if (typeof updateTourUI === 'function') updateTourUI();
   if (!changed) return;
   buildCatalog(); lwCache.clear(); clearPool(); rowLabelEls.forEach(el => el.remove()); rowLabelEls.clear(); closePeek();
   if (motionOK()) popUntil = performance.now() + 700;
@@ -327,6 +334,18 @@ function setLang(l, announce = false) {
   if (pullEl.open) { if (pull.id) { const top = pullBody.scrollTop; pull.mode = 'calm'; renderPull(); pullBody.scrollTop = top; } else if (!pull.session) closePull(); }
   if (state.f.q) renderSuggest();
   if (announce) toast(t('langChanged'));
+}
+function setCal(c, announce = false, force = false) {
+  if (c !== 'ce' && c !== 'he') return;
+  const changed = force || c !== state.cal;
+  state.cal = c; savePrefs();
+  if (!changed) return;
+  renderEras(); lwCache.clear(); clearPool(); closePeek();
+  invalidate('content', 'rows', 'cards', 'canvas', 'mini', 'index', 'rail', 'chrome', 'status');
+  if (pullEl.open && pull.id) { const top = pullBody.scrollTop; pull.mode = 'calm'; renderPull(); pullBody.scrollTop = top; }
+  if (typeof updateTourUI === 'function') updateTourUI();
+  if (state.f.q) renderSuggest();
+  if (announce) toast(t(c === 'he' ? 'calToastHE' : 'calToastCE'));
 }
 $('.langseg').addEventListener('click', ev => { const b = ev.target.closest('[data-lang-set]'); if (b) setLang(b.dataset.langSet, true); });
 

@@ -19,7 +19,11 @@ function agoAmount(ago) {
   return nfmt(ago) + ' years';
 }
 const agoWords = ago => LANG === 'ro' ? 'acum ' + agoAmount(ago) : agoAmount(ago) + ' ago';
-function fmtCal(y) { y = Math.round(y); if (y <= 0) return (y === 0 ? 1 : -y) + ' ' + BCE(); return y < 1000 ? y + ' ' + CE() : String(y); }
+const isHE = () => typeof state !== 'undefined' && state.cal === 'he';
+const HE_SUF = () => LANG === 'ro' ? 'EH' : 'HE';
+const fmtHE = y => nfmt(Math.max(0, Math.round(y) + 10000)) + ' ' + HE_SUF();
+function fmtCalStd(y) { y = Math.round(y); if (y <= 0) return (y === 0 ? 1 : -y) + ' ' + BCE(); return y < 1000 ? y + ' ' + CE() : String(y); }
+function fmtCal(y) { y = Math.round(y); return isHE() && y >= -10000 ? fmtHE(y) : fmtCalStd(y); }
 const fmtYear = y => y < -10000 ? fmtAgo(NOW - y) : fmtCal(y);
 function fmtSpan(e) {
   // deep-time dates are estimates, so they always carry "c."
@@ -32,9 +36,20 @@ function fmtSpan(e) {
   if (e._approx) return 'c. ' + fmtSpanExact(e);
   return fmtSpanExact(e);
 }
+function fmtSpanStd(e) {
+  if (e.y < -10000) return fmtSpan(e);
+  const s = e.y2 == null ? fmtCalStd(e.y) : (() => {
+    const a = Math.round(e.y), b = Math.round(e.y2);
+    if (a < 0 && b < 0) return `${-a}–${-b} ${BCE()}`;
+    if (a > 0 && b > 0) return b < 1000 ? `${a}–${b} ${CE()}` : `${a}–${b}`;
+    return fmtCalStd(a) + '–' + fmtCalStd(b);
+  })();
+  return e._approx ? 'c. ' + s : s;
+}
 function fmtSpanExact(e) {
   if (e.y2 == null) return fmtYear(e.y);
   const a = Math.round(e.y), b = Math.round(e.y2);
+  if (isHE() && a >= -10000 && b >= -10000) return `${nfmt(a + 10000)}–${nfmt(b + 10000)} ${HE_SUF()}`;
   if (a < 0 && b < 0) return `${-a}–${-b} ${BCE()}`;
   if (a > 0 && b > 0) return b < 1000 ? `${a}–${b} ${CE()}` : `${a}–${b}`;
   return fmtCal(a) + '–' + fmtCal(b);
@@ -46,7 +61,8 @@ function caption(e) {
   return c.length <= 22 ? c : c.split(/\s+/).reduce((s, w) => (s + ' ' + w).trim().length <= 20 ? (s + ' ' + w).trim() : s, '') || c.slice(0, 20);
 }
 const placeLabel = (pl, e) => pl !== 'global' ? placeName(pl) : t(e.scope === 'cosmic' ? 'plCosmic' : e.scope === 'planetary' ? 'plPlanet' : 'plWorld');
-const longDate = e => e.label || (e.y < -10000 ? (LANG === 'ro' ? 'acum c. ' + agoAmount(NOW - e.y) : 'c. ' + agoWords(NOW - e.y)) : fmtSpan(e));
+const stdLongDate = e => e.label || (e.y < -10000 ? (LANG === 'ro' ? 'acum c. ' + agoAmount(NOW - e.y) : 'c. ' + agoWords(NOW - e.y)) : fmtSpanStd(e));
+const longDate = e => isHE() && e.y >= -10000 ? fmtSpan(e) : stdLongDate(e);
 function humanYears(v) {
   const ro = LANG === 'ro';
   if (v >= 1e9) return sig(v / 1e9) + (ro ? ' mld. ani' : ' billion years');
@@ -64,12 +80,13 @@ function parseWhen(v) {
     s = s.replace(/^acum\s+/, '').replace(/\s+(in urma|ago)$/, ' ago')
       .replace(/\s*(miliarde|miliard|mld\.?)(\s+de)?(\s+ani)?$/, ' ga').replace(/\s*(milioane|milion|mil\.?)(\s+de)?(\s+ani)?$/, ' ma')
       .replace(/\s*mii(\s+de)?(\s+ani)?$/, ' ka').replace(/\s+(de\s+)?ani$/, ' years ago')
-      .replace(/\s*(i\.?\s?hr\.?|i\.?\s?e\.?\s?n\.?)$/, ' bce').replace(/\s*(d\.?\s?hr\.?|e\.?\s?n\.?)$/, ' ce');
+      .replace(/\s*(i\.?\s?hr\.?|i\.?\s?e\.?\s?n\.?)$/, ' bce').replace(/\s*(d\.?\s?hr\.?|e\.?\s?n\.?)$/, ' ce').replace(/\s*(he|eh)$/, ' he');
     let m;
     if ((m = s.match(/^(-?\d+(?:\.\d+)?)\s*(ga|gya|bya|billion years ago|billion years|billion)$/))) return NOW - m[1] * 1e9;
     if ((m = s.match(/^(-?\d+(?:\.\d+)?)\s*(ma|mya|million years ago|million years|million)$/))) return NOW - m[1] * 1e6;
     if ((m = s.match(/^(-?\d+(?:\.\d+)?)\s*(ka|kya|thousand years ago|thousand years|thousand)$/))) return NOW - m[1] * 1e3;
     if ((m = s.match(/^(\d+(?:\.\d+)?)\s*(years ago|yrs ago|ya|bp)$/))) return NOW - m[1];
+    if ((m = s.match(/^(\d+(?:\.\d+)?)\s*he$/))) return +m[1] - 10000;
     if ((m = s.match(/^(\d+(?:\.\d+)?)\s*(bce|bc|b\.c\.|b\.c\.e\.)$/))) return -m[1];
     if ((m = s.match(/^(\d+)\s*(ce|ad|a\.d\.)$/) || s.match(/^(?:ad|ce)\s*(\d+)$/))) return +m[1];
     if ((m = s.match(/^(-?\d+)(?:-\d\d?(?:-\d\d?)?)?$/))) return +m[1];

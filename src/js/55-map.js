@@ -19,7 +19,7 @@ const landPathsFor = i => landPaths[i] ||= (g => Object.fromEntries(Object.entri
 function regionBox(r) {
   const b = MAPDATA.r[r] || MAPDATA.r.world, pad = r === 'world' ? 0 : 14;
   // on a tall phone the world is cropped to the inhabited band so it fills the width
-  if (r === 'world' && mapStage.clientWidth < 560) return [b[0] + 60, b[1] + 20, b[2] - 20, b[3] - 40];
+  if (r === 'world' && mapStage.clientWidth < 560) return [b[0] + 60, b[1] + 20, b[2] + 50, b[3] - 40];
   return [b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad];
 }
 // the viewBox that fits a region box inside the stage, centred
@@ -111,13 +111,13 @@ function renderMap() {
   if (!moving) { setViewBox(target); renderPins(!from); return; }
   // fly between regions: pins step aside, the land zooms, then pins pop back in
   pinsEl.classList.add('moving');
-  const t0 = performance.now(), dur = 620;
+  const t0 = performance.now(), dur = 620, active = new Set(mapBuckets().pins.keys());
   const step = now => {
     const p = clamp((now - t0) / dur, 0, 1), e = easeInOut(p);
     // interpolate in log-scale for width so zooming feels even
     const w = Math.exp(lerp(Math.log(from[2]), Math.log(target[2]), e)), h = w * target[3] / target[2];
     const cx = lerp(from[0] + from[2] / 2, target[0] + target[2] / 2, e), cy = lerp(from[1] + from[3] / 2, target[1] + target[3] / 2, e);
-    setViewBox([cx - w / 2, cy - h / 2, w, h]); drawLand(new Set(mapBuckets().pins.keys()));
+    setViewBox([cx - w / 2, cy - h / 2, w, h]); drawLand(active);
     if (p < 1) MAPG.anim = requestAnimationFrame(step);
     else { pinsEl.classList.remove('moving'); renderPins(true); invalidate('status'); }
   };

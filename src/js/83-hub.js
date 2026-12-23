@@ -94,10 +94,16 @@ const sect = (h, sub, body) => `<section class="hub-sect">${hubHead(h, sub)}${bo
 /* ---------- today ---------- */
 function hubDay() {
   const day = dayStart(Date.now()), s = store.get('hubDay', null);
-  return s && s.day === day ? { day, ids: arr(s.ids), extra: +s.extra || 0 } : { day, ids: [], extra: 0 };
+  return s && s.day === day ? { day, ids: arr(s.ids), extra: +s.extra || 0, seen: arr(s.seen).filter(id => typeof id === 'string') } : { day, ids: [], extra: 0, seen: [] };
 }
-// an event counts as introduced today if every rating it has ever had is from today
-const introducedSince = ts => events.filter(e => { const p = progress[e.id]; return p?.h?.length && p.n === p.h.length && p.h[p.h.length - 1][0] >= ts; });
+// an event counts as introduced today if seen in today's hubDay or every rating it has ever had is from today
+const introducedSince = (ts, seenIds = []) => {
+  const seen = new Set(seenIds);
+  return events.filter(e => {
+    const p = progress[e.id]; if (!p) return false;
+    return seen.has(e.id) || (p.h?.length && p.n === p.h.length && p.h[p.h.length - 1][0] >= ts);
+  });
+};
 const recall = (e, now) => { const fs = fsrsState(progress[e.id]); return fsrsR(Math.max(0, now - fs.last) / DAY, fs.S); };
 const dueList = now => events.filter(e => progress[e.id] && progress[e.id].due <= now).sort((a, b) => recall(a, now) - recall(b, now));
 // wide-scope events first, then neighbours of what is already known, never crowding one era or subject
@@ -116,7 +122,7 @@ function chooseNew(n, taken, day) {
   return out;
 }
 function todayPlan() {
-  const now = Date.now(), s = hubDay(), intro = introducedSince(s.day), introIds = new Set(intro.map(e => e.id));
+  const now = Date.now(), s = hubDay(), intro = introducedSince(s.day, s.seen), introIds = new Set(intro.map(e => e.id));
   const due = dueList(now);
   const reviewed = new Set(activity.filter(a => a[0] >= s.day && a[1] === 'review' && !introIds.has(a[2])).map(a => a[2])).size;
   const batch = due.slice(0, Math.max(0, HUB_BATCH - reviewed));
@@ -124,7 +130,8 @@ function todayPlan() {
   const left = Math.max(0, newPerDay() + s.extra - intro.length);
   let ids = s.ids.filter(id => byId.has(id) && !progress[id]).slice(0, left);
   if (ids.length < left) ids = ids.concat(chooseNew(left - ids.length, new Set(ids), s.day).map(e => e.id));
-  store.set('hubDay', { day: s.day, ids, extra: s.extra });
+  const nextSeen = [...introIds];
+  if (ids.join() !== s.ids.join() || nextSeen.join() !== s.seen.join()) store.set('hubDay', { day: s.day, ids, extra: s.extra, seen: nextSeen });
   const fresh = ids.map(id => byId.get(id)).sort((a, b) => a.y - b.y);
   const studied = events.filter(e => progress[e.id]);
   // exercises that fit what will have been studied by the end of today, so the pick holds still through the session
@@ -323,7 +330,7 @@ hubEl.addEventListener('click', ev => {
     case 'go': startToday(); break;
     case 'go-ex': { const { ex } = todayPlan(); if (ex) ex.x.start(ex.pool.slice(), ex.pool.length === events.length ? t('ordFromAll') : t('hbFromStudied')); break; }
     case 'per': store.set('hubNew', +d.n); renderHub(); $('#hubLive', hubEl).textContent = t('hbPerSet', { n: d.n }); break;
-    case 'more-new': { const s = hubDay(), per = newPerDay(); s.extra = Math.max(s.extra, introducedSince(s.day).length - per) + per; store.set('hubDay', s); renderHub(); $('[data-hk=go]', hubEl)?.focus(); break; }
+    case 'more-new': { const s = hubDay(), per = newPerDay(); s.extra = Math.max(s.extra, introducedSince(s.day, s.seen).length - per) + per; store.set('hubDay', s); renderHub(); $('[data-hk=go]', hubEl)?.focus(); break; }
     case 'more-rev': startReview(shuffle(dueList(Date.now()).slice(0, HUB_BATCH))); break;
     case 'pool': hub.pool = d.pool; renderHub(); break;
     case 'ex': { const [pool, from] = hubPool(); EXERCISES[+d.i].start(pool.slice(), from); break; }

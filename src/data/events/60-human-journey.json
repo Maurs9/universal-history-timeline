@@ -1,0 +1,785 @@
+[
+ {
+  "id": "mitochondrial-eve",
+  "title": "Mitochondrial Eve in Africa",
+  "short": "Mitochondrial Eve",
+  "icon": "🧬",
+  "date": {
+   "ka": 160
+  },
+  "label": "c. 200–140 ka",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "ET",
+   "africa"
+  ],
+  "scope": "global",
+  "topics": [
+   "evolution",
+   "biology"
+  ],
+  "tags": [
+   "genetics",
+   "mtDNA",
+   "common ancestor",
+   "Africa"
+  ],
+  "summary": "All living humans trace an unbroken line of mothers—and their mitochondrial DNA—back to a woman who lived in Africa roughly 200,000 to 140,000 years ago. Scientists nickname this matrilineal most recent common ancestor “Mitochondrial Eve.”",
+  "clue": "Through DNA passed strictly from mothers, every living person converges on one African ancestor from roughly 160,000 years ago.",
+  "significance": "Announced in 1987 by Rebecca Cann, Mark Stoneking and Allan Wilson, the mitochondrial family tree gave strong genetic support to a recent African origin for modern humans. She was not the first woman or the only woman alive—she was one member of a larger population whose maternal line alone survived to the present.",
+  "connections": [
+   {
+    "id": "homo-sapiens",
+    "rel": "caused_by",
+    "note": "Our species had already emerged across Africa before the surviving maternal lineage coalesced.",
+    "note_ro": "Specia noastră apăruse deja în Africa înainte ca linia maternă care a supraviețuit să conveargă."
+   },
+   {
+    "id": "out-of-africa",
+    "rel": "led_to",
+    "note": "Populations carrying branches of this African mtDNA tree later dispersed across Eurasia and beyond.",
+    "note_ro": "Populațiile purtătoare ale ramurilor acestui arbore ADN mitocondrial african s-au răspândit ulterior în Eurasia și mai departe."
+   },
+   {
+    "id": "neanderthal-genome",
+    "rel": "related",
+    "note": "Later ancient-DNA sequencing extended the same genetic-clock approach to Neanderthals and Denisovans.",
+    "note_ro": "Secvențierea ulterioară a ADN-ului vechi a extins aceeași metodă a ceasului genetic la neandertalieni și denisovani."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Mitochondrial Eve",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mitochondrial_Eve"
+   },
+   {
+    "title": "No, a Mitochondrial 'Eve' Is Not the First Female in a Species",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/science-nature/no-mitochondrial-eve-not-first-female-species-180959593/"
+   }
+  ],
+  "art": "mtdna-ring",
+  "i18n": {
+   "ro": {
+    "title": "Eva mitocondrială în Africa",
+    "short": "Eva mitocondrială",
+    "label": "acum c. 200–140 ka",
+    "summary": "Toți oamenii în viață își pot urmări o linie neîntreruptă de mame — și ADN-ul lor mitocondrial — până la o femeie care a trăit în Africa acum aproximativ 200.000–140.000 de ani. Cercetătorii o numesc „Eva mitocondrială”.",
+    "clue": "Prin ADN-ul transmis exclusiv de mame, toți oamenii de azi converg către o singură strămoașă africană de acum circa 160.000 de ani.",
+    "significance": "Anunțat în 1987 de Rebecca Cann, Mark Stoneking și Allan Wilson, arborele mitocondrial a oferit o dovadă genetică puternică în sprijinul originii africane recente a oamenilor moderni. Ea nu a fost prima și nici singura femeie a vremii sale, ci doar cea a cărei linie maternă a supraviețuit până azi.",
+    "tags": [
+     "genetică",
+     "ADN mitocondrial",
+     "strămoș comun",
+     "Africa"
+    ]
+   }
+  }
+ },
+ {
+  "id": "pinnacle-point",
+  "title": "Coastal life at Pinnacle Point",
+  "short": "Pinnacle Point",
+  "icon": "🐚",
+  "date": {
+   "ka": 164
+  },
+  "label": "c. 164 ka",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "ZA"
+  ],
+  "scope": "regional",
+  "topics": [
+   "evolution",
+   "technology"
+  ],
+  "tags": [
+   "shellfish",
+   "heat-treated stone",
+   "ochre",
+   "South Africa"
+  ],
+  "summary": "In sea caves along South Africa’s southern Cape, early Homo sapiens harvest shellfish at low tide, grind red ochre pigment and systematically heat-treat silcrete stone in fires to flake sharper blades.",
+  "clue": "In coastal caves in South Africa, humans bake stone in fires for better blades and gather shellfish during an ice age.",
+  "significance": "Pinnacle Point 13B pushes complex planning, pyrotechnology and marine foraging back to around 164,000 years ago. Reliable coastal food sources may have helped small human populations survive harsh glacial droughts that emptied much of the African interior.",
+  "connections": [
+   {
+    "id": "control-of-fire",
+    "rel": "caused_by",
+    "note": "Mastery of controlled fire made deliberate heat treatment of silcrete stone possible.",
+    "note_ro": "Stăpânirea focului a făcut posibil tratamentul termic intenționat al pietrei de silcret."
+   },
+   {
+    "id": "homo-sapiens",
+    "rel": "caused_by",
+    "note": "Early modern humans diversified their diet and toolkits to adapt to shifting African climates.",
+    "note_ro": "Primii oameni moderni și-au diversificat dieta și uneltele pentru a se adapta climelor schimbătoare ale Africii."
+   },
+   {
+    "id": "blombos-ochre",
+    "rel": "led_to",
+    "note": "Later southern Cape cave communities expanded these ochre, shell and blade traditions into engraved art and beads.",
+    "note_ro": "Comunitățile ulterioare din peșterile Capului de Sud au dezvoltat aceste tradiții cu ocru, scoici și lame în artă gravată și mărgele."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Middle Stone Age",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Middle_Stone_Age"
+   },
+   {
+    "title": "Early Bow and Arrows Offer Insight Into Origins of Human Intellect",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/science-nature/early-bow-and-arrows-offer-insight-into-origins-of-human-intellect-112922281/"
+   }
+  ],
+  "art": "tidal-cave",
+  "i18n": {
+   "ro": {
+    "title": "Viața de coastă la Pinnacle Point",
+    "short": "Pinnacle Point",
+    "label": "acum c. 164 ka",
+    "summary": "În peșteri marine de pe coasta sudică a Africii de Sud, primii Homo sapiens culeg scoici la reflux, macină ocru roșu și tratează sistematic piatra de silcret la foc pentru a obține lame mai ascuțite.",
+    "clue": "În peșteri de coastă din Africa de Sud, oamenii încălzesc piatra în foc pentru lame mai bune și adună scoici în timpul unei ere glaciare.",
+    "significance": "Situl Pinnacle Point 13B împinge planificarea complexă, pirotehnologia și culesul marin până acum circa 164.000 de ani. Hrana previzibilă de pe țărm ar fi putut ajuta populații mici să supraviețuiască secetelor glaciare care au golit interiorul Africii.",
+    "tags": [
+     "scoici",
+     "piatră tratată termic",
+     "ocru",
+     "Africa de Sud"
+    ]
+   }
+  }
+ },
+ {
+  "id": "green-sahara",
+  "title": "The Green Sahara corridor",
+  "short": "Green Sahara",
+  "icon": "🌿",
+  "date": {
+   "ka": 130
+  },
+  "end": {
+   "ka": 115
+  },
+  "label": "c. 130–115 ka",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "DZ",
+   "LY",
+   "TD",
+   "EG"
+  ],
+  "scope": "continental",
+  "topics": [
+   "earth",
+   "exploration"
+  ],
+  "tags": [
+   "African Humid Period",
+   "monsoon",
+   "paleolakes",
+   "Sahara pump"
+  ],
+  "summary": "Driven by Earth’s 26,000-year orbital wobble, stronger summer monsoons turn the Sahara from hyper-arid desert into savannahs, rivers and vast lakes during the Eemian interglacial—one of more than 200 humid phases over the last several million years.",
+  "clue": "A shift in Earth's orbit supercharges the African monsoon, replacing dunes with grasslands, hippos and giant lakes.",
+  "significance": "Called the “Sahara pump,” these repeating green windows opened migration corridors across North Africa into Arabia and the Levant, then drove populations back toward refuges like the Nile Valley when the desert returned. A later Holocene Green Sahara peaked again around 11,700–5,500 years ago.",
+  "connections": [
+   {
+    "id": "homo-sapiens",
+    "rel": "related",
+    "note": "Humid windows linked early human populations scattered across northern, eastern and sub-Saharan Africa.",
+    "note_ro": "Ferestrele umede au conectat populațiile umane timpurii răspândite în Africa de Nord, de Est și subsahariană."
+   },
+   {
+    "id": "arabian-wetlands",
+    "rel": "led_to",
+    "note": "Green corridors across the Sahara and Sinai opened pathways into Arabia's Pleistocene lakes and the Levant.",
+    "note_ro": "Coridoarele verzi din Sahara și Sinai au deschis rute spre lacurile pleistocene ale Arabiei și spre Levant."
+   },
+   {
+    "id": "tassili-n-ajjer",
+    "rel": "led_to",
+    "note": "A later Holocene Green Sahara cycle enabled pastoralists to live—and paint hippos and cattle—across what is now desert.",
+    "note_ro": "Un ciclu ulterior al Saharei Verzi din Holocen le-a permis păstorilor să trăiască — și să picteze hipopotami și vite — în deșertul de azi."
+   }
+  ],
+  "sources": [
+   {
+    "title": "African humid period",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/African_humid_period"
+   },
+   {
+    "title": "The Sahara Was Once Green",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/science/The-Sahara-Was-Once-Green"
+   }
+  ],
+  "art": "green-dune",
+  "i18n": {
+   "ro": {
+    "title": "Coridorul Saharei Verzi",
+    "short": "Sahara Verde",
+    "label": "acum c. 130–115 ka",
+    "summary": "Împiși de oscilația orbitală a Pământului de 26.000 de ani, musonii de vară transformă Sahara dintr-un deșert hiperarid în savane, râuri și lacuri uriașe în timpul interglaciarului Eemian — una dintre cele peste 200 de faze umede din ultimele milioane de ani.",
+    "clue": "O schimbare în orbita Pământului amplifică musonul african, înlocuind dunele cu pajiști, hipopotami și lacuri uriașe.",
+    "significance": "Numite „pompa sahariană”, aceste ferestre verzi repetate au deschis coridoare de migrație din Africa de Nord spre Arabia și Levant, iar revenirea deșertului a împins populațiile spre refugii precum Valea Nilului. O nouă Sahară Verde a avut loc în Holocen, acum c. 11.700–5.500 de ani.",
+    "tags": [
+     "Perioada Umedă Africană",
+     "muson",
+     "paleolacuri",
+     "pompa sahariană"
+    ]
+   }
+  }
+ },
+ {
+  "id": "arabian-wetlands",
+  "title": "Early humans in green Arabia",
+  "short": "Green Arabia",
+  "icon": "🌴",
+  "date": {
+   "ka": 88
+  },
+  "label": "c. 120–85 ka",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "SA",
+   "IL",
+   "PS"
+  ],
+  "scope": "regional",
+  "topics": [
+   "evolution",
+   "exploration",
+   "earth"
+  ],
+  "tags": [
+   "Al Wusta",
+   "Arabia",
+   "Levant",
+   "early dispersal"
+  ],
+  "summary": "During wet Pleistocene phases, monsoon rains turn the Arabian desert into grasslands dotted with freshwater lakes. A fossilised Homo sapiens finger bone from Al Wusta (Saudi Arabia), dated to roughly 85,000–90,000 years ago, joins earlier Levant finds at Skhul and Qafzeh.",
+  "clue": "A single fossilised finger bone beside an ancient lake in today's Nefud Desert proves our species crossed into Arabia far earlier than 60,000 years ago.",
+  "significance": "Together with hippo bones and stone tools, Al Wusta overturned the idea of a single coastal migration out of Africa around 60,000 years ago. Modern humans ventured into the interior of southwest Asia in multiple waves whenever rains opened habitable corridors.",
+  "connections": [
+   {
+    "id": "out-of-africa",
+    "rel": "related",
+    "note": "These earlier waves likely retreated or stayed small; the later c. 60 ka expansion left the dominant ancestry outside Africa.",
+    "note_ro": "Aceste valuri timpurii probabil s-au retras sau au rămas restrânse; expansiunea ulterioară din c. 60 ka a lăsat descendența dominantă în afara Africii."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Arabian Peninsula",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arabian_Peninsula"
+   },
+   {
+    "title": "Rare 85,000-year-old Finger Bone Complicates Our Understanding of African Migration",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/science-nature/rare-85000-year-old-finger-bone-could-complicate-our-understanding-african-migration-180968720/"
+   }
+  ],
+  "art": "oasis-palm",
+  "i18n": {
+   "ro": {
+    "title": "Oameni timpurii în Arabia verde",
+    "short": "Arabia verde",
+    "label": "acum c. 120–85 ka",
+    "summary": "În fazele umede din Pleistocen, ploile musonice transformă deșertul arab în pajiști presărate cu lacuri de apă dulce. O falangă fosilizată de Homo sapiens de la Al Wusta (Arabia Saudită), datată la c. 85.000–90.000 de ani, se alătură descoperirilor din Levant de la Skhul și Qafzeh.",
+    "clue": "Un singur os de deget fosilizat lângă un lac vechi din deșertul Nefud arată că specia noastră a ajuns în Arabia cu mult înainte de acum 60.000 de ani.",
+    "significance": "Alături de oase de hipopotam și unelte din piatră, descoperirea de la Al Wusta a răsturnat ideea unei singure migrații de coastă din Africa acum 60.000 de ani. Oamenii moderni au pătruns în interiorul Asiei de Sud-Vest în valuri repetate, ori de câte ori ploile au deschis coridoare locuibile.",
+    "tags": [
+     "Al Wusta",
+     "Arabia",
+     "Levant",
+     "dispersare timpurie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "toba-eruption",
+  "title": "Toba supereruption",
+  "short": "Toba eruption",
+  "icon": "🌋",
+  "date": {
+   "ka": 74
+  },
+  "label": "c. 74 ka",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "ID"
+  ],
+  "scope": "global",
+  "topics": [
+   "earth"
+  ],
+  "tags": [
+   "supervolcano",
+   "Sumatra",
+   "ashfall",
+   "climate"
+  ],
+  "summary": "On Sumatra, the Toba caldera erupts in the largest known explosive volcanic event of the last 2.5 million years, ejecting thousands of cubic kilometres of ash and magma and blanketing much of South Asia, the Indian Ocean and parts of Africa in fine volcanic glass.",
+  "clue": "A VEI-8 supervolcano in Sumatra leaves microscopic ash shards from China to South Africa and sparks debate over a human bottleneck.",
+  "significance": "The “Toba catastrophe theory” proposed a brutal volcanic winter that nearly wiped out humanity, though archaeological sites in India and South Africa show people persisted through the fallout. The eruption remains a crucial test of how climate shocks interact with human resilience.",
+  "connections": [
+   {
+    "id": "pinnacle-point",
+    "rel": "related",
+    "note": "Southern African coastal sites like Pinnacle Point are studied as potential refuges that thrived even after the ashfall.",
+    "note_ro": "Siturile de coastă din sudul Africii, precum Pinnacle Point, sunt studiate ca posibile refugii care au prosperat și după căderea de cenușă."
+   },
+   {
+    "id": "homo-floresiensis",
+    "rel": "related",
+    "note": "Toba erupted in the same Indonesian archipelago inhabited by the small-bodied Homo floresiensis.",
+    "note_ro": "Toba a erupt în același arhipelag indonezian în care trăia și micul Homo floresiensis."
+   },
+   {
+    "id": "out-of-africa",
+    "rel": "related",
+    "note": "The eruption sits just before the main c. 60 ka expansion out of Africa, fuelling debate over climate and population bottlenecks.",
+    "note_ro": "Erupția precede cu puțin principala expansiune din Africa (c. 60 ka), alimentând dezbaterile despre climă și gâtuirile demografice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Youngest Toba eruption",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption"
+   },
+   {
+    "title": "Mount Toba",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/place/Mount-Toba"
+   }
+  ],
+  "art": "toba-plume",
+  "i18n": {
+   "ro": {
+    "title": "Supererupția de la Toba",
+    "short": "Erupția Toba",
+    "label": "acum c. 74 ka",
+    "summary": "În Sumatra, caldera Toba erupe în cea mai mare erupție vulcanică explozivă cunoscută din ultimele 2,5 milioane de ani, aruncând mii de kilometri cubi de cenușă și magmă și acoperind mare parte din Asia de Sud, Oceanul Indian și părți ale Africii cu particule fine de sticlă vulcanică.",
+    "clue": "Un supervulcan de grad VEI-8 din Sumatra lasă cenușă microscopică din China până în Africa de Sud și aprinde dezbaterea despre un declin al omenirii.",
+    "significance": "„Teoria catastrofei Toba” a propus o iarnă vulcanică cruntă care ar fi adus omenirea aproape de extincție, însă siturile arheologice din India și Africa de Sud arată că oamenii au supraviețuit. Erupția rămâne un test cheie al rezilienței umane în fața șocurilor climatice.",
+    "tags": [
+     "supervulcan",
+     "Sumatra",
+     "cenușă vulcanică",
+     "climă"
+    ]
+   }
+  }
+ },
+ {
+  "id": "sulawesi-cave-art",
+  "title": "Narrative cave art of Sulawesi",
+  "short": "Sulawesi cave art",
+  "icon": "🎨",
+  "date": {
+   "ka": 51
+  },
+  "label": "c. 51 ka",
+  "domains": [
+   "art"
+  ],
+  "places": [
+   "ID"
+  ],
+  "scope": "continental",
+  "topics": [
+   "culture",
+   "evolution"
+  ],
+  "tags": [
+   "Leang Karampuang",
+   "cave painting",
+   "storytelling",
+   "Indonesia"
+  ],
+  "summary": "In the limestone cave of Leang Karampuang on Sulawesi, artists paint a wild pig interacting with three small human-like figures in red pigment. Laser-ablation uranium-series dating published in 2024 places the scene at least 51,200 years ago.",
+  "clue": "Painted in red pigment on a cave ceiling in Indonesia, three small human-like figures surround a wild pig—more than 15,000 years older than Chauvet.",
+  "significance": "As the oldest known figurative and narrative painting in the world, Leang Karampuang overturns the old belief that cave art began in Ice Age Europe. Abstract visual storytelling accompanied early Homo sapiens along the southern route through Southeast Asia.",
+  "connections": [
+   {
+    "id": "out-of-africa",
+    "rel": "caused_by",
+    "note": "Early modern human groups migrating through Southeast Asia carried symbolic traditions into the islands of Wallacea.",
+    "note_ro": "Grupurile timpurii de oameni moderni care au migrat prin Asia de Sud-Est au adus tradiții simbolice și în insulele din Wallacea."
+   },
+   {
+    "id": "blombos-ochre",
+    "rel": "related",
+    "note": "Earlier abstract ochre engravings in South Africa show the deeper roots of pigment use.",
+    "note_ro": "Gravurile abstracte mai vechi în ocru din Africa de Sud arată rădăcinile mai adânci ale folosirii pigmenților."
+   },
+   {
+    "id": "chauvet",
+    "rel": "related",
+    "note": "Sulawesi's painted narrative scene predates Europe's Chauvet Cave paintings by around 15,000 years.",
+    "note_ro": "Scena narativă pictată din Sulawesi precede picturile din peștera Chauvet din Europa cu circa 15.000 de ani."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Karampuang cave",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Karampuang_cave"
+   },
+   {
+    "title": "Indonesian Cave Painting Is Oldest-Known Visual Storytelling",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smart-news/indonesian-cave-painting-is-oldest-known-visual-storytelling-180984660/"
+   }
+  ],
+  "art": "sulawesi-pig",
+  "i18n": {
+   "ro": {
+    "title": "Arta rupestră narativă din Sulawesi",
+    "short": "Picturi din Sulawesi",
+    "label": "acum c. 51 ka",
+    "summary": "În peștera de calcar Leang Karampuang din Sulawesi, artiști pictează cu pigment roșu un porc sălbatic alături de trei figurine asemănătoare oamenilor. Datarea prin ablație laser din seria uraniului, publicată în 2024, arată că scena are cel puțin 51.200 de ani.",
+    "clue": "Pictate cu pigment roșu pe tavanul unei peșteri din Indonezia, trei siluete umane înconjoară un porc sălbatic — cu peste 15.000 de ani mai vechi decât Chauvet.",
+    "significance": "Fiind cea mai veche pictură figurativă și narativă cunoscută din lume, Leang Karampuang răstoarnă ideea veche că arta rupestră a început în Europa glaciară. Povestirea vizuală abstractă i-a însoțit pe primii Homo sapiens de-a lungul rutei sudice prin Asia de Sud-Est.",
+    "tags": [
+     "Leang Karampuang",
+     "pictură rupestră",
+     "povestire",
+     "Indonezia"
+    ]
+   }
+  }
+ },
+ {
+  "id": "denisovans",
+  "title": "The Denisovans of Asia",
+  "short": "Denisovans",
+  "icon": "🦴",
+  "date": {
+   "ka": 50
+  },
+  "label": "c. 300–40 ka",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "RU",
+   "CN",
+   "LA"
+  ],
+  "scope": "continental",
+  "topics": [
+   "evolution",
+   "biology"
+  ],
+  "tags": [
+   "archaic humans",
+   "Siberia",
+   "Tibet",
+   "admixture"
+  ],
+  "summary": "Closely related to Neanderthals, the Denisovans inhabit vast stretches of Eurasia from Siberia’s Altai Mountains to the Tibetan Plateau and Southeast Asia, adapting even to thin high-altitude air before fading out as modern humans spread across Asia.",
+  "clue": "An extinct cousin of Neanderthals and modern humans, first identified from DNA in a Siberian cave finger bone and later traced to Tibet and Laos.",
+  "significance": "Denisovans reshaped our picture of the human family tree as a braided network rather than a single ladder. Today, Melanesians, Indigenous Australians and many East Asians still carry Denisovan DNA, including the EPAS1 gene variant that helps Tibetans thrive at high altitude.",
+  "connections": [
+   {
+    "id": "neanderthals",
+    "rel": "related",
+    "note": "Denisovans were the sister lineage to Neanderthals; Denisova Cave even yielded a hybrid girl with one parent from each group.",
+    "note_ro": "Denisovanii erau ramura soră a neandertalienilor; peștera Denisova a păstrat chiar și rămășițele unei fete hibride cu câte un părinte din fiecare grup."
+   },
+   {
+    "id": "out-of-africa",
+    "rel": "related",
+    "note": "Spreading across Asia, modern humans encountered and interbred with Denisovan groups.",
+    "note_ro": "Răspândindu-se prin Asia, oamenii moderni au întâlnit și s-au încrucișat cu grupuri de denisovani."
+   },
+   {
+    "id": "neanderthal-genome",
+    "rel": "related",
+    "note": "DNA extracted from a Siberian finger bone in 2010 revealed the Denisovans for the first time.",
+    "note_ro": "ADN-ul extras dintr-o falangă siberiană în 2010 i-a dezvăluit pe denisovani pentru prima dată."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Denisovan",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Denisovan"
+   },
+   {
+    "title": "First look at the face of Denisovans",
+    "publisher": "Smithsonian National Museum of Natural History",
+    "url": "https://humanorigins.si.edu/research/whats-hot-human-origins/first-look-face-denisovans"
+   }
+  ],
+  "art": "altai-bone",
+  "i18n": {
+   "ro": {
+    "title": "Denisovanii din Asia",
+    "short": "Denisovanii",
+    "label": "acum c. 300–40 ka",
+    "summary": "Înrudiți îndeaproape cu neandertalienii, denisovanii locuiesc întinderi vaste ale Eurasiei, din munții Altai din Siberia până pe platoul tibetan și în Asia de Sud-Est, adaptându-se chiar și la aerul rarefiat de altitudine mare înainte de a dispărea pe măsură ce oamenii moderni s-au răspândit prin Asia.",
+    "clue": "Un văr dispărut al neandertalienilor și al oamenilor moderni, identificat mai întâi din ADN-ul unui os de deget găsit într-o peșteră din Siberia.",
+    "significance": "Denisovanii au schimbat imaginea arborelui evolutiv uman dintr-o scară liniară într-o rețea împletită. Azi, melanezienii, aborigenii australieni și mulți est-asiatici poartă încă ADN denisovan, inclusiv varianta genei EPAS1 care ajută tibetanii să trăiască la altitudine mare.",
+    "tags": [
+     "oameni arhaici",
+     "Siberia",
+     "Tibet",
+     "încrucișare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "xianrendong-pottery",
+  "title": "Earliest pottery at Xianrendong Cave",
+  "short": "Xianrendong pots",
+  "icon": "🏺",
+  "date": {
+   "ka": 20
+  },
+  "label": "c. 20–19 ka",
+  "domains": [
+   "science",
+   "art"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "regional",
+  "topics": [
+   "technology",
+   "farming"
+  ],
+  "tags": [
+   "ceramics",
+   "cooking",
+   "foragers",
+   "China"
+  ],
+  "summary": "During the coldest phase of the last ice age, mobile hunter-gatherers at Xianrendong Cave in southern China shape and fire simple clay vessels. Scorch marks on the shards show the pots were used directly over fires to cook food.",
+  "clue": "Mobile Ice Age foragers in southern China invent fireproof clay cooking pots roughly 10,000 years before farming begins.",
+  "significance": "Dated to 20,000–19,000 years ago in a 2012 Science study, these fragments overturned the assumption that pottery came after settled agriculture. Boiling starches, shellfish and bone marrow helped foragers extract more calories during harsh glacial climates.",
+  "connections": [
+   {
+    "id": "last-glacial-maximum",
+    "rel": "related",
+    "note": "Extreme glacial cold likely encouraged cooking technologies that squeezed more energy from wild foods.",
+    "note_ro": "Frigul glaciar extrem a încurajat probabil tehnologii de gătit care extrăgeau mai multă energie din hrana sălbatică."
+   },
+   {
+    "id": "farming-many-cradles",
+    "rel": "related",
+    "note": "Pottery emerged in the Yangtze region millennia before rice cultivation took hold there.",
+    "note_ro": "Ceramica a apărut în regiunea Yangtze cu milenii înainte ca cultivarea orezului să se impună acolo."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Xianren Cave",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xianren_Cave"
+   },
+   {
+    "title": "China – Major cultures and sites",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/place/China/Major-cultures-and-sites"
+   }
+  ],
+  "art": "ash-pot",
+  "i18n": {
+   "ro": {
+    "title": "Cea mai veche ceramică din peștera Xianrendong",
+    "short": "Vase Xianrendong",
+    "label": "acum c. 20–19 ka",
+    "summary": "În cea mai rece fază a ultimei ere glaciare, vânătorii-culegători mobili din peștera Xianrendong, sudul Chinei, modelează și ard vase simple din lut. Urmele de arsură de pe cioburi arată că vasele erau folosite direct pe foc pentru gătit.",
+    "clue": "Culegători mobili din Epoca glaciară din sudul Chinei inventează oale de lut rezistente la foc cu circa 10.000 de ani înainte de agricultură.",
+    "significance": "Datate la 20.000–19.000 de ani într-un studiu din Science (2012), fragmentele au răsturnat ideea că ceramica a apărut abia după agricultură. Fierberea amidonului, a scoicilor și a măduvei i-a ajutat pe oameni să obțină mai multe calorii în climatul aspru glaciar.",
+    "tags": [
+     "ceramică",
+     "gătit",
+     "culegători",
+     "China"
+    ]
+   }
+  }
+ },
+ {
+  "id": "younger-dryas",
+  "title": "The Younger Dryas cold snap",
+  "short": "Younger Dryas",
+  "icon": "❄️",
+  "date": {
+   "year": -10900
+  },
+  "end": {
+   "year": -9700
+  },
+  "label": "c. 10,900–9,700 BCE",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "earth"
+  ],
+  "tags": [
+   "climate shock",
+   "ice age",
+   "Holocene",
+   "glaciation"
+  ],
+  "summary": "After millennia of warming since the ice-age peak, Northern Hemisphere temperatures abruptly plunge back toward glacial conditions for roughly 1,200 years—likely triggered by meltwater disrupting Atlantic ocean currents. Its sudden end ushers in the stable Holocene epoch.",
+  "clue": "Named after an Arctic wildflower, a 1,200-year return to near-glacial cold interrupts the thaw right before the Holocene begins.",
+  "significance": "In the Levant, cooler, drier conditions squeezed wild grain harvests and pushed Natufian foragers to adapt—one of the pressures many archaeologists link to the earliest experiments with farming. When warming resumed in just decades around 9700 BCE, the modern climate world began.",
+  "connections": [
+   {
+    "id": "last-glacial-maximum",
+    "rel": "related",
+    "note": "The Younger Dryas was the final sharp reversal during the long thaw after the Last Glacial Maximum.",
+    "note_ro": "Dryasul recent a fost ultima inversare bruscă din timpul lungii dezghețări de după Ultimul Maxim Glaciar."
+   },
+   {
+    "id": "megafauna-americas",
+    "rel": "related",
+    "note": "Large mammals vanished across the Americas amid these abrupt late-glacial climate swings and human expansion.",
+    "note_ro": "Mamiferele mari au dispărut din Americi în mijlocul acestor schimbări climatice bruște și al expansiunii umane."
+   },
+   {
+    "id": "neolithic-revolution",
+    "rel": "led_to",
+    "note": "Drier Younger Dryas conditions in the Levant are widely debated as a catalyst for cultivating wild cereals, which accelerated once the warm Holocene began.",
+    "note_ro": "Condițiile mai secetoase din Dryasul recent în Levant sunt dezbătute ca posibil catalizator al cultivării cerealelor sălbatice, accelerată odată cu încălzirea Holocenului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Younger Dryas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Younger_Dryas"
+   },
+   {
+    "title": "Younger Dryas – climate interval",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/science/Younger-Dryas-climate-interval"
+   }
+  ],
+  "art": "dryas-flower",
+  "i18n": {
+   "ro": {
+    "title": "Răcirea bruscă din Dryasul recent",
+    "short": "Dryasul recent",
+    "label": "c. 10.900–9.700 î.Hr.",
+    "summary": "După milenii de încălzire de la maximul glaciar, temperaturile din emisfera nordică scad brusc spre condiții glaciare timp de circa 1.200 de ani — probabil din cauza apei de topire care a perturbat curenții Atlanticului. Sfârșitul său brusc deschide epoca stabilă a Holocenului.",
+    "clue": "Numită după o floare arctică, o revenire de 1.200 de ani la frig aproape glaciar întrerupe dezghețul chiar înainte de Holocen.",
+    "significance": "În Levant, clima mai rece și mai uscată a redus recoltele de cereale sălbatice și i-a împins pe culegătorii natufieni să se adapteze — una dintre presiunile asociate de mulți arheologi cu primele încercări de agricultură. Când încălzirea a revenit în doar câteva decenii, în jur de 9700 î.Hr., a început climatul lumii moderne.",
+    "tags": [
+     "șoc climatic",
+     "eră glaciară",
+     "Holocen",
+     "glaciațiune"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tassili-n-ajjer",
+  "title": "Rock art of Tassili n’Ajjer",
+  "short": "Tassili n’Ajjer",
+  "icon": "🦒",
+  "date": {
+   "year": -6000
+  },
+  "label": "c. 6000 BCE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "DZ"
+  ],
+  "scope": "regional",
+  "topics": [
+   "culture",
+   "earth"
+  ],
+  "tags": [
+   "rock art",
+   "Sahara",
+   "pastoralism",
+   "Algeria"
+  ],
+  "summary": "On a sandstone plateau in southeastern Algeria, prehistoric artists engrave and paint more than 15,000 scenes across millennia—recording hippopotamuses, giraffes, crocodiles and cattle herds where only dry rock and sand exist today.",
+  "clue": "Over 15,000 paintings on a plateau in the Algerian desert depict hippos, swimming figures and cattle herds from a vanished wet world.",
+  "significance": "Tassili n’Ajjer is a vivid stone archive of climate change and human adaptation during the Holocene Green Sahara. As the monsoon retreated south and the region dried out after 4000 BCE, pastoral communities slowly gave way to desert trade networks and settled Nile life.",
+  "connections": [
+   {
+    "id": "chauvet",
+    "rel": "related",
+    "note": "Like Europe's painted caves, Tassili preserves thousands of animal and human scenes on rock surfaces.",
+    "note_ro": "Asemenea peșterilor pictate din Europa, Tassili păstrează mii de scene cu animale și oameni pe suprafețe de stâncă."
+   },
+   {
+    "id": "cucuteni",
+    "rel": "related",
+    "note": "Roughly contemporary with Europe's Neolithic farming cultures, Saharan communities adapted to savannah grasslands through herding and art.",
+    "note_ro": "Contemporane în linii mari cu culturile neolitice agricole din Europa, comunitățile sahariene s-au adaptat savanelor prin păstorit și artă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tassili n'Ajjer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+   },
+   {
+    "title": "Tassili n'Ajjer – World Heritage List",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/179/"
+   }
+  ],
+  "art": "sahara-rock-art",
+  "i18n": {
+   "ro": {
+    "title": "Arta rupestră de la Tassili n’Ajjer",
+    "short": "Tassili n’Ajjer",
+    "label": "c. 6000 î.Hr.",
+    "summary": "Pe un platou de gresie din sud-estul Algeriei, artiști preistorici gravează și pictează peste 15.000 de scene de-a lungul mileniilor — surprinzând hipopotami, girafe, crocodili și cirezi de vite acolo unde azi există doar piatră uscată și nisip.",
+    "clue": "Peste 15.000 de picturi de pe un platou din deșertul algerian arată hipopotami, înotători și cirezi de vite dintr-o lume umedă dispărută.",
+    "significance": "Tassili n’Ajjer este o arhivă vie în piatră a schimbărilor climatice și a adaptării umane din timpul Saharei Verzi holocene. Pe măsură ce musonul s-a retras spre sud după 4000 î.Hr., comunitățile pastorale au făcut treptat loc rețelelor comerciale deșertice și vieții stabile de pe Nil.",
+    "tags": [
+     "artă rupestră",
+     "Sahara",
+     "păstorit",
+     "Algeria"
+    ]
+   }
+  }
+ }
+]

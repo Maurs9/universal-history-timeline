@@ -7,6 +7,12 @@ Object.assign(I18N.en, {
   ctxScale: 'On this scale', ctxScaleSub: 'all of history as one day',
   ctxDay: 'If all of history, from the Big Bang to today, were a single day, this would happen at', ctxDayNote: 'The midnight that ends the day is now. One second stands for about 160,000 years.',
   ctxHours: 'Each square = 1 hour, about 575 million years. Filled: the day up to this moment.',
+  ctxScaleHumanSub: 'human history & generations',
+  ctxHumanLine: 'On a 300,000-year human story (Homo sapiens = 00:00, today = 24:00), this would happen at',
+  ctxHumanPct: v => `About ${v.p}% of the way through human history.`,
+  ctxHumanHours: 'Each square = 10,000 years of human history (30 squares total). Filled: time passed up to this event.',
+  ctxGens: v => `~${nfmt(v.n)} generation${v.n === 1 ? '' : 's'} ago`,
+  ctxGensNote: 'Counting ~25 years per generation.',
 });
 Object.assign(I18N.ro, {
   ctxEmptyIn: 'Nicio cauză consemnată aici încă.', ctxEmptyOut: 'Nicio consecință consemnată aici încă.', ctxThis: 'Acest eveniment',
@@ -16,6 +22,12 @@ Object.assign(I18N.ro, {
   ctxScale: 'La scara aceasta', ctxScaleSub: 'toată istoria într-o zi',
   ctxDay: 'Dacă toată istoria, de la Big Bang până azi, ar încăpea într-o singură zi, acest moment ar fi la ora', ctxDayNote: 'Miezul nopții de la capătul zilei este prezentul. O secundă ține locul a aproximativ 160 000 de ani.',
   ctxHours: 'Fiecare pătrat = o oră, cam 575 de milioane de ani. Colorat: partea din zi scursă până la acest moment.',
+  ctxScaleHumanSub: 'istoria umană și generații',
+  ctxHumanLine: 'Într-o poveste de 300.000 de ani a lui Homo sapiens (00:00 = apariție, 24:00 = azi), acest moment ar fi la ora',
+  ctxHumanPct: v => `La circa ${v.p}% din drumul parcurs de istoria umană.`,
+  ctxHumanHours: 'Fiecare pătrat = 10.000 de ani din istoria umană (30 de pătrate). Colorat: timpul scurs până la acest eveniment.',
+  ctxGens: v => `acum ~${nfmt(v.n)} ${PL(v.n, 'generație', 'generații', 'de generații')}`,
+  ctxGensNote: 'Socotind ~25 de ani pe generație.',
 });
 
 const inkOf = x => `var(--${DOMAIN[x.domains[0]].cv})`;
@@ -91,19 +103,41 @@ function neighboursHTML(e) {
 }
 
 // prehistory on a 24-hour day: 13.8 billion years ago is 00:00, now is the midnight that ends it
-const UNIVERSE = 13.8e9;
-function dayClock(y) {
-  const left = Math.max(0, NOW - y) / UNIVERSE * 86400, s = clamp(86400 - left, 0, 86400);
+const UNIVERSE = 13.8e9, HUMAN_SPAN = 300000;
+function clockText(frac) {
+  const s = clamp(frac * 86400, 0, 86400), left = 86400 - s;
   const digits = left >= 1 ? 0 : left >= .01 ? 2 : 4, f = 10 ** digits, v = Math.floor(s * f + 1e-6) / f;
   const p = n => String(n).padStart(2, '0'), sec = (v % 60).toFixed(digits);
   return { s: v, text: `${p(Math.floor(v / 3600))}:${p(Math.floor(v / 60) % 60)}:${(v % 60 < 10 ? '0' : '') + (LANG === 'ro' ? sec.replace('.', ',') : sec)}` };
 }
+function dayClock(y) {
+  return clockText(1 - Math.max(0, NOW - y) / UNIVERSE);
+}
 function scaleHTML(e) {
-  if (e.y >= -3000) return '';
-  const c = dayClock(e.y), hour = c.s / 3600;
-  const hours = hour > .1 && hour < 23 ? `<div class="day-hours" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--f:${(clamp(hour - i, 0, 1) * 100).toFixed(0)}%"></i>`).join('')}</div><p class="day-note">${t('ctxHours')}</p>` : '';
-  return `<section class="sect day" style="--k:2;--c:${inkOf(e)}"><h3>${t('ctxScale')} <span>${t('ctxScaleSub')}</span></h3>` +
-    `<p class="day-line">${t('ctxDay')} <strong>${c.text}</strong>.</p>${hours}<p class="day-note">${t('ctxDayNote')}</p></section>`;
+  const showCosmic = e.y < -3000;
+  const showHuman = e.y >= -HUMAN_SPAN && e.y <= -1000;
+  const showGens = e.y >= -HUMAN_SPAN && e.y <= NOW - 25;
+  if (!showCosmic && !showHuman && !showGens) return '';
+  let body = '';
+  if (showCosmic) {
+    const c = dayClock(e.y), hour = c.s / 3600;
+    const hours = hour > .1 && hour < 23 ? `<div class="day-hours" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--f:${(clamp(hour - i, 0, 1) * 100).toFixed(0)}%"></i>`).join('')}</div><p class="day-note">${t('ctxHours')}</p>` : '';
+    body += `<p class="day-line">${t('ctxDay')} <strong>${c.text}</strong></p>${hours}<p class="day-note">${t('ctxDayNote')}</p>`;
+  }
+  if (showHuman) {
+    const frac = clamp(1 - Math.max(0, NOW - e.y) / HUMAN_SPAN, 0, 1);
+    const hc = clockText(frac), pct = dec(frac >= 0.99 ? (frac * 100).toFixed(1) : String(Math.round(frac * 100)));
+    const blocks = frac * 30;
+    body += `<div class="human-scale${showCosmic ? ' sep' : ''}"><p class="day-line">${t('ctxHumanLine')} <strong>${hc.text}</strong></p>` +
+      `<div class="day-hours human-blocks" aria-hidden="true">${Array.from({ length: 30 }, (_, i) => `<i style="--f:${(clamp(blocks - i, 0, 1) * 100).toFixed(0)}%"></i>`).join('')}</div>` +
+      `<p class="day-note">${esc(t('ctxHumanPct', { p: pct }))} ${t('ctxHumanHours')}</p></div>`;
+  }
+  if (showGens) {
+    const gens = Math.max(1, Math.round((NOW - e.y) / 25));
+    body += `<p class="gen-line"><span class="gen-pill">${esc(t('ctxGens', { n: gens }))}</span> <span class="gen-note">${esc(t('ctxGensNote'))}</span></p>`;
+  }
+  const sub = showCosmic ? t('ctxScaleSub') : t('ctxScaleHumanSub');
+  return `<section class="sect day" style="--k:2;--c:${inkOf(e)}"><h3>${t('ctxScale')} <span>${sub}</span></h3>${body}</section>`;
 }
 
 // ← and → in the sheet walk through time; path steps and review rounds keep their own order

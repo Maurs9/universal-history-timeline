@@ -45,7 +45,7 @@
   "url": "https://en.wikipedia.org/wiki/Wallachia",
   "ro": {
    "name": "Țara Românească",
-   "short": "Valahia"
+   "short": "Țara Rom."
   }
  },
  {
@@ -1302,8 +1302,8 @@
   "kind": "empire",
   "url": "https://en.wikipedia.org/wiki/First_Bulgarian_Empire",
   "ro": {
-   "name": "Primul Țarat Bulgar",
-   "short": "Țaratul Bulgar"
+   "name": "Primul Imperiu Bulgar",
+   "short": "Imp. Bulgar"
   }
  },
  {

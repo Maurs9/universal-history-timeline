@@ -1,0 +1,1225 @@
+[
+ {
+  "id": "sappho",
+  "title": "Sappho writes lyric poetry on Lesbos",
+  "short": "Sappho",
+  "icon": "🎵",
+  "date": {
+   "year": -600
+  },
+  "label": "c. 600 BCE",
+  "domains": [
+   "languages",
+   "art"
+  ],
+  "places": [
+   "GR"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "poetry",
+   "women",
+   "Lesbos",
+   "Greece"
+  ],
+  "summary": "On the Aegean island of Lesbos, Sappho composes lyric poems written to be sung to the lyre. Unlike epic tales of war, her verses speak in a vivid first-person voice about longing, memory, weddings, friendship and love.",
+  "clue": "A poet from an Aegean island sung to the lyre; ancient writers called her the tenth Muse, though almost all her songs are lost.",
+  "significance": "She is one of the most celebrated women writers of antiquity, and her stanza form—the Sapphic stanza—is still imitated today. Alexandrian scholars collected her poems in nine books, yet only one poem survives complete; the rest remain as fragments on papyrus, including new lines published in 2014.",
+  "connections": [
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "About a century after Homer's epics, Sappho brought an intimate personal voice to Greek poetry.",
+    "note_ro": "La circa un secol după epopeile lui Homer, Sappho a adus o voce personală, intimă, în poezia greacă."
+   },
+   {
+    "id": "enheduanna",
+    "rel": "related",
+    "note": "Two early women poets remembered across millennia, one in Sumer, one in Greece.",
+    "note_ro": "Două dintre primele poete amintite peste milenii, una în Sumer, cealaltă în Grecia."
+   },
+   {
+    "id": "library-alexandria",
+    "rel": "related",
+    "note": "Scholars at Alexandria gathered and edited Sappho's poetry into nine books.",
+    "note_ro": "Învățații din Alexandria au adunat și au editat poemele lui Sappho în nouă cărți."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Sappho",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/biography/Sappho-Greek-poet"
+   },
+   {
+    "title": "Sappho",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sappho"
+   },
+   {
+    "title": "Sappho (Romanian)",
+    "publisher": "Wikipedia",
+    "url": "https://ro.wikipedia.org/wiki/Sappho"
+   }
+  ],
+  "art": "aeolic-lyre",
+  "i18n": {
+   "ro": {
+    "title": "Sappho scrie poezie lirică în Lesbos",
+    "short": "Sappho",
+    "label": "c. 600 î.Hr.",
+    "summary": "Pe insula egeeană Lesbos, Sappho compune poeme lirice menite să fie cântate la liră. Spre deosebire de epopeile despre război, versurile ei vorbesc la persoana întâi, cu o forță vie, despre dor, amintire, nunți, prietenie și iubire.",
+    "clue": "O poetă dintr-o insulă a Mării Egee, cântată la liră; autorii antici o numeau a zecea muză, deși aproape toate cântecele ei s-au pierdut.",
+    "significance": "Este una dintre cele mai admirate scriitoare ale Antichității, iar strofa ei – strofa safică – este imitată și astăzi. Învățații din Alexandria i-au adunat poemele în nouă cărți, dar un singur poem s-a păstrat întreg; restul supraviețuiesc în fragmente pe papirus, inclusiv versuri noi publicate în 2014.",
+    "tags": [
+     "poezie",
+     "femei",
+     "Lesbos",
+     "Grecia"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hypatia",
+  "title": "Hypatia teaches mathematics in Alexandria",
+  "short": "Hypatia",
+  "icon": "🔭",
+  "date": {
+   "year": 415
+  },
+  "label": "c. 415 CE (death)",
+  "domains": [
+   "science",
+   "philosophy"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "global",
+  "topics": [
+   "mathematics",
+   "astronomy",
+   "writing"
+  ],
+  "tags": [
+   "women in science",
+   "Alexandria",
+   "Neoplatonism",
+   "geometry"
+  ],
+  "summary": "In late Roman Alexandria, Hypatia—daughter of the mathematician Theon—teaches Neoplatonist philosophy, mathematics and astronomy to Christian and pagan students alike. In March 415 she is killed by a Christian mob caught up in a power struggle between the bishop Cyril and the Roman prefect Orestes.",
+  "clue": "A mathematician and philosopher in Roman Egypt, murdered by a mob during a bitter clash between bishop and governor.",
+  "significance": "She is the earliest female mathematician whose life is reasonably well documented. She helped edit and comment on classic texts, including Diophantus and Apollonius, and advised her city's elite. None of her own writings survive; her death later became a lasting symbol of the tension between learning and political or religious strife.",
+  "connections": [
+   {
+    "id": "library-alexandria",
+    "rel": "caused_by",
+    "note": "Her scholarship belonged to the late flourishing of Alexandria's intellectual tradition.",
+    "note_ro": "Activitatea ei aparține ultimului capitol al tradiției intelectuale din Alexandria."
+   },
+   {
+    "id": "euclid-elements",
+    "rel": "related",
+    "note": "Hypatia and her father Theon preserved and taught the Greek mathematical heritage stemming from Euclid.",
+    "note_ro": "Hypatia și tatăl său, Theon, au păstrat și predat moștenirea matematică greacă pornită de la Euclid."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hypatia",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/biography/Hypatia"
+   },
+   {
+    "title": "Hypatia (370–415)",
+    "publisher": "MacTutor History of Mathematics (University of St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
+   },
+   {
+    "title": "Hypatia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hypatia"
+   }
+  ],
+  "art": "brass-planisphere",
+  "i18n": {
+   "ro": {
+    "title": "Hypatia predă matematica la Alexandria",
+    "short": "Hypatia",
+    "label": "c. 415 d.Hr. (moartea)",
+    "summary": "În Alexandria romană târzie, Hypatia – fiica matematicianului Theon – predă filozofie neoplatonică, matematică și astronomie deopotrivă studenților creștini și celor păgâni. În martie 415 este ucisă de o mulțime creștină prinsă în lupta pentru putere dintre episcopul Chiril și prefectul roman Orestes.",
+    "clue": "O matematiciană și filozofă din Egiptul roman, ucisă de mulțime în timpul unui conflict aprig între episcop și guvernator.",
+    "significance": "Este prima femeie matematician a cărei viață este bine documentată. A comentat și editat texte clasice, printre care lucrările lui Diofant și Apoloniu, și i-a sfătuit pe conducătorii orașului. Nu s-a păstrat niciuna dintre scrierile ei; moartea sa a devenit un simbol durabil al tensiunii dintre cunoaștere și conflictele politice sau religioase.",
+    "tags": [
+     "femei în știință",
+     "Alexandria",
+     "neoplatonism",
+     "geometrie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "aryabhata",
+  "title": "Aryabhata writes the Aryabhatiya",
+  "short": "Aryabhatiya",
+  "icon": "📐",
+  "date": {
+   "year": 499
+  },
+  "label": "499 CE",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "IN"
+  ],
+  "scope": "global",
+  "topics": [
+   "mathematics",
+   "astronomy"
+  ],
+  "tags": [
+   "India",
+   "trigonometry",
+   "pi",
+   "astronomy"
+  ],
+  "summary": "At age 23, the Indian mathematician and astronomer Aryabhata composes the Aryabhatiya, a compact Sanskrit treatise in verse. It covers arithmetic, algebra, plane trigonometry and astronomy, giving a table of sines and an approximation of pi accurate to 3.1416.",
+  "clue": "A 23-year-old scholar in Gupta India writes in Sanskrit verse that the stars appear to move because the Earth turns on its axis.",
+  "significance": "He explained that the Moon and planets shine by reflected sunlight, argued that eclipses are caused by shadows rather than demons, and proposed Earth's daily rotation a millennium before Copernicus. Translated into Arabic in the late 8th century, his work deeply influenced Islamic and later European mathematics and astronomy.",
+  "connections": [
+   {
+    "id": "zero-brahmagupta",
+    "rel": "led_to",
+    "note": "Brahmagupta built on India's classical mathematical tradition that Aryabhata had elevated in 499 CE.",
+    "note_ro": "Brahmagupta a continuat tradiția matematică indiană clasică ridicată de Aryabhata în 499 d.Hr."
+   },
+   {
+    "id": "nalanda",
+    "rel": "related",
+    "note": "Both flourished during the Gupta golden age of learning in north-eastern India.",
+    "note_ro": "Ambele au înflorit în epoca de aur a învățăturii Gupta, în nord-estul Indiei."
+   },
+   {
+    "id": "house-of-wisdom",
+    "rel": "led_to",
+    "note": "Arabic translation of the Aryabhatiya shaped astronomical tables and sine functions in Baghdad.",
+    "note_ro": "Traducerea în arabă a lucrării „Aryabhatiya” a influențat tabelele astronomice și funcțiile sinus de la Bagdad."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Aryabhatiya",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/topic/Aryabhatiya"
+   },
+   {
+    "title": "Aryabhata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aryabhata"
+   },
+   {
+    "title": "Aryabhata and his commentators",
+    "publisher": "MacTutor History of Mathematics (University of St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-10/"
+   }
+  ],
+  "art": "aryabhata-sine",
+  "i18n": {
+   "ro": {
+    "title": "Aryabhata scrie „Aryabhatiya”",
+    "short": "Aryabhatiya",
+    "label": "499 d.Hr.",
+    "summary": "La 23 de ani, matematicianul și astronomul indian Aryabhata compune „Aryabhatiya”, un tratat concis în versuri sanscrite. Lucrarea cuprinde aritmetică, algebră, trigonometrie plană și astronomie, oferind un tabel de sinusuri și o aproximare a lui pi de 3,1416.",
+    "clue": "Un învățat de 23 de ani din India dinastiei Gupta scrie în versuri sanscrite că stelele par să se miște pentru că Pământul se rotește în jurul axei sale.",
+    "significance": "A explicat că Luna și planetele strălucesc prin lumina reflectată a Soarelui, că eclipsele sunt provocate de umbre și nu de demoni, și a propus rotația zilnică a Pământului cu un mileniu înaintea lui Copernic. Tradusă în arabă spre sfârșitul secolului al VIII-lea, opera sa a influențat adânc matematica și astronomia islamică și, ulterior, europeană.",
+    "tags": [
+     "India",
+     "trigonometrie",
+     "pi",
+     "astronomie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "volcanic-winter-536",
+  "title": "The volcanic winter of 536",
+  "short": "Volcanic winter 536",
+  "icon": "🌋",
+  "date": {
+   "year": 536
+  },
+  "label": "536 CE",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "global",
+   "europe",
+   "asia"
+  ],
+  "scope": "global",
+  "topics": [
+   "earth",
+   "farming"
+  ],
+  "tags": [
+   "climate",
+   "eruption",
+   "famine",
+   "late antiquity"
+  ],
+  "summary": "A massive volcanic eruption—followed by others in 540 and 547—throws vast veils of dust and sulfur into the stratosphere. Across the Mediterranean, Europe and China, writers describe a dimmed, bluish Sun, cold summers and failed harvests.",
+  "clue": "Contemporary chronicles report that the Sun shone without brightness for a whole year, bringing summer frost and widespread famine.",
+  "significance": "Ice cores and tree rings mark 536 as the start of one of the coldest decades in the Northern Hemisphere in 2,000 years, kicking off the Late Antique Little Ice Age. Crop failures and hunger hit societies from Ireland to China just five years before the Justinianic Plague arrived; exactly which volcanoes erupted in 536 and 540 is still debated.",
+  "connections": [
+   {
+    "id": "justinian-plague",
+    "rel": "related",
+    "note": "Plague struck populations already weakened by years of cold weather and poor harvests.",
+    "note_ro": "Ciuma a lovit populații deja slăbite de ani cu vreme rece și recolte slabe."
+   },
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "Hagia Sophia was consecrated in December 537, in the midst of the darkened skies.",
+    "note_ro": "Sfânta Sofia a fost sfințită în decembrie 537, chiar în toiul anilor cu cerul întunecat."
+   },
+   {
+    "id": "tambora",
+    "rel": "related",
+    "note": "Like Tambora in 1815, stratospheric sulfate aerosols cooled global summers and ruined crops.",
+    "note_ro": "Ca și Tambora în 1815, aerosolii de sulf din stratosferă au răcit verile și au compromis recoltele."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Volcanic winter of 536",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Volcanic_winter_of_536"
+   },
+   {
+    "title": "Silent witnesses",
+    "publisher": "University of Cambridge",
+    "url": "https://www.cam.ac.uk/stories/silent-witnesses"
+   }
+  ],
+  "art": "ash-sun",
+  "i18n": {
+   "ro": {
+    "title": "Iarna vulcanică din 536",
+    "short": "Iarna vulcanică 536",
+    "label": "536 d.Hr.",
+    "summary": "O erupție vulcanică uriașă – urmată de altele în 540 și 547 – aruncă în stratosferă straturi groase de cenușă și sulf. Din Mediterana și Europa până în China, cronicarii descriu un Soare palid, veri reci și recolte pierdute.",
+    "clue": "Cronicile vremii spun că Soarele a strălucit fără lumină un an întreg, aducând îngheț vara și foamete pe scară largă.",
+    "significance": "Carotele de gheață și inelele copacilor arată că anul 536 a deschis unul dintre cele mai reci decenii din emisfera nordică din ultimii 2.000 de ani, începutul Micii Ere Glaciare din Antichitatea târzie. Recoltele slabe și foametea au lovit societăți din Irlanda până în China cu doar cinci ani înaintea ciumei lui Iustinian; ce vulcani au erupt exact în 536 și 540 rămâne încă disputat.",
+    "tags": [
+     "climă",
+     "erupție",
+     "foamete",
+     "Antichitatea târzie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ada-lovelace",
+  "title": "Ada Lovelace publishes the first computer algorithm",
+  "short": "Ada Lovelace",
+  "icon": "🧮",
+  "date": {
+   "year": 1843
+  },
+  "label": "1843",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "computing",
+   "mathematics"
+  ],
+  "tags": [
+   "women in science",
+   "algorithm",
+   "Analytical Engine",
+   "programming"
+  ],
+  "summary": "Translating Luigi Menabrea's paper on Charles Babbage's unbuilt Analytical Engine, Ada Lovelace appends seven long notes—three times the length of the original article. Her Note G sets out a step-by-step procedure for computing Bernoulli numbers, complete with a loop.",
+  "clue": "In 1843 she wrote that a mechanical engine could weave algebraic patterns just as a Jacquard loom weaves flowers and leaves.",
+  "significance": "She is widely honoured as the first computer programmer, and historians credit her with grasping that a general-purpose machine could manipulate any symbols—music, logic or text—not just numbers. Some historians debate how much of Note G was drafted with Babbage, yet her conceptual leap anticipated modern software by a century.",
+  "connections": [
+   {
+    "id": "turing-test",
+    "rel": "led_to",
+    "note": "Her vision of a general symbol-processing machine anticipated Turing's universal computing theory.",
+    "note_ro": "Viziunea ei asupra unei mașini generale de prelucrare a simbolurilor a anticipat teoria calculului universal a lui Turing."
+   },
+   {
+    "id": "alphafold",
+    "rel": "related",
+    "note": "Almost two centuries later, algorithms moved from calculating tables to discovering protein structures.",
+    "note_ro": "După aproape două secole, algoritmii au trecut de la tabele numerice la descoperirea structurilor proteinelor."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ada Lovelace",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/biography/Ada-Lovelace"
+   },
+   {
+    "title": "Ada Lovelace | Babbage Engine",
+    "publisher": "Computer History Museum",
+    "url": "https://www.computerhistory.org/babbage/adalovelace/"
+   },
+   {
+    "title": "Note G",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Note_G"
+   }
+  ],
+  "art": "lovelace-loom",
+  "i18n": {
+   "ro": {
+    "title": "Ada Lovelace publică primul algoritm pentru calculator",
+    "short": "Ada Lovelace",
+    "label": "1843",
+    "summary": "Traducând studiul lui Luigi Menabrea despre Mașina Analitică a lui Charles Babbage, niciodată construită, Ada Lovelace adaugă șapte note ample – de trei ori mai lungi decât articolul original. Nota G prezintă o procedură pas cu pas pentru calculul numerelor lui Bernoulli, incluzând o buclă.",
+    "clue": "În 1843 a scris că o mașină mecanică ar putea țese tipare algebrice la fel cum războiul Jacquard țese flori și frunze.",
+    "significance": "Este adesea numită prima programatoare din istorie, iar istoricii îi recunosc meritul de a fi intuit că o mașină universală poate prelucra orice simboluri – muzică, logică sau text – nu doar numere. Unii cercetători dezbat cât din Nota G a fost elaborat împreună cu Babbage, dar saltul ei conceptual a anticipat software-ul modern cu un secol.",
+    "tags": [
+     "femei în știință",
+     "algoritm",
+     "Mașina Analitică",
+     "programare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "john-snow-cholera",
+  "title": "John Snow traces the Broad Street cholera outbreak",
+  "short": "Broad Street pump",
+  "icon": "💧",
+  "date": {
+   "year": 1854
+  },
+  "label": "1854",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "discovery"
+  ],
+  "tags": [
+   "epidemiology",
+   "cholera",
+   "London",
+   "sanitation"
+  ],
+  "summary": "During a deadly cholera outbreak in London's Soho district, physician John Snow plots deaths on a street map and interviews residents. The deaths cluster tightly around the Broad Street water pump; after he persuades local officials to remove its handle, the cases soon subside.",
+  "clue": "A London doctor marks deaths as bars on a street map and convinces authorities to unscrew the handle of a public water pump.",
+  "significance": "Defying the dominant miasma theory that foul air spread cholera, Snow proved—before the germ theory was widely accepted—that the disease travelled through contaminated water. His map and his 'Grand Experiment' comparing water suppliers helped found modern epidemiology and reshaped urban sanitation worldwide.",
+  "connections": [
+   {
+    "id": "pasteur",
+    "rel": "related",
+    "note": "Snow's waterborne evidence came just before Pasteur established the germ theory of disease.",
+    "note_ro": "Dovezile lui Snow privind transmiterea prin apă au venit chiar înainte ca Pasteur să fundamenteze teoria germenilor."
+   },
+   {
+    "id": "spanish-flu-1918",
+    "rel": "related",
+    "note": "The epidemiological methods Snow pioneered became essential tools for tracking later pandemics.",
+    "note_ro": "Metodele epidemiologice inaugurate de Snow au devenit unelte esențiale în urmărirea pandemiilor ulterioare."
+   }
+  ],
+  "sources": [
+   {
+    "title": "John Snow",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/biography/John-Snow-British-physician"
+   },
+   {
+    "title": "John Snow, Cholera, the Broad Street Pump; Waterborne Diseases Then and Now",
+    "publisher": "PubMed Central (NIH)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150208/"
+   },
+   {
+    "title": "1854 Broad Street cholera outbreak",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+   }
+  ],
+  "art": "cholera-pump",
+  "i18n": {
+   "ro": {
+    "title": "John Snow descoperă sursa holerei de pe Broad Street",
+    "short": "Pompa Broad Street",
+    "label": "1854",
+    "summary": "În timpul unei epidemii cumplite de holeră din cartierul londonez Soho, medicul John Snow marchează decesele pe o hartă a străzilor și stă de vorbă cu localnicii. Morțile se adună în jurul pompei de apă de pe Broad Street; după ce îi convinge pe edilii locali să-i scoată mânerul, epidemia se stinge curând.",
+    "clue": "Un doctor londonez marchează morțile cu liniuțe pe o hartă și convinge autoritățile să demonteze mânerul unei pompe publice de apă.",
+    "significance": "Împotriva teoriei dominante a miasmelor, după care aerul rău răspândea holera, Snow a demonstrat – înainte ca teoria germenilor să fie acceptată – că boala se transmitea prin apă contaminată. Harta sa și „Marele Experiment”, care a comparat furnizorii de apă, au pus bazele epidemiologiei moderne și au transformat salubritatea orașelor.",
+    "tags": [
+     "epidemiologie",
+     "holeră",
+     "Londra",
+     "sanitație"
+    ]
+   }
+  }
+ },
+ {
+  "id": "spanish-flu-1918",
+  "title": "The 1918 influenza pandemic",
+  "short": "1918 flu pandemic",
+  "icon": "😷",
+  "date": {
+   "year": 1918
+  },
+  "end": {
+   "year": 1919
+  },
+  "label": "1918–1919",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "earth"
+  ],
+  "tags": [
+   "pandemic",
+   "H1N1",
+   "public health",
+   "World War I"
+  ],
+  "summary": "An unusually deadly H1N1 influenza virus sweeps across the globe in three main waves from 1918 to 1919, sped along by troop movements at the end of World War I. It infects roughly a third of humanity and hits healthy young adults with exceptional ferocity.",
+  "clue": "Nicknamed after a neutral country whose uncensored press reported it freely, it killed more people than the war that helped spread it.",
+  "significance": "Estimates of the toll range from at least 25 million to 40–50 million deaths, with India alone losing roughly 12 million people or more. It remains the most severe pandemic of the 20th century, reshaped public-health systems and served as a sobering benchmark during COVID-19.",
+  "connections": [
+   {
+    "id": "ww1",
+    "rel": "caused_by",
+    "note": "Crowded barracks, field hospitals and wartime troop ships spread the virus across every continent.",
+    "note_ro": "Cazărmile aglomerate, spitalele de campanie și navele de trupe au răspândit virusul pe toate continentele."
+   },
+   {
+    "id": "black-death",
+    "rel": "related",
+    "note": "Another global pandemic that reshaped society, medicine and memory.",
+    "note_ro": "O altă pandemie globală care a remodelat societatea, medicina și memoria colectivă."
+   },
+   {
+    "id": "covid-19",
+    "rel": "related",
+    "note": "A century later, scientists and governments repeatedly looked back to 1918 for lessons on masks, distancing and waves.",
+    "note_ro": "Un secol mai târziu, oamenii de știință și guvernele au căutat lecții din 1918 despre măști, distanțare și valuri epidemice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Influenza pandemic of 1918–19",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/event/influenza-pandemic-of-1918-1919"
+   },
+   {
+    "title": "Spanish flu",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spanish_flu"
+   }
+  ],
+  "art": "flu-mask",
+  "i18n": {
+   "ro": {
+    "title": "Pandemia de gripă din 1918",
+    "short": "Gripa din 1918",
+    "label": "1918–1919",
+    "summary": "Un virus gripal H1N1 neobișnuit de letal străbate planeta în trei valuri principale, în 1918–1919, purtat de mișcările de trupe de la sfârșitul Primului Război Mondial. Infectează cam o treime din omenire și îi lovește neobișnuit de dur pe tinerii adulți sănătoși.",
+    "clue": "Poreclită după o țară neutră a cărei presă necenzurată a relatat liber despre ea, a ucis mai mulți oameni decât războiul care i-a grăbit răspândirea.",
+    "significance": "Estimările numărului de victime variază de la cel puțin 25 de milioane până la 40–50 de milioane de morți, numai India pierzând circa 12 milioane de oameni sau mai mult. Rămâne cea mai gravă pandemie a secolului al XX-lea, a reformat sistemele de sănătate publică și a servit drept termen de comparație în timpul pandemiei COVID-19.",
+    "tags": [
+     "pandemie",
+     "H1N1",
+     "sănătate publică",
+     "Primul Război Mondial"
+    ]
+   }
+  }
+ },
+ {
+  "id": "polio-vaccine",
+  "title": "Jonas Salk's polio vaccine is approved",
+  "short": "Polio vaccine",
+  "icon": "💉",
+  "date": {
+   "year": 1955
+  },
+  "label": "12 April 1955",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "US",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "discovery"
+  ],
+  "tags": [
+   "vaccines",
+   "polio",
+   "Jonas Salk",
+   "public health"
+  ],
+  "summary": "On 12 April 1955, following a nationwide trial involving more than a million children, Jonas Salk's inactivated polio vaccine is declared safe, effective and potent—and licensed the same day. It offers the first reliable shield against the dreaded summer outbreaks of paralysis.",
+  "clue": "Church bells rang when a killed-virus injection was declared safe after trials on over a million schoolchildren.",
+  "significance": "Along with Albert Sabin's later oral vaccine, it slashed polio cases worldwide and ended the routine fear of iron lungs and lifelong paralysis. Asked who owned the patent, Salk famously replied that the people did: 'Could you patent the sun?'",
+  "connections": [
+   {
+    "id": "jenner-vaccine",
+    "rel": "caused_by",
+    "note": "Salk's killed-virus injection continued the vaccination revolution Jenner began against smallpox.",
+    "note_ro": "Vaccinul cu virus inactivat al lui Salk a continuat revoluția vaccinării începută de Jenner împotriva variolei."
+   },
+   {
+    "id": "smallpox-eradicated",
+    "rel": "related",
+    "note": "Global vaccination campaigns eradicated smallpox and have pushed polio close to elimination.",
+    "note_ro": "Campaniile mondiale de vaccinare au eradicat variola și au adus poliomielita aproape de dispariție."
+   },
+   {
+    "id": "mrna-vaccines",
+    "rel": "related",
+    "note": "A later leap in vaccine platforms, from inactivated viruses to synthetic messenger RNA.",
+    "note_ro": "Un nou salt în tehnologia vaccinurilor, de la virusuri inactivate la ARN mesager sintetic."
+   }
+  ],
+  "sources": [
+   {
+    "title": "History of polio vaccination",
+    "publisher": "World Health Organization",
+    "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination"
+   },
+   {
+    "title": "Polio vaccine",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/science/polio-vaccine"
+   },
+   {
+    "title": "Jonas Salk and the Polio Vaccine",
+    "publisher": "Eisenhower Presidential Library",
+    "url": "https://www.eisenhowerlibrary.gov/research/online-documents/jonas-salk-and-polio-vaccine"
+   }
+  ],
+  "art": "polio-vial",
+  "i18n": {
+   "ro": {
+    "title": "Este aprobat vaccinul antipolio al lui Jonas Salk",
+    "short": "Vaccinul antipolio",
+    "label": "12 aprilie 1955",
+    "summary": "La 12 aprilie 1955, după un studiu național la care au participat peste un milion de copii, vaccinul antipolio inactivat creat de Jonas Salk este declarat sigur și eficient și primește autorizația chiar în aceeași zi. Oferă prima protecție reală împotriva temutelor epidemii estivale de paralizie.",
+    "clue": "Clopotele au bătut când un vaccin cu virus inactivat a fost declarat sigur după teste făcute pe peste un milion de elevi.",
+    "significance": "Împreună cu vaccinul oral creat ulterior de Albert Sabin, a redus dramatic cazurile de poliomielită din întreaga lume și a pus capăt fricii de „plămânii de oțel” și paralizie pe viață. Întrebat cine deține brevetul, Salk a răspuns celebru că poporul: „Poți breveta soarele?”",
+    "tags": [
+     "vaccinuri",
+     "poliomielită",
+     "Jonas Salk",
+     "sănătate publică"
+    ]
+   }
+  }
+ },
+ {
+  "id": "silent-spring",
+  "title": "Rachel Carson publishes Silent Spring",
+  "short": "Silent Spring",
+  "icon": "🐦",
+  "date": {
+   "year": 1962
+  },
+  "label": "27 September 1962",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "US",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "biology",
+   "earth",
+   "writing"
+  ],
+  "tags": [
+   "environmentalism",
+   "DDT",
+   "pesticides",
+   "women in science"
+  ],
+  "summary": "Marine biologist Rachel Carson publishes Silent Spring, documenting how widespread synthetic pesticides such as DDT build up in food chains, poison birds and fish, and threaten human health. The book opens with a chilling fable of a spring morning with no birdsong.",
+  "clue": "A marine biologist imagines a town where synthetic chemicals hush the morning birds, sparking a worldwide environmental awakening.",
+  "significance": "Despite fierce pushback from the chemical industry, the book mobilised the modern environmental movement. It led to a nationwide US ban on DDT in 1972 and helped inspire the creation of the US Environmental Protection Agency and similar bodies around the world.",
+  "connections": [
+   {
+    "id": "keeling-curve",
+    "rel": "related",
+    "note": "Alongside Keeling's CO₂ measurements, Carson showed how industrial activity alters living systems.",
+    "note_ro": "Alături de măsurătorile lui Keeling privind CO₂, Carson a arătat cum activitatea industrială alterează ecosistemele."
+   },
+   {
+    "id": "earth-summit-1992",
+    "rel": "led_to",
+    "note": "Three decades after Silent Spring, 170+ nations gathered in Rio to adopt global environmental treaties.",
+    "note_ro": "La trei decenii după „Primăvara tăcută”, peste 170 de state s-au reunit la Rio pentru tratate globale de mediu."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Silent Spring",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/topic/Silent-Spring"
+   },
+   {
+    "title": "Silent Spring",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silent_Spring"
+   }
+  ],
+  "art": "silent-bird",
+  "i18n": {
+   "ro": {
+    "title": "Rachel Carson publică „Primăvara tăcută”",
+    "short": "Silent Spring",
+    "label": "27 septembrie 1962",
+    "summary": "Biologa marină Rachel Carson publică „Silent Spring” („Primăvara tăcută”), documentând modul în care pesticidele sintetice precum DDT se acumulează în lanțurile trofice, otrăvesc păsările și peștii și amenință sănătatea oamenilor. Cartea se deschide cu o fabulă tulburătoare despre o primăvară fără cântec de păsări.",
+    "clue": "O cercetătoare marină își imaginează un oraș în care substanțele chimice au amuțit păsările, declanșând o mișcare ecologistă globală.",
+    "significance": "În pofida atacurilor dure ale industriei chimice, cartea a declanșat mișcarea ecologistă modernă. A dus la interzicerea DDT-ului în SUA în 1972 și a inspirat înființarea Agenției pentru Protecția Mediului și a unor instituții similare în întreaga lume.",
+    "tags": [
+     "ecologism",
+     "DDT",
+     "pesticide",
+     "femei în știință"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tu-youyou-artemisinin",
+  "title": "Tu Youyou isolates artemisinin against malaria",
+  "short": "Artemisinin",
+  "icon": "🌿",
+  "date": {
+   "year": 1972
+  },
+  "label": "1972",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "CN",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "chemistry"
+  ],
+  "tags": [
+   "malaria",
+   "women in science",
+   "Nobel Prize",
+   "pharmacology"
+  ],
+  "summary": "Tasked with finding a cure for drug-resistant malaria, Chinese pharmaceutical chemist Tu Youyou and her team comb through centuries-old herbal manuals. Guided by a 4th-century recipe calling for cold-water extraction of sweet wormwood (Artemisia annua), they isolate pure artemisinin in 1972.",
+  "clue": "A clue in a 1,600-year-old Chinese recipe guides a scientist to extract a malaria-fighting compound using low heat instead of boiling.",
+  "significance": "Artemisinin-based combination therapies became the global frontline treatment against malaria, saving millions of lives—especially children in Sub-Saharan Africa. Tu Youyou shared the 2015 Nobel Prize in Physiology or Medicine, becoming the first Chinese woman Nobel laureate in science.",
+  "connections": [
+   {
+    "id": "penicillin",
+    "rel": "related",
+    "note": "Like penicillin, artemisinin showed how natural compounds can yield transformative modern medicines.",
+    "note_ro": "La fel ca penicilina, artemisinina a arătat cum compușii naturali pot da naștere unor medicamente moderne salvatoare."
+   },
+   {
+    "id": "smallpox-eradicated",
+    "rel": "related",
+    "note": "Both reflect the late-20th-century push to curb deadly infectious diseases across the developing world.",
+    "note_ro": "Ambele reflectă efortul din a doua jumătate a secolului al XX-lea de a combate bolile infecțioase mortale în țările în curs de dezvoltare."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tu Youyou – Facts (Nobel Prize in Physiology or Medicine 2015)",
+    "publisher": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/"
+   },
+   {
+    "title": "The discovery of artemisinin and Nobel Prize in Physiology or Medicine",
+    "publisher": "PubMed Central (NIH)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4966551/"
+   },
+   {
+    "title": "Tu Youyou",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/biography/Tu-Youyou"
+   }
+  ],
+  "art": "wormwood-leaf",
+  "i18n": {
+   "ro": {
+    "title": "Tu Youyou izolează artemisinina împotriva malariei",
+    "short": "Artemisinina",
+    "label": "1972",
+    "summary": "Însărcinată să găsească un leac pentru malaria rezistentă la medicamente, chimista chineză Tu Youyou și echipa sa cercetează manuale vechi de plante medicinale. Ghidați de o rețetă din secolul al IV-lea care cerea extragerea la rece din pelinița dulce (Artemisia annua), izolează în 1972 artemisinina pură.",
+    "clue": "Un indiciu dintr-o rețetă chineză veche de 1.600 de ani o ajută pe o cercetătoare să extragă un compus antimalaric fără fierbere.",
+    "significance": "Terapiile combinate pe bază de artemisinină au devenit tratamentul mondial de primă linie împotriva malariei, salvând milioane de vieți, mai ales copii din Africa subsahariană. Tu Youyou a primit în 2015 Premiul Nobel pentru Fiziologie sau Medicină, fiind prima femeie chineză laureată cu Nobel pentru știință.",
+    "tags": [
+     "malarie",
+     "femei în știință",
+     "Premiul Nobel",
+     "farmacologie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hiv-aids",
+  "title": "HIV/AIDS is recognised as a global pandemic",
+  "short": "HIV/AIDS identified",
+  "icon": "🎗️",
+  "date": {
+   "year": 1981
+  },
+  "label": "1981 (HIV isolated: 1983)",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "global",
+   "US",
+   "FR",
+   "CD"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "rights"
+  ],
+  "tags": [
+   "pandemic",
+   "HIV",
+   "immunology",
+   "activism"
+  ],
+  "summary": "On 5 June 1981 the US Centers for Disease Control reports a cluster of rare pneumonia cases in Los Angeles—the first official recognition of AIDS. In 1983 French virologists Luc Montagnier and Françoise Barré-Sinoussi isolate the virus behind it, later named HIV.",
+  "clue": "A brief 1981 medical bulletin marks the start of a global crisis that would reshape immunology, public health and patient activism.",
+  "significance": "The virus spread widely before it was identified—genetic studies trace its main origin to Kinshasa, DR Congo, decades earlier—and has killed tens of millions, devastating Sub-Saharan Africa hardest. Grassroots activism forced faster drug testing and wider access to antiretrovirals, turning an almost certain death sentence into a manageable condition for those with care.",
+  "connections": [
+   {
+    "id": "smallpox-eradicated",
+    "rel": "related",
+    "note": "Only a year after smallpox was declared eradicated, a new viral pandemic emerged.",
+    "note_ro": "La doar un an după ce variola fusese declarată eradicată, a apărut o nouă pandemie virală."
+   },
+   {
+    "id": "covid-19",
+    "rel": "related",
+    "note": "Rapid surveillance, open science and vaccine equity debates echoed lessons from the AIDS response.",
+    "note_ro": "Supravegherea rapidă, știința deschisă și dezbaterile despre accesul echitabil la tratamente au reluat lecțiile răspunsului la SIDA."
+   }
+  ],
+  "sources": [
+   {
+    "title": "A Timeline of HIV and AIDS",
+    "publisher": "HIV.gov",
+    "url": "https://www.hiv.gov/hiv-basics/overview/history/hiv-and-aids-timeline"
+   },
+   {
+    "title": "History of the AIDS Crisis: A Timeline",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/science/History-of-the-AIDS-Crisis-A-Timeline"
+   },
+   {
+    "title": "History of HIV/AIDS",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/History_of_HIV/AIDS"
+   }
+  ],
+  "art": "red-ribbon",
+  "i18n": {
+   "ro": {
+    "title": "HIV/SIDA este recunoscută ca pandemie globală",
+    "short": "Identificarea HIV/SIDA",
+    "label": "1981 (HIV izolat: 1983)",
+    "summary": "La 5 iunie 1981, Centrul pentru Controlul Bolilor din SUA raportează un grup neobișnuit de cazuri rare de pneumonie la Los Angeles – prima recunoaștere oficială a SIDA. În 1983, virusologii francezi Luc Montagnier și Françoise Barré-Sinoussi izolează virusul cauzal, numit ulterior HIV.",
+    "clue": "Un scurt buletin medical din 1981 marchează începutul unei crize mondiale care a schimbat imunologia, sănătatea publică și activismul pacienților.",
+    "significance": "Virusul se răspândise deja pe scară largă înainte de a fi identificat – studiile genetice îi plasează originea principală la Kinshasa, în RD Congo, cu decenii mai devreme – și a ucis zeci de milioane de oameni, lovind cel mai dur Africa subsahariană. Activismul civic a impus testarea mai rapidă a medicamentelor și accesul la antiretrovirale, transformând o boală aproape sigur fatală într-o afecțiune controlabilă acolo unde există tratament.",
+    "tags": [
+     "pandemie",
+     "HIV",
+     "imunologie",
+     "activism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "earth-summit-1992",
+  "title": "The Rio Earth Summit creates global climate treaties",
+  "short": "Rio Earth Summit",
+  "icon": "🌎",
+  "date": {
+   "year": 1992
+  },
+  "label": "3–14 June 1992",
+  "domains": [
+   "geography",
+   "wars"
+  ],
+  "places": [
+   "BR",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "earth",
+   "states"
+  ],
+  "tags": [
+   "UNFCCC",
+   "climate diplomacy",
+   "biodiversity",
+   "Rio de Janeiro"
+  ],
+  "summary": "More than 100 heads of state gather in Rio de Janeiro for the UN Conference on Environment and Development, the largest summit of world leaders held up to that time. Countries open the UN Framework Convention on Climate Change (UNFCCC) and the Convention on Biological Diversity for signature.",
+  "clue": "In June 1992 world leaders meet in Rio de Janeiro and launch the UN treaty framework behind every annual climate summit since.",
+  "significance": "It put sustainable development, climate change and biodiversity loss firmly on the global diplomatic agenda. The UNFCCC created the annual COP negotiations that later produced the Kyoto Protocol and the Paris Agreement, though critics note that voluntary frameworks have struggled to curb rising emissions.",
+  "connections": [
+   {
+    "id": "montreal-protocol",
+    "rel": "related",
+    "note": "Success protecting the ozone layer raised hopes that a similar treaty could tackle climate change.",
+    "note_ro": "Succesul protejării stratului de ozon a aprins speranța că un tratat similar poate aborda schimbările climatice."
+   },
+   {
+    "id": "paris-agreement",
+    "rel": "led_to",
+    "note": "The Paris Agreement was negotiated inside the UNFCCC framework launched at Rio.",
+    "note_ro": "Acordul de la Paris a fost negociat în cadrul convenției UNFCCC lansate la Rio."
+   }
+  ],
+  "sources": [
+   {
+    "title": "United Nations Conference on Environment and Development, Rio de Janeiro, 1992",
+    "publisher": "United Nations",
+    "url": "https://www.un.org/en/conferences/environment/rio1992"
+   },
+   {
+    "title": "The Rio Conventions",
+    "publisher": "UNFCCC",
+    "url": "https://unfccc.int/process-and-meetings/the-rio-conventions"
+   },
+   {
+    "title": "United Nations Conference on Environment and Development",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/event/United-Nations-Conference-on-Environment-and-Development"
+   }
+  ],
+  "art": "rio-leaf",
+  "i18n": {
+   "ro": {
+    "title": "Summitul Pământului de la Rio creează tratatele globale de mediu",
+    "short": "Summitul de la Rio",
+    "label": "3–14 iunie 1992",
+    "summary": "Peste 100 de șefi de stat se reunesc la Rio de Janeiro pentru Conferința ONU privind Mediul și Dezvoltarea, cel mai mare summit de lideri mondiali organizat până atunci. Statele deschid spre semnare Convenția-cadru a ONU privind schimbările climatice (UNFCCC) și Convenția privind diversitatea biologică.",
+    "clue": "În iunie 1992, liderii lumii se întâlnesc la Rio de Janeiro și lansează cadrul tratatelor ONU din spatele tuturor summiturilor climatice anuale.",
+    "significance": "A pus dezvoltarea durabilă, schimbările climatice și pierderea biodiversității pe agenda diplomatică mondială. UNFCCC a creat negocierile anuale COP din care au rezultat Protocolul de la Kyoto și Acordul de la Paris, deși criticii observă că acordurile voluntare au frânat cu greu creșterea emisiilor.",
+    "tags": [
+     "UNFCCC",
+     "diplomație climatică",
+     "biodiversitate",
+     "Rio de Janeiro"
+    ]
+   }
+  }
+ },
+ {
+  "id": "alphafold",
+  "title": "AlphaFold solves protein structure prediction",
+  "short": "AlphaFold",
+  "icon": "🧬",
+  "date": {
+   "year": 2020
+  },
+  "label": "November 2020",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "computing",
+   "biology",
+   "discovery"
+  ],
+  "tags": [
+   "AI",
+   "proteins",
+   "Nobel Prize",
+   "structural biology"
+  ],
+  "summary": "At the CASP14 benchmark in November 2020, DeepMind's AI system AlphaFold 2 predicts the 3D shapes of proteins from their amino-acid sequences with accuracy rivalling laboratory experiments—cracking a 50-year-old grand challenge in biology.",
+  "clue": "An AI built in London predicts how microscopic strings of amino acids fold in 3D, solving a half-century-old puzzle of biology.",
+  "significance": "Work that once took months or years in a lab could now be predicted in minutes, and DeepMind released predictions for more than 200 million proteins to researchers free of charge. Demis Hassabis and John Jumper shared the 2024 Nobel Prize in Chemistry with David Baker for protein prediction and design.",
+  "connections": [
+   {
+    "id": "dna",
+    "rel": "caused_by",
+    "note": "DNA encodes the amino-acid sequences whose 3D folding AlphaFold learns to predict.",
+    "note_ro": "ADN-ul codifică secvențele de aminoacizi a căror pliere tridimensională AlphaFold învață să o prezică."
+   },
+   {
+    "id": "alphago",
+    "rel": "related",
+    "note": "Created by the same London lab, shifting deep learning from board games to core science.",
+    "note_ro": "Creat de același laborator londonez, mutând învățarea profundă de la jocuri la știința fundamentală."
+   },
+   {
+    "id": "generative-ai",
+    "rel": "related",
+    "note": "Part of the early-2020s surge in transformer-based AI across both science and everyday language.",
+    "note_ro": "Parte a avântului din anii 2020 al inteligenței artificiale bazate pe arhitectura transformer, atât în știință, cât și în limbaj."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Nobel Prize in Chemistry 2024 – Popular information",
+    "publisher": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/"
+   },
+   {
+    "title": "AlphaFold",
+    "publisher": "Google DeepMind",
+    "url": "https://deepmind.google/science/alphafold/"
+   },
+   {
+    "title": "AlphaFold",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/AlphaFold"
+   }
+  ],
+  "art": "folded-protein",
+  "i18n": {
+   "ro": {
+    "title": "AlphaFold rezolvă predicția structurii proteinelor",
+    "short": "AlphaFold",
+    "label": "noiembrie 2020",
+    "summary": "La competiția CASP14 din noiembrie 2020, sistemul de inteligență artificială AlphaFold 2 al DeepMind prezice formele 3D ale proteinelor pornind de la secvențele lor de aminoacizi, cu o precizie comparabilă cu experimentele de laborator – rezolvând o mare provocare a biologiei veche de 50 de ani.",
+    "clue": "O inteligență artificială creată la Londra prezice cum se pliază în 3D lanțuri microscopice de aminoacizi, rezolvând o enigmă biologică veche de jumătate de secol.",
+    "significance": "O muncă ce dura odinioară luni sau ani în laborator a putut fi prezisă în câteva minute, iar DeepMind a pus gratuit la dispoziția cercetătorilor structurile prezise pentru peste 200 de milioane de proteine. Demis Hassabis și John Jumper au împărțit Premiul Nobel pentru Chimie din 2024 cu David Baker pentru predicția și proiectarea proteinelor.",
+    "tags": [
+     "IA",
+     "proteine",
+     "Premiul Nobel",
+     "biologie structurală"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mrna-vaccines",
+  "title": "First mRNA vaccines are authorised",
+  "short": "mRNA vaccines",
+  "icon": "🧪",
+  "date": {
+   "year": 2020
+  },
+  "label": "2 December 2020",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "GB",
+   "DE",
+   "US",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "technology",
+   "biology"
+  ],
+  "tags": [
+   "mRNA",
+   "COVID-19",
+   "Nobel Prize",
+   "immunology"
+  ],
+  "summary": "On 2 December 2020 the UK's regulator grants emergency authorisation to the Pfizer–BioNTech COVID-19 vaccine—the first mRNA vaccine cleared for widespread human use, followed days later by US authorisations for Pfizer–BioNTech and Moderna.",
+  "clue": "Tiny lipid droplets deliver genetic instructions telling human cells to make one harmless viral protein, training the immune system in record time.",
+  "significance": "Built on decades of research—including Katalin Karikó and Drew Weissman's Nobel Prize-winning discovery on modifying mRNA so it would not trigger destructive inflammation—the vaccines were rolled out less than a year after SARS-CoV-2 was sequenced. They saved millions of lives and opened a fast, programmable platform for tackling future infections and cancers.",
+  "connections": [
+   {
+    "id": "covid-19",
+    "rel": "caused_by",
+    "note": "The COVID-19 pandemic triggered an unprecedented global push to bring mRNA vaccines to market.",
+    "note_ro": "Pandemia de COVID-19 a declanșat un efort mondial fără precedent pentru a aduce vaccinurile ARNm în uz."
+   },
+   {
+    "id": "jenner-vaccine",
+    "rel": "related",
+    "note": "Over two centuries after Jenner, immunisation shifted from weakened pathogens to digital genetic blueprints.",
+    "note_ro": "La peste două secole după Jenner, imunizarea a trecut de la agenți patogeni slăbiți la instrucțiuni genetice."
+   },
+   {
+    "id": "crispr",
+    "rel": "related",
+    "note": "Both technologies turn molecules of RNA into precise medical tools.",
+    "note_ro": "Ambele tehnologii transformă moleculele de ARN în unelte medicale de mare precizie."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Press release: The Nobel Prize in Physiology or Medicine 2023",
+    "publisher": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+   },
+   {
+    "title": "UK authorises Pfizer/BioNTech COVID-19 vaccine",
+    "publisher": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/uk-authorises-pfizer-biontech-covid-19-vaccine"
+   },
+   {
+    "title": "mRNA vaccine",
+    "publisher": "Britannica",
+    "url": "https://www.britannica.com/science/mRNA-vaccine"
+   }
+  ],
+  "art": "mrna-lipid",
+  "i18n": {
+   "ro": {
+    "title": "Sunt autorizate primele vaccinuri ARNm",
+    "short": "Vaccinuri ARNm",
+    "label": "2 decembrie 2020",
+    "summary": "La 2 decembrie 2020, autoritatea de reglementare din Marea Britanie acordă autorizație de urgență vaccinului Pfizer–BioNTech împotriva COVID-19 – primul vaccin ARNm aprobat pentru utilizare pe scară largă la oameni, urmat la câteva zile de autorizările americane pentru Pfizer–BioNTech și Moderna.",
+    "clue": "Picături minuscule de lipide livrează instrucțiuni genetice care instruiesc celulele umane să producă o singură proteină virală inofensivă, antrenând imunitatea în timp-record.",
+    "significance": "Sprijinite pe decenii de cercetare – inclusiv descoperirea lui Katalin Karikó și Drew Weissman, distinsă cu Nobel, privind modificarea ARNm pentru a nu provoca inflamații puternice – vaccinurile au ajuns la oameni la mai puțin de un an după secvențierea virusului SARS-CoV-2. Au salvat milioane de vieți și au deschis o platformă rapidă și programabilă pentru viitoare infecții și chiar cancere.",
+    "tags": [
+     "ARNm",
+     "COVID-19",
+     "Premiul Nobel",
+     "imunologie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "warming-1-5c",
+  "title": "First calendar year above 1.5 °C of warming",
+  "short": "2024 passes 1.5 °C",
+  "icon": "🌡️",
+  "date": {
+   "year": 2024
+  },
+  "label": "2024",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "global"
+  ],
+  "scope": "planetary",
+  "topics": [
+   "earth"
+  ],
+  "tags": [
+   "climate change",
+   "Paris Agreement",
+   "Copernicus",
+   "record heat"
+  ],
+  "summary": "Global climate monitors confirm 2024 as the warmest year on record and the first full calendar year above 1.5 °C of warming relative to the 1850–1900 pre-industrial average—measured at 1.55 °C by the WMO and 1.60 °C by the EU's Copernicus service.",
+  "clue": "The year global thermometers first averaged more than a degree and a half above pre-industrial levels, passing the symbolic Paris benchmark for a single year.",
+  "significance": "Driven chiefly by greenhouse-gas emissions from fossil fuels alongside a strong El Niño, the milestone does not by itself breach the Paris Agreement's 1.5 °C limit—which measures a multi-decade average—but climate scientists warn that long-term warming is closing in fast. Copernicus later recorded 2025 as the third-warmest year on record at 1.47 °C above pre-industrial levels, making 2023–2025 the first three-year span averaging over 1.5 °C.",
+  "connections": [
+   {
+    "id": "keeling-curve",
+    "rel": "caused_by",
+    "note": "Decades of steadily rising atmospheric CO₂ tracked on the Keeling curve drove the warming.",
+    "note_ro": "Deceniile de creștere constantă a CO₂ atmosferic, măsurată pe curba Keeling, au determinat încălzirea."
+   },
+   {
+    "id": "paris-agreement",
+    "rel": "related",
+    "note": "The 2015 Paris Agreement aimed to keep long-term warming well below 2 °C and pursue 1.5 °C.",
+    "note_ro": "Acordul de la Paris din 2015 își propunea să țină încălzirea pe termen lung mult sub 2 °C și să tindă spre 1,5 °C."
+   }
+  ],
+  "sources": [
+   {
+    "title": "2024 is the first year to exceed 1.5°C above pre-industrial level",
+    "publisher": "Copernicus Climate Change Service",
+    "url": "https://climate.copernicus.eu/copernicus-2024-first-year-exceed-15degc-above-pre-industrial-level"
+   },
+   {
+    "title": "WMO confirms 2024 as warmest year on record at about 1.55°C above pre-industrial level",
+    "publisher": "World Meteorological Organization",
+    "url": "https://wmo.int/media/press-release/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+   },
+   {
+    "title": "Copernicus: 2025 was the third hottest year on record",
+    "publisher": "Copernicus Climate Change Service",
+    "url": "https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record"
+   }
+  ],
+  "art": "thermometer-hot",
+  "i18n": {
+   "ro": {
+    "title": "Primul an calendaristic cu peste 1,5 °C de încălzire",
+    "short": "2024 peste 1,5 °C",
+    "label": "2024",
+    "summary": "Agențiile climatice globale confirmă anul 2024 drept cel mai cald an înregistrat vreodată și primul an calendaristic complet care depășește pragul de 1,5 °C față de media preindustrială (1850–1900): 1,55 °C potrivit OMM și 1,60 °C potrivit serviciului european Copernicus.",
+    "clue": "Anul în care termometrele globale au înregistrat pentru prima dată o medie cu peste un grad și jumătate peste nivelul preindustrial, depășind simbolic pragul de la Paris.",
+    "significance": "Determinat în principal de emisiile de gaze cu efect de seră provenite din combustibili fosili, împreună cu un fenomen El Niño puternic, pragul nu încalcă prin el însuși limita de 1,5 °C din Acordul de la Paris – care se măsoară ca medie pe mai multe decenii –, dar climatologii avertizează că încălzirea pe termen lung se apropie rapid. Copernicus a consemnat apoi anul 2025 ca al treilea cel mai cald an măsurat (+1,47 °C), astfel că 2023–2025 a devenit primul interval de trei ani cu o medie peste 1,5 °C.",
+    "tags": [
+     "schimbări climatice",
+     "Acordul de la Paris",
+     "Copernicus",
+     "record termic"
+    ]
+   }
+  }
+ }
+]

@@ -130,7 +130,9 @@ function renderChrome() {
   showLayout();
   $('[data-act=study]').setAttribute('aria-checked', String(state.study.on));
   $$('[data-theme-set]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.themeSet === state.theme)));
+  $$('[data-cal-set]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.calSet === state.cal)));
   $$('[data-lang-set]').forEach(x => x.setAttribute(x.getAttribute('role') === 'menuitemradio' ? 'aria-checked' : 'aria-pressed', String(x.dataset.langSet === LANG)));
+  if (typeof updateTourUI === 'function') updateTourUI();
 }
 // the status line changes with every pan, so screen readers hear only what filtering and searching change
 let saidMatch = null, sayT = 0;

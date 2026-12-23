@@ -79,6 +79,11 @@
         <button role="menuitemradio" data-theme-set="light" aria-checked="false" data-i="mLight">Light</button>
         <button role="menuitemradio" data-theme-set="dark" aria-checked="false" data-i="mDark">Dark</button>
         <hr>
+        <div class="m-label" data-i="mCal">Calendar</div>
+        <button role="menuitemradio" data-cal-set="ce" aria-checked="true" data-i="mCalCE">Standard (BCE / CE)</button>
+        <button role="menuitemradio" data-cal-set="he" aria-checked="false" data-i="mCalHE">Human Era (+10,000)</button>
+        <hr>
+        <button role="menuitem" data-act="tour" data-i="mTour">Play through time</button>
         <button role="menuitemcheckbox" class="only-phone" data-act="study" aria-checked="false" data-i="studyLbl">Study mode</button>
         <button role="menuitem" data-act="welcome" data-i="mWelcome">Where to begin…</button>
         <button role="menuitem" data-act="help" data-i="mHelp">Shortcuts &amp; how it works</button>
@@ -106,6 +111,7 @@
         <button data-mode="lin" aria-pressed="false" title="Equal years get equal width (L)" data-ia="title:linT" data-i="linL">Linear</button>
       </div>
       <button class="btn sm toggle" id="periodsBtn" aria-pressed="true" title="Show empires, dynasties and states as spans (P)" aria-label="Periods" data-ia="title:periodsT;aria-label:periodsBtn"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="11" height="4" rx="2"/><rect x="7" y="11" width="11" height="4" rx="2" opacity=".55"/></svg><span data-i="periodsBtn">Periods</span></button>
+      <button class="btn sm toggle" id="tourBtn" aria-pressed="false" title="Play through time" aria-label="Play through time" data-ia="title:tourPlayT;aria-label:tourPlayT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.2 16 10l-9.5 5.8Z"/></svg><span data-i="tourPlay">Play</span></button>
       <span class="readout" id="readout"></span>
       <span class="spacer"></span>
       <div class="seg zoombar" id="zoomSeg" role="group" aria-label="Zoom">

@@ -1,0 +1,895 @@
+[
+  {
+    "id": "petra-nabataea",
+    "title": "Petra and the Nabataean Kingdom",
+    "short": "Petra (Nabataea)",
+    "icon": "🏜️",
+    "date": { "year": -312 },
+    "end": { "year": 106 },
+    "label": "c. 312 BCE–106 CE",
+    "domains": ["art", "geography"],
+    "places": ["JO"],
+    "scope": "regional",
+    "topics": ["economy", "culture", "states"],
+    "tags": ["Nabataeans", "incense trade", "rock-cut architecture"],
+    "lenses": ["silk"],
+    "summary": "Between the Red Sea and the Dead Sea, the Nabataeans turn the sandstone gorge of Petra into a prosperous caravan capital controlling incense, spice and silk routes linking Arabia, Egypt and the Mediterranean. First recorded repelling a Seleucid attack in 312 BCE, the kingdom flourishes until Rome annexes it in 106 CE.",
+    "clue": "A rose-red city half-carved into desert cliffs grew rich taxing frankincense caravans and mastering hidden water channels.",
+    "significance": "Petra shows how hydraulic engineering—dams, cisterns and rock-cut aqueducts—sustained a bustling trade metropolis in an arid canyon, blending Arabian, Egyptian and Hellenistic art across ancient West Asia.",
+    "connections": [
+      {
+        "id": "alexander",
+        "rel": "caused_by",
+        "note": "Hellenistic successor kingdoms fought over the Levant and failed to capture Petra in 312 BCE.",
+        "note_ro": "Regatele elenistice succesoare au luptat pentru Levant și nu au reușit să cucerească Petra în 312 î.Hr."
+      },
+      {
+        "id": "silk-road",
+        "rel": "led_to",
+        "note": "Petra linked Arabian incense trails into the wider Eurasian overland trade network.",
+        "note_ro": "Petra a legat drumurile tămâiei din Arabia de rețeaua comercială eurasiatică mai largă."
+      },
+      {
+        "id": "aksum",
+        "rel": "related",
+        "note": "Both kingdoms prospered by connecting Red Sea maritime trade to Mediterranean demand.",
+        "note_ro": "Ambele regate au prosperat legând comerțul maritim din Marea Roșie de cererea mediteraneană."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Petra",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/326/"
+      },
+      {
+        "title": "Petra",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/place/Petra-ancient-city-Jordan"
+      }
+    ],
+    "art": "petra-treasury",
+    "i18n": {
+      "ro": {
+        "title": "Petra și Regatul Nabatean",
+        "short": "Petra (Nabateea)",
+        "label": "c. 312 î.Hr.–106 d.Hr.",
+        "summary": "Între Marea Roșie și Marea Moartă, nabateenii transformă cheile de gresie ale Petrei într-o capitală prosperă a caravanelor, care controlează drumurile tămâiei, mirodeniilor și mătăsii între Arabia, Egipt și Mediterana. Menționat pentru prima oară respingând un atac seleucid în 312 î.Hr., regatul înflorește până când Roma îl anexează în 106 d.Hr.",
+        "clue": "Un oraș roz-roșiatic, săpat pe jumătate în stâncile deșertului, s-a îmbogățit taxând caravanele cu tămâie și stăpânind canale de apă ascunse.",
+        "significance": "Petra arată cum ingineria hidraulică — baraje, cisterne și apeducte săpate în piatră — a susținut o metropolă comercială într-un canion arid, îmbinând arta arabă, egipteană și elenistică în Asia de Vest antică.",
+        "tags": ["nabateeni", "comerț cu tămâie", "arhitectură rupestră"]
+      }
+    }
+  },
+  {
+    "id": "pali-canon-aluvihare",
+    "title": "The Pali Canon is written down in Sri Lanka",
+    "short": "Pali Canon written",
+    "icon": "📜",
+    "date": { "year": -29 },
+    "label": "c. 29–17 BCE",
+    "domains": ["languages", "philosophy"],
+    "places": ["LK"],
+    "scope": "regional",
+    "topics": ["religion", "writing"],
+    "tags": ["Buddhism", "Theravada", "palm-leaf manuscripts"],
+    "lenses": ["silk"],
+    "summary": "After centuries of oral recitation, Sri Lankan monks record the Pali Canon (Tipitaka) on palm-leaf manuscripts during the reign of King Vattagamani, traditionally at Aluvihare Rock Temple. Famine, war and monastic splits threatened the lineages that had memorised the teachings.",
+    "clue": "Fearing famine and war would erase centuries of memory, monks on an Indian Ocean island inscribed Buddhist scripture onto palm leaves.",
+    "significance": "The Tipitaka is the oldest complete surviving canon of Buddhism and became the textual anchor of Theravada traditions across Sri Lanka and mainland Southeast Asia.",
+    "connections": [
+      {
+        "id": "buddha",
+        "rel": "caused_by",
+        "note": "The teachings preserved on palm leaves traced back to the Buddha's oral sermons.",
+        "note_ro": "Învățăturile păstrate pe frunze de palmier își aveau originea în predicile orale ale lui Buddha."
+      },
+      {
+        "id": "ashoka",
+        "rel": "caused_by",
+        "note": "Mauryan missions carried Buddhism from northern India to Sri Lanka two centuries earlier.",
+        "note_ro": "Misiunile mauryene au adus budismul din nordul Indiei în Sri Lanka cu două secole mai devreme."
+      },
+      {
+        "id": "nalanda",
+        "rel": "related",
+        "note": "Like Sri Lanka's monasteries, Nalanda turned oral Buddhist philosophy into written scholarship.",
+        "note_ro": "La fel ca mănăstirile din Sri Lanka, Nalanda a transformat filosofia budistă orală în erudiție scrisă."
+      },
+      {
+        "id": "bagan-anawrahta",
+        "rel": "led_to",
+        "note": "Written Pali scriptures later sustained Theravada Buddhism's spread to Pagan and mainland Southeast Asia.",
+        "note_ro": "Scripturile pali scrise au susținut ulterior răspândirea budismului theravada la Bagan și în Asia de Sud-Est continentală."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pali canon (Tipitaka)",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/topic/Tipitaka"
+      },
+      {
+        "title": "Pali Canon",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pali_Canon"
+      }
+    ],
+    "art": "palm-leaf-manuscript",
+    "i18n": {
+      "ro": {
+        "title": "Canonul pali este pus în scris în Sri Lanka",
+        "short": "Canonul pali",
+        "label": "c. 29–17 î.Hr.",
+        "summary": "După secole de transmitere orală, călugării din Sri Lanka consemnează Canonul pali (Tipitaka) pe manuscrise din frunze de palmier în timpul domniei regelui Vattagamani, tradițional la templul rupestru Aluvihare. Foametea, războiul și sciziunile monastice amenințau liniile care memoraseră învățăturile.",
+        "clue": "Temându-se că foametea și războiul vor șterge secole de memorie, călugării de pe o insulă din Oceanul Indian au inscripționat scripturile budiste pe frunze de palmier.",
+        "significance": "Tipitaka este cel mai vechi canon budist complet păstrat și a devenit ancora textuală a tradițiilor theravada din Sri Lanka și Asia de Sud-Est continentală.",
+        "tags": ["budism", "theravada", "manuscrise pe frunze de palmier"]
+      }
+    }
+  },
+  {
+    "id": "chola-expedition-1025",
+    "title": "Chola naval expeditions to Southeast Asia",
+    "short": "Chola raids (1025)",
+    "icon": "⛵",
+    "date": { "year": 1025 },
+    "label": "1025 CE",
+    "domains": ["wars", "geography"],
+    "places": ["IN", "ID", "MY", "LK"],
+    "scope": "regional",
+    "topics": ["economy", "exploration", "states"],
+    "tags": ["Chola", "Srivijaya", "Indian Ocean"],
+    "lenses": ["silk"],
+    "summary": "In 1025, Emperor Rajendra Chola I of South India sends a massive fleet across the Bay of Bengal, raiding Srivijaya's capital at Palembang and ports along the Malay Peninsula and Sumatra. The campaign targets tolls and chokepoints blocking Indian merchant guilds sailing toward Song China.",
+    "clue": "A South Indian emperor sent warships across the Bay of Bengal to break a maritime toll empire guarding the road to China.",
+    "significance": "The raids weakened Srivijaya's dominance over the Strait of Malacca and illustrate how connected the medieval Indian Ocean was—linking Tamil merchant guilds, Sumatra, the Malay Peninsula and China long before European fleets arrived.",
+    "connections": [
+      {
+        "id": "borobudur",
+        "rel": "related",
+        "note": "Both emerged from the wealthy maritime Buddhist world of Sumatra and Java.",
+        "note_ro": "Ambele au apărut în lumea maritimă budistă bogată a Sumatrei și Javei."
+      },
+      {
+        "id": "angkor-wat",
+        "rel": "related",
+        "note": "The Chola court traded and forged diplomatic ties with the Khmer Empire across the same seas.",
+        "note_ro": "Curtea Chola făcea comerț și întreținea relații diplomatice cu Imperiul Khmer peste aceleași mări."
+      },
+      {
+        "id": "malacca-sultanate",
+        "rel": "led_to",
+        "note": "Srivijaya's long decline eventually cleared the way for Malacca to rise on the same strait.",
+        "note_ro": "Declinul prelungit al Srivijayei a deschis în cele din urmă calea ridicării Malaccăi pe aceeași strâmtoare."
+      },
+      {
+        "id": "zheng-he",
+        "rel": "related",
+        "note": "Nearly four centuries later, Ming treasure fleets crossed the same strait and Indian Ocean trade lanes.",
+        "note_ro": "Aproape patru secole mai târziu, flotele comorilor Ming au traversat aceeași strâmtoare și aceleași rute ale Oceanului Indian."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Srivijaya empire",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/place/Srivijaya-empire"
+      },
+      {
+        "title": "Chola invasion of Srivijaya",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+      }
+    ],
+    "art": "chola-ship",
+    "i18n": {
+      "ro": {
+        "title": "Expedițiile navale Chola în Asia de Sud-Est",
+        "short": "Expediția Chola",
+        "label": "1025 d.Hr.",
+        "summary": "În 1025, împăratul Rajendra Chola I din sudul Indiei trimite o flotă uriașă peste Golful Bengal, atacând capitala Srivijayei de la Palembang și porturi de pe Peninsula Malay și din Sumatra. Campania vizează taxele și punctele strategice care blocau breslele negustorilor indieni în drum spre China Song.",
+        "clue": "Un împărat din sudul Indiei a trimis nave de război peste Golful Bengal pentru a sparge monopolul unui imperiu maritim care păzea drumul spre China.",
+        "significance": "Raidurile au slăbit dominația Srivijayei asupra Strâmtorii Malacca și arată cât de interconectat era Oceanul Indian medieval — legând breslele tamile, Sumatra, Peninsula Malay și China cu mult înainte de sosirea flotelor europene.",
+        "tags": ["Chola", "Srivijaya", "Oceanul Indian"]
+      }
+    }
+  },
+  {
+    "id": "bagan-anawrahta",
+    "title": "King Anawrahta founds the Pagan Empire",
+    "short": "Pagan Empire",
+    "icon": "🛕",
+    "date": { "year": 1044 },
+    "label": "1044 CE",
+    "domains": ["art", "philosophy"],
+    "places": ["MM"],
+    "scope": "regional",
+    "topics": ["religion", "states", "culture"],
+    "tags": ["Bagan", "Myanmar", "Theravada Buddhism"],
+    "summary": "When Anawrahta takes the throne of Pagan (Bagan) in 1044, he transforms a small Irrawaddy city-state into the first unified Burmese empire. He adopts Theravada Buddhism, builds extensive irrigation works and initiates a temple-building boom that lasts into the 13th century.",
+    "clue": "On a bend of the Irrawaddy River, a king unified a kingdom and sparked the construction of thousands of brick Buddhist stupas and temples.",
+    "significance": "Pagan shaped Myanmar's language, script and Buddhist culture for a millennium, leaving one of Asia's most extraordinary sacred architectural landscapes.",
+    "connections": [
+      {
+        "id": "pali-canon-aluvihare",
+        "rel": "caused_by",
+        "note": "Anawrahta promoted the written Theravada Pali tradition preserved in Sri Lanka and among the Mon.",
+        "note_ro": "Anawrahta a promovat tradiția scrisă theravada pali, păstrată în Sri Lanka și în rândul poporului mon."
+      },
+      {
+        "id": "angkor-wat",
+        "rel": "related",
+        "note": "Pagan and the Khmer Empire were contemporary monumental civilizations of mainland Southeast Asia.",
+        "note_ro": "Bagan și Imperiul Khmer au fost civilizații monumentale contemporane din Asia de Sud-Est continentală."
+      },
+      {
+        "id": "mongol-empire",
+        "rel": "related",
+        "note": "Late-13th-century Mongol invasions helped fracture the Pagan Empire.",
+        "note_ro": "Invaziile mongole de la sfârșitul secolului al XIII-lea au contribuit la destrămarea Imperiului Bagan."
+      },
+      {
+        "id": "sukhothai-thai-script",
+        "rel": "led_to",
+        "note": "As Pagan weakened in the late 13th century, Tai kingdoms such as Sukhothai emerged across its eastern frontier.",
+        "note_ro": "Pe măsură ce Baganul a slăbit la sfârșitul secolului al XIII-lea, regate tai precum Sukhothai s-au ridicat la granița lui estică."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bagan",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1588/"
+      },
+      {
+        "title": "Anawrahta",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/biography/Anawrahta"
+      }
+    ],
+    "art": "bagan-stupa",
+    "i18n": {
+      "ro": {
+        "title": "Regele Anawrahta întemeiază Imperiul Bagan",
+        "short": "Imperiul Bagan",
+        "label": "1044 d.Hr.",
+        "summary": "Când Anawrahta urcă pe tronul din Pagan (Bagan) în 1044, transformă un mic oraș-stat de pe râul Irrawaddy în primul imperiu birmanez unificat. Adoptă budismul theravada, construiește ample lucrări de irigații și pornește un val de construcții de temple care durează până în secolul al XIII-lea.",
+        "clue": "Într-o curbă a râului Irrawaddy, un rege a unificat un regat și a declanșat ridicarea a mii de stupe și temple budiste din cărămidă.",
+        "significance": "Baganul a modelat limba, scrierea și cultura budistă a Myanmarului pentru un mileniu, lăsând unul dintre cele mai impresionante peisaje sacre din Asia.",
+        "tags": ["Bagan", "Myanmar", "budism theravada"]
+      }
+    }
+  },
+  {
+    "id": "sukhothai-thai-script",
+    "title": "Sukhothai and the Thai script",
+    "short": "Thai script (Sukhothai)",
+    "icon": "🪨",
+    "date": { "year": 1283 },
+    "label": "c. 1283–1292 CE",
+    "domains": ["languages"],
+    "places": ["TH"],
+    "scope": "national",
+    "topics": ["writing", "states", "culture"],
+    "tags": ["Sukhothai", "Thailand", "alphabet"],
+    "summary": "King Ramkhamhaeng of the Sukhothai Kingdom is traditionally credited with adapting Indic and Khmer scripts into the Thai writing system around 1283. The famous stone inscription linked to his reign (commonly dated to 1292) describes a prosperous trade-oriented Buddhist state.",
+    "clue": "A four-sided stone pillar in a medieval Southeast Asian kingdom records both a new alphabet and a ruler's vision of a plentiful realm.",
+    "significance": "Sukhothai laid the foundation for Thailand's written language, art and royal culture; its script evolved into the Thai alphabet still used by tens of millions of people today.",
+    "connections": [
+      {
+        "id": "bagan-anawrahta",
+        "rel": "caused_by",
+        "note": "Regional power shifts as Pagan declined allowed Sukhothai to grow into a major Tai polity.",
+        "note_ro": "Schimbările de putere din regiune pe măsură ce Baganul decădea au permis regatului Sukhothai să devină un stat tai important."
+      },
+      {
+        "id": "angkor-wat",
+        "rel": "related",
+        "note": "Early Thai script adapted elements from the Old Khmer script developed under Angkor.",
+        "note_ro": "Scrierea thai timpurie a adaptat elemente din scrierea khmeră veche dezvoltată sub Angkor."
+      },
+      {
+        "id": "lan-xang",
+        "rel": "related",
+        "note": "Sukhothai and neighbouring Lan Xang shared Theravada Buddhism and closely related Tai languages and scripts.",
+        "note_ro": "Sukhothai și vecinul Lan Xang împărtășeau budismul theravada, precum și limbi și scrieri tai înrudite."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The King Ram Khamhaeng Inscription",
+        "publisher": "UNESCO Memory of the World",
+        "url": "https://www.unesco.org/en/memory-world/king-ram-khamhaeng-inscription"
+      },
+      {
+        "title": "Ramkhamhaeng",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/biography/Ramkhamhaeng"
+      }
+    ],
+    "art": "thai-stele",
+    "i18n": {
+      "ro": {
+        "title": "Sukhothai și scrierea thai",
+        "short": "Scrierea thai",
+        "label": "c. 1283–1292 d.Hr.",
+        "summary": "Regelui Ramkhamhaeng al regatului Sukhothai îi este atribuită în mod tradițional adaptarea scrierilor indice și khmere în sistemul de scriere thai în jurul anului 1283. Celebra inscripție în piatră asociată domniei sale (datată de regulă în 1292) descrie un stat budist prosper, orientat spre comerț.",
+        "clue": "Un stâlp de piatră cu patru fețe dintr-un regat medieval din Asia de Sud-Est păstrează atât un alfabet nou, cât și viziunea unui domnitor despre o țară îmbelșugată.",
+        "significance": "Sukhothai a pus bazele limbii scrise, artei și culturii regale ale Thailandei; scrierea sa a evoluat în alfabetul thai folosit și astăzi de zeci de milioane de oameni.",
+        "tags": ["Sukhothai", "Thailanda", "alfabet"]
+      }
+    }
+  },
+  {
+    "id": "lan-xang",
+    "title": "Fa Ngum founds the Kingdom of Lan Xang",
+    "short": "Kingdom of Lan Xang",
+    "icon": "🐘",
+    "date": { "year": 1353 },
+    "end": { "year": 1707 },
+    "label": "1353–1707 CE",
+    "domains": ["wars", "philosophy"],
+    "places": ["LA"],
+    "scope": "regional",
+    "topics": ["states", "religion"],
+    "tags": ["Laos", "Buddhism", "Mekong"],
+    "summary": "Raised in exile at Angkor, Prince Fa Ngum unites rival Lao principalities along the Mekong River in 1353 to found Lan Xang—'the Land of a Million Elephants'. Embracing Theravada Buddhism, the kingdom remains a major inland power for three and a half centuries.",
+    "clue": "Backed by Khmer allies, a prince united river valleys along the Mekong into a kingdom nicknamed 'the Land of a Million Elephants'.",
+    "significance": "Lan Xang was the first unified Lao state, linking mainland Southeast Asia's overland trade corridors with Buddhist temples, chronicles and legal traditions that underpin modern Laos.",
+    "connections": [
+      {
+        "id": "angkor-wat",
+        "rel": "related",
+        "note": "Exiled at Angkor, Fa Ngum won Khmer support and brought Buddhist prestige northward to the Mekong.",
+        "note_ro": "Exilat la Angkor, Fa Ngum a câștigat sprijin khmer și a adus prestigiul budist spre nord, pe Mekong."
+      },
+      {
+        "id": "sukhothai-thai-script",
+        "rel": "related",
+        "note": "Lan Xang belonged to the same interconnected Tai-Lao Buddhist world as Sukhothai.",
+        "note_ro": "Lan Xang aparținea aceleiași lumi budiste tai-lao interconectate ca Sukhothai."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fa Ngum",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/biography/Fa-Ngum"
+      },
+      {
+        "title": "Lan Xang",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lan_Xang"
+      }
+    ],
+    "art": "lan-xang-elephants",
+    "i18n": {
+      "ro": {
+        "title": "Fa Ngum întemeiază Regatul Lan Xang",
+        "short": "Regatul Lan Xang",
+        "label": "1353–1707 d.Hr.",
+        "summary": "Crescut în exil la Angkor, prințul Fa Ngum unește principatele lao rivale de-a lungul fluviului Mekong în 1353 pentru a întemeia Lan Xang — „Țara unui milion de elefanți”. Îmbrățișând budismul theravada, regatul rămâne o mare putere continentală timp de trei secole și jumătate.",
+        "clue": "Sprijinit de aliați khmeri, un prinț a unit văile de pe Mekong într-un regat supranumit „Țara unui milion de elefanți”.",
+        "significance": "Lan Xang a fost primul stat lao unificat, legând coridoarele comerciale din interiorul Asiei de Sud-Est cu temple, cronici și tradiții juridice budiste care stau la baza Laosului modern.",
+        "tags": ["Laos", "budism", "Mekong"]
+      }
+    }
+  },
+  {
+    "id": "malacca-sultanate",
+    "title": "The Sultanate of Malacca rises on the strait",
+    "short": "Malacca Sultanate",
+    "icon": "⚓",
+    "date": { "year": 1400 },
+    "end": { "year": 1511 },
+    "label": "c. 1400–1511",
+    "domains": ["geography"],
+    "places": ["MY"],
+    "scope": "regional",
+    "topics": ["economy", "exploration", "states"],
+    "tags": ["Malacca", "Maritime Silk Road", "Islam"],
+    "lenses": ["silk"],
+    "summary": "Founded around 1400 along the narrow strait between Sumatra and the Malay Peninsula, Malacca grows into the busiest spice and textile entrepôt in Asia. Merchants from Arabia, India, Java and China time their voyages to the monsoons while the sultanate spreads Malay culture and Islam across the archipelago.",
+    "clue": "One sheltered harbour where two monsoon winds met became the richest spice tollgate between India and China before Portuguese cannons arrived.",
+    "significance": "For a century Malacca was the hinge of the Maritime Silk Road, forging Malay as a regional lingua franca and drawing European empires—Portugal in 1511, then the Dutch—into Southeast Asia.",
+    "connections": [
+      {
+        "id": "chola-expedition-1025",
+        "rel": "caused_by",
+        "note": "Malacca rose on the same vital strait that earlier Srivijaya and Chola fleets had contested.",
+        "note_ro": "Malacca s-a ridicat pe aceeași strâmtoare vitală pe care și-o disputaseră mai devreme flotele Srivijaya și Chola."
+      },
+      {
+        "id": "zheng-he",
+        "rel": "related",
+        "note": "Ming China granted diplomatic protection and made Malacca a regular stop on Zheng He's voyages.",
+        "note_ro": "China Ming a oferit protecție diplomatică și a făcut din Malacca o escală obișnuită în călătoriile lui Zheng He."
+      },
+      {
+        "id": "vasco-da-gama",
+        "rel": "related",
+        "note": "Portugal's new sea route around Africa soon brought warships to seize Malacca in 1511.",
+        "note_ro": "Noua rută maritimă a Portugaliei în jurul Africii a adus curând nave de război care au cucerit Malacca în 1511."
+      },
+      {
+        "id": "singapore-1819",
+        "rel": "led_to",
+        "note": "Centuries later, British traders built a rival free port further down the same strait at Singapore.",
+        "note_ro": "Secole mai târziu, negustorii britanici au construit un port liber rival mai jos pe aceeași strâmtoare, la Singapore."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sultanate of Malacca",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/place/sultanate-of-Malacca"
+      },
+      {
+        "title": "Malacca Sultanate",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malacca_Sultanate"
+      }
+    ],
+    "art": "malacca-junk",
+    "i18n": {
+      "ro": {
+        "title": "Sultanatul Malacca se ridică pe strâmtoare",
+        "short": "Sultanatul Malacca",
+        "label": "c. 1400–1511",
+        "summary": "Întemeiat în jurul anului 1400 pe strâmtoarea îngustă dintre Sumatra și Peninsula Malay, Malacca devine cel mai aglomerat port de schimb pentru mirodenii și textile din Asia. Negustori din Arabia, India, Java și China își potrivesc călătoriile după musoni, în timp ce sultanatul răspândește cultura malay și islamul în arhipelag.",
+        "clue": "Un port adăpostit unde se întâlneau două vânturi musonice a devenit cea mai bogată poartă a mirodeniilor între India și China înainte de sosirea tunurilor portugheze.",
+        "significance": "Timp de un secol, Malacca a fost balamaua Drumului Maritim al Mătăsii, transformând limba malay în lingua franca regională și atrăgând imperiile europene — Portugalia în 1511, apoi Olanda — în Asia de Sud-Est.",
+        "tags": ["Malacca", "Drumul Maritim al Mătăsii", "islam"]
+      }
+    }
+  },
+  {
+    "id": "omani-muscat-1650",
+    "title": "Oman expels Portugal from Muscat",
+    "short": "Oman takes Muscat",
+    "icon": "🏰",
+    "date": { "year": 1650 },
+    "label": "1650",
+    "domains": ["wars", "geography"],
+    "places": ["OM"],
+    "scope": "regional",
+    "topics": ["economy", "exploration", "states"],
+    "tags": ["Oman", "Indian Ocean", "Ya'rubid dynasty"],
+    "lenses": ["silk"],
+    "summary": "Under Imam Sultan ibn Sayf of the Ya'rubid dynasty, Omani forces capture the Portuguese fortresses of Muscat in 1650, ending more than 140 years of Portuguese control on Oman's coast. Oman quickly builds a blue-water fleet that pushes Portugal out of East African ports too.",
+    "clue": "After nearly a century and a half of foreign forts guarding its harbour, an Arabian imamate recaptured Muscat and turned the tables across the Indian Ocean.",
+    "significance": "The 1650 victory launched an Omani maritime empire spanning the Gulf of Oman and the Swahili coast, reshaping Indian Ocean trade between Arabia, India and East Africa.",
+    "connections": [
+      {
+        "id": "vasco-da-gama",
+        "rel": "caused_by",
+        "note": "Portuguese entry into the Indian Ocean led to the 1507 seizure of Muscat that Oman reversed in 1650.",
+        "note_ro": "Intrarea portughezilor în Oceanul Indian a dus la cucerirea Muscatului în 1507, răsturnată de Oman în 1650."
+      },
+      {
+        "id": "kilwa",
+        "rel": "related",
+        "note": "Following 1650, Omani fleets replaced Portuguese garrisons along the Swahili coast south toward Kilwa and Zanzibar.",
+        "note_ro": "După 1650, flotele omaneze au înlocuit garnizoanele portugheze de-a lungul coastei swahili, spre sud, către Kilwa și Zanzibar."
+      },
+      {
+        "id": "voc",
+        "rel": "related",
+        "note": "Oman fought Portugal at the same time Dutch fleets were eroding Portuguese power further east.",
+        "note_ro": "Omanul lupta împotriva Portugaliei în același timp în care flotele olandeze măcinau puterea portugheză mai spre est."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oman — The early period (Portuguese and Persian invasions)",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/place/Oman/The-early-period"
+      },
+      {
+        "title": "Siege of Muscat (1650)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Muscat_(1650)"
+      }
+    ],
+    "art": "omani-dhow",
+    "i18n": {
+      "ro": {
+        "title": "Omanul îi alungă pe portughezi din Muscat",
+        "short": "Muscatul (1650)",
+        "label": "1650",
+        "summary": "Sub imamul Sultan ibn Sayf din dinastia Ya'rubidă, forțele omaneze cuceresc fortărețele portugheze din Muscat în 1650, punând capăt celor peste 140 de ani de stăpânire portugheză pe coasta Omanului. Omanul își construiește rapid o flotă oceanică ce îi împinge pe portughezi și din porturile Africii de Est.",
+        "clue": "După aproape un secol și jumătate de forturi străine care îi păzeau portul, un imamat arab a recucerit Muscatul și a schimbat raportul de forțe în Oceanul Indian.",
+        "significance": "Victoria din 1650 a lansat un imperiu maritim omanez ce se întindea din Golful Oman până pe coasta swahili, remodelând comerțul dintre Arabia, India și Africa de Est.",
+        "tags": ["Oman", "Oceanul Indian", "dinastia Ya'rubidă"]
+      }
+    }
+  },
+  {
+    "id": "singapore-1819",
+    "title": "Founding of modern Singapore",
+    "short": "Singapore (1819)",
+    "icon": "🏙️",
+    "date": { "year": 1819 },
+    "label": "1819",
+    "domains": ["geography"],
+    "places": ["SG"],
+    "scope": "regional",
+    "topics": ["economy", "exploration", "states"],
+    "tags": ["free port", "British Empire", "Malacca Strait"],
+    "lenses": ["silk"],
+    "summary": "In early 1819, Stamford Raffles of the British East India Company signs a treaty with Sultan Hussein Shah and Temenggong Abdul Rahman to establish a trading post at Singapore. Operated as a duty-free port, it rapidly draws merchants from China, India, the Malay world and Europe.",
+    "clue": "A tax-free British trading post signed at the tip of the Malay Peninsula bypassed Dutch tolls and grew into one of Asia's great shipping hubs.",
+    "significance": "Singapore anchored British imperial trade between India and China during the 19th century and laid the groundwork for the modern global port and financial centre at the southern mouth of the Strait of Malacca.",
+    "connections": [
+      {
+        "id": "malacca-sultanate",
+        "rel": "caused_by",
+        "note": "Like Malacca four centuries earlier, Singapore thrived by sitting at the narrow hinge between the Indian Ocean and South China Sea.",
+        "note_ro": "La fel ca Malacca cu patru secole mai devreme, Singapore a prosperat aflându-se în punctul îngust dintre Oceanul Indian și Marea Chinei de Sud."
+      },
+      {
+        "id": "voc",
+        "rel": "related",
+        "note": "Britain created Singapore specifically to bypass Dutch trade dominance inherited from the VOC.",
+        "note_ro": "Marea Britanie a creat Singapore tocmai pentru a ocoli dominația comercială olandeză moștenită de la VOC."
+      },
+      {
+        "id": "opium-war",
+        "rel": "led_to",
+        "note": "Singapore served as a key British staging port for trade and naval operations bound for China.",
+        "note_ro": "Singapore a servit drept port britanic cheie de escală pentru comerțul și operațiunile navale către China."
+      },
+      {
+        "id": "suez-canal",
+        "rel": "related",
+        "note": "When Suez opened in 1869, steamships pouring through the canal supercharged Singapore's importance.",
+        "note_ro": "Când Canalul Suez s-a deschis în 1869, navele cu aburi au amplificat uriaș importanța portului Singapore."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sir Stamford Raffles",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/biography/Stamford-Raffles"
+      },
+      {
+        "title": "1819 Singapore Treaty",
+        "publisher": "National Library Board Singapore",
+        "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=92bb56f0-e821-40d1-bd8c-cf8fa7e7f172"
+      }
+    ],
+    "art": "singapore-port",
+    "i18n": {
+      "ro": {
+        "title": "Fondarea orașului modern Singapore",
+        "short": "Singapore (1819)",
+        "label": "1819",
+        "summary": "La începutul anului 1819, Stamford Raffles, reprezentant al Companiei Britanice a Indiilor de Est, semnează un tratat cu sultanul Hussein Shah și Temenggong Abdul Rahman pentru a înființa un punct comercial la Singapore. Organizat ca port liber de taxe, acesta atrage rapid negustori din China, India, lumea malay și Europa.",
+        "clue": "Un port comercial britanic fără taxe vamale, înființat la vârful Peninsulei Malay, a ocolit taxele olandeze și a devenit unul dintre marile noduri maritime ale Asiei.",
+        "significance": "Singapore a ancorat comerțul imperial britanic dintre India și China în secolul al XIX-lea și a pus bazele portului global și centrului financiar modern de la ieșirea sudică a Strâmtorii Malacca.",
+        "tags": ["port liber", "Imperiul Britanic", "Strâmtoarea Malacca"]
+      }
+    }
+  },
+  {
+    "id": "bengali-language-1952",
+    "title": "The Bengali Language Movement",
+    "short": "Bengali Movement",
+    "icon": "🕊️",
+    "date": { "year": 1952 },
+    "label": "21 February 1952",
+    "domains": ["languages", "wars"],
+    "places": ["BD"],
+    "scope": "national",
+    "topics": ["writing", "rights"],
+    "tags": ["Bengali", "mother language", "Bangladesh"],
+    "summary": "On 21 February 1952, police open fire on students in Dhaka protesting Pakistan's decision to make Urdu its sole national language, sidelining Bengali spoken by most people in East Bengal. The movement secures official status for Bengali in 1956 and fuels the push toward Bangladesh's independence in 1971.",
+    "clue": "Student demonstrators killed in Dhaka while defending the right to use their mother tongue inspired a global UN observance held every 21 February.",
+    "significance": "In 1999 UNESCO proclaimed 21 February as International Mother Language Day to honour the Bengali Language Movement and promote linguistic diversity worldwide.",
+    "connections": [
+      {
+        "id": "indian-independence",
+        "rel": "caused_by",
+        "note": "The 1947 Partition joined Urdu-speaking leadership in West Pakistan with Bengali-majority East Bengal.",
+        "note_ro": "Împărțirea din 1947 a unit conducerea vorbitoare de urdu din Pakistanul de Vest cu Bengalul de Est, majoritar bengalez."
+      },
+      {
+        "id": "udhr",
+        "rel": "related",
+        "note": "The protest echoed the post-1948 language of equal cultural and civil rights without discrimination.",
+        "note_ro": "Protestul a ecouat principiile de după 1948 privind drepturile culturale și civile egale, fără discriminare."
+      },
+      {
+        "id": "bandung-1955",
+        "rel": "related",
+        "note": "Newly independent Asian nations struggled with uniting diverse languages and identities after colonial rule.",
+        "note_ro": "Noile state asiatice independente se confruntau cu unirea diverselor limbi și identități după era colonială."
+      }
+    ],
+    "sources": [
+      {
+        "title": "International Mother Language Day",
+        "publisher": "UNESCO",
+        "url": "https://www.unesco.org/en/days/mother-language"
+      },
+      {
+        "title": "Bengali language movement",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bengali_language_movement"
+      }
+    ],
+    "art": "shaheed-minar",
+    "i18n": {
+      "ro": {
+        "title": "Mișcarea pentru limba bengaleză",
+        "short": "Limba bengaleză",
+        "label": "21 februarie 1952",
+        "summary": "La 21 februarie 1952, poliția deschide focul asupra studenților din Dhaka care protestează împotriva deciziei Pakistanului de a impune urdu ca unică limbă națională, marginalizând bengaleza vorbită de majoritatea locuitorilor din Bengalul de Est. Mișcarea obține statut oficial pentru bengaleză în 1956 și alimentează drumul spre independența Bangladeshului din 1971.",
+        "clue": "Studenții uciși la Dhaka în timp ce își apărau dreptul de a folosi limba maternă au inspirat o zi internațională ONU celebrată în fiecare an pe 21 februarie.",
+        "significance": "În 1999, UNESCO a proclamat 21 februarie Ziua Internațională a Limbii Materne, în onoarea mișcării bengaleze și pentru promovarea diversității lingvistice în întreaga lume.",
+        "tags": ["bengaleză", "limbă maternă", "Bangladesh"]
+      }
+    }
+  },
+  {
+    "id": "dien-bien-phu",
+    "title": "Battle of Điện Biên Phủ",
+    "short": "Điện Biên Phủ",
+    "icon": "⛰️",
+    "date": { "year": 1954 },
+    "label": "13 March – 7 May 1954",
+    "domains": ["wars"],
+    "places": ["VN", "FR"],
+    "scope": "regional",
+    "topics": ["states", "rights"],
+    "tags": ["Vietnam", "decolonisation", "First Indochina War"],
+    "summary": "From March to May 1954, Việt Minh forces commanded by Võ Nguyên Giáp haul heavy artillery by hand up steep hills surrounding a fortified French valley garrison at Điện Biên Phủ. The French surrender after 56 days, ending the First Indochina War and accelerating France's exit from Vietnam.",
+    "clue": "Artillery dragged up jungle mountains overlooking a remote valley forced a European colonial army to surrender in May 1954.",
+    "significance": "Điện Biên Phủ was a decisive turning point in global decolonisation, showing that a peasant-based anti-colonial movement could defeat a modern Western army—yet the ensuing Geneva partition also set the stage for the Vietnam War.",
+    "connections": [
+      {
+        "id": "indian-independence",
+        "rel": "related",
+        "note": "Part of the same post-1945 wave dismantling European empires across Asia.",
+        "note_ro": "Parte din același val de după 1945 care a destrămat imperiile europene din Asia."
+      },
+      {
+        "id": "prc-1949",
+        "rel": "caused_by",
+        "note": "Chinese military aid and artillery helped the Việt Minh supply the siege.",
+        "note_ro": "Ajutorul militar și artileria din China au ajutat forțele Việt Minh să susțină asediul."
+      },
+      {
+        "id": "bandung-1955",
+        "rel": "led_to",
+        "note": "Victory over French rule energised anti-colonial leaders gathering in Bandung the next year.",
+        "note_ro": "Victoria asupra dominației franceze i-a încurajat pe liderii anticoloniali reuniți la Bandung anul următor."
+      },
+      {
+        "id": "year-of-africa",
+        "rel": "led_to",
+        "note": "France's defeat in Indochina deepened political pressure on its remaining colonial empire in Africa.",
+        "note_ro": "Înfrângerea Franței în Indochina a accentuat presiunea politică asupra restului imperiului său colonial din Africa."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Battle of Dien Bien Phu",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Dien-Bien-Phu"
+      },
+      {
+        "title": "Battle of Dien Bien Phu",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
+      }
+    ],
+    "art": "valley-artillery",
+    "i18n": {
+      "ro": {
+        "title": "Bătălia de la Điện Biên Phủ",
+        "short": "Điện Biên Phủ",
+        "label": "13 martie – 7 mai 1954",
+        "summary": "Din martie până în mai 1954, forțele Việt Minh comandate de Võ Nguyên Giáp urcă cu mâna artilerie grea pe dealurile abrupte care înconjoară o garnizoană franceză fortificată în valea de la Điện Biên Phủ. Francezii capitulează după 56 de zile, încheind Primul Război din Indochina și grăbind retragerea Franței din Vietnam.",
+        "clue": "Artileria trasă pe munți acoperiți de junglă deasupra unei văi izolate a silit o armată colonială europeană să capituleze în mai 1954.",
+        "significance": "Điện Biên Phủ a fost un moment decisiv al decolonizării globale, arătând că o mișcare anticolonială putea învinge o armată occidentală modernă — dar împărțirea stabilită apoi la Geneva a pregătit terenul pentru Războiul din Vietnam.",
+        "tags": ["Vietnam", "decolonizare", "Primul Război din Indochina"]
+      }
+    }
+  },
+  {
+    "id": "bandung-1955",
+    "title": "The Bandung Conference",
+    "short": "Bandung (1955)",
+    "icon": "🌐",
+    "date": { "year": 1955 },
+    "label": "18–24 April 1955",
+    "domains": ["wars", "philosophy"],
+    "places": ["ID", "IN", "EG", "CN"],
+    "scope": "global",
+    "topics": ["states", "rights"],
+    "tags": ["Non-Aligned Movement", "decolonisation", "Cold War"],
+    "lenses": ["silk"],
+    "summary": "Delegates from 29 newly independent Asian and African states—representing more than half the world's population—meet in Bandung, Indonesia, in April 1955. Hosted by Sukarno with leaders such as Nehru, Nasser and Zhou Enlai, the summit condemns colonialism and lays out ten principles of peaceful coexistence.",
+    "clue": "Twenty-nine Asian and African nations met on Java in 1955 to demand independence and a voice outside the Cold War blocs.",
+    "significance": "Bandung forged Afro-Asian solidarity and helped inspire the Non-Aligned Movement, giving the Global South a collective diplomatic platform during the height of the Cold War.",
+    "connections": [
+      {
+        "id": "indian-independence",
+        "rel": "caused_by",
+        "note": "Independent India's prime minister Jawaharlal Nehru was one of Bandung's key conveners.",
+        "note_ro": "Prim-ministrul Indiei independente, Jawaharlal Nehru, a fost unul dintre principalii inițiatori ai conferinței de la Bandung."
+      },
+      {
+        "id": "dien-bien-phu",
+        "rel": "caused_by",
+        "note": "France's defeat a year earlier sharpened Asian and African calls to end all colonial rule.",
+        "note_ro": "Înfrângerea Franței cu un an înainte a întărit apelurile asiatice și africane de a pune capăt dominației coloniale."
+      },
+      {
+        "id": "ghana-independence",
+        "rel": "led_to",
+        "note": "Kwame Nkrumah drew on Bandung's solidarity as Ghana won independence two years later.",
+        "note_ro": "Kwame Nkrumah s-a inspirat din solidaritatea de la Bandung când Ghana și-a câștigat independența doi ani mai târziu."
+      },
+      {
+        "id": "year-of-africa",
+        "rel": "led_to",
+        "note": "Bandung's anti-colonial principles fed into the wave of African independences in 1960.",
+        "note_ro": "Principiile anticoloniale de la Bandung au alimentat valul de independențe africane din 1960."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bandung Conference",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/event/Bandung-Conference"
+      },
+      {
+        "title": "Bandung Conference",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bandung_Conference"
+      }
+    ],
+    "art": "bandung-globe",
+    "i18n": {
+      "ro": {
+        "title": "Conferința de la Bandung",
+        "short": "Bandung (1955)",
+        "label": "18–24 aprilie 1955",
+        "summary": "Delegați din 29 de state asiatice și africane recent independente — reprezentând peste jumătate din populația lumii — se reunesc la Bandung, în Indonezia, în aprilie 1955. Găzduit de Sukarno împreună cu lideri precum Nehru, Nasser și Zhou Enlai, summitul condamnă colonialismul și formulează zece principii ale coexistenței pașnice.",
+        "clue": "Douăzeci și nouă de națiuni asiatice și africane s-au întâlnit pe Java în 1955 pentru a cere independență și o voce proprie în afara blocurilor Războiului Rece.",
+        "significance": "Bandung a întărit solidaritatea afro-asiatică și a inspirat Mișcarea de Nealiniere, oferind Sudului Global o platformă diplomatică comună în plin Război Rece.",
+        "tags": ["Mișcarea de Nealiniere", "decolonizare", "Războiul Rece"]
+      }
+    }
+  },
+  {
+    "id": "uae-formation-1971",
+    "title": "Formation of the United Arab Emirates",
+    "short": "UAE formed",
+    "icon": "🏙️",
+    "date": { "year": 1971 },
+    "label": "2 December 1971",
+    "domains": ["wars", "geography"],
+    "places": ["AE"],
+    "scope": "national",
+    "topics": ["states", "economy"],
+    "tags": ["Persian Gulf", "federation", "oil"],
+    "lenses": ["silk"],
+    "summary": "Following Britain's withdrawal from the Gulf, six Trucial States—Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain and Fujairah—unite on 2 December 1971 to form the United Arab Emirates, led by Sheikh Zayed bin Sultan Al Nahyan. Ras Al Khaimah joins as the seventh emirate in February 1972.",
+    "clue": "Six small Gulf sheikhdoms joined under one flag in December 1971 as Britain pulled out, soon joined by a seventh.",
+    "significance": "Using vast oil revenues to transform former pearling and trading towns into global aviation, logistics and finance hubs, the UAE became a major node of the modern Gulf and New Silk Roads economy.",
+    "connections": [
+      {
+        "id": "omani-muscat-1650",
+        "rel": "related",
+        "note": "Gulf maritime networks long linked the Trucial Coast to Oman and the wider Indian Ocean.",
+        "note_ro": "Rețelele maritime din Golf au legat mult timp Coasta Trucială de Oman și de Oceanul Indian."
+      },
+      {
+        "id": "persian-oil-1908",
+        "rel": "related",
+        "note": "Oil discoveries across the Gulf transformed the region's economy and geopolitics throughout the 20th century.",
+        "note_ro": "Descoperirile petroliere din Golf au transformat economia și geopolitica regiunii pe tot parcursul secolului XX."
+      },
+      {
+        "id": "belt-and-road",
+        "rel": "related",
+        "note": "Today the Emirates act as a central transit and financial hub connecting China, Europe and Africa.",
+        "note_ro": "Astăzi, Emiratele funcționează ca un nod central de tranzit și finanțe între China, Europa și Africa."
+      }
+    ],
+    "sources": [
+      {
+        "title": "United Arab Emirates",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/place/United-Arab-Emirates"
+      },
+      {
+        "title": "Foundation of the United Arab Emirates",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Foundation_of_the_United_Arab_Emirates"
+      }
+    ],
+    "art": "uae-pearl-tower",
+    "i18n": {
+      "ro": {
+        "title": "Formarea Emiratelor Arabe Unite",
+        "short": "EAU (1971)",
+        "label": "2 decembrie 1971",
+        "summary": "După retragerea Marii Britanii din Golf, șase dintre statele truce — Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain și Fujairah — se unesc la 2 decembrie 1971 pentru a forma Emiratele Arabe Unite, sub conducerea șeicului Zayed bin Sultan Al Nahyan. Ras Al Khaimah se alătură ca al șaptelea emirat în februarie 1972.",
+        "clue": "Șase mici șeicate din Golf s-au unit sub același steag în decembrie 1971, la retragerea britanicilor, fiind urmate curând de un al șaptelea.",
+        "significance": "Folosind veniturile uriașe din petrol pentru a transforma foste orașe ale pescuitorilor de perle și negustorilor în noduri globale de aviație, logistică și finanțe, EAU au devenit un pilon al economiei moderne din Golf și al Noilor Drumuri ale Mătăsii.",
+        "tags": ["Golful Persic", "federație", "petrol"]
+      }
+    }
+  },
+  {
+    "id": "taiwan-democratization-1987",
+    "title": "Taiwan lifts martial law",
+    "short": "Taiwan martial law ends",
+    "icon": "🗳️",
+    "date": { "year": 1987 },
+    "label": "15 July 1987",
+    "domains": ["wars", "philosophy"],
+    "places": ["TW"],
+    "scope": "national",
+    "topics": ["rights", "states"],
+    "tags": ["Taiwan", "democracy", "civil liberties"],
+    "summary": "On 15 July 1987, President Chiang Ching-kuo lifts 38 years of martial law on Taiwan, ending the longest unbroken period of martial law in modern history up to that time. Under growing civic pressure, opposition parties, independent newspapers and free speech legalise rapidly, leading to direct presidential elections in 1996.",
+    "clue": "After 38 years of bans on opposition parties and free presses, a presidential decree opened the peaceful path to democracy on an East Asian island.",
+    "significance": "The lifting of martial law turned an authoritarian Cold War frontline state into one of Asia's most vibrant democracies while Taiwan simultaneously grew into a cornerstone of the global electronics and semiconductor economy.",
+    "connections": [
+      {
+        "id": "prc-1949",
+        "rel": "caused_by",
+        "note": "Martial law began in May 1949 during the Chinese Civil War that split the mainland and Taiwan.",
+        "note_ro": "Legea marțială a început în mai 1949, în timpul Războiului Civil Chinez care a separat continentul de Taiwan."
+      },
+      {
+        "id": "udhr",
+        "rel": "related",
+        "note": "Ending martial law restored rights to assembly, press and political association championed in the 1948 declaration.",
+        "note_ro": "Ridicarea legii marțiale a restabilit drepturile la întrunire, presă și asociere politică proclamate în declarația din 1948."
+      },
+      {
+        "id": "berlin-wall",
+        "rel": "related",
+        "note": "Part of the late-1980s global wave of democratic transitions across Asia and Eastern Europe.",
+        "note_ro": "Parte din valul global al tranzițiilor democratice de la sfârșitul anilor 1980 în Asia și Europa de Est."
+      },
+      {
+        "id": "microprocessor",
+        "rel": "related",
+        "note": "The same year, 1987, saw Taiwan launch the semiconductor foundry model that powers modern chips.",
+        "note_ro": "În același an, 1987, Taiwanul a lansat modelul fabricii de semiconductori care stă la baza cipurilor moderne."
+      }
+    ],
+    "sources": [
+      {
+        "title": "White Terror (Taiwan)",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/event/White-Terror-Taiwan"
+      },
+      {
+        "title": "Martial law in Taiwan",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Martial_law_in_Taiwan"
+      }
+    ],
+    "art": "taiwan-ballot",
+    "i18n": {
+      "ro": {
+        "title": "Taiwanul ridică legea marțială",
+        "short": "Taiwan (1987)",
+        "label": "15 iulie 1987",
+        "summary": "La 15 iulie 1987, președintele Chiang Ching-kuo ridică legea marțială aflată în vigoare timp de 38 de ani în Taiwan, încheind una dintre cele mai lungi perioade neîntrerupte de lege marțială din istoria modernă. Sub presiunea societății civile, partidele de opoziție, presa independentă și libera exprimare sunt legalizate rapid, ducând la alegeri prezidențiale directe în 1996.",
+        "clue": "După 38 de ani de interdicții asupra opoziției și presei libere, un decret prezidențial a deschis calea pașnică spre democrație pe o insulă din Asia de Est.",
+        "significance": "Ridicarea legii marțiale a transformat un stat autoritar aflat în linia întâi a Războiului Rece într-una dintre cele mai active democrații ale Asiei, în timp ce Taiwanul a devenit un pilon al industriei mondiale de electronice și semiconductori.",
+        "tags": ["Taiwan", "democrație", "libertăți civile"]
+      }
+    }
+  }
+]

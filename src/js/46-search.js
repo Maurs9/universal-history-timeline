@@ -72,17 +72,18 @@ function parseQuery(raw) {
   let q = fold(raw).trim(); if (!q) return null;
   const terms = [], years = [];
   let century = null, corrected = false;
-  const bce = /(^|\s|\d)(i\.\s?hr\.?|i\.?hr\.?|bce|bc)(?=\s|$)/.test(q);
-  if (bce) q = q.replace(/(\s|\d)?(i\.\s?hr\.?|i\.?hr\.?|bce|bc)(?=\s|$)/g, '$1');
-  const cm = q.match(/\bsec(?:olul|\.)?\s*(?:al[\s-]+)?([ivx]+|\d{1,2})(?:[\s-]*lea)?(?![a-z0-9])/) || q.match(/\b(\d{1,2})(?:st|nd|rd|th)?[\s-]+century\b/);
+  const cm = q.match(/\bsec(?:olul|\.)?\s*(?:al[\s-]+)?([ivx]+|\d{1,2})(?:[\s-]*lea)?(?:\s*(i\.\s?hr\.?|i\.?hr\.?|bce|bc)(?=\s|$))?(?![a-z0-9])/)
+    || q.match(/\b(\d{1,2})(?:st|nd|rd|th)?[\s-]+century\b(?:\s*(i\.\s?hr\.?|i\.?hr\.?|bce|bc)(?=\s|$))?/);
   if (cm) {
     const n = /\d/.test(cm[1]) ? +cm[1] : romanNum(cm[1]);
-    if (n) { century = bce ? [-100 * n, -100 * (n - 1) - 1] : [100 * (n - 1) + 1, 100 * n]; q = q.replace(cm[0], ' '); }
+    if (n) { century = cm[2] ? [-100 * n, -100 * (n - 1) - 1] : [100 * (n - 1) + 1, 100 * n]; q = q.replace(cm[0], ' '); }
   }
+  q = q.replace(/\b(\d+)\s*(?:i\.\s?hr\.?|i\.?hr\.?|bce|bc)(?=\s|$)/g, (_, y) => { years.push(-y); return ' '; });
+  q = q.replace(/(^|\s)(?:i\.\s?hr\.?|i\.?hr\.?|bce|bc)(?=\s|$)/g, '$1');
   let words = q.split(/[^a-z0-9]+/).filter(Boolean);
   if (words.length > 1) words = words.filter(w => !STOP.has(w));
   for (const w of words) {
-    if (/^\d{3,4}$/.test(w) || bce && /^\d+$/.test(w)) { years.push(bce ? -w : +w); continue; }
+    if (/^\d{3,4}$/.test(w)) { years.push(+w); continue; }
     const place = placeCode(w), stem = stemOf(w);
     let alts = place || stem === w ? [' ' + w] : [' ' + w, ' ' + stem];
     const inPlace = e => place && (CONT[place] ? e._cont.has(place) : e.places.includes(place));

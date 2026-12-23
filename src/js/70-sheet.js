@@ -114,7 +114,8 @@ function duringHTML(e, h) {
 function titleBlock(e, h) {
   const title = h.t ? `<h2 class="card-title" id="pullTitle"><span class="sr-only">${t('hiddenCard')}. </span><span class="hidden-bar" style="width:${Math.min(16, Math.max(6, e.title.length * .55)).toFixed(1)}em" aria-hidden="true"></span></h2>`
     : `<h2 class="card-title" id="pullTitle">${esc(e.title)}</h2>`;
-  const date = h.d ? `<p class="card-date"><span class="hidden-bar" style="width:7em" aria-hidden="true"></span><span class="sr-only">${t('dateHidden')}</span></p>` : `<p class="card-date">${esc(longDate(e))}</p>`;
+  const alt = isHE() && e.y >= -10000 ? ` <span class="card-date-alt">(${esc(stdLongDate(e))})</span>` : '';
+  const date = h.d ? `<p class="card-date"><span class="hidden-bar" style="width:7em" aria-hidden="true"></span><span class="sr-only">${t('dateHidden')}</span></p>` : `<p class="card-date">${esc(longDate(e))}${alt}</p>`;
   const body = h.t ? `<p class="card-clue"><b>${t('clue')}</b>${esc(e.clue || redact(e.summary, e.title))}</p>` : `<p class="card-summary">${esc(e.summary)}</p>`;
   const guess = h.d ? `<div class="guess"><label for="guessIn">${t('guessLbl')}</label><input id="guessIn" autocomplete="off" placeholder="${t('guessPh')}" value="${esc(pull.guess)}"></div>` : '';
   const result = pull.revealed && pull.guess ? guessResult(e) : '';

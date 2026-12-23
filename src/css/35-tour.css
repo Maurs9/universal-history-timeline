@@ -1,0 +1,23 @@
+/* ---------- time tour HUD (93-tour.js) ---------- */
+#tourBtn .ico{fill:currentColor}
+.tour-hud{position:absolute;left:50%;bottom:44px;z-index:38;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:calc(100% - 24px);padding:6px 8px 6px 6px;
+  border:1px solid var(--line);border-radius:999px;background:var(--surface);box-shadow:var(--shadow-lg);animation:rise var(--t2) var(--e-out)}
+.tour-hud .tour-toggle,.tour-hud .tour-toggle[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.tour-hud .tour-toggle:hover,.tour-hud .tour-toggle[aria-pressed=true]:hover{background:color-mix(in oklab,var(--ink) 86%,var(--surface));border-color:var(--ink)}
+.tour-toggle .ico{width:16px;height:16px;fill:currentColor}
+.tour-date{min-width:86px;padding:0 4px;font-size:14px;font-weight:600;text-align:center;color:var(--ink);white-space:nowrap}
+.tour-spd{padding:2px;gap:1px}
+.tour-spd button{height:28px;padding:0 9px;font-size:13px;font-weight:600}
+.tour-stop{width:32px;height:32px;font-size:20px;line-height:1;color:var(--ink-2)}
+@media (max-width:1366px){
+  #tourBtn span{display:none}#tourBtn{width:34px;padding:0;justify-content:center}
+}
+@media (max-width:560px){
+  .toolbar>#tourBtn{display:none}
+  .stage.opts .toolbar>#tourBtn{display:inline-flex;order:2;width:auto;padding:0 14px}
+  .stage.opts #tourBtn span{display:inline}
+  .tour-hud{bottom:36px;gap:6px;padding:6px}
+  .tour-date{min-width:68px;font-size:13px}
+  .tour-spd button{height:36px;padding:0 8px}
+  .tour-toggle,.tour-stop{width:38px;height:38px}
+}

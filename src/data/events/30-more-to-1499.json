@@ -474,7 +474,7 @@
    {
     "title": "Hatshepsut",
     "publisher": "Digital Egypt, University College London",
-    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt//chronology/hatshepsut.html"
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/hatshepsut.html"
    },
    {
     "title": "The Temple of Hatshepsut",
@@ -556,7 +556,7 @@
    {
     "title": "Akhenaten: The Mysteries of Religious Revolution",
     "publisher": "American Research Center in Egypt",
-    "url": "https://arce.org/?p=2454"
+    "url": "https://arce.org/resource/akhenaten-mysteries-religious-revolution/"
    }
   ],
   "art": "aten-rays",
@@ -643,7 +643,7 @@
    {
     "title": "Replica of Peace Treaty between Hattusilis and Ramses II",
     "publisher": "United Nations Gifts",
-    "url": "https://www.un.org/ungifts/node/615"
+    "url": "https://www.un.org/ungifts/en/replica-peace-treaty-between-hattusilis-and-ramses-ii"
    }
   ],
   "art": "two-seal-treaty",
@@ -1154,7 +1154,7 @@
     "id": "cyrus-persia",
     "rel": "related",
     "note": "His stories of Cyrus shaped the European image of Persia for centuries.",
-    "note_ro": "Povestirile lui despre Cyrus au modelat secole la rând imaginea Europei despre Persia."
+    "note_ro": "Povestirile lui despre Cirus au modelat secole la rând imaginea Europei despre Persia."
    },
    {
     "id": "homer",
@@ -2384,7 +2384,7 @@
    {
     "title": "Nine centuries of history",
     "publisher": "University of Bologna",
-    "url": "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history/nine-centuries-of-history"
+    "url": "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history"
    },
    {
     "title": "University of Bologna",
@@ -2549,7 +2549,7 @@
    {
     "title": "Rock-Hewn Churches, Lalibela",
     "publisher": "UNESCO World Heritage Centre",
-    "url": "https://whc.unesco.org/ES/list/18"
+    "url": "https://whc.unesco.org/en/list/18"
    }
   ],
   "art": "rock-church",
@@ -2689,7 +2689,7 @@
     "id": "mongol-empire",
     "rel": "caused_by",
     "note": "The westward campaign of the empire that Genghis Khan’s successors ruled.",
-    "note_ro": "Campania spre apus a imperiului condus de urmașii lui Ginghis Han."
+    "note_ro": "Campania spre apus a imperiului condus de urmașii lui Ginghis-Han."
    },
    {
     "id": "marco-polo",
@@ -2723,7 +2723,7 @@
     "label": "1241–1242",
     "summary": "În 1241, armatele mongole pătrund în Regatul Ungariei, din care făcea parte atunci și Transilvania, trecând prin pasurile Carpaților în martie, iar pe 11 aprilie zdrobesc armata regelui Béla al IV-lea la Mohi. Orașe și sate sunt pustiite până la retragerea invadatorilor, în 1242.",
     "clue": "Călăreți veniți din Răsăritul îndepărtat sfărâmă în aprilie oastea unui rege și pleacă în anul următor.",
-    "significance": "Estimările pun pierderile regatului la 15–25% din populație, iar la câmpie multe așezări au fost șterse de pe fața pământului. În Transilvania, invazia a distrus sistemul militar care păzise flancul de răsărit al regatului. Șocul a arătat cât de puține erau cetățile de piatră, iar reformele lui Béla al IV-lea au adus un val de construcții fortificate. Nu se știe sigur de ce au plecat mongolii: este invocată adesea moartea marelui han Ögedei, dar pot fi contat și o revoltă a cumanilor, pierderile, asediile grele și lipsa pășunilor.",
+    "significance": "Estimările pun pierderile regatului la 15–25% din populație, iar la câmpie multe așezări au fost șterse de pe fața pământului. În Transilvania, invazia a distrus sistemul militar care păzise flancul de răsărit al regatului. Șocul a arătat cât de puține erau cetățile de piatră, iar reformele lui Béla al IV-lea au adus un val de construcții fortificate. Nu se știe sigur de ce au plecat mongolii: este invocată adesea moartea marelui han Ögedei, dar ar fi putut conta și o revoltă a cumanilor, pierderile, asediile grele și lipsa pășunilor.",
     "tags": [
      "mongoli",
      "Transilvania",
@@ -3108,7 +3108,7 @@
     "id": "hagia-sophia",
     "rel": "related",
     "note": "The bull of excommunication was laid on the altar of Hagia Sophia.",
-    "note_ro": "Bula de excomunicare a fost depusă pe altarul Sfintei Sofii."
+    "note_ro": "Bula de excomunicare a fost depusă pe altarul Sfintei Sofia."
    },
    {
     "id": "baptism-of-rus",
@@ -3147,7 +3147,7 @@
     "title": "Marea Schismă dintre Răsărit și Apus",
     "short": "Marea Schismă",
     "label": "1054",
-    "summary": "În 1054, trimișii papei Leon al IX-lea depun pe altarul Sfintei Sofii o bulă de excomunicare împotriva patriarhului Constantinopolului, Mihail Cerularie, care răspunde excomunicându-i pe aceștia. Disputa privește autoritatea papei, o expresie adăugată în Crez și pâinea folosită la împărtășanie.",
+    "summary": "În 1054, trimișii papei Leon al IX-lea depun pe altarul Sfintei Sofia o bulă de excomunicare împotriva patriarhului Constantinopolului, Mihail Cerularie, care răspunde excomunicându-i pe aceștia. Disputa privește autoritatea papei, o expresie adăugată în Crez și pâinea folosită la împărtășanie.",
     "clue": "Niște soli lasă o scrisoare pe altarul unei mari biserici, iar două jumătăți ale creștinătății o iau pe drumuri diferite.",
     "significance": "Data a devenit simbolul despărțirii dintre Biserica Catolică și cea Ortodoxă, deși cele două se îndepărtau de secole, iar ruptura s-a adâncit abia mai târziu, mai ales după ce cruciații au prădat Constantinopolul în 1204. În 1965, papa Paul al VI-lea și patriarhul Atenagora I au ridicat excomunicările din 1054, dar comuniunea nu a fost refăcută.",
     "tags": [
@@ -3312,7 +3312,7 @@
     "label": "1202",
     "summary": "În 1202, Leonardo din Pisa, numit Fibonacci, încheie o carte de calcul scrisă în latină. Copil fiind, la Bugia, astăzi Béjaïa, în Algeria, învățase să socotească cu nouă cifre indiene și cu semnul pentru zero. Le arată negustorilor cum să le folosească la prețuri, câștiguri și schimb de bani și propune celebra problemă a iepurilor care se înmulțesc.",
     "clue": "Fiul unui negustor îi arată Europei cum să numere cu zece semne și pune o problemă despre iepuri.",
-    "significance": "Cartea a ajutat la răspândirea cifrelor hindu-arabe în Europa, unde obișnuite erau cifrele romane și abacul. Schimbarea a fost lentă: s-a încheiat abia în secolul al XVI-lea, grăbită de tipar. Șirul de numere din problema iepurilor, cunoscut cu mult înainte în India, poartă astăzi numele lui Fibonacci.",
+    "significance": "Cartea a ajutat la răspândirea cifrelor indo-arabe în Europa, unde obișnuite erau cifrele romane și abacul. Schimbarea a fost lentă: s-a încheiat abia în secolul al XVI-lea, grăbită de tipar. Șirul de numere din problema iepurilor, cunoscut cu mult înainte în India, poartă astăzi numele lui Fibonacci.",
     "tags": [
      "Fibonacci",
      "cifre",
