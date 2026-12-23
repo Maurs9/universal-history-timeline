@@ -4,6 +4,7 @@
 
 - `node build.mjs` writes `index.html` (commit it with the source change); `--check` fails if it is stale.
 - `node test/validate.mjs` checks events, links, periods and paths. `node test/smoke.mjs` drives the page in Chromium (Playwright).
+- `npm test` runs the build check and every `test/*.mjs`, as CI does. `test/unit.mjs` reaches inside the app through a hook that relies on the script ending with `init();` and `})();`.
 - `node tools/pictosheet.mjs out.png key…` draws pictograms on a contact sheet. Look at every new one.
 
 ## Source layout

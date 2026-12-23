@@ -11,7 +11,7 @@ const css = readdirSync(join(src, 'css')).sort().map(f => readFileSync(join(src,
 const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1200, height: 800 } });
 p.on('pageerror', e => console.error('PAGE ERROR', e.message));
 await p.setContent(`<html data-theme="light"><style>${css}
-body{display:grid!important;grid-template-columns:repeat(6,1fr);gap:14px;padding:14px;overflow:visible!important;height:auto!important}figure{margin:0;text-align:center;font:13px sans-serif;color:var(--science)}figure svg{width:140px;height:140px}figure svg+svg{width:36px;height:36px}</style><body></body></html>`);
+body{display:grid!important;grid-template-areas:none!important;grid-template-rows:none!important;grid-auto-rows:max-content!important;grid-template-columns:repeat(6,1fr)!important;gap:18px;padding:18px;overflow:visible!important;height:auto!important;background:var(--surface)!important}figure{margin:0;display:flex;flex-wrap:wrap;gap:12px;align-items:end;font:13px sans-serif;color:var(--science)}figure>.b{width:130px;height:130px}figure>.m{width:40px;height:40px}figcaption{width:100%;color:var(--ink)}</style><body></body></html>`);
 await p.addScriptTag({ content: `const DOMAINS=[];const hashIdx=s=>[...s].reduce((a,c)=>a+c.charCodeAt(0),0);${js}
-document.body.innerHTML=${JSON.stringify(keys)}.map(k=>'<figure>'+picto(k)+picto(k)+'<figcaption>'+k+(PG[k]?'':' MISSING')+'</figcaption></figure>').join('')` });
+document.body.innerHTML=${JSON.stringify(keys)}.map(k=>'<figure><div class="b">'+picto(k)+'</div><div class="m">'+picto(k)+'</div><figcaption>'+k+(PG[k]?'':' MISSING')+'</figcaption></figure>').join('')` });
 await p.screenshot({ path: out, fullPage: true }); await b.close();

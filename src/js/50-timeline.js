@@ -206,7 +206,8 @@ function renderStacks() {
     b.setAttribute('aria-label', n === 1 ? (hidesTitle() ? t('openHidden') : t('openX', { x: g.items[0].e.title })) : t('tallyAria', { n, d: DOMAIN[g.row.key].short, y: hidesDate() ? '' : fmtYear(mid.y) }));
     b.title = n === 1 ? (hidesTitle() ? t('hiddenCard') : g.items[0].e.title) : t('tallyTitle', { n });
     if (n > 1) { b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', String(peekFrom === b)); } else { b.removeAttribute('aria-haspopup'); b.removeAttribute('aria-expanded'); }
-    const cx = (g.x0 + g.x1) / 2, y = g.row.top + g.row.tallyCy - 13;
+    // near today a long tally would run off the chart, so it slides left to stay whole
+    const mid0 = (g.x0 + g.x1) / 2, cx = g.x1 <= GEO.w ? Math.min(mid0, GEO.w - tallyW(n) / 2 - 10) : mid0, y = g.row.top + g.row.tallyCy - 13;
     b.style.transform = `translate(calc(${cx.toFixed(1)}px - 50%),${y.toFixed(1)}px)`;
   }
   for (const [k, b] of stackPool) if (!keep.has(k)) { b.remove(); stackPool.delete(k); }
