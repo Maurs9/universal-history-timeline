@@ -9,7 +9,7 @@ const check = (name, ok, extra = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} $
 for (const [name, viewport] of [['desktop', { width: 1440, height: 900 }], ['phone', { width: 390, height: 844 }]]) for (const lang of ['en', 'ro']) {
   const ctx = await b.newContext({ viewport, locale: lang === 'ro' ? 'ro-RO' : 'en-GB' }), p = await ctx.newPage(), errs = [], tag = `${name}/${lang}`;
   p.on('pageerror', e => errs.push(e.message)); p.on('console', m => ['error', 'warning'].includes(m.type()) && errs.push(m.text()));
-  await p.goto(url); await p.waitForSelector('#cards .ev');
+  await p.goto(url); await p.waitForSelector("#cards .ev", { timeout: 8000 });
   check(`${tag} draws events`, await p.locator('#cards .ev').count() > 5);
   check(`${tag} no sideways scroll`, await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   for (const v of ['index', 'map', 'drawer']) { await p.click(`[data-view=${v}]`); await p.waitForTimeout(250); }
