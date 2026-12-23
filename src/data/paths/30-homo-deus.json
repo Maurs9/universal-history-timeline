@@ -1,0 +1,421 @@
+{
+ "id": "homo-deus",
+ "title": "From Sapiens to Homo Deus: information, power and AI",
+ "title_ro": "De la Sapiens la Homo Deus: informație, putere și IA",
+ "intro": "Inspired by Yuval Noah Harari's Nexus and Homo Deus, this path follows information networks from stories and clay tablets to algorithms and AI, then asks what humanity will do next. The notes are ours; read the books.",
+ "intro_ro": "Inspirat de cărțile Nexus și Homo Deus ale lui Yuval Noah Harari, acest traseu urmărește rețelele de informație de la povești și tăblițe de lut la algoritmi și IA, apoi întreabă ce va face omenirea în continuare. Notele sunt ale noastre; citește cărțile.",
+ "source": {
+  "title": "Nexus: A Brief History of Information Networks from the Stone Age to AI",
+  "url": "https://en.wikipedia.org/wiki/Nexus:_A_Brief_History_of_Information_Networks_from_the_Stone_Age_to_AI"
+ },
+ "steps": [
+  {
+   "id": "lion-man",
+   "chapter": "Stories and documents",
+   "chapter_ro": "Povești și documente",
+   "note": "The Sapiens story ends with a question; this one starts again with stories. A carved lion-headed figure shows minds sharing imagined beings, the first information network.",
+   "note_ro": "Povestea Sapiens se încheie cu o întrebare; aceasta reîncepe cu poveștile. O figurină cu cap de leu arată minți care împart ființe imaginare: prima rețea de informație.",
+   "think": {
+    "c": "significance",
+    "q": "Harari starts again with shared fictions. Why might a small ivory figure matter for understanding today's information networks?",
+    "q_ro": "Harari pornește din nou de la ficțiunile împărtășite. De ce ar conta o mică figurină de fildeș pentru a înțelege rețelele de informații de azi?"
+   }
+  },
+  {
+   "id": "cuneiform",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Stories bind strangers, but memory fails at counting taxes and debts. In Sumer, scribes pressed marks into clay, and records began to outlive the people who made them.",
+   "note_ro": "Poveștile leagă străini, dar memoria nu face față taxelor și datoriilor. În Sumer, scribii au imprimat semne în lut, iar evidențele au început să le supraviețuiască autorilor.",
+   "think": {
+    "c": "continuity",
+    "q": "Stories bound people through memory; clay tablets through records. What changed when lists replaced remembering, and what didn't?",
+    "q_ro": "Poveștile îi legau pe oameni prin memorie, tăblițele de lut prin evidențe. Ce s-a schimbat când listele au înlocuit amintirea și ce nu?"
+   }
+  },
+  {
+   "id": "gilgamesh",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Writing soon carried more than receipts. Gilgamesh's quest for immortality became one of the first written stories, a theme that returns at the end of this path.",
+   "note_ro": "Scrisul a purtat curând mai mult decât chitanțe. Căutarea nemuririi de către Ghilgameș a devenit una dintre primele povești scrise, temă care revine la finalul acestui traseu.",
+   "think": {
+    "c": "evidence",
+    "q": "Gilgamesh survives on broken tablets copied over a thousand years. How do scholars piece together one story from such fragments?",
+    "q_ro": "Epopeea lui Ghilgameș s-a păstrat pe tăblițe sparte, copiate de-a lungul a o mie de ani. Cum reconstituie cercetătorii o singură poveste din astfel de fragmente?"
+   }
+  },
+  {
+   "id": "hammurabi",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Documents also create order. Carved on stone, Hammurabi's laws turned royal will into a fixed public text, binding judges and subjects across an empire.",
+   "note_ro": "Documentele creează și ordine. Săpate în piatră, legile lui Hammurabi au transformat voința regelui într-un text public fix, care obliga judecători și supuși dintr-un întreg imperiu.",
+   "think": {
+    "c": "perspective",
+    "q": "The stone law code was public, yet few could read it. How might a slave, a merchant and a judge each have experienced it?",
+    "q_ro": "Codul de legi în piatră era public, dar puțini știau să-l citească. Cum l-ar fi trăit un sclav, un negustor și un judecător?"
+   }
+  },
+  {
+   "id": "library-alexandria",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Documents pile up and must be organised. Alexandria tried to collect every book in the world, developing catalogues and careful editing of texts: bureaucracy in the service of knowledge.",
+   "note_ro": "Documentele se adună și trebuie organizate. Alexandria a încercat să strângă toate cărțile lumii, perfecționând cataloagele și editarea atentă a textelor: birocrație în slujba cunoașterii.",
+   "think": {
+    "c": "significance",
+    "q": "Why does the loss of the Library of Alexandria still haunt us? What does it teach about where and how knowledge is kept?",
+    "q_ro": "De ce ne mai bântuie și azi pierderea Bibliotecii din Alexandria? Ce ne învață despre unde și cum păstrăm cunoașterea?"
+   }
+  },
+  {
+   "id": "edict-of-milan",
+   "chapter": "Holy books and print",
+   "chapter_ro": "Cărți sfinte și tipar",
+   "note": "Scribes copy errors, so some traditions sought an infallible book. After Rome tolerated Christianity, church leaders gradually settled which texts counted as scripture, and the church interpreted them.",
+   "note_ro": "Scribii copiază și greșeli, așa că unele tradiții au căutat o carte infailibilă. După ce Roma a tolerat creștinismul, ierarhii bisericii au stabilit treptat ce texte sunt Scriptură, iar Biserica le interpreta.",
+   "think": {
+    "c": "cause",
+    "q": "Once Christianity was legal, bishops gradually settled the canon. Why might tolerance lead to stricter rules about which texts count?",
+    "q_ro": "După ce creștinismul a devenit legal, episcopii au definitivat treptat canonul. De ce ar putea toleranța să ducă la reguli mai stricte despre ce texte contează?"
+   }
+  },
+  {
+   "id": "hijra",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Islam also grew around a revealed book. Yet a holy text cannot speak for itself: scholars and jurists arose to explain it, and their authority grew with them.",
+   "note_ro": "Și islamul a crescut în jurul unei cărți revelate. Dar un text sfânt nu vorbește singur: au apărut învățați și juriști care să-l explice, iar autoritatea lor a crescut odată cu ei.",
+   "think": {
+    "c": "continuity",
+    "q": "Like Christianity, Islam grew around a holy book that needed interpreters. What pattern continues here, and what differs?",
+    "q_ro": "Ca și creștinismul, islamul a crescut în jurul unei cărți sfinte care avea nevoie de interpreți. Ce tipar continuă aici și ce este diferit?"
+   }
+  },
+  {
+   "id": "gutenberg",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Copying by hand kept texts scarce and controlled. Gutenberg's press made identical copies cheap, so information could spread faster than any institution could check it.",
+   "note_ro": "Copierea de mână păstra textele rare și controlate. Presa lui Gutenberg a făcut copiile identice ieftine, așa că informația se putea răspândi mai repede decât o putea verifica vreo instituție.",
+   "think": {
+    "c": "cause",
+    "q": "Printing made copies cheap. Which changes followed quickly, and which needed other conditions, such as literacy, to happen?",
+    "q_ro": "Tiparul a ieftinit copiile. Ce schimbări au urmat repede și care au avut nevoie de alte condiții, precum știința de carte?"
+   }
+  },
+  {
+   "id": "reformation",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Printed pamphlets carried Luther's protest across Europe within weeks. Print spread conspiracy theories and witch-hunting manuals just as eagerly: more information did not mean more truth.",
+   "note_ro": "Broșurile tipărite au dus protestul lui Luther în toată Europa în câteva săptămâni. Tiparul a răspândit la fel de ușor teorii conspiraționiste și manuale de vânătoare de vrăjitoare: mai multă informație nu înseamnă mai mult adevăr.",
+   "think": {
+    "c": "ethics",
+    "q": "Presses spread Luther's theses and also witch-hunting manuals. Who bears responsibility when a new medium spreads harm?",
+    "q_ro": "Tiparnițele au răspândit tezele lui Luther, dar și manuale de vânătoare de vrăjitoare. Cine poartă răspunderea când un mediu nou răspândește rău?"
+   }
+  },
+  {
+   "id": "principia",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Harari argues that printing alone did not make science; institutions that admit and correct their errors did. Newton's Principia, published through the Royal Society, shows that mechanism.",
+   "note_ro": "Harari susține că știința nu a apărut doar din tipar, ci din instituții care își recunosc și își corectează greșelile. Principia lui Newton, publicată prin Royal Society, arată acest mecanism.",
+   "think": {
+    "c": "evidence",
+    "q": "The Principia was checked, debated and corrected by others. Why does that process make it more reliable than one genius's word?",
+    "q_ro": "Principia lui Newton a fost verificată, dezbătută și corectată de alții. De ce acest proces o face mai demnă de încredere decât cuvântul unui geniu?"
+   }
+  },
+  {
+   "id": "telegraph",
+   "chapter": "Mass media",
+   "chapter_ro": "Mass-media",
+   "note": "For centuries, news travelled at the speed of a horse or ship. The telegraph separated information from transport, sending messages along wires almost instantly.",
+   "note_ro": "Timp de secole, știrile au călătorit cu viteza unui cal sau a unei corăbii. Telegraful a despărțit informația de transport, trimițând mesaje prin fire aproape instantaneu.",
+   "think": {
+    "c": "continuity",
+    "q": "For millennia news moved at the speed of a horse. What did the telegraph change at once, and what about news stayed the same?",
+    "q_ro": "Timp de milenii, veștile au circulat cu viteza unui cal. Ce a schimbat telegraful imediat și ce a rămas la fel în privința știrilor?"
+   }
+  },
+  {
+   "id": "transatlantic-cable",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "A cable under the ocean cut the time for news between Europe and America from about ten days to minutes. Markets, newspapers and governments began to react to the same news together.",
+   "note_ro": "Un cablu pe fundul oceanului a redus drumul știrilor dintre Europa și America de la circa zece zile la câteva minute. Piețele, ziarele și guvernele au început să reacționeze împreună la aceleași știri.",
+   "think": {
+    "c": "perspective",
+    "q": "Who gained most from news crossing the Atlantic in minutes: bankers, governments or readers? Who was left outside the network?",
+    "q_ro": "Cine a câștigat cel mai mult din știrile care traversau Atlanticul în câteva minute: bancherii, guvernele sau cititorii? Cine a rămas în afara rețelei?"
+   }
+  },
+  {
+   "id": "russian-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Fast media allowed mass democracy, where millions debate at once. They also allowed the opposite: the Bolsheviks built a state aiming to control every channel of information.",
+   "note_ro": "Mediile rapide au făcut posibilă democrația de masă, în care milioane de oameni dezbat simultan. Au permis și opusul: bolșevicii au construit un stat care voia să controleze orice canal de informație.",
+   "think": {
+    "c": "perspective",
+    "q": "How might a Petrograd factory worker, a village peasant and an aristocrat each have seen the revolution of 1917?",
+    "q_ro": "Cum ar fi văzut revoluția din 1917 un muncitor dintr-o fabrică din Petrograd, un țăran de la sat și un aristocrat?"
+   }
+  },
+  {
+   "id": "radio-broadcasting",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Radio let one voice enter millions of homes at the same moment. It could inform and entertain, but also give a single centre unprecedented reach.",
+   "note_ro": "Radioul a permis unei singure voci să intre în milioane de case în același moment. Putea informa și distra, dar putea oferi și unui singur centru o influență fără precedent.",
+   "think": {
+    "c": "cause",
+    "q": "Why could the same technology, radio, strengthen democracy in some countries and dictatorship in others?",
+    "q_ro": "De ce a putut aceeași tehnologie, radioul, să întărească democrația în unele țări și dictatura în altele?"
+   }
+  },
+  {
+   "id": "ww2",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Totalitarian regimes used radio, film and press to flood their people with propaganda and silence dissent. Information networks proved powerful, but not necessarily wise.",
+   "note_ro": "Regimurile totalitare au folosit radioul, filmul și presa ca să-și inunde popoarele cu propagandă și să reducă la tăcere disidența. Rețelele de informație s-au dovedit puternice, dar nu neapărat înțelepte.",
+   "think": {
+    "c": "ethics",
+    "q": "Propaganda helped ordinary people accept mass murder. How responsible were those who believed it? What duties does that leave us?",
+    "q_ro": "Propaganda i-a ajutat pe oameni obișnuiți să accepte crima în masă. Cât de responsabili au fost cei care au crezut-o? Ce datorii ne lasă asta?"
+   }
+  },
+  {
+   "id": "transistor",
+   "chapter": "The inorganic network",
+   "chapter_ro": "Rețeaua anorganică",
+   "note": "Wartime codebreaking showed that machines could process information. The transistor, a tiny electronic switch, made such machines smaller, faster and cheaper.",
+   "note_ro": "Spargerea codurilor în război a arătat că mașinile pot prelucra informație. Tranzistorul, un mic întrerupător electronic, a făcut aceste mașini mai mici, mai rapide și mai ieftine.",
+   "think": {
+    "c": "significance",
+    "q": "Few people noticed the transistor in 1947. Why does it now rank among the century's most important inventions?",
+    "q_ro": "Puțini oameni au observat tranzistorul în 1947. De ce este considerat azi una dintre cele mai importante invenții ale secolului?"
+   }
+  },
+  {
+   "id": "turing-test",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "With electronic computers emerging, Alan Turing asked whether a machine could think, proposing to judge it by conversation. The question would haunt the coming decades.",
+   "note_ro": "Când apăreau calculatoarele electronice, Alan Turing s-a întrebat dacă o mașină poate gândi și a propus s-o judecăm după conversație. Întrebarea avea să bântuie deceniile următoare.",
+   "think": {
+    "c": "evidence",
+    "q": "Turing proposed judging a machine's mind by its conversation. Is fluent talk good evidence of thinking? Why or why not?",
+    "q_ro": "Turing a propus ca mintea unei mașini să fie judecată după conversație. Este vorbirea fluentă o dovadă bună a gândirii? De ce?"
+   }
+  },
+  {
+   "id": "dartmouth-ai",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "A summer workshop gave the field a name and a bold goal: to make machines that learn and reason. Progress proved slower than its founders hoped.",
+   "note_ro": "Un atelier de vară a dat domeniului un nume și un obiectiv îndrăzneț: mașini care învață și raționează. Progresul s-a dovedit mai lent decât sperau fondatorii.",
+   "think": {
+    "c": "perspective",
+    "q": "The Dartmouth founders expected thinking machines within a generation. Why were they so optimistic, and what did they overlook?",
+    "q_ro": "Fondatorii de la Dartmouth se așteptau la mașini gânditoare în decurs de o generație. De ce erau atât de optimiști și ce le-a scăpat?"
+   }
+  },
+  {
+   "id": "microprocessor",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Engineers then put a whole processor on one chip. Computing escaped the laboratory and spread into offices, homes and, eventually, pockets.",
+   "note_ro": "Inginerii au pus apoi un procesor întreg pe un singur cip. Calculul a ieșit din laborator și s-a răspândit în birouri, case și, în cele din urmă, în buzunare.",
+   "think": {
+    "c": "continuity",
+    "q": "From room-sized computers to a chip in every home: what changed in who controlled computing, and what stayed concentrated?",
+    "q_ro": "De la calculatoare cât o cameră la un cip în fiecare casă: ce s-a schimbat în privința celor care controlau informatica și ce a rămas concentrat?"
+   }
+  },
+  {
+   "id": "berlin-wall",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Centralised networks struggle to process information and correct mistakes. Harari argues the Soviet system lost partly because it could not, while more distributed democracies adapted.",
+   "note_ro": "Rețelele centralizate prelucrează greu informația și își corectează greu greșelile. Harari susține că sistemul sovietic a pierdut și pentru că nu a putut, pe când democrațiile, mai distribuite, s-au adaptat.",
+   "think": {
+    "c": "cause",
+    "q": "Harari partly blames clogged information flows for the Soviet collapse. How does that cause compare with economic or political ones?",
+    "q_ro": "Harari pune prăbușirea sovietică parțial pe seama fluxurilor de informații blocate. Cum se compară această cauză cu cele economice sau politice?"
+   }
+  },
+  {
+   "id": "www",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Around the same time, the Web linked documents across a global network of computers. Anyone could now publish to the world, without printers or broadcasters.",
+   "note_ro": "Cam în aceeași perioadă, Web-ul a legat documente într-o rețea globală de calculatoare. Oricine putea acum publica pentru întreaga lume, fără tipografi sau posturi de radio și televiziune.",
+   "think": {
+    "c": "significance",
+    "q": "The Web was released free of patents. How did that choice shape who could publish, and does it still matter today?",
+    "q_ro": "Webul a fost lansat liber, fără brevete. Cum a influențat această alegere cine putea publica și mai contează ea și azi?"
+   }
+  },
+  {
+   "id": "deep-blue",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Computers began beating humans at tasks once thought to need intelligence. Deep Blue's victory over the world chess champion came from brute calculation, not understanding.",
+   "note_ro": "Calculatoarele au început să-i învingă pe oameni la sarcini despre care se credea că cer inteligență. Victoria lui Deep Blue asupra campionului mondial a venit din calcul brut, nu din înțelegere.",
+   "think": {
+    "c": "perspective",
+    "q": "Kasparov suspected human help behind Deep Blue. Why might people in 1997 have struggled to believe a machine beat him?",
+    "q_ro": "Kasparov a bănuit că Deep Blue fusese ajutat de oameni. De ce le-ar fi fost greu oamenilor din 1997 să creadă că o mașină l-a învins?"
+   }
+  },
+  {
+   "id": "facebook-social",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Social media turned billions of users into both authors and data sources. Algorithms, not editors, began deciding what each person saw.",
+   "note_ro": "Rețelele sociale au transformat miliarde de utilizatori deopotrivă în autori și în surse de date. Algoritmii, nu editorii, au început să decidă ce vede fiecare om.",
+   "think": {
+    "c": "ethics",
+    "q": "When algorithms, not editors, choose what billions see, who is responsible for the harm that spreads: platform, users or states?",
+    "q_ro": "Când algoritmii, nu editorii, aleg ce văd miliarde de oameni, cine răspunde de răul care se răspândește: platforma, utilizatorii sau statele?"
+   }
+  },
+  {
+   "id": "alexnet",
+   "chapter": "Alien intelligence",
+   "chapter_ro": "O inteligență străină",
+   "note": "Those mountains of data and cheap chips revived an old idea: neural networks that learn from examples. AlexNet's leap in recognising images launched the deep-learning era.",
+   "note_ro": "Munții de date și cipurile ieftine au reînviat o idee veche: rețele neuronale care învață din exemple. Saltul AlexNet în recunoașterea imaginilor a deschis era învățării profunde.",
+   "think": {
+    "c": "cause",
+    "q": "Neural networks were an old idea. Why did they break through only in 2012? Which earlier steps made it possible?",
+    "q_ro": "Rețelele neuronale erau o idee veche. De ce au reușit abia în 2012? Ce pași anteriori au făcut posibil acest salt?"
+   }
+  },
+  {
+   "id": "snowden",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The same data could also watch people. Snowden's leaks revealed governments collecting communications on a massive scale; constant surveillance was now technically possible.",
+   "note_ro": "Aceleași date puteau și supraveghea oameni. Dezvăluirile lui Snowden au arătat guverne care colectau comunicații la scară uriașă; supravegherea permanentă devenise tehnic posibilă.",
+   "think": {
+    "c": "ethics",
+    "q": "Snowden broke the law to expose mass surveillance. Whistleblower or traitor? How should a society weigh both judgements?",
+    "q_ro": "Snowden a încălcat legea ca să dezvăluie supravegherea în masă. Avertizor de integritate sau trădător? Cum ar trebui o societate să cântărească ambele judecăți?"
+   }
+  },
+  {
+   "id": "alphago",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "AlphaGo then won at Go with a move no human expert would have played. Machines were not just faster; they could be creative in unfamiliar ways.",
+   "note_ro": "AlphaGo a câștigat apoi la Go cu o mutare pe care niciun expert uman n-ar fi jucat-o. Mașinile nu erau doar mai rapide; puteau fi creative în moduri nefamiliare.",
+   "think": {
+    "c": "significance",
+    "q": "Go players called AlphaGo's move 37 beautiful. Why did this match matter more to many people than Deep Blue's chess win?",
+    "q_ro": "Jucătorii de Go au numit frumoasă mutarea 37 a lui AlphaGo. De ce a contat acest meci pentru mulți mai mult decât victoria lui Deep Blue la șah?"
+   }
+  },
+  {
+   "id": "cambridge-analytica",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Harvested profile data were used to target voters with tailored political messages. Algorithms that maximise engagement can also inflame division and threaten democratic conversation.",
+   "note_ro": "Date colectate din profiluri au fost folosite pentru a ținti alegători cu mesaje politice personalizate. Algoritmii care maximizează implicarea pot și să aprindă dezbinarea, amenințând dezbaterea democratică.",
+   "think": {
+    "c": "evidence",
+    "q": "Did targeted ads really change votes? What evidence would you need to judge how much Cambridge Analytica mattered?",
+    "q_ro": "Au schimbat cu adevărat reclamele țintite voturile? De ce dovezi ai avea nevoie ca să judeci cât de mult a contat Cambridge Analytica?"
+   }
+  },
+  {
+   "id": "generative-ai",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Now machines generate text, images and stories themselves. Harari argues that, for the first time, a non-human agent can create the stories our networks run on.",
+   "note_ro": "Acum mașinile generează singure texte, imagini și povești. Harari susține că, pentru prima dată, un agent care nu e om poate crea poveștile pe care se sprijină rețelele noastre.",
+   "think": {
+    "c": "continuity",
+    "q": "From Sumerian scribes to chatbots: what is new when a non-human writes texts, and what old questions about authority remain?",
+    "q_ro": "De la scribii sumerieni la chatboți: ce e nou când textele sunt scrise de o entitate non-umană și ce vechi întrebări despre autoritate rămân?"
+   }
+  },
+  {
+   "id": "trinity-test",
+   "chapter": "The new human agenda",
+   "chapter_ro": "Noua agendă umană",
+   "note": "We now step back from AI to ask what humans will do with such power. First, the old enemies: nuclear weapons made great-power war potentially suicidal.",
+   "note_ro": "Ne întoarcem acum de la IA ca să ne întrebăm ce vor face oamenii cu o asemenea putere. Mai întâi, vechii dușmani: armele nucleare au făcut războiul între mari puteri potențial sinucigaș.",
+   "think": {
+    "c": "cause",
+    "q": "Nuclear weapons made great-power war suicidal. Could the bomb that threatened humanity also explain decades of great-power peace?",
+    "q_ro": "Armele nucleare au făcut sinucigaș un război între marile puteri. Ar putea bomba care a amenințat omenirea să explice și deceniile de pace dintre ele?"
+   }
+  },
+  {
+   "id": "green-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Famine, the second ancient enemy, retreated too. New seeds, fertiliser and irrigation multiplied harvests, so that hunger became largely a political failure, not a natural fate.",
+   "note_ro": "Foametea, al doilea dușman străvechi, s-a retras și ea. Semințe noi, îngrășăminte și irigații au înmulțit recoltele, iar foametea a devenit mai ales un eșec politic, nu o soartă naturală.",
+   "think": {
+    "c": "ethics",
+    "q": "The Green Revolution fed billions but drained aquifers and indebted some farmers. How should we weigh its gains against its costs?",
+    "q_ro": "Revoluția verde a hrănit miliarde de oameni, dar a secat pânze freatice și a îndatorat unii fermieri. Cum ar trebui să-i cântărim câștigurile față de costuri?"
+   }
+  },
+  {
+   "id": "smallpox-eradicated",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Plague, the third, was pushed back by vaccines and global cooperation. Smallpox, which had killed hundreds of millions, became the first human disease wiped out.",
+   "note_ro": "Molimele, al treilea dușman, au fost împinse înapoi prin vaccinuri și cooperare globală. Variola, care ucisese sute de milioane de oameni, a devenit prima boală umană eradicată.",
+   "think": {
+    "c": "evidence",
+    "q": "How could the WHO be sure smallpox was gone from the whole planet? What kinds of evidence would such a claim require?",
+    "q_ro": "Cum a putut OMS să fie sigură că variola dispăruse de pe întreaga planetă? Ce fel de dovezi ar cere o asemenea afirmație?"
+   }
+  },
+  {
+   "id": "dolly-sheep",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "With old threats tamed, attention shifts to new ambitions: long life, happiness and godlike powers of creation. Cloning a mammal showed biology itself could be engineered.",
+   "note_ro": "Cu vechile amenințări îmblânzite, atenția trece la ambiții noi: viață lungă, fericire și puteri de creație aproape divine. Clonarea unui mamifer a arătat că biologia însăși poate fi construită.",
+   "think": {
+    "c": "perspective",
+    "q": "Many people met Dolly with fears of human cloning. Were those fears reasonable? Whose hopes for the technology were heard less?",
+    "q_ro": "Mulți oameni au primit-o pe Dolly cu teama de clonarea umană. Erau temeri rezonabile? Ale cui speranțe legate de această tehnologie s-au auzit mai puțin?"
+   }
+  },
+  {
+   "id": "human-genome",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Reading our full genetic code turned the human body into data. Medicine began shifting from healing the sick toward predicting, and perhaps upgrading, the healthy.",
+   "note_ro": "Citirea întregului nostru cod genetic a transformat corpul uman în date. Medicina a început să treacă de la vindecarea bolnavilor la prezicerea, și poate îmbunătățirea, celor sănătoși.",
+   "think": {
+    "c": "continuity",
+    "q": "Medicine once waited for illness; genomics tries to predict it. What changes for patients, and what stays the same?",
+    "q_ro": "Medicina aștepta odinioară boala; genomica încearcă s-o prevadă. Ce se schimbă pentru pacienți și ce rămâne la fel?"
+   }
+  },
+  {
+   "id": "crispr",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Now we can rewrite that code. If organisms are data-processing systems, as dataism claims, algorithms may soon know us better than we know ourselves. Read on.",
+   "note_ro": "Acum putem rescrie acel cod. Dacă organismele sunt sisteme de prelucrare a datelor, cum afirmă dataismul, algoritmii ne-ar putea cunoaște curând mai bine decât ne cunoaștem noi. Citește mai departe.",
+   "think": {
+    "c": "ethics",
+    "q": "If gene editing and algorithms let us redesign humans, who should decide what counts as improvement, and who might be left behind?",
+    "q_ro": "Dacă editarea genetică și algoritmii ne permit să reproiectăm oamenii, cine ar trebui să decidă ce înseamnă îmbunătățire și cine ar putea rămâne în urmă?"
+   }
+  }
+ ]
+}

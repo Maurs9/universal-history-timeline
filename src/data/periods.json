@@ -1,0 +1,1376 @@
+[
+ {
+  "id": "dacian-kingdom",
+  "name": "Dacian Kingdom",
+  "short": "Dacian Kgdm.",
+  "start": -82,
+  "end": 106,
+  "places": [
+   "RO",
+   "MD"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Dacia",
+  "ro": {
+   "name": "Regatul dac",
+   "short": "Regatul dac"
+  }
+ },
+ {
+  "id": "roman-dacia",
+  "name": "Roman Dacia",
+  "short": "Roman Dacia",
+  "start": 106,
+  "end": 271,
+  "places": [
+   "RO"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Roman_Dacia",
+  "ro": {
+   "name": "Dacia romană",
+   "short": "Dacia romană"
+  }
+ },
+ {
+  "id": "wallachia",
+  "name": "Principality of Wallachia",
+  "short": "Wallachia",
+  "start": 1330,
+  "end": 1859,
+  "places": [
+   "RO"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Wallachia",
+  "ro": {
+   "name": "Țara Românească",
+   "short": "Valahia"
+  }
+ },
+ {
+  "id": "moldavia",
+  "name": "Principality of Moldavia",
+  "short": "Moldavia",
+  "start": 1346,
+  "end": 1859,
+  "places": [
+   "RO",
+   "MD",
+   "UA"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Moldavia",
+  "ro": {
+   "name": "Principatul Moldovei",
+   "short": "Moldova"
+  }
+ },
+ {
+  "id": "principality-of-transylvania",
+  "name": "Principality of Transylvania",
+  "short": "Transylvania",
+  "start": 1570,
+  "end": 1711,
+  "places": [
+   "RO"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Principality_of_Transylvania_(1570%E2%80%931711)",
+  "ro": {
+   "name": "Principatul Transilvaniei",
+   "short": "Transilvania"
+  }
+ },
+ {
+  "id": "united-principalities",
+  "name": "United Principalities",
+  "short": "United Princ.",
+  "start": 1859,
+  "end": 1881,
+  "places": [
+   "RO",
+   "MD",
+   "UA"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/United_Principalities_of_Moldavia_and_Wallachia",
+  "ro": {
+   "name": "Principatele Unite",
+   "short": "Princ. Unite"
+  }
+ },
+ {
+  "id": "communist-romania",
+  "name": "People's / Socialist Republic of Romania",
+  "short": "Comm. Romania",
+  "start": 1947,
+  "end": 1989,
+  "places": [
+   "RO"
+  ],
+  "kind": "republic",
+  "url": "https://en.wikipedia.org/wiki/Socialist_Republic_of_Romania",
+  "ro": {
+   "name": "Republica Populară Română / Republica Socialistă România",
+   "short": "RPR / RSR"
+  }
+ },
+ {
+  "id": "classical-greece",
+  "name": "Classical Greece",
+  "short": "Classical Gr.",
+  "start": -480,
+  "end": -323,
+  "places": [
+   "GR"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Classical_Greece",
+  "ro": {
+   "name": "Grecia clasică",
+   "short": "Grecia clasică"
+  }
+ },
+ {
+  "id": "roman-republic",
+  "name": "Roman Republic",
+  "short": "Roman Rep.",
+  "start": -509,
+  "end": -27,
+  "places": [
+   "IT"
+  ],
+  "kind": "republic",
+  "url": "https://en.wikipedia.org/wiki/Roman_Republic",
+  "ro": {
+   "name": "Republica Romană",
+   "short": "Rep. Romană"
+  }
+ },
+ {
+  "id": "roman-empire",
+  "name": "Roman Empire",
+  "short": "Roman Empire",
+  "start": -27,
+  "end": 395,
+  "places": [
+   "IT",
+   "FR",
+   "GR",
+   "TR"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Roman_Empire",
+  "ro": {
+   "name": "Imperiul Roman",
+   "short": "Imp. Roman"
+  }
+ },
+ {
+  "id": "western-roman-empire",
+  "name": "Western Roman Empire",
+  "short": "W. Roman Emp.",
+  "start": 395,
+  "end": 476,
+  "places": [
+   "IT",
+   "FR",
+   "ES"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Western_Roman_Empire",
+  "ro": {
+   "name": "Imperiul Roman de Apus",
+   "short": "Roma de Apus"
+  }
+ },
+ {
+  "id": "byzantine-empire",
+  "name": "Byzantine Empire",
+  "short": "Byzantium",
+  "start": 395,
+  "end": 1453,
+  "places": [
+   "TR",
+   "GR"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+  "ro": {
+   "name": "Imperiul Bizantin",
+   "short": "Bizanț"
+  }
+ },
+ {
+  "id": "carolingian-empire",
+  "name": "Carolingian Empire",
+  "short": "Carolingian",
+  "start": 800,
+  "end": 888,
+  "places": [
+   "FR",
+   "DE",
+   "IT"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Carolingian_Empire",
+  "ro": {
+   "name": "Imperiul Carolingian",
+   "short": "Carolingieni"
+  }
+ },
+ {
+  "id": "kievan-rus",
+  "name": "Kievan Rus'",
+  "short": "Kievan Rus'",
+  "start": 882,
+  "end": 1240,
+  "places": [
+   "UA",
+   "RU",
+   "BY"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Kievan_Rus%27",
+  "ro": {
+   "name": "Rusia Kieveană",
+   "short": "Rusia Kieveană"
+  }
+ },
+ {
+  "id": "holy-roman-empire",
+  "name": "Holy Roman Empire",
+  "short": "Holy Rom. Emp.",
+  "start": 962,
+  "end": 1806,
+  "places": [
+   "DE",
+   "AT",
+   "CZ"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+  "ro": {
+   "name": "Sfântul Imperiu Roman",
+   "short": "Sf. Imp. Roman"
+  }
+ },
+ {
+  "id": "ottoman-empire",
+  "name": "Ottoman Empire",
+  "short": "Ottoman Empire",
+  "start": 1299,
+  "end": 1922,
+  "places": [
+   "TR",
+   "BG",
+   "GR",
+   "EG"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+  "ro": {
+   "name": "Imperiul Otoman",
+   "short": "Imp. Otoman"
+  }
+ },
+ {
+  "id": "habsburg-monarchy",
+  "name": "Habsburg Monarchy",
+  "short": "Habsburgs",
+  "start": 1526,
+  "end": 1867,
+  "places": [
+   "AT",
+   "HU",
+   "CZ",
+   "HR"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Habsburg_monarchy",
+  "ro": {
+   "name": "Monarhia Habsburgică",
+   "short": "Habsburgi"
+  }
+ },
+ {
+  "id": "polish-lithuanian-commonwealth",
+  "name": "Polish–Lithuanian Commonwealth",
+  "short": "Pol.–Lithuania",
+  "start": 1569,
+  "end": 1795,
+  "places": [
+   "PL",
+   "LT",
+   "BY",
+   "UA"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Polish%E2%80%93Lithuanian_Commonwealth",
+  "ro": {
+   "name": "Uniunea statală polono-lituaniană",
+   "short": "Rzeczpospolita"
+  }
+ },
+ {
+  "id": "russian-empire",
+  "name": "Russian Empire",
+  "short": "Russian Empire",
+  "start": 1721,
+  "end": 1917,
+  "places": [
+   "RU",
+   "UA",
+   "BY",
+   "MD"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Russian_Empire",
+  "ro": {
+   "name": "Imperiul Rus",
+   "short": "Imperiul Rus"
+  }
+ },
+ {
+  "id": "austria-hungary",
+  "name": "Austria-Hungary",
+  "short": "Austria-Hung.",
+  "start": 1867,
+  "end": 1918,
+  "places": [
+   "AT",
+   "HU",
+   "CZ",
+   "RO"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Austria-Hungary",
+  "ro": {
+   "name": "Austro-Ungaria",
+   "short": "Austro-Ungaria"
+  }
+ },
+ {
+  "id": "soviet-union",
+  "name": "Soviet Union",
+  "short": "USSR",
+  "start": 1922,
+  "end": 1991,
+  "places": [
+   "RU",
+   "UA",
+   "KZ",
+   "MD"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Soviet_Union",
+  "ro": {
+   "name": "Uniunea Sovietică",
+   "short": "URSS"
+  }
+ },
+ {
+  "id": "old-kingdom-egypt",
+  "name": "Old Kingdom of Egypt",
+  "short": "Old Kingdom",
+  "start": -2686,
+  "end": -2181,
+  "places": [
+   "EG"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+  "ro": {
+   "name": "Regatul Vechi al Egiptului",
+   "short": "Regatul Vechi"
+  }
+ },
+ {
+  "id": "akkadian-empire",
+  "name": "Akkadian Empire",
+  "short": "Akkad",
+  "start": -2334,
+  "end": -2154,
+  "places": [
+   "IQ",
+   "SY"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+  "ro": {
+   "name": "Imperiul Akkadian",
+   "short": "Akkad"
+  }
+ },
+ {
+  "id": "middle-kingdom-egypt",
+  "name": "Middle Kingdom of Egypt",
+  "short": "Middle Kingdom",
+  "start": -2055,
+  "end": -1650,
+  "places": [
+   "EG"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt",
+  "ro": {
+   "name": "Regatul Mijlociu al Egiptului",
+   "short": "Regatul Mijl."
+  }
+ },
+ {
+  "id": "babylonia",
+  "name": "Babylonia",
+  "short": "Babylonia",
+  "start": -1894,
+  "end": -539,
+  "places": [
+   "IQ"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Babylonia",
+  "ro": {
+   "name": "Babilonia",
+   "short": "Babilonia"
+  }
+ },
+ {
+  "id": "new-kingdom-egypt",
+  "name": "New Kingdom of Egypt",
+  "short": "New Kingdom",
+  "start": -1550,
+  "end": -1070,
+  "places": [
+   "EG"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt",
+  "ro": {
+   "name": "Regatul Nou al Egiptului",
+   "short": "Regatul Nou"
+  }
+ },
+ {
+  "id": "achaemenid-empire",
+  "name": "Achaemenid Empire",
+  "short": "Achaemenid",
+  "start": -550,
+  "end": -330,
+  "places": [
+   "IR",
+   "IQ",
+   "TR",
+   "EG"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+  "ro": {
+   "name": "Imperiul Ahemenid",
+   "short": "Ahemenizi"
+  }
+ },
+ {
+  "id": "seleucid-empire",
+  "name": "Seleucid Empire",
+  "short": "Seleucid",
+  "start": -312,
+  "end": -63,
+  "places": [
+   "SY",
+   "IQ",
+   "IR"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Seleucid_Empire",
+  "ro": {
+   "name": "Imperiul Seleucid",
+   "short": "Seleucizi"
+  }
+ },
+ {
+  "id": "umayyad-caliphate",
+  "name": "Umayyad Caliphate",
+  "short": "Umayyad",
+  "start": 661,
+  "end": 750,
+  "places": [
+   "SY",
+   "SA",
+   "EG",
+   "ES"
+  ],
+  "kind": "caliphate",
+  "url": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+  "ro": {
+   "name": "Califatul Omeiad",
+   "short": "Omeiazi"
+  }
+ },
+ {
+  "id": "abbasid-caliphate",
+  "name": "Abbasid Caliphate",
+  "short": "Abbasid",
+  "start": 750,
+  "end": 1258,
+  "places": [
+   "IQ",
+   "IR",
+   "SY",
+   "SA"
+  ],
+  "kind": "caliphate",
+  "url": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+  "ro": {
+   "name": "Califatul Abbasid",
+   "short": "Abbasizi"
+  }
+ },
+ {
+  "id": "mongol-empire",
+  "name": "Mongol Empire",
+  "short": "Mongol Empire",
+  "start": 1206,
+  "end": 1368,
+  "places": [
+   "MN",
+   "CN",
+   "RU",
+   "IR"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Mongol_Empire",
+  "ro": {
+   "name": "Imperiul Mongol",
+   "short": "Imp. Mongol"
+  }
+ },
+ {
+  "id": "safavid-empire",
+  "name": "Safavid Empire",
+  "short": "Safavid",
+  "start": 1501,
+  "end": 1736,
+  "places": [
+   "IR",
+   "AZ"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Safavid_Iran",
+  "ro": {
+   "name": "Imperiul Safavid",
+   "short": "Safavizi"
+  }
+ },
+ {
+  "id": "maurya-empire",
+  "name": "Maurya Empire",
+  "short": "Maurya",
+  "start": -322,
+  "end": -185,
+  "places": [
+   "IN",
+   "PK",
+   "AF"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Maurya_Empire",
+  "ro": {
+   "name": "Imperiul Maurya",
+   "short": "Maurya"
+  }
+ },
+ {
+  "id": "han-dynasty",
+  "name": "Han dynasty",
+  "short": "Han",
+  "start": -202,
+  "end": 220,
+  "places": [
+   "CN"
+  ],
+  "kind": "dynasty",
+  "url": "https://en.wikipedia.org/wiki/Han_dynasty",
+  "ro": {
+   "name": "Dinastia Han",
+   "short": "Han"
+  }
+ },
+ {
+  "id": "gupta-empire",
+  "name": "Gupta Empire",
+  "short": "Gupta",
+  "start": 320,
+  "end": 550,
+  "places": [
+   "IN"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Gupta_Empire",
+  "ro": {
+   "name": "Imperiul Gupta",
+   "short": "Gupta"
+  }
+ },
+ {
+  "id": "tang-dynasty",
+  "name": "Tang dynasty",
+  "short": "Tang",
+  "start": 618,
+  "end": 907,
+  "places": [
+   "CN"
+  ],
+  "kind": "dynasty",
+  "url": "https://en.wikipedia.org/wiki/Tang_dynasty",
+  "ro": {
+   "name": "Dinastia Tang",
+   "short": "Tang"
+  }
+ },
+ {
+  "id": "heian-japan",
+  "name": "Heian period",
+  "short": "Heian",
+  "start": 794,
+  "end": 1185,
+  "places": [
+   "JP"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Heian_period",
+  "ro": {
+   "name": "Perioada Heian",
+   "short": "Heian"
+  }
+ },
+ {
+  "id": "khmer-empire",
+  "name": "Khmer Empire",
+  "short": "Khmer",
+  "start": 802,
+  "end": 1431,
+  "places": [
+   "KH",
+   "TH",
+   "LA",
+   "VN"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Khmer_Empire",
+  "ro": {
+   "name": "Imperiul Khmer",
+   "short": "Khmer"
+  }
+ },
+ {
+  "id": "song-dynasty",
+  "name": "Song dynasty",
+  "short": "Song",
+  "start": 960,
+  "end": 1279,
+  "places": [
+   "CN"
+  ],
+  "kind": "dynasty",
+  "url": "https://en.wikipedia.org/wiki/Song_dynasty",
+  "ro": {
+   "name": "Dinastia Song",
+   "short": "Song"
+  }
+ },
+ {
+  "id": "ming-dynasty",
+  "name": "Ming dynasty",
+  "short": "Ming",
+  "start": 1368,
+  "end": 1644,
+  "places": [
+   "CN"
+  ],
+  "kind": "dynasty",
+  "url": "https://en.wikipedia.org/wiki/Ming_dynasty",
+  "ro": {
+   "name": "Dinastia Ming",
+   "short": "Ming"
+  }
+ },
+ {
+  "id": "mughal-empire",
+  "name": "Mughal Empire",
+  "short": "Mughal Empire",
+  "start": 1526,
+  "end": 1857,
+  "places": [
+   "IN",
+   "PK",
+   "BD",
+   "AF"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Mughal_Empire",
+  "ro": {
+   "name": "Imperiul Mogul",
+   "short": "Imp. Mogul"
+  }
+ },
+ {
+  "id": "tokugawa-shogunate",
+  "name": "Tokugawa shogunate",
+  "short": "Tokugawa",
+  "start": 1603,
+  "end": 1868,
+  "places": [
+   "JP"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate",
+  "ro": {
+   "name": "Shogunatul Tokugawa",
+   "short": "Tokugawa"
+  }
+ },
+ {
+  "id": "qing-dynasty",
+  "name": "Qing dynasty",
+  "short": "Qing",
+  "start": 1644,
+  "end": 1912,
+  "places": [
+   "CN",
+   "MN",
+   "TW"
+  ],
+  "kind": "dynasty",
+  "url": "https://en.wikipedia.org/wiki/Qing_dynasty",
+  "ro": {
+   "name": "Dinastia Qing",
+   "short": "Qing"
+  }
+ },
+ {
+  "id": "kingdom-of-kush",
+  "name": "Kingdom of Kush",
+  "short": "Kush",
+  "start": -1070,
+  "end": 350,
+  "places": [
+   "SD"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush",
+  "ro": {
+   "name": "Regatul Kush",
+   "short": "Kush"
+  }
+ },
+ {
+  "id": "kingdom-of-aksum",
+  "name": "Kingdom of Aksum",
+  "short": "Aksum",
+  "start": 100,
+  "end": 960,
+  "places": [
+   "ET",
+   "ER"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+  "ro": {
+   "name": "Regatul Aksum",
+   "short": "Aksum"
+  }
+ },
+ {
+  "id": "kingdom-of-benin",
+  "name": "Kingdom of Benin",
+  "short": "Benin",
+  "start": 1180,
+  "end": 1897,
+  "places": [
+   "NG"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin",
+  "ro": {
+   "name": "Regatul Benin",
+   "short": "Benin"
+  }
+ },
+ {
+  "id": "great-zimbabwe",
+  "name": "Great Zimbabwe (Kingdom of Zimbabwe)",
+  "short": "Gr. Zimbabwe",
+  "start": 1220,
+  "end": 1450,
+  "places": [
+   "ZW"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Kingdom_of_Great_Zimbabwe",
+  "ro": {
+   "name": "Marele Zimbabwe (Regatul Zimbabwe)",
+   "short": "Zimbabwe"
+  }
+ },
+ {
+  "id": "mali-empire",
+  "name": "Mali Empire",
+  "short": "Mali",
+  "start": 1235,
+  "end": 1610,
+  "places": [
+   "ML",
+   "SN",
+   "GN"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Mali_Empire",
+  "ro": {
+   "name": "Imperiul Mali",
+   "short": "Mali"
+  }
+ },
+ {
+  "id": "songhai-empire",
+  "name": "Songhai Empire",
+  "short": "Songhai",
+  "start": 1464,
+  "end": 1591,
+  "places": [
+   "ML",
+   "NE"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Songhai_Empire",
+  "ro": {
+   "name": "Imperiul Songhai",
+   "short": "Songhai"
+  }
+ },
+ {
+  "id": "olmec-civilization",
+  "name": "Olmec civilization",
+  "short": "Olmec",
+  "start": -1200,
+  "end": -400,
+  "places": [
+   "MX"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Olmecs",
+  "ro": {
+   "name": "Civilizația olmecă",
+   "short": "Olmecii"
+  }
+ },
+ {
+  "id": "classic-maya",
+  "name": "Classic Maya civilization",
+  "short": "Classic Maya",
+  "start": 250,
+  "end": 900,
+  "places": [
+   "MX",
+   "GT"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Maya_civilization",
+  "ro": {
+   "name": "Civilizația maya (perioada clasică)",
+   "short": "Maya clasică"
+  }
+ },
+ {
+  "id": "aztec-empire",
+  "name": "Aztec Empire",
+  "short": "Aztec Empire",
+  "start": 1428,
+  "end": 1521,
+  "places": [
+   "MX"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Aztec_Empire",
+  "ro": {
+   "name": "Imperiul Aztec",
+   "short": "Imp. Aztec"
+  }
+ },
+ {
+  "id": "inca-empire",
+  "name": "Inca Empire",
+  "short": "Inca Empire",
+  "start": 1438,
+  "end": 1533,
+  "places": [
+   "PE",
+   "EC",
+   "BO",
+   "CL"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Inca_Empire",
+  "ro": {
+   "name": "Imperiul Inca",
+   "short": "Imp. Inca"
+  }
+ },
+ {
+  "id": "old-kingdom-romania",
+  "name": "Kingdom of Romania (Old Kingdom)",
+  "short": "Old Kingdom",
+  "start": 1881,
+  "end": 1918,
+  "places": [
+   "RO"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Romanian_Old_Kingdom",
+  "ro": {
+   "name": "Vechiul Regat al României",
+   "short": "Vechiul Regat"
+  }
+ },
+ {
+  "id": "greater-romania",
+  "name": "Greater Romania",
+  "short": "Greater Romania",
+  "start": 1918,
+  "end": 1940,
+  "places": [
+   "RO",
+   "MD",
+   "UA",
+   "BG"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Greater_Romania",
+  "ro": {
+   "name": "România Mare",
+   "short": "România Mare"
+  }
+ },
+ {
+  "id": "kingdom-of-romania-war",
+  "name": "Kingdom of Romania (war and occupation)",
+  "short": "Kgd. 1940–47",
+  "start": 1940,
+  "end": 1947,
+  "places": [
+   "RO"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Kingdom_of_Romania",
+  "ro": {
+   "name": "Regatul României (război și ocupație)",
+   "short": "Regat 1940–47"
+  }
+ },
+ {
+  "id": "bessarabia-governorate",
+  "name": "Bessarabia Governorate (Russian Empire)",
+  "short": "Bessarabia",
+  "start": 1812,
+  "end": 1917,
+  "places": [
+   "MD",
+   "UA"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Bessarabia_Governorate",
+  "ro": {
+   "name": "Gubernia Basarabia (Imperiul Rus)",
+   "short": "Basarabia"
+  }
+ },
+ {
+  "id": "habsburg-bukovina",
+  "name": "Habsburg Bukovina",
+  "short": "Bukovina",
+  "start": 1775,
+  "end": 1918,
+  "places": [
+   "RO",
+   "UA"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Bukovina",
+  "ro": {
+   "name": "Bucovina habsburgică",
+   "short": "Bucovina"
+  }
+ },
+ {
+  "id": "sumer",
+  "name": "Sumerian city-states",
+  "short": "Sumer",
+  "start": -4500,
+  "end": -1900,
+  "places": [
+   "IQ"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Sumer",
+  "ro": {
+   "name": "Orașele-stat sumeriene",
+   "short": "Sumer"
+  }
+ },
+ {
+  "id": "hittite-empire",
+  "name": "Hittite Empire",
+  "short": "Hittites",
+  "start": -1650,
+  "end": -1190,
+  "places": [
+   "TR",
+   "SY"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Hittites",
+  "ro": {
+   "name": "Imperiul Hitit",
+   "short": "Hitiții"
+  }
+ },
+ {
+  "id": "neo-assyrian-empire",
+  "name": "Neo-Assyrian Empire",
+  "short": "Assyria",
+  "start": -911,
+  "end": -609,
+  "places": [
+   "IQ",
+   "SY",
+   "IL",
+   "EG"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",
+  "ro": {
+   "name": "Imperiul Neoasirian",
+   "short": "Asiria"
+  }
+ },
+ {
+  "id": "carthage",
+  "name": "Carthaginian Empire",
+  "short": "Carthage",
+  "start": -814,
+  "end": -146,
+  "places": [
+   "TN",
+   "ES",
+   "IT",
+   "DZ",
+   "LY"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Ancient_Carthage",
+  "ro": {
+   "name": "Cartagina",
+   "short": "Cartagina"
+  }
+ },
+ {
+  "id": "parthian-empire",
+  "name": "Parthian Empire",
+  "short": "Parthia",
+  "start": -247,
+  "end": 224,
+  "places": [
+   "IR",
+   "IQ",
+   "AF"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Parthian_Empire",
+  "ro": {
+   "name": "Imperiul Part",
+   "short": "Parția"
+  }
+ },
+ {
+  "id": "sasanian-empire",
+  "name": "Sasanian Empire",
+  "short": "Sasanians",
+  "start": 224,
+  "end": 651,
+  "places": [
+   "IR",
+   "IQ",
+   "AF"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/Sasanian_Empire",
+  "ro": {
+   "name": "Imperiul Sasanid",
+   "short": "Sasanizii"
+  }
+ },
+ {
+  "id": "delhi-sultanate",
+  "name": "Delhi Sultanate",
+  "short": "Delhi Sultanate",
+  "start": 1206,
+  "end": 1526,
+  "places": [
+   "IN",
+   "PK",
+   "BD"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+  "ro": {
+   "name": "Sultanatul Delhi",
+   "short": "Sult. Delhi"
+  }
+ },
+ {
+  "id": "joseon",
+  "name": "Joseon Korea",
+  "short": "Joseon",
+  "start": 1392,
+  "end": 1897,
+  "places": [
+   "KR",
+   "KP"
+  ],
+  "kind": "dynasty",
+  "url": "https://en.wikipedia.org/wiki/Joseon",
+  "ro": {
+   "name": "Coreea Joseon",
+   "short": "Joseon"
+  }
+ },
+ {
+  "id": "british-empire",
+  "name": "British Empire",
+  "short": "British Empire",
+  "start": 1583,
+  "end": 1997,
+  "places": [
+   "GB",
+   "IN",
+   "CA",
+   "AU",
+   "ZA",
+   "NG",
+   "KE",
+   "NZ"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/British_Empire",
+  "ro": {
+   "name": "Imperiul Britanic",
+   "short": "Imp. Britanic"
+  }
+ },
+ {
+  "id": "zulu-kingdom",
+  "name": "Zulu Kingdom",
+  "short": "Zulu",
+  "start": 1816,
+  "end": 1897,
+  "places": [
+   "ZA"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Zulu_Kingdom",
+  "ro": {
+   "name": "Regatul Zulu",
+   "short": "Regatul Zulu"
+  }
+ },
+ {
+  "id": "hamangia-culture",
+  "name": "Hamangia culture",
+  "short": "Hamangia",
+  "start": -5250,
+  "end": -4500,
+  "places": [
+   "RO",
+   "BG"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Hamangia_culture",
+  "ro": {
+   "name": "Cultura Hamangia",
+   "short": "Hamangia"
+  }
+ },
+ {
+  "id": "cucuteni-trypillia",
+  "name": "Cucuteni–Trypillia culture",
+  "short": "Cucuteni",
+  "start": -5500,
+  "end": -2750,
+  "places": [
+   "RO",
+   "MD",
+   "UA"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture",
+  "ro": {
+   "name": "Cultura Cucuteni–Tripolie",
+   "short": "Cucuteni"
+  }
+ },
+ {
+  "id": "gumelnita-karanovo",
+  "name": "Gumelnița–Karanovo VI culture",
+  "short": "Gumelnița",
+  "start": -4500,
+  "end": -4000,
+  "places": [
+   "RO",
+   "BG"
+  ],
+  "kind": "culture",
+  "url": "https://en.wikipedia.org/wiki/Gumelni%C8%9Ba%E2%80%93Kod%C5%BEadermen-Karanovo_VI_complex",
+  "ro": {
+   "name": "Cultura Gumelnița–Karanovo VI",
+   "short": "Gumelnița"
+  }
+ },
+ {
+  "id": "burebista-dacia",
+  "name": "Dacia under Burebista",
+  "short": "Burebista",
+  "start": -82,
+  "end": -44,
+  "places": [
+   "RO",
+   "MD"
+  ],
+  "kind": "kingdom",
+  "url": "https://en.wikipedia.org/wiki/Burebista",
+  "ro": {
+   "name": "Dacia lui Burebista",
+   "short": "Burebista"
+  }
+ },
+ {
+  "id": "moesia",
+  "name": "Roman province of Moesia",
+  "short": "Moesia",
+  "start": 6,
+  "end": 293,
+  "places": [
+   "RO",
+   "BG",
+   "RS"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Moesia",
+  "ro": {
+   "name": "Provincia romană Moesia",
+   "short": "Moesia"
+  }
+ },
+ {
+  "id": "scythia-minor",
+  "name": "Scythia Minor (Roman and Byzantine Dobruja)",
+  "short": "Scythia Minor",
+  "start": 293,
+  "end": 681,
+  "places": [
+   "RO",
+   "BG"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Scythia_Minor",
+  "ro": {
+   "name": "Sciția Mică (Dobrogea romană și bizantină)",
+   "short": "Sciția Mică"
+  }
+ },
+ {
+  "id": "first-bulgarian-empire",
+  "name": "First Bulgarian Empire",
+  "short": "1st Bulgarian Emp.",
+  "start": 681,
+  "end": 1018,
+  "places": [
+   "BG",
+   "RO",
+   "MK",
+   "RS"
+  ],
+  "kind": "empire",
+  "url": "https://en.wikipedia.org/wiki/First_Bulgarian_Empire",
+  "ro": {
+   "name": "Primul Țarat Bulgar",
+   "short": "Țaratul Bulgar"
+  }
+ },
+ {
+  "id": "paristrion",
+  "name": "Byzantine Paristrion (Lower Danube)",
+  "short": "Paristrion",
+  "start": 971,
+  "end": 1185,
+  "places": [
+   "RO",
+   "BG"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Paristrion",
+  "ro": {
+   "name": "Paristrion bizantin (Dunărea de Jos)",
+   "short": "Paristrion"
+  }
+ },
+ {
+  "id": "transylvania-voivodeship",
+  "name": "Voivodeship of Transylvania (Kingdom of Hungary)",
+  "short": "Transylv. Voiv.",
+  "start": 1176,
+  "end": 1541,
+  "places": [
+   "RO"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Voivode_of_Transylvania",
+  "ro": {
+   "name": "Voievodatul Transilvaniei (Regatul Ungariei)",
+   "short": "Voiev. Transilvaniei"
+  }
+ },
+ {
+  "id": "phanariote-era",
+  "name": "Phanariote rule in Moldavia and Wallachia",
+  "short": "Phanariotes",
+  "start": 1711,
+  "end": 1821,
+  "places": [
+   "RO",
+   "MD"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Phanariotes",
+  "ro": {
+   "name": "Domniile fanariote în Moldova și Țara Românească",
+   "short": "Epoca fanariotă"
+  }
+ },
+ {
+  "id": "organic-regulation-era",
+  "name": "Regulamentul Organic regime",
+  "short": "Organic Regs.",
+  "start": 1831,
+  "end": 1858,
+  "places": [
+   "RO",
+   "MD"
+  ],
+  "kind": "state",
+  "url": "https://en.wikipedia.org/wiki/Regulamentul_Organic",
+  "ro": {
+   "name": "Regimul Regulamentelor Organice",
+   "short": "Reg. Organice"
+  }
+ }
+]

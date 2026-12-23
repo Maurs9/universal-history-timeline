@@ -1,0 +1,417 @@
+{
+ "id": "science",
+ "title": "How we learned how the world works",
+ "title_ro": "Cum am aflat cum funcționează lumea",
+ "intro": "Follow the chain of ideas that let us explain the world: from Euclid's proofs and the number zero, through telescopes, microscopes and atoms, to the genetic code and machines that compute. Each discovery made the next one possible.",
+ "intro_ro": "Urmărește lanțul de idei care ne-au permis să explicăm lumea: de la demonstrațiile lui Euclid și numărul zero, prin telescoape, microscoape și atomi, până la codul genetic și mașinile care calculează. Fiecare descoperire a făcut-o posibilă pe următoarea.",
+ "steps": [
+  {
+   "id": "euclid-elements",
+   "chapter": "Measuring the world",
+   "chapter_ro": "Măsurarea lumii",
+   "note": "The story starts with proof. Euclid built geometry from a few axioms, deriving each theorem from earlier ones, a method of reasoning copied for two millennia.",
+   "note_ro": "Povestea începe cu demonstrația. Euclid a construit geometria din câteva axiome, deducând fiecare teoremă din cele anterioare, o metodă de raționament copiată timp de două milenii.",
+   "think": {
+    "c": "significance",
+    "q": "Euclid's Elements was taught for over 2,000 years. Why might a method of proof outlast almost every other book of its age?",
+    "q_ro": "Elementele lui Euclid s-au predat peste 2.000 de ani. De ce ar putea o metodă de demonstrație să supraviețuiască aproape oricărei alte cărți din epoca sa?"
+   }
+  },
+  {
+   "id": "zero-brahmagupta",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Geometry handled shapes; calculation needed better numbers. In India, Brahmagupta treated zero as a number with its own rules, making place-value arithmetic fully work.",
+   "note_ro": "Geometria se ocupa de forme; calculul avea nevoie de numere mai bune. În India, Brahmagupta a tratat zero ca pe un număr cu propriile reguli, făcând pe deplin funcțional sistemul pozițional.",
+   "think": {
+    "c": "continuity",
+    "q": "Euclid reasoned with shapes; Brahmagupta with numbers, zero included. What changed in mathematics, and what stayed the same?",
+    "q_ro": "Euclid raționa cu figuri, Brahmagupta cu numere, inclusiv cu zero. Ce s-a schimbat în matematică și ce a rămas la fel?"
+   }
+  },
+  {
+   "id": "house-of-wisdom",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Indian numerals reached Baghdad. There al-Khwarizmi explained them and wrote the book that named algebra, while translators turned Euclid and other Greek works into Arabic.",
+   "note_ro": "Cifrele indiene au ajuns la Bagdad. Acolo, al-Khwarizmi le-a explicat și a scris cartea care a dat nume algebrei, iar traducătorii au trecut în arabă lucrările lui Euclid și ale altor autori greci.",
+   "think": {
+    "c": "perspective",
+    "q": "Many European histories of science leap from Greece to the Renaissance. Why, and what does that leave out about Baghdad?",
+    "q_ro": "Multe istorii europene ale științei sar direct de la Grecia antică la Renaștere. De ce și ce omit astfel despre Bagdad?"
+   }
+  },
+  {
+   "id": "copernicus",
+   "chapter": "The Scientific Revolution",
+   "chapter_ro": "Revoluția științifică",
+   "note": "Arabic texts and astronomical tables reached Europe through translation. Using that inheritance, Copernicus rearranged the heavens: Earth spins and circles the Sun like the other planets.",
+   "note_ro": "Textele arabe și tabelele astronomice au ajuns în Europa prin traduceri. Folosind această moștenire, Copernic a rearanjat cerul: Pământul se rotește și înconjoară Soarele, ca celelalte planete.",
+   "think": {
+    "c": "cause",
+    "q": "Copernicus relied on Arabic tables and Greek ideas. Could he have rearranged the heavens without that inheritance? Why?",
+    "q_ro": "Copernic s-a bazat pe tabele arabe și idei grecești. Ar fi putut rearanja cerurile fără această moștenire? De ce?"
+   }
+  },
+  {
+   "id": "vesalius",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The same year, Vesalius did for the body what Copernicus did for the sky: he trusted his own dissections over ancient authority and corrected Galen's errors.",
+   "note_ro": "În același an, Vesalius a făcut pentru corp ce făcuse Copernic pentru cer: s-a încrezut în propriile disecții, nu în autoritatea anticilor, și a corectat greșelile lui Galen.",
+   "think": {
+    "c": "evidence",
+    "q": "Vesalius trusted his own dissections over Galen's books. When should first-hand observation outweigh a respected authority?",
+    "q_ro": "Vesalius s-a încrezut mai mult în propriile disecții decât în cărțile lui Galen. Când ar trebui observația directă să cântărească mai mult decât o autoritate respectată?"
+   }
+  },
+  {
+   "id": "galileo",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Trusting observation needed better eyes. Galileo turned a telescope skyward and found Jupiter's moons and the phases of Venus, strong evidence that Copernicus was right.",
+   "note_ro": "Încrederea în observație cerea ochi mai buni. Galileo a îndreptat telescopul spre cer și a descoperit sateliții lui Jupiter și fazele lui Venus, dovezi puternice că Copernic avea dreptate.",
+   "think": {
+    "c": "perspective",
+    "q": "Why did many learned people in 1610 doubt what Galileo saw through his telescope? Were their doubts unreasonable?",
+    "q_ro": "De ce s-au îndoit mulți învățați din 1610 de ceea ce vedea Galileo prin telescop? Erau îndoielile lor nerezonabile?"
+   }
+  },
+  {
+   "id": "leeuwenhoek",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Lenses that revealed distant worlds could reveal tiny ones too. Leeuwenhoek's handmade microscopes showed swarms of living 'animalcules' in a single drop of water.",
+   "note_ro": "Lentilele care dezvăluiau lumi îndepărtate puteau dezvălui și lumi minuscule. Microscoapele lucrate de mână de Leeuwenhoek au arătat roiuri de „animalcule” vii într-o singură picătură de apă.",
+   "think": {
+    "c": "evidence",
+    "q": "Leeuwenhoek kept his lens-making secret. How could the Royal Society check his claims about tiny 'animalcules'?",
+    "q_ro": "Leeuwenhoek și-a ținut secretă tehnica de fabricare a lentilelor. Cum putea Societatea Regală să-i verifice afirmațiile despre „animalculele” minuscule?"
+   }
+  },
+  {
+   "id": "principia",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Observations were piling up; Newton bound them together. His laws of motion and gravity showed that one force pulls a falling apple and holds the Moon in orbit.",
+   "note_ro": "Observațiile se adunau; Newton le-a legat laolaltă. Legile lui despre mișcare și gravitație au arătat că aceeași forță trage mărul spre pământ și ține Luna pe orbită.",
+   "think": {
+    "c": "significance",
+    "q": "Newton showed that one law governs falling apples and orbiting planets. Why did this unity matter far beyond physics?",
+    "q_ro": "Newton a arătat că o singură lege guvernează merele care cad și planetele care orbitează. De ce a contat această unitate mult dincolo de fizică?"
+   }
+  },
+  {
+   "id": "linnaeus",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Newton brought order to the heavens; Linnaeus tried to do the same for living things, giving every species a two-part Latin name, like Homo sapiens, still used today.",
+   "note_ro": "Newton a adus ordine în ceruri; Linné a încercat același lucru pentru viețuitoare, dând fiecărei specii un nume latinesc din două părți, precum Homo sapiens, folosit și azi.",
+   "think": {
+    "c": "ethics",
+    "q": "Linnaeus also sorted humans into 'varieties' with stereotyped traits. How should we remember a system that served science and racism?",
+    "q_ro": "Linné i-a împărțit și pe oameni în „varietăți” cu trăsături stereotipe. Cum ar trebui să ne amintim de un sistem care a servit și științei, și rasismului?"
+   }
+  },
+  {
+   "id": "lavoisier",
+   "chapter": "The age of experiment",
+   "chapter_ro": "Epoca experimentului",
+   "note": "Naming was not enough; chemists wanted to measure. Weighing everything in sealed vessels, Lavoisier showed mass is never lost in reactions and explained oxygen's role in burning.",
+   "note_ro": "Numele nu erau de ajuns; chimiștii voiau să măsoare. Cântărind totul în vase închise, Lavoisier a arătat că masa nu se pierde în reacții și a lămurit rolul oxigenului în ardere.",
+   "think": {
+    "c": "continuity",
+    "q": "Linnaeus named things; Lavoisier weighed them. What did the balance change in how chemists worked, and which old ideas survived?",
+    "q_ro": "Linné dădea nume lucrurilor, Lavoisier le cântărea. Ce a schimbat balanța în felul de lucru al chimiștilor și ce idei vechi au supraviețuit?"
+   }
+  },
+  {
+   "id": "jenner-vaccine",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The habit of testing reached medicine. Jenner put a country belief to the test: material from cowpox sores protected a boy from smallpox. Vaccination was born.",
+   "note_ro": "Obiceiul de a testa a ajuns și în medicină. Jenner a verificat o credință de la țară: materialul din pustulele de variolă a vacii l-a protejat pe un băiat de variolă. Așa s-a născut vaccinarea.",
+   "think": {
+    "c": "ethics",
+    "q": "Jenner tested his idea by exposing a boy to smallpox. Was it justified at the time? How would we judge such a test today?",
+    "q_ro": "Jenner și-a testat ideea expunând un băiat la variolă. Era justificat la vremea aceea? Cum am judeca azi un asemenea experiment?"
+   }
+  },
+  {
+   "id": "dalton-atoms",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Careful weighing posed a riddle: why do elements always combine in fixed ratios? Dalton answered: each element is made of identical atoms with their own weight.",
+   "note_ro": "Cântăririle atente ridicau o enigmă: de ce se combină elementele mereu în proporții fixe? Dalton a răspuns: fiecare element e alcătuit din atomi identici, cu o greutate proprie.",
+   "think": {
+    "c": "evidence",
+    "q": "No one in 1808 could see an atom. What kind of evidence made Dalton's atoms convincing anyway?",
+    "q_ro": "În 1808 nimeni nu putea vedea un atom. Ce fel de dovezi au făcut totuși convingători atomii lui Dalton?"
+   }
+  },
+  {
+   "id": "wohler-urea",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "If everything is atoms, are living things chemically special? Wöhler made urea, a substance from urine, out of non-living ingredients. Life's chemistry obeyed ordinary rules.",
+   "note_ro": "Dacă totul e făcut din atomi, sunt ființele vii speciale din punct de vedere chimic? Wöhler a obținut uree, o substanță din urină, din ingrediente nevii. Chimia vieții respecta regulile obișnuite.",
+   "think": {
+    "c": "continuity",
+    "q": "Wöhler made urea from non-living ingredients. Did belief in a special 'life force' collapse at once, or linger? Why?",
+    "q_ro": "Wöhler a obținut uree din ingrediente nevii. S-a prăbușit imediat credința într-o „forță vitală” sau a mai persistat? De ce?"
+   }
+  },
+  {
+   "id": "faraday",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Wöhler united living and non-living chemistry; Faraday united electricity and magnetism. Moving a magnet through a coil made a current, the principle behind every power station.",
+   "note_ro": "Wöhler a arătat că viul și materia nevie au aceeași chimie; Faraday a unit electricitatea și magnetismul. Un magnet mișcat printr-o bobină producea curent, principiul oricărei centrale electrice.",
+   "think": {
+    "c": "cause",
+    "q": "Induction was a lab curiosity in 1831. How did it lead, decades later, to power stations and electric cities?",
+    "q_ro": "Inducția era în 1831 o curiozitate de laborator. Cum a dus ea, decenii mai târziu, la centrale electrice și orașe electrificate?"
+   }
+  },
+  {
+   "id": "cell-theory",
+   "chapter": "The age of life sciences",
+   "chapter_ro": "Epoca științelor vieții",
+   "note": "Physics was finding unity behind forces; biology found its own. Better microscopes convinced Schleiden and Schwann that every plant and animal is built from cells.",
+   "note_ro": "Fizica găsea unitatea din spatele forțelor; biologia și-a găsit-o pe a ei. Microscoape mai bune i-au convins pe Schleiden și Schwann că orice plantă și orice animal sunt alcătuite din celule.",
+   "think": {
+    "c": "cause",
+    "q": "What made cell theory possible in the 1830s rather than in Leeuwenhoek's time, some 160 years earlier?",
+    "q_ro": "Ce a făcut posibilă teoria celulară abia în anii 1830, și nu pe vremea lui Leeuwenhoek, cu vreo 160 de ani mai devreme?"
+   }
+  },
+  {
+   "id": "pasteur",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "If cells come only from cells, microbes cannot appear from nothing. Pasteur proved it with swan-necked flasks, showed germs cause rot and disease, and later extended Jenner's vaccines.",
+   "note_ro": "Dacă celulele vin doar din alte celule, microbii nu pot apărea din nimic. Pasteur a dovedit-o cu baloane cu gât de lebădă, a arătat că germenii provoacă putrezirea și bolile, apoi a dus mai departe vaccinarea lui Jenner.",
+   "think": {
+    "c": "evidence",
+    "q": "Why was the swan-necked flask such a persuasive experiment? What would doubters have needed to explain away?",
+    "q_ro": "De ce a fost experimentul cu balonul cu gât de lebădă atât de convingător? Ce ar fi trebuit să explice cei care se îndoiau?"
+   }
+  },
+  {
+   "id": "origin-of-species",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Life comes only from life, so where did its variety come from? Darwin answered: tiny inherited differences, filtered by natural selection over immense time, create new species.",
+   "note_ro": "Viața vine doar din viață; atunci de unde vine diversitatea ei? Darwin a răspuns: mici diferențe moștenite, cernute de selecția naturală de-a lungul unui timp imens, dau naștere unor specii noi.",
+   "think": {
+    "c": "perspective",
+    "q": "How might a Victorian clergyman, a sheep breeder and a naturalist each have read Darwin's book in 1859?",
+    "q_ro": "Cum ar fi citit cartea lui Darwin, în 1859, un cleric victorian, un crescător de oi și un naturalist?"
+   }
+  },
+  {
+   "id": "mendel",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Darwin could not explain how traits pass to offspring. Crossing thousands of pea plants, Mendel found heredity comes in discrete units, later called genes. Almost nobody noticed.",
+   "note_ro": "Darwin nu putea explica cum se transmit trăsăturile urmașilor. Încrucișând mii de plante de mazăre, Mendel a descoperit că ereditatea vine în unități distincte, numite mai târziu gene. Aproape nimeni n-a observat.",
+   "think": {
+    "c": "significance",
+    "q": "Mendel's work was ignored for 35 years. Can a discovery be significant if no one notices it? When did it start to matter?",
+    "q_ro": "Lucrarea lui Mendel a fost ignorată 35 de ani. Poate o descoperire să fie importantă dacă nimeni nu o observă? Când a început să conteze?"
+   }
+  },
+  {
+   "id": "periodic-table",
+   "chapter": "Atoms, space and time",
+   "chapter_ro": "Atomi, spațiu și timp",
+   "note": "Mendel found hidden order in peas; Mendeleev found it among the elements. Arranged by weight and properties, they formed a table whose gaps predicted undiscovered elements.",
+   "note_ro": "Mendel a găsit o ordine ascunsă la mazăre; Mendeleev a găsit-o printre elemente. Așezate după greutate și proprietăți, ele formau un tabel ale cărui goluri prevesteau elemente încă nedescoperite.",
+   "think": {
+    "c": "evidence",
+    "q": "Mendeleev left gaps for unknown elements. Why did the later discoveries that filled them make his table so convincing?",
+    "q_ro": "Mendeleev a lăsat locuri goale pentru elemente necunoscute. De ce descoperirile care le-au umplut i-au făcut tabelul atât de convingător?"
+   }
+  },
+  {
+   "id": "curie-radioactivity",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Mendeleev's table treated atoms as unchanging. Marie Curie found new elements, polonium and radium, whose atoms constantly give off energy: atoms had an inner life.",
+   "note_ro": "Tabelul lui Mendeleev trata atomii ca neschimbători. Marie Curie a găsit elemente noi, poloniul și radiul, ai căror atomi emit continuu energie: atomii aveau o viață interioară.",
+   "think": {
+    "c": "perspective",
+    "q": "Marie Curie faced barriers as a woman and an immigrant. Whose contributions to science in her era might we still overlook?",
+    "q_ro": "Marie Curie s-a lovit de obstacole ca femeie și ca imigrantă. Ale cui contribuții la știința epocii sale le-am putea trece încă cu vederea?"
+   }
+  },
+  {
+   "id": "rutherford-nucleus",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Rutherford's team used radiation as a probe, firing alpha particles at gold foil. A few bounced back: each atom hides a tiny, dense nucleus in mostly empty space.",
+   "note_ro": "Echipa lui Rutherford a folosit radiația ca sondă, bombardând o foiță de aur cu particule alfa. Câteva au ricoșat înapoi: fiecare atom ascunde un nucleu minuscul și dens, înconjurat de spațiu aproape gol.",
+   "think": {
+    "c": "evidence",
+    "q": "Only a few alpha particles bounced back from gold foil. How could such a rare result overturn the whole picture of the atom?",
+    "q_ro": "Doar câteva particule alfa au ricoșat din foița de aur. Cum a putut un rezultat atât de rar să răstoarne întreaga imagine a atomului?"
+   }
+  },
+  {
+   "id": "general-relativity",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "While Rutherford probed the very small, Einstein rethought the very large. Gravity, he showed, is not Newton's pull but the curving of space and time by mass.",
+   "note_ro": "În timp ce Rutherford cerceta infinitul mic, Einstein regândea infinitul mare. Gravitația, a arătat el, nu e atracția lui Newton, ci curbarea spațiului și a timpului de către masă.",
+   "think": {
+    "c": "continuity",
+    "q": "Einstein replaced Newton's idea of gravity, yet engineers still use Newton daily. What changed, and what endured?",
+    "q_ro": "Einstein a înlocuit ideea lui Newton despre gravitație, dar inginerii folosesc zilnic legile lui Newton. Ce s-a schimbat și ce a rezistat?"
+   }
+  },
+  {
+   "id": "quantum-mechanics",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Einstein reworked gravity, but Rutherford's atom still made no sense: orbiting electrons should spiral into the nucleus. Quantum mechanics explained why they don't, using rules of probability.",
+   "note_ro": "Einstein a reformulat gravitația, dar atomul lui Rutherford încă nu avea sens: electronii ar fi trebuit să cadă pe nucleu. Mecanica cuantică a explicat de ce nu se întâmplă asta, folosind regulile probabilității.",
+   "think": {
+    "c": "perspective",
+    "q": "Einstein said God does not play dice. Why did some of the greatest physicists resist quantum mechanics?",
+    "q_ro": "Einstein spunea că Dumnezeu nu joacă zaruri. De ce s-au opus unii dintre cei mai mari fizicieni mecanicii cuantice?"
+   }
+  },
+  {
+   "id": "nuclear-fission",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "With the nucleus better understood, Hahn and Strassmann found, and Meitner and Frisch explained, that uranium can split, releasing energy that Einstein's mass–energy equation accounts for. Atoms could now power cities, or bombs.",
+   "note_ro": "Cu nucleul mai bine înțeles, Hahn și Strassmann au descoperit, iar Meitner și Frisch au explicat, că uraniul se poate scinda, eliberând o energie pe care o explică ecuația masă–energie a lui Einstein. Atomii puteau alimenta orașe sau bombe.",
+   "think": {
+    "c": "ethics",
+    "q": "Fission was found months before World War II. What responsibilities do scientists have when a discovery could become a weapon?",
+    "q_ro": "Fisiunea a fost descoperită cu câteva luni înainte de al Doilea Război Mondial. Ce responsabilități au oamenii de știință când o descoperire poate deveni armă?"
+   }
+  },
+  {
+   "id": "insulin",
+   "chapter": "Miracle medicines",
+   "chapter_ro": "Medicamente-minune",
+   "note": "Step back to the 1920s: while physicists probed the nucleus, Paulescu in Bucharest and Banting's team in Toronto extracted insulin, so diabetes was no longer a death sentence.",
+   "note_ro": "Să ne întoarcem în anii 1920: în timp ce fizicienii cercetau nucleul, Paulescu la București și echipa lui Banting la Toronto au extras insulina, iar diabetul a încetat să fie o condamnare la moarte.",
+   "think": {
+    "c": "perspective",
+    "q": "Paulescu and Banting's team both extracted insulin. Why might Romanian and Canadian histories tell the story differently?",
+    "q_ro": "Atât Paulescu, cât și echipa lui Banting au extras insulina. De ce ar putea istoriile românești și cele canadiene să spună povestea diferit?"
+   }
+  },
+  {
+   "id": "penicillin",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Insulin replaced a missing molecule; the next breakthrough attacked invaders. Fleming noticed a mould killing bacteria on a forgotten plate. Penicillin became the first widely used antibiotic.",
+   "note_ro": "Insulina înlocuia o moleculă care lipsea; următoarea descoperire ataca invadatorii. Fleming a observat un mucegai care ucidea bacteriile pe o placă uitată. Penicilina a devenit primul antibiotic folosit pe scară largă.",
+   "think": {
+    "c": "cause",
+    "q": "Fleming noticed penicillin in 1928, yet it saved few lives until the 1940s. What else was needed for a lucky find to matter?",
+    "q_ro": "Fleming a observat penicilina în 1928, dar ea a salvat puține vieți până în anii 1940. De ce altceva a mai fost nevoie ca o descoperire norocoasă să conteze?"
+   }
+  },
+  {
+   "id": "transistor",
+   "chapter": "Code and computation",
+   "chapter_ro": "Cod și calcul",
+   "note": "Wartime projects, from mass-produced penicillin to radar, showed what organised labs could do. At Bell Labs, the quantum physics of crystals yielded the transistor, a tiny electronic switch.",
+   "note_ro": "Proiectele din timpul războiului, de la penicilina produsă în masă la radar, au arătat ce pot face laboratoarele organizate. La Bell Labs, fizica cuantică a cristalelor a dat naștere tranzistorului, un mic comutator electronic.",
+   "think": {
+    "c": "cause",
+    "q": "Why did the transistor come from a big corporate lab rather than a lone inventor? What did that make possible next?",
+    "q_ro": "De ce a apărut tranzistorul într-un mare laborator industrial, și nu din mâna unui inventator solitar? Ce a făcut posibil mai departe?"
+   }
+  },
+  {
+   "id": "dna",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "As engineers learned to store information in switches, biologists found life stores its own in a molecule. DNA's double helix carries a four-letter code that copies itself.",
+   "note_ro": "Pe când inginerii învățau să stocheze informație în comutatoare, biologii au descoperit că viața își păstrează informația într-o moleculă. Dubla elice a ADN-ului poartă un cod din patru litere care se poate copia.",
+   "think": {
+    "c": "ethics",
+    "q": "Franklin's data, including an X-ray image, reached Watson and Crick without her knowledge. How should credit for the double helix be shared and remembered?",
+    "q_ro": "Datele lui Rosalind Franklin, inclusiv o imagine cu raze X, au ajuns la Watson și Crick fără știrea ei. Cum ar trebui împărțit și amintit meritul pentru dubla elice?"
+   }
+  },
+  {
+   "id": "palade-ribosomes",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "If DNA holds the recipes, where are proteins made? Romanian-born George Emil Palade used the electron microscope to find ribosomes, the cell's protein factories.",
+   "note_ro": "Dacă ADN-ul păstrează rețetele, unde se fabrică proteinele? Românul George Emil Palade a folosit microscopul electronic pentru a găsi ribozomii, fabricile de proteine ale celulei.",
+   "think": {
+    "c": "significance",
+    "q": "Ribosomes are invisible in daily life. Why does Palade's discovery matter for medicine, and for how Romania sees its own science?",
+    "q_ro": "Ribozomii sunt invizibili în viața de zi cu zi. De ce contează descoperirea lui Palade pentru medicină și pentru felul în care România își privește propria știință?"
+   }
+  },
+  {
+   "id": "microprocessor",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Ribosomes read coded instructions to build proteins; engineers built machines that read coded instructions to calculate. In 1971 an entire processor fit on one silicon chip.",
+   "note_ro": "Ribozomii citesc instrucțiuni codificate ca să construiască proteine; inginerii au construit mașini care citesc instrucțiuni codificate ca să calculeze. În 1971, un procesor întreg a încăput pe un singur cip de siliciu.",
+   "think": {
+    "c": "continuity",
+    "q": "Compared with the single transistor of 1947, what did putting a whole processor on one chip change, and what principle stayed the same?",
+    "q_ro": "Față de tranzistorul unic din 1947, ce a schimbat plasarea unui procesor întreg pe un singur cip și ce principiu a rămas același?"
+   }
+  },
+  {
+   "id": "human-genome",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Cheap, fast computing made it possible to assemble life's longest texts. Sequencing machines and software spelled out the roughly three billion letters of the human genome.",
+   "note_ro": "Calculul ieftin și rapid a făcut posibilă asamblarea celor mai lungi texte ale vieții. Mașinile de secvențiere și programele au descifrat cele circa trei miliarde de litere ale genomului uman.",
+   "think": {
+    "c": "evidence",
+    "q": "The 'complete' genome of 2003 still had gaps until 2022. What does this tell us about how science announces and checks results?",
+    "q_ro": "Genomul „complet” din 2003 a avut lacune până în 2022. Ce ne spune asta despre felul în care știința își anunță și își verifică rezultatele?"
+   }
+  },
+  {
+   "id": "higgs",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Physics went big-data too. Computers sifted billions of collisions at CERN's Large Hadron Collider to find the Higgs boson, the particle tied to how others get mass.",
+   "note_ro": "Și fizica a intrat în era datelor masive. Computerele au cernut miliarde de ciocniri în Marele Accelerator de Hadroni de la CERN pentru a găsi bosonul Higgs, particula legată de felul în care celelalte capătă masă.",
+   "think": {
+    "c": "significance",
+    "q": "The Higgs boson was predicted in 1964 and found in 2012. Why spend billions to confirm what theory already predicted?",
+    "q_ro": "Bosonul Higgs a fost prezis în 1964 și descoperit în 2012. De ce să cheltuiești miliarde ca să confirmi ce teoria prezisese deja?"
+   }
+  },
+  {
+   "id": "crispr",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The same year, biologists gained a precise editor for the code they had read: CRISPR, borrowed from bacterial defences, cuts and rewrites DNA at chosen spots.",
+   "note_ro": "În același an, biologii au primit un editor precis pentru codul pe care îl citiseră: CRISPR, împrumutat din apărarea bacteriilor, taie și rescrie ADN-ul în locuri alese.",
+   "think": {
+    "c": "continuity",
+    "q": "Breeders have reshaped plants and animals for 10,000 years. Is CRISPR a new kind of power or a faster version of an old one?",
+    "q_ro": "Crescătorii modifică plante și animale de 10.000 de ani. Este CRISPR un nou tip de putere sau o versiune mai rapidă a uneia vechi?"
+   }
+  },
+  {
+   "id": "generative-ai",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "From rewriting the code of life to machines that learn from data: neural networks trained on vast collections of text and images began writing, drawing and answering questions.",
+   "note_ro": "De la rescrierea codului vieții la mașini care învață din date: rețelele neuronale antrenate pe uriașe colecții de texte și imagini au început să scrie, să deseneze și să răspundă la întrebări.",
+   "think": {
+    "c": "ethics",
+    "q": "Generative AI learned from millions of texts and images made by people. Who should get credit or payment for what it produces?",
+    "q_ro": "IA generativă a învățat din milioane de texte și imagini create de oameni. Cine ar trebui să primească meritul sau plata pentru ce produce?"
+   }
+  }
+ ]
+}

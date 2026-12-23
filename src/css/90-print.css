@@ -1,0 +1,35 @@
+/* ================= print: the open event, or the chronological list, on white paper ================= */
+@media print{
+  @page{margin:14mm}
+  :root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;
+    --bg:#FFFFFF;--surface:#FFFFFF;--surface-2:#FFFFFF;--ink:#000000;--ink-2:#252a33;--ink-3:#454b57;--line:#B9BFC9;--line-2:#DDE2E9;--shadow:none;--shadow-lg:none;
+    --science:#2C64E3;--languages:#13955F;--geography:#B97C0A;--wars:#E0422F;--art:#D0428F;--philosophy:#7653D6;--ok:#13955F;--warn:#B86E00;--bad:#D93A2B}
+  :root[data-theme] .pg{--pg-s:color-mix(in oklab,currentColor 68%,#000);--pg-l:color-mix(in oklab,currentColor 32%,#FFF)}
+  *,*::before,*::after{animation:none!important;transition:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+
+  body:has(#pull[open]),body:has(#index:not([hidden])){display:block;height:auto;overflow:visible;background:#FFF}
+  html:has(#pull[open]),html:has(#index:not([hidden])){height:auto}
+
+  /* the list */
+  body:has(#index:not([hidden])) :is(.top,.rail,.toolbar,.eras,.studybar,.overview,.status,.scrim,.skip,.welcome){display:none!important}
+  body:has(#index:not([hidden])) :is(.shell,.stage,.viewport){display:block;height:auto;min-height:0;margin:0;padding:0}
+  .index{position:static;overflow:visible;height:auto;padding:0;border:0;box-shadow:none}
+  .ix-group{content-visibility:visible;contain:none}
+  .ix-head{position:static;break-after:avoid}
+  .ix-list li{break-inside:avoid}
+  .ix-row{min-height:0}
+  .ix-title{overflow:visible}
+
+  /* an open event replaces whatever is behind it */
+  body:has(#pull[open])>:not(#pull){display:none!important}
+  .pull[open]{display:block;position:absolute;inset:0 0 auto 0;width:auto;max-width:none;height:auto;max-height:none;margin:0;overflow:visible;clip-path:none}
+  .pull::backdrop{display:none}
+  .pull-scroll{overflow:visible;padding:0}
+  .pull :is(.pull-bar,.scene,.reveal-row,.guess,.rate,.timenav,.more-data,.note-saved,.pn-quiz,.toast){display:none!important}
+  .pull .hero-body{margin:0;border-radius:0}
+  .pull :is(.hero,.sect h3,.ch-side li,.crow,.ctx-card,.sources li){break-inside:avoid}
+  .pull .sect h3{break-after:avoid}
+  .pull .note-in{border:0;padding:0;min-height:0;field-sizing:content}
+  .pull .note-in:placeholder-shown,.pull .sect:has(.note-in:placeholder-shown){display:none}
+  .pull .sources a[href]::after{content:" · " attr(href);color:var(--ink-3);overflow-wrap:anywhere}
+}

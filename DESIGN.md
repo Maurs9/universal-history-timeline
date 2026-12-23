@@ -591,3 +591,17 @@ Under the bridging note, a white inset with a 3px philosophy rule carries the hi
 ## Chronology quiz dialog
 
 A 560px modal. "↑ Earliest" and "↓ Latest" caps labels frame a vertical list of rows (number, 40px pictogram in domain ink, title, ↑/↓ buttons); rows drag on desktop. After checking, rows turn ok/bad tints with ✓/✗, show the date and the correct position, and titles become links to the event. The primary button switches between "Check order" and "New round".
+
+## Learning hub and exercises
+- The hub is a modal with a segmented tab list, full screen on phones. One ink-black primary button per tab at most.
+- Progress repeats symbols, never bars: the six domain rows against the eras, filled dot = mastered, ring = learning, small grey dot = not started; due counts use dots and the "10" token.
+- Exercises share one dialog and one round engine: progress line, event card, answer, explanation, results. Every pointer exercise has a keyboard equivalent.
+
+## Event sheet order
+Hero (domains and places, title, date, summary, periods, filing tags), rating if quizzed, why it mattered, numbers, on this scale, connected events, meanwhile elsewhere, explain it yourself, rating if reading, before and after, sources.
+- The causal chain is two columns around the event's medallion, joined by 2.5px connectors in the event's ink; below 700px it is one column with a spine.
+- Nothing in the sheet may reveal a title or date that study mode hides.
+
+## Phone layout and welcome
+- One 44px header row (wordmark, search, Learn, Review, more) and one toolbar row (filters, view, options). Presets, scale, zoom and eras fold behind options, so the chart comes first.
+- The first-visit card is a non-modal Float card, skipped for shared links and returning users; it can be reopened from the menu.

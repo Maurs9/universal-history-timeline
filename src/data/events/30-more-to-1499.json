@@ -1,0 +1,3325 @@
+[
+ {
+  "id": "hamangia-thinker",
+  "title": "The Thinker of Hamangia",
+  "short": "Hamangia Thinker",
+  "icon": "🤔",
+  "date": {
+   "year": -5000
+  },
+  "label": "c. 5000 BCE",
+  "domains": [
+   "art",
+   "philosophy"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "culture"
+  ],
+  "tags": [
+   "Neolithic",
+   "figurine",
+   "Cernavodă",
+   "Dobruja"
+  ],
+  "summary": "People of the Hamangia culture, between the Danube and the Black Sea, place two small fired-clay figures in a grave at Cernavodă: a seated man with his head in his hands, about 11.5 cm tall, and a seated woman.",
+  "clue": "A clay figure the size of a hand sits with elbows on knees, found in a grave near the Danube.",
+  "significance": "Found in 1956, the pair has become one of the best-known works of European prehistory. What it meant is unknown: the excavator, Dumitru Berciu, saw a magical or religious purpose, others a mourner or a male and female pair. The nickname comes from Rodin’s sculpture, not from anything the makers left.",
+  "connections": [
+   {
+    "id": "cucuteni",
+    "rel": "related",
+    "note": "A neighbouring Neolithic culture to the north, known for painted pottery and very large settlements.",
+    "note_ro": "O cultură neolitică vecină, la nord, cunoscută pentru ceramica pictată și pentru așezările foarte mari."
+   },
+   {
+    "id": "neolithic-revolution",
+    "rel": "caused_by",
+    "note": "Farming, which spread into Europe from south-west Asia, underpins settled communities like Hamangia.",
+    "note_ro": "Agricultura, răspândită în Europa din sud-vestul Asiei, stă la baza comunităților stabile precum Hamangia."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Thinker of Hamangia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thinker_of_Hamangia"
+   },
+   {
+    "title": "Thinkers of Cernavodă: Mysterious Stone Age figurines discovered in a 7,000-year-old grave in Romania",
+    "publisher": "Live Science",
+    "url": "https://www.livescience.com/archaeology/thinkers-of-cernavoda-mysterious-stone-age-figurines-discovered-in-a-7-000-year-old-grave-in-romania"
+   }
+  ],
+  "art": "clay-thinker",
+  "i18n": {
+   "ro": {
+    "title": "Gânditorul de la Hamangia",
+    "short": "Gânditorul",
+    "label": "c. 5000 î.Hr.",
+    "summary": "Oamenii culturii Hamangia, dintre Dunăre și Marea Neagră, depun într-un mormânt de la Cernavodă două statuete mici din lut ars: un bărbat așezat, cu capul sprijinit în mâini, înalt de circa 11,5 cm, și o femeie așezată.",
+    "clue": "O figurină de lut cât palma stă cu coatele pe genunchi și a fost găsită într-un mormânt lângă Dunăre.",
+    "significance": "Descoperită în 1956, perechea a devenit una dintre cele mai cunoscute opere ale preistoriei europene. Nu știm ce însemna: cel care a săpat situl, Dumitru Berciu, îi atribuia un rost magic sau religios, alții văd un om îndoliat sau o pereche bărbat–femeie. Porecla vine de la sculptura lui Rodin, nu de la ceva lăsat de autori.",
+    "tags": [
+     "neolitic",
+     "statuetă",
+     "Cernavodă",
+     "Dobrogea"
+    ]
+   }
+  }
+ },
+ {
+  "id": "varna-gold",
+  "title": "The gold of Varna",
+  "short": "Varna gold",
+  "icon": "🪙",
+  "date": {
+   "year": -4600
+  },
+  "end": {
+   "year": -4200
+  },
+  "label": "c. 4600–4200 BCE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "BG"
+  ],
+  "scope": "continental",
+  "topics": [
+   "economy",
+   "culture"
+  ],
+  "tags": [
+   "Copper Age",
+   "gold",
+   "burials",
+   "inequality"
+  ],
+  "summary": "By a lake on the Black Sea coast, a Copper Age community buries some of its dead with gold: among the oldest worked gold known. About 3,000 pieces, some 6 kg in all, have come out of the cemetery.",
+  "clue": "A Black Sea cemetery where a few graves glitter with some of the oldest gold ornaments on Earth.",
+  "significance": "Just four graves held about three quarters of the gold, early and clear evidence of steep differences in rank in prehistoric Europe. The excavators’ reading of a male-led hierarchy challenges Marija Gimbutas’s picture of an egalitarian “Old Europe”; why the culture collapsed around 4000 BCE is still debated.",
+  "connections": [
+   {
+    "id": "hamangia-thinker",
+    "rel": "related",
+    "note": "Two neighbouring cultures on the western Black Sea coast, one remembered for clay figures, one for gold.",
+    "note_ro": "Două culturi vecine de pe țărmul vestic al Mării Negre: una amintită pentru figurine de lut, cealaltă pentru aur."
+   },
+   {
+    "id": "cucuteni",
+    "rel": "related",
+    "note": "A contemporary society north of the Danube that built very large settlements but left far less sign of rank.",
+    "note_ro": "O societate contemporană de la nord de Dunăre, cu așezări foarte mari, dar cu mult mai puține semne de ierarhie."
+   },
+   {
+    "id": "lydian-coins",
+    "rel": "related",
+    "note": "Four thousand years later, gold and silver became money struck with a mark.",
+    "note_ro": "Patru mii de ani mai târziu, aurul și argintul au devenit monede marcate."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Mystery of the Varna Gold: What Caused These Ancient Societies to Disappear?",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/travel/varna-bulgaria-gold-graves-social-hierarchy-prehistoric-archaelogy-smithsonian-journeys-travel-quarterly-180958733/"
+   },
+   {
+    "title": "Varna Necropolis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Varna_Necropolis"
+   }
+  ],
+  "art": "varna-scepter",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = a quarter of the cemetery’s gold",
+   "rows": [
+    {
+     "label": "In just four graves",
+     "n": 3,
+     "of": 4
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Aurul de la Varna",
+    "short": "Aurul de la Varna",
+    "label": "c. 4600–4200 î.Hr.",
+    "summary": "Lângă un lac de pe țărmul Mării Negre, o comunitate din epoca cuprului își îngroapă unii morți cu aur, printre cel mai vechi aur prelucrat cunoscut. Din necropolă au ieșit circa 3.000 de piese, în total vreo 6 kg.",
+    "clue": "O necropolă de la Marea Neagră în care câteva morminte strălucesc de unele dintre cele mai vechi podoabe de aur din lume.",
+    "significance": "Doar patru morminte adunau circa trei sferturi din aur, o dovadă timpurie și limpede a unor mari diferențe de rang în Europa preistorică. Interpretarea arheologilor, o ierarhie condusă de bărbați, contrazice imaginea Marijei Gimbutas despre o „Europă Veche” egalitară; cauzele prăbușirii culturii, în jurul anului 4000 î.Hr., sunt încă discutate.",
+    "tags": [
+     "epoca cuprului",
+     "aur",
+     "morminte",
+     "inegalitate"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = un sfert din aurul necropolei",
+     "rows": [
+      "În doar patru morminte"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "budj-bim-eels",
+  "title": "The eel farms of Budj Bim",
+  "short": "Budj Bim eel traps",
+  "icon": "🐟",
+  "date": {
+   "year": -4600
+  },
+  "label": "from at least c. 4600 BCE",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "AU"
+  ],
+  "scope": "regional",
+  "topics": [
+   "farming",
+   "technology"
+  ],
+  "tags": [
+   "Aboriginal Australia",
+   "Gunditjmara",
+   "aquaculture",
+   "eels"
+  ],
+  "summary": "In south-eastern Australia the Gunditjmara people shape an old lava flow into channels, weirs and ponds that steer and hold eels, and catch them in long woven baskets. The system is used for at least 6,600 years.",
+  "clue": "Stone channels on a lava field guide eels into woven traps, on a continent often said to have had no farming.",
+  "significance": "One of the oldest and largest aquaculture systems known. With the remains of many round stone houses, it shows Aboriginal people engineering their landscape for a reliable food supply, against the old picture of nothing but wandering foragers. UNESCO listed it in 2019 for its Aboriginal cultural value.",
+  "connections": [
+   {
+    "id": "neolithic-revolution",
+    "rel": "related",
+    "note": "A different route to a dependable food supply: managing water and fish instead of sowing grain.",
+    "note_ro": "O altă cale spre o hrană sigură: stăpânirea apei și a peștelui în locul semănării cerealelor."
+   },
+   {
+    "id": "farming-many-cradles",
+    "rel": "related",
+    "note": "More evidence that people shaped their food sources independently in many parts of the world.",
+    "note_ro": "O dovadă în plus că oamenii și-au modelat sursele de hrană independent, în multe părți ale lumii."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Budj Bim Cultural Landscape",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1577/"
+   },
+   {
+    "title": "Budj Bim Cultural Landscape",
+    "publisher": "National Museum of Australia",
+    "url": "https://nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"
+   }
+  ],
+  "art": "eel-weir",
+  "i18n": {
+   "ro": {
+    "title": "Fermele de anghile de la Budj Bim",
+    "short": "Anghilele din Budj Bim",
+    "label": "de la cel puțin c. 4600 î.Hr.",
+    "summary": "În sud-estul Australiei, poporul Gunditjmara transformă o veche curgere de lavă în canale, stăvilare și iazuri care dirijează și păstrează anghilele, apoi le prinde în coșuri lungi împletite. Sistemul este folosit cel puțin 6.600 de ani.",
+    "clue": "Canale de piatră pe un câmp de lavă împing anghilele în capcane împletite, pe un continent despre care se spune adesea că nu a avut agricultură.",
+    "significance": "Este unul dintre cele mai vechi și mai întinse sisteme de acvacultură cunoscute. Alături de urmele multor case rotunde de piatră, arată că aborigenii își amenajau peisajul ca să aibă hrană sigură, contrar vechii imagini a unor simpli culegători rătăcitori. UNESCO l-a înscris în patrimoniu în 2019 pentru valoarea sa culturală aborigenă.",
+    "tags": [
+     "aborigenii australieni",
+     "Gunditjmara",
+     "acvacultură",
+     "anghile"
+    ]
+   }
+  }
+ },
+ {
+  "id": "enheduanna",
+  "title": "Enheduanna, the first author known by name",
+  "short": "Enheduanna",
+  "icon": "🌙",
+  "date": {
+   "year": -2300
+  },
+  "label": "c. 2300 BCE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "IQ"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "women",
+   "poetry",
+   "Ur",
+   "Akkad"
+  ],
+  "summary": "Enheduanna, daughter of Sargon of Akkad, serves as high priestess of the moon god Nanna at Ur. Hymns to the goddess Inanna and a cycle of 42 temple hymns are attributed to her, and in some she names herself.",
+  "clue": "A king’s daughter and high priestess signs her own poetry, long before Homer.",
+  "significance": "She is the earliest author we can name, and a woman. A stone disk found at Ur in 1927 carries her name and a scene of a rite, so her existence is secure. Her authorship is debated: the copies of the poems were made centuries later, and some scholars think they were composed for or about her.",
+  "connections": [
+   {
+    "id": "sargon-akkad",
+    "rel": "caused_by",
+    "note": "Sargon made his daughter high priestess at Ur, tying the Sumerian south to his new empire.",
+    "note_ro": "Sargon și-a făcut fiica mare preoteasă la Ur, legând sudul sumerian de noul său imperiu."
+   },
+   {
+    "id": "cuneiform",
+    "rel": "caused_by",
+    "note": "Her hymns survive because scribes copied them in cuneiform on clay.",
+    "note_ro": "Imnurile ei au supraviețuit pentru că scribii le-au copiat cu scriere cuneiformă pe lut."
+   },
+   {
+    "id": "gilgamesh",
+    "rel": "related",
+    "note": "Both belong to Mesopotamia’s earliest literature, one signed, one anonymous.",
+    "note_ro": "Ambele țin de cea mai veche literatură mesopotamiană: una semnată, cealaltă anonimă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Priestess, Poet, Politician",
+    "publisher": "Archaeology Magazine",
+    "url": "https://archaeology.org/issues/november-december-2022/features/akkadians-enheduanna-poet-politician/"
+   },
+   {
+    "title": "Enheduanna",
+    "publisher": "World History Encyclopedia",
+    "url": "https://worldhistory.org/Enheduanna/"
+   },
+   {
+    "title": "Enheduanna",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Enheduanna"
+   }
+  ],
+  "art": "ur-disk",
+  "i18n": {
+   "ro": {
+    "title": "Enheduanna, primul autor cunoscut pe nume",
+    "short": "Enheduanna",
+    "label": "c. 2300 î.Hr.",
+    "summary": "Enheduanna, fiica lui Sargon din Akkad, este mare preoteasă a zeului lunii, Nanna, la Ur. Îi sunt atribuite imnuri către zeița Inanna și un ciclu de 42 de imnuri pentru temple, iar în unele își spune numele.",
+    "clue": "O fiică de rege și mare preoteasă își semnează poemele, cu mult înainte de Homer.",
+    "significance": "Este cel mai vechi autor pe care îl putem numi, și este o femeie. Un disc de piatră găsit la Ur în 1927 îi poartă numele și o scenă de ritual, deci existența ei e sigură. Paternitatea textelor e discutată: copiile poemelor sunt cu secole mai târzii, iar unii specialiști cred că au fost compuse pentru ea sau despre ea.",
+    "tags": [
+     "femei",
+     "poezie",
+     "Ur",
+     "Akkad"
+    ]
+   }
+  }
+ },
+ {
+  "id": "rigveda",
+  "title": "The hymns of the Rigveda are composed",
+  "short": "Rigveda",
+  "icon": "🕉️",
+  "date": {
+   "year": -1500
+  },
+  "end": {
+   "year": -1000
+  },
+  "label": "c. 1500–1000 BCE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "IN",
+   "PK"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Sanskrit",
+   "Vedas",
+   "oral tradition",
+   "hymns"
+  ],
+  "summary": "In north-western South Asia, poets compose 1,028 Sanskrit hymns to gods such as Indra and Agni, later gathered into ten books. For centuries they are handed down by memory alone, with elaborate methods of recitation.",
+  "clue": "More than a thousand hymns, carried for centuries in human memory before anyone wrote them down.",
+  "significance": "The oldest text of Hinduism and one of the oldest in any Indo-European language, still recited today. Its transmission shows how exact an oral culture can be. The dating is contested, since it rests mainly on the language itself; the oldest surviving manuscripts date from about the 11th century CE.",
+  "connections": [
+   {
+    "id": "indo-european",
+    "rel": "caused_by",
+    "note": "Its Sanskrit belongs to the Indo-European family that spread from the steppe.",
+    "note_ro": "Sanscrita sa face parte din familia indo-europeană răspândită din stepă."
+   },
+   {
+    "id": "mohenjo-daro",
+    "rel": "related",
+    "note": "Composed after the great Indus cities had declined, in the same broad region.",
+    "note_ro": "A fost compus după declinul marilor orașe de pe Indus, în aceeași mare regiune."
+   },
+   {
+    "id": "buddha",
+    "rel": "led_to",
+    "note": "The Vedic ritual tradition is the background against which the Buddha and others taught.",
+    "note_ro": "Tradiția rituală vedică este fundalul pe care au predicat Buddha și alți învățători."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Rigveda",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rigveda"
+   },
+   {
+    "title": "Tradition of Vedic chanting",
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+   }
+  ],
+  "art": "fire-hymn",
+  "i18n": {
+   "ro": {
+    "title": "Sunt compuse imnurile din Rigveda",
+    "short": "Rigveda",
+    "label": "c. 1500–1000 î.Hr.",
+    "summary": "În nord-vestul Asiei de Sud, poeți compun în sanscrită 1.028 de imnuri către zei precum Indra și Agni, adunate mai târziu în zece cărți. Secole la rând, ele se transmit numai din memorie, prin tehnici de recitare foarte elaborate.",
+    "clue": "Peste o mie de imnuri, purtate secole la rând în memoria oamenilor înainte ca cineva să le scrie.",
+    "significance": "Este cel mai vechi text al hinduismului și unul dintre cele mai vechi în orice limbă indo-europeană, recitat și astăzi. Transmiterea lui arată cât de exactă poate fi o cultură orală. Datarea e disputată, fiindcă se sprijină mai ales pe limbă; cele mai vechi manuscrise păstrate datează de prin secolul al XI-lea d.Hr.",
+    "tags": [
+     "sanscrită",
+     "Vede",
+     "tradiție orală",
+     "imnuri"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hatshepsut",
+  "title": "Hatshepsut rules Egypt as pharaoh",
+  "short": "Hatshepsut",
+  "icon": "👑",
+  "date": {
+   "year": -1479
+  },
+  "end": {
+   "year": -1458
+  },
+  "label": "c. 1479–1458 BCE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "exploration",
+   "economy"
+  ],
+  "tags": [
+   "women",
+   "pharaoh",
+   "Punt",
+   "Deir el-Bahri"
+  ],
+  "summary": "Regent for the child Thutmose III, Hatshepsut takes a king’s full titles and rules for about two decades. She builds a terraced temple at Deir el-Bahri and sends ships to the land of Punt, which return with myrrh trees, gold and ivory.",
+  "clue": "A woman pharaoh, sometimes shown with a false beard, sends a fleet south for incense trees.",
+  "significance": "One of the few women to rule Egypt as king, in a reign of building and trade. Thutmose III later had her images and name removed from many monuments, and she was largely forgotten until modern scholars pieced her story together. Why he did it is still argued over.",
+  "connections": [
+   {
+    "id": "giza",
+    "rel": "related",
+    "note": "A thousand years after the Great Pyramid, royal memory is built as a terraced temple against a cliff.",
+    "note_ro": "La o mie de ani după Marea Piramidă, memoria regală ia forma unui templu în terase, sprijinit de stâncă."
+   },
+   {
+    "id": "hammurabi",
+    "rel": "related",
+    "note": "Two centuries earlier in Babylon, kingship was also presented as a gift of the gods.",
+    "note_ro": "Cu două secole mai devreme, la Babilon, și puterea regală era prezentată drept dar al zeilor."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hatshepsut",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/culture/article/hatshepsut"
+   },
+   {
+    "title": "Hatshepsut",
+    "publisher": "Digital Egypt, University College London",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt//chronology/hatshepsut.html"
+   },
+   {
+    "title": "The Temple of Hatshepsut",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/article/1100/the-temple-of-hatshepsut/"
+   }
+  ],
+  "art": "punt-ship",
+  "i18n": {
+   "ro": {
+    "title": "Hatshepsut domnește ca faraon",
+    "short": "Hatshepsut",
+    "label": "c. 1479–1458 î.Hr.",
+    "summary": "Regentă pentru copilul Tutmes al III-lea, Hatshepsut își ia toate titlurile de rege și conduce Egiptul vreme de circa două decenii. Ridică un templu în terase la Deir el-Bahari și trimite corăbii în țara Punt, care se întorc cu arbori de smirnă, aur și fildeș.",
+    "clue": "O femeie faraon, înfățișată uneori cu barbă falsă, trimite o flotă spre sud după arbori de tămâie.",
+    "significance": "A fost una dintre puținele femei care au condus Egiptul ca rege, într-o domnie a construcțiilor și a comerțului. Mai târziu, Tutmes al III-lea a pus să i se șteargă chipul și numele de pe multe monumente, iar ea a fost aproape uitată până când cercetătorii moderni i-au refăcut povestea. Motivele lui sunt încă discutate.",
+    "tags": [
+     "femei",
+     "faraon",
+     "Punt",
+     "Deir el-Bahari"
+    ]
+   }
+  }
+ },
+ {
+  "id": "akhenaten",
+  "title": "Akhenaten raises the Sun disk above all gods",
+  "short": "Akhenaten",
+  "icon": "☀️",
+  "date": {
+   "year": -1353
+  },
+  "end": {
+   "year": -1336
+  },
+  "label": "c. 1353–1336 BCE",
+  "domains": [
+   "philosophy",
+   "art"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "regional",
+  "topics": [
+   "religion",
+   "states"
+  ],
+  "tags": [
+   "pharaoh",
+   "Aten",
+   "Amarna",
+   "monotheism"
+  ],
+  "summary": "Amenhotep IV renames himself Akhenaten, makes the Aten (the light of the Sun disk) the state god, builds a new capital at Amarna and closes the old temples. Royal art turns to a strikingly new, elongated style.",
+  "clue": "A pharaoh changes his name, moves his capital and worships a disk whose rays end in little hands.",
+  "significance": "An abrupt religious revolution imposed from the throne, often called the earliest attempt at monotheism, though scholars disagree about whether it was that. It did not outlast him: Tutankhamun restored the old gods, and later rulers pulled down his buildings and struck out his name.",
+  "connections": [
+   {
+    "id": "hatshepsut",
+    "rel": "related",
+    "note": "Two rulers of the same dynasty whose names later kings tried to erase.",
+    "note_ro": "Doi suverani din aceeași dinastie ale căror nume au fost șterse de urmași."
+   },
+   {
+    "id": "bronze-age-collapse",
+    "rel": "related",
+    "note": "His court wrote to the great powers of a Bronze Age world that would break up about 150 years later.",
+    "note_ro": "Curtea lui coresponda cu marile puteri ale unei lumi a bronzului care avea să se destrame peste vreo 150 de ani."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Akhenaten",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/akhenaten/"
+   },
+   {
+    "title": "Akhenaten: The Mysteries of Religious Revolution",
+    "publisher": "American Research Center in Egypt",
+    "url": "https://arce.org/?p=2454"
+   }
+  ],
+  "art": "aten-rays",
+  "i18n": {
+   "ro": {
+    "title": "Akhenaton pune Discul solar mai presus de toți zeii",
+    "short": "Akhenaton",
+    "label": "c. 1353–1336 î.Hr.",
+    "summary": "Amenhotep al IV-lea își ia numele Akhenaton, face din Aton (lumina discului solar) zeul statului, ridică o capitală nouă la Amarna și închide vechile temple. Arta regală trece la un stil izbitor de nou, cu forme alungite.",
+    "clue": "Un faraon își schimbă numele, își mută capitala și venerează un disc cu raze terminate în mânuțe.",
+    "significance": "O revoluție religioasă bruscă, impusă de pe tron, numită adesea prima încercare de monoteism, deși specialiștii nu sunt de acord că asta a fost. Nu i-a supraviețuit: Tutankhamon a repus vechii zei, iar suveranii de mai târziu i-au dărâmat construcțiile și i-au șters numele.",
+    "tags": [
+     "faraon",
+     "Aton",
+     "Amarna",
+     "monoteism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "kadesh-treaty",
+  "title": "Egypt and the Hittites sign a peace treaty",
+  "short": "Egypt–Hittite peace",
+  "icon": "🤝",
+  "date": {
+   "year": -1259
+  },
+  "label": "c. 1259 BCE",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "EG",
+   "TR",
+   "SY"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "writing"
+  ],
+  "tags": [
+   "diplomacy",
+   "Ramesses II",
+   "Hattusili III",
+   "Kadesh"
+  ],
+  "summary": "Some fifteen years after their armies fought at Kadesh, Ramesses II and the Hittite king Hattusili III agree to lasting peace, help against attackers and the return of fugitives. Each side keeps the text in its own records.",
+  "clue": "Two great kings of the Bronze Age promise peace and mutual help; both copies of the deal can still be read.",
+  "significance": "The oldest peace treaty between states whose text survives from both sides: Egyptian hieroglyphs on temple walls and Akkadian clay tablets from the Hittite capital. The silver originals are lost. A copper replica hangs at the United Nations. Some references date it to 1269 BCE on an older chronology.",
+  "connections": [
+   {
+    "id": "bronze-age-collapse",
+    "rel": "related",
+    "note": "Within about a century the Hittite state that signed it was gone.",
+    "note_ro": "În circa un secol, statul hitit care l-a semnat dispăruse."
+   },
+   {
+    "id": "cuneiform",
+    "rel": "caused_by",
+    "note": "Akkadian in cuneiform was the diplomatic language of the age.",
+    "note_ro": "Akkadiana scrisă cu cuneiforme era limba diplomației din epocă."
+   },
+   {
+    "id": "akhenaten",
+    "rel": "related",
+    "note": "His archive at Amarna shows the same world of letters between great kings, a century earlier.",
+    "note_ro": "Arhiva sa de la Amarna arată aceeași lume a scrisorilor dintre marii regi, cu un secol mai devreme."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Egyptian–Hittite peace treaty",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Kadesh"
+   },
+   {
+    "title": "Researchers in Turkey have unearthed an ancient fragment inscribed with the world’s oldest peace treaty",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-in-turkey-have-unearthed-an-ancient-fragment-inscribed-with-the-worlds-oldest-peace-treaty-180989554/"
+   },
+   {
+    "title": "Replica of Peace Treaty between Hattusilis and Ramses II",
+    "publisher": "United Nations Gifts",
+    "url": "https://www.un.org/ungifts/node/615"
+   }
+  ],
+  "art": "two-seal-treaty",
+  "i18n": {
+   "ro": {
+    "title": "Egiptul și hitiții încheie un tratat de pace",
+    "short": "Pacea egipteano-hitită",
+    "label": "c. 1259 î.Hr.",
+    "summary": "La vreo cincisprezece ani după bătălia de la Kadeș, Ramses al II-lea și regele hitit Hattusili al III-lea convin o pace durabilă, ajutor în caz de atac și predarea fugarilor. Fiecare parte păstrează textul în propriile arhive.",
+    "clue": "Doi mari regi din epoca bronzului își promit pace și ajutor reciproc; învoiala se poate citi și azi în ambele variante.",
+    "significance": "Este cel mai vechi tratat de pace între state al cărui text s-a păstrat de la ambele părți: hieroglife pe zidurile templelor egiptene și tăblițe de lut în akkadiană din capitala hitită. Originalele de argint s-au pierdut. O copie din cupru este expusă la sediul ONU. Unele lucrări îl datează în 1269 î.Hr., după o cronologie mai veche.",
+    "tags": [
+     "diplomație",
+     "Ramses al II-lea",
+     "Hattusili al III-lea",
+     "Kadeș"
+    ]
+   }
+  }
+ },
+ {
+  "id": "olympic-games",
+  "title": "The first recorded Olympic Games",
+  "short": "Olympic Games",
+  "icon": "🏅",
+  "date": {
+   "year": -776
+  },
+  "label": "776 BCE (traditional)",
+  "domains": [
+   "philosophy",
+   "art"
+  ],
+  "places": [
+   "GR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "sport",
+   "Olympia",
+   "Zeus",
+   "truce"
+  ],
+  "summary": "At the sanctuary of Zeus at Olympia, Koroibos of Elis wins a foot race, the first victory on record. Every four years Greeks from rival cities gather there, under a sacred truce, to compete for a wreath of wild olive.",
+  "clue": "A single sprint at a sanctuary of Zeus starts a list of champions kept for more than a thousand years.",
+  "significance": "The Games gave quarrelling cities a shared calendar and identity: Greeks counted years by Olympiads. The programme grew to 18 contests, until Theodosius I ended them in 393 or 394 CE; they were revived in 1896. The date 776 BCE is tradition, and the Games’ real beginning cannot be fixed.",
+  "connections": [
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Around the same age, epic poems celebrated athletic contests and the glory of winning.",
+    "note_ro": "Cam în aceeași vreme, poemele epice celebrau întrecerile atletice și gloria victoriei."
+   },
+   {
+    "id": "athenian-democracy",
+    "rel": "related",
+    "note": "Athens and other rival city-states met at Olympia whatever their form of government.",
+    "note_ro": "Atena și alte cetăți rivale se întâlneau la Olimpia, oricare le-ar fi fost forma de guvernare."
+   },
+   {
+    "id": "edict-of-milan",
+    "rel": "related",
+    "note": "The Christianising of the empire that began with toleration ended in bans on the old festivals.",
+    "note_ro": "Creștinarea imperiului, începută prin toleranță, s-a încheiat cu interzicerea vechilor sărbători."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ancient Olympic Games",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Olympic_Games/"
+   },
+   {
+    "title": "When did the Games begin and end?",
+    "publisher": "Perseus Digital Library, Tufts University",
+    "url": "https://static.perseus.tufts.edu/Olympics/faq11.html"
+   }
+  ],
+  "art": "olive-sprinter",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = one kind of contest",
+   "rows": [
+    {
+     "label": "776 BCE",
+     "n": 1
+    },
+    {
+     "label": "Fullest programme",
+     "n": 18
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Primele Jocuri Olimpice consemnate",
+    "short": "Jocurile Olimpice",
+    "label": "776 î.Hr. (tradițional)",
+    "summary": "La sanctuarul lui Zeus din Olimpia, Coroibos din Elida câștigă o cursă de alergare, prima victorie consemnată. Din patru în patru ani, greci din cetăți rivale se adună acolo, sub un armistițiu sacru, pentru o cunună de măslin sălbatic.",
+    "clue": "O singură cursă la un sanctuar al lui Zeus deschide o listă de campioni ținută mai bine de o mie de ani.",
+    "significance": "Jocurile au dat unor cetăți mereu în conflict un calendar și o identitate comune: grecii numărau anii pe olimpiade. Programul a ajuns la 18 probe, până când Teodosiu I le-a pus capăt în 393 sau 394 d.Hr.; au fost reluate în 1896. Anul 776 î.Hr. ține de tradiție, iar începutul real al Jocurilor nu poate fi stabilit.",
+    "tags": [
+     "sport",
+     "Olimpia",
+     "Zeus",
+     "armistițiu"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = o probă",
+     "rows": [
+      "776 î.Hr.",
+      "Programul cel mai bogat"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "histria",
+  "title": "Greeks from Miletus found Histria",
+  "short": "Histria",
+  "icon": "🏺",
+  "date": {
+   "year": -650
+  },
+  "label": "7th century BCE",
+  "domains": [
+   "geography",
+   "art"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "exploration",
+   "economy"
+  ],
+  "tags": [
+   "Black Sea",
+   "Greek colony",
+   "Dobruja",
+   "Getae"
+  ],
+  "summary": "Settlers from Miletus found a port near the mouths of the Danube and trade with the Getae inland and with cities across the Aegean. Ancient writers put the founding at about 657 or 630 BCE.",
+  "clue": "Traders from an Ionian city set up a harbour near the Danube’s mouths, the first town on what is now Romanian soil.",
+  "significance": "The oldest urban settlement on Romanian territory. It drew the lower Danube into Mediterranean trade and writing, and struck the first coins known there, silver drachmas, around 480 BCE. It lasted through Greek, Roman and Byzantine times until the 7th century CE; Vasile Pârvan began excavating it in 1914.",
+  "connections": [
+   {
+    "id": "lydian-coins",
+    "rel": "related",
+    "note": "Coinage, invented in Anatolia, reached the lower Danube through Greek cities like Histria.",
+    "note_ro": "Moneda, inventată în Anatolia, a ajuns la Dunărea de Jos prin cetăți grecești precum Histria."
+   },
+   {
+    "id": "phoenician-alphabet",
+    "rel": "related",
+    "note": "The Greeks carried their alphabet, adapted from the Phoenician one, to their colonies.",
+    "note_ro": "Grecii și-au dus în colonii alfabetul, adaptat după cel fenician."
+   },
+   {
+    "id": "burebista",
+    "rel": "related",
+    "note": "The Greek cities of the Black Sea coast came under Burebista’s power for a time.",
+    "note_ro": "Cetățile grecești de la Marea Neagră au ajuns o vreme sub puterea lui Burebista."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Histria (ancient city)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Histria_(ancient_city)"
+   },
+   {
+    "title": "Histria",
+    "publisher": "History Hit",
+    "url": "https://www.historyhit.com/locations/histria/"
+   }
+  ],
+  "art": "harbour-amphora",
+  "i18n": {
+   "ro": {
+    "title": "Grecii din Milet întemeiază Histria",
+    "short": "Histria",
+    "label": "secolul al VII-lea î.Hr.",
+    "summary": "Coloniști din Milet întemeiază un port aproape de gurile Dunării și fac negoț cu geții din interior și cu orașe din toată Marea Egee. Autorii antici datează întemeierea în jurul anului 657 sau 630 î.Hr.",
+    "clue": "Negustori dintr-un oraș ionian ridică un port lângă gurile Dunării, primul oraș de pe pământul României de azi.",
+    "significance": "Este cea mai veche așezare urbană de pe teritoriul României. A legat Dunărea de Jos de comerțul și scrisul mediteraneean și a bătut, în jurul anului 480 î.Hr., primele monede cunoscute aici, drahme de argint. A dăinuit în epoca greacă, romană și bizantină până în secolul al VII-lea d.Hr.; Vasile Pârvan a început săpăturile în 1914.",
+    "tags": [
+     "Marea Neagră",
+     "colonie greacă",
+     "Dobrogea",
+     "geți"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ashurbanipal-library",
+  "title": "Ashurbanipal’s library at Nineveh",
+  "short": "Nineveh library",
+  "icon": "📚",
+  "date": {
+   "year": -650
+  },
+  "end": {
+   "year": -612
+  },
+  "label": "c. 650–612 BCE",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "IQ"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "discovery"
+  ],
+  "tags": [
+   "Assyria",
+   "cuneiform",
+   "library",
+   "Gilgamesh"
+  ],
+  "summary": "The Assyrian king Ashurbanipal, who boasted that he could read old and difficult texts, gathers at Nineveh a great collection of tablets: literature, omens, medicine, mathematics and word lists. In 612 BCE the city is sacked and burned.",
+  "clue": "A king who boasts of reading ancient script fills his palace with clay books; the fire that ends his empire helps save them.",
+  "significance": "More than 30,000 tablets and fragments, now mostly in the British Museum, are a main source for Mesopotamian thought. Found from 1849 by Austen Henry Layard and Hormuzd Rassam, they returned the Epic of Gilgamesh to the world; a flood story read in 1872 caused a sensation for its likeness to Noah’s.",
+  "connections": [
+   {
+    "id": "gilgamesh",
+    "rel": "related",
+    "note": "The fullest surviving version of the epic comes from this library.",
+    "note_ro": "Cea mai completă variantă păstrată a epopeii provine din această bibliotecă."
+   },
+   {
+    "id": "cuneiform",
+    "rel": "caused_by",
+    "note": "Two and a half thousand years of cuneiform learning could be collected on clay.",
+    "note_ro": "Două milenii și jumătate de învățătură cuneiformă au putut fi adunate pe lut."
+   },
+   {
+    "id": "library-alexandria",
+    "rel": "related",
+    "note": "A later royal ambition to gather knowledge, written on perishable papyrus.",
+    "note_ro": "O ambiție regală de mai târziu de a aduna cunoașterea, scrisă însă pe papirus perisabil."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The ancient library of Nineveh",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/article/ancient-assyria-library-nineveh"
+   },
+   {
+    "title": "Library of Ashurbanipal",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Library_of_Ashurbanipal/"
+   },
+   {
+    "title": "Library of Ashurbanipal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+   }
+  ],
+  "art": "tablet-shelves",
+  "i18n": {
+   "ro": {
+    "title": "Biblioteca lui Assurbanipal de la Ninive",
+    "short": "Biblioteca din Ninive",
+    "label": "c. 650–612 î.Hr.",
+    "summary": "Regele asirian Assurbanipal, care se lăuda că poate citi texte vechi și grele, strânge la Ninive o mare colecție de tăblițe: literatură, preziceri, medicină, matematică și liste de cuvinte. În 612 î.Hr. orașul este prădat și incendiat.",
+    "clue": "Un rege mândru că descifrează scrieri vechi își umple palatul cu cărți de lut; focul care îi distruge imperiul ajută la salvarea lor.",
+    "significance": "Peste 30.000 de tăblițe și fragmente, aflate azi mai ales la British Museum, sunt o sursă de căpătâi pentru gândirea mesopotamiană. Descoperite din 1849 de Austen Henry Layard și Hormuzd Rassam, au redat lumii Epopeea lui Ghilgameș; o poveste a potopului, citită în 1872, a făcut senzație prin asemănarea cu cea a lui Noe.",
+    "tags": [
+     "Asiria",
+     "cuneiforme",
+     "bibliotecă",
+     "Ghilgameș"
+    ]
+   }
+  }
+ },
+ {
+  "id": "panini-grammar",
+  "title": "Panini’s grammar of Sanskrit",
+  "short": "Panini’s grammar",
+  "icon": "🔤",
+  "date": {
+   "year": -500
+  },
+  "label": "6th–4th century BCE",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "PK",
+   "IN"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "mathematics",
+   "discovery"
+  ],
+  "tags": [
+   "Sanskrit",
+   "linguistics",
+   "grammar",
+   "formal rules"
+  ],
+  "summary": "Panini, born near the upper Indus, describes Sanskrit in the Ashtadhyayi: eight chapters of nearly 4,000 very short rules that build correct words and sentences from basic elements, step by step.",
+  "clue": "Some four thousand terse rules, memorised like verse, generate an entire language.",
+  "significance": "The earliest systematic grammar of any language to survive. It fixed classical Sanskrit for two millennia, inspired 19th-century European linguistics, and its rule notation is comparable in power to the Backus form used to define programming languages. His dates are uncertain: estimates span about three centuries.",
+  "connections": [
+   {
+    "id": "rigveda",
+    "rel": "caused_by",
+    "note": "The wish to keep sacred speech exact helped drive Indian study of language.",
+    "note_ro": "Dorința de a păstra exact cuvântul sacru a stimulat studiul indian al limbii."
+   },
+   {
+    "id": "euclid-elements",
+    "rel": "related",
+    "note": "Two ancient systems that derive much from little by explicit rules.",
+    "note_ro": "Două sisteme antice care obțin mult din puțin, prin reguli explicite."
+   },
+   {
+    "id": "turing-test",
+    "rel": "related",
+    "note": "Describing language by formal rules later became a foundation of computing.",
+    "note_ro": "Descrierea limbii prin reguli formale a devenit mai târziu o temelie a informaticii."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Panini",
+    "publisher": "MacTutor, University of St Andrews",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Panini/"
+   },
+   {
+    "title": "Pāṇini Composes a Sanskrit Grammar",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/panini-composes-sanskrit-work-grammar"
+   }
+  ],
+  "art": "rule-tree",
+  "i18n": {
+   "ro": {
+    "title": "Gramatica sanscrită a lui Panini",
+    "short": "Gramatica lui Panini",
+    "label": "secolele VI–IV î.Hr.",
+    "summary": "Panini, născut lângă cursul superior al Indusului, descrie sanscrita în „Ashtadhyayi”: opt capitole cu aproape 4.000 de reguli foarte scurte, care construiesc pas cu pas cuvinte și propoziții corecte din elemente de bază.",
+    "clue": "Vreo patru mii de reguli concise, învățate pe de rost ca niște versuri, generează o limbă întreagă.",
+    "significance": "Este cea mai veche gramatică sistematică păstrată a unei limbi. A fixat sanscrita clasică pentru două milenii, a inspirat lingvistica europeană din secolul al XIX-lea, iar notația regulilor sale se compară ca putere cu forma Backus, folosită la definirea limbajelor de programare. Datele vieții lui sunt nesigure: estimările se întind pe circa trei secole.",
+    "tags": [
+     "sanscrită",
+     "lingvistică",
+     "gramatică",
+     "reguli formale"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nazca-lines",
+  "title": "The Nazca lines are drawn",
+  "short": "Nazca lines",
+  "icon": "🐦",
+  "date": {
+   "year": -500
+  },
+  "end": {
+   "year": 500
+  },
+  "label": "c. 500 BCE–500 CE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "PE"
+  ],
+  "scope": "regional",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "geoglyphs",
+   "Peru",
+   "Andes",
+   "desert"
+  ],
+  "summary": "On a dry plain in southern Peru, people clear dark stones to expose paler ground and draw lines several kilometres long, geometric shapes and figures of animals, plants and imaginary beings.",
+  "clue": "A hummingbird and a monkey drawn so large on a desert floor that they are best seen from high above.",
+  "significance": "The geoglyphs cover about 450 km² and are usually read as ritual, perhaps tied to astronomy or water; no single explanation is proven. An AI-assisted survey in 2022–2023 added 303 figures, mostly small ones near paths, which suggests small figures and great lines were made for different audiences.",
+  "connections": [
+   {
+    "id": "caral",
+    "rel": "related",
+    "note": "An earlier chapter of the same Andean story of large communal works.",
+    "note_ro": "Un capitol mai vechi al aceleiași povești andine a marilor lucrări colective."
+   },
+   {
+    "id": "inca",
+    "rel": "related",
+    "note": "Two thousand years later the Incas also organised the Andean landscape around sacred lines and places.",
+    "note_ro": "După aproape două milenii, și incașii au organizat peisajul andin în jurul unor linii și locuri sacre."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Lines and Geoglyphs of Nasca and Palpa",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/700"
+   },
+   {
+    "title": "AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs and sheds light on their purpose",
+    "publisher": "Proceedings of the National Academy of Sciences",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208"
+   }
+  ],
+  "art": "nazca-hummingbird",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = 100 figurative geoglyphs",
+   "rows": [
+    {
+     "label": "Known before the 2022–2023 survey",
+     "n": 4.3
+    },
+    {
+     "label": "Added by that survey",
+     "n": 3.03
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Sunt trasate liniile de la Nazca",
+    "short": "Liniile de la Nazca",
+    "label": "c. 500 î.Hr.–500 d.Hr.",
+    "summary": "Pe o câmpie aridă din sudul Perului, oamenii dau la o parte pietrele închise la culoare ca să iasă la iveală solul mai deschis și trasează linii de mai mulți kilometri, forme geometrice și figuri de animale, plante și ființe închipuite.",
+    "clue": "Un colibri și o maimuță desenate atât de mari pe solul deșertului încât se văd cel mai bine de sus.",
+    "significance": "Geoglifele acoperă circa 450 km² și sunt interpretate de obicei ca rituale, poate legate de astronomie sau de apă; nicio explicație nu e dovedită. O cercetare sprijinită de inteligența artificială, din 2022–2023, a adăugat 303 figuri, mai ales mici, aflate lângă poteci, ceea ce sugerează că figurile mici și marile linii aveau publicuri diferite.",
+    "tags": [
+     "geoglife",
+     "Peru",
+     "Anzi",
+     "deșert"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = 100 de geoglife figurative",
+     "rows": [
+      "Cunoscute înainte de cercetarea din 2022–2023",
+      "Adăugate de această cercetare"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "herodotus",
+  "title": "Herodotus writes his Histories",
+  "short": "Herodotus",
+  "icon": "🗺️",
+  "date": {
+   "year": -430
+  },
+  "label": "c. 430 BCE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "GR",
+   "TR"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing"
+  ],
+  "tags": [
+   "history",
+   "Halicarnassus",
+   "Persian Wars",
+   "inquiry"
+  ],
+  "summary": "Herodotus of Halicarnassus (now Bodrum) sets down his “inquiries”: how Greeks and Persians came to war, with long accounts of Egypt, Scythia and other peoples, drawn from travel and from what he was told.",
+  "clue": "A traveller from Asia Minor calls his book “inquiries”, and the Greek word becomes our name for the study of the past.",
+  "significance": "The first great prose history to survive: it looks for causes, compares accounts and says when the author doubts them. Cicero called him the father of history; critics called him the father of lies. Some tales are fantasy and some places he probably never saw, so historians test him against archaeology.",
+  "connections": [
+   {
+    "id": "marathon",
+    "rel": "caused_by",
+    "note": "The wars with Persia, Marathon among them, are what he set out to explain.",
+    "note_ro": "Războaiele cu Persia, între care Marathon, sunt ceea ce și-a propus să explice."
+   },
+   {
+    "id": "cyrus-persia",
+    "rel": "related",
+    "note": "His stories of Cyrus shaped the European image of Persia for centuries.",
+    "note_ro": "Povestirile lui despre Cyrus au modelat secole la rând imaginea Europei despre Persia."
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Like Homer he preserves great deeds, but in prose and by asking people.",
+    "note_ro": "Ca Homer, păstrează amintirea faptelor mari, dar în proză și întrebând oamenii."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Herodotus",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/herodotus/"
+   },
+   {
+    "title": "Herodotus",
+    "publisher": "Livius",
+    "url": "https://livius.org/articles/person/herodotus/herodotus-2"
+   }
+  ],
+  "art": "inquiry-compass",
+  "i18n": {
+   "ro": {
+    "title": "Herodot își scrie „Istoriile”",
+    "short": "Herodot",
+    "label": "c. 430 î.Hr.",
+    "summary": "Herodot din Halicarnas (azi Bodrum) își așterne „cercetările”: cum au ajuns grecii și perșii la război, cu ample descrieri ale Egiptului, Sciției și ale altor popoare, adunate din călătorii și din ce i s-a povestit.",
+    "clue": "Un călător din Asia Mică își numește cartea „cercetări”, iar cuvântul grecesc ajunge să numească studiul trecutului.",
+    "significance": "Este prima mare istorie în proză păstrată: caută cauze, compară relatări și spune când autorul se îndoiește de ele. Cicero l-a numit părintele istoriei; criticii, părintele minciunilor. Unele povești sunt fantezie, iar unele locuri probabil nu le-a văzut, așa că istoricii îl verifică prin arheologie.",
+    "tags": [
+     "istorie",
+     "Halicarnas",
+     "războaiele medice",
+     "cercetare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hippocrates",
+  "title": "Hippocratic medicine looks for natural causes",
+  "short": "Hippocratic medicine",
+  "icon": "⚕️",
+  "date": {
+   "year": -400
+  },
+  "label": "c. 400 BCE",
+  "domains": [
+   "science",
+   "philosophy"
+  ],
+  "places": [
+   "GR"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "biology"
+  ],
+  "tags": [
+   "Hippocrates",
+   "Kos",
+   "epilepsy",
+   "brain"
+  ],
+  "summary": "Greek doctors in the tradition of Hippocrates of Kos record symptoms and seek causes in the body and its surroundings. One treatise argues that epilepsy, the “sacred disease”, is no more divine than any other and begins in the brain.",
+  "clue": "A doctor writes that the “sacred” disease is no more sacred than the rest, and blames the brain.",
+  "significance": "A decisive step towards medicine based on observation instead of divine punishment, with a tradition of professional duty remembered in the Hippocratic Oath. The theory was often wrong (phlegm and other humours shaped treatment for some two thousand years), and who wrote which text is unknown.",
+  "connections": [
+   {
+    "id": "herodotus",
+    "rel": "related",
+    "note": "The same Greek habit of asking for causes, applied to the body instead of the past.",
+    "note_ro": "Aceeași deprindere greacă de a căuta cauze, aplicată corpului în locul trecutului."
+   },
+   {
+    "id": "vesalius",
+    "rel": "related",
+    "note": "Ancient medical authority held until anatomists checked it against dissection.",
+    "note_ro": "Autoritatea medicinei antice a ținut până când anatomiștii au verificat-o prin disecție."
+   },
+   {
+    "id": "pasteur",
+    "rel": "related",
+    "note": "Germ theory finally replaced explanations by bodily humours.",
+    "note_ro": "Teoria germenilor a înlocuit în cele din urmă explicațiile prin umori."
+   }
+  ],
+  "sources": [
+   {
+    "title": "On the Sacred Disease",
+    "publisher": "Internet Classics Archive, MIT",
+    "url": "https://classics.mit.edu/Hippocrates/sacred.html"
+   },
+   {
+    "title": "On the Sacred Disease",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/On_the_Sacred_Disease"
+   }
+  ],
+  "art": "brain-head",
+  "i18n": {
+   "ro": {
+    "title": "Medicina hipocratică caută cauze naturale",
+    "short": "Medicina hipocratică",
+    "label": "c. 400 î.Hr.",
+    "summary": "Medici greci din tradiția lui Hipocrate din Kos notează simptomele și caută cauzele în corp și în mediul din jur. Un tratat susține că epilepsia, „boala sacră”, nu e cu nimic mai divină decât altele și pornește din creier.",
+    "clue": "Un medic scrie că boala „sacră” nu e mai sacră decât celelalte și dă vina pe creier.",
+    "significance": "Un pas hotărâtor spre o medicină bazată pe observație, nu pe ideea de pedeapsă divină, cu o tradiție a datoriei profesionale amintită prin jurământul lui Hipocrate. Teoria greșea adesea (flegma și celelalte umori au dictat tratamentele vreo două mii de ani) și nu se știe cine a scris fiecare text.",
+    "tags": [
+     "Hipocrate",
+     "Kos",
+     "epilepsie",
+     "creier"
+    ]
+   }
+  }
+ },
+ {
+  "id": "daodejing",
+  "title": "The Daodejing takes shape",
+  "short": "Daodejing",
+  "icon": "☯️",
+  "date": {
+   "year": -350
+  },
+  "label": "c. 4th century BCE",
+  "domains": [
+   "philosophy",
+   "languages"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "global",
+  "topics": [
+   "religion",
+   "writing"
+  ],
+  "tags": [
+   "Daoism",
+   "Laozi",
+   "wuwei",
+   "China"
+  ],
+  "summary": "A short Chinese book of about 5,000 characters, credited to the “Old Master” Laozi, teaches the Dao, the Way behind all things, and wuwei: acting without forcing or selfish grasping.",
+  "clue": "Five thousand characters on a Way that cannot be named, credited to a sage who may never have lived.",
+  "significance": "The founding text of Daoism, and with Confucius’s teaching one of the two poles of Chinese thought; few books have been translated so often. Tradition makes Laozi an older contemporary of Confucius, but many scholars date the text later and see a composite. The oldest copies, on bamboo slips, date to about 300 BCE.",
+  "connections": [
+   {
+    "id": "confucius",
+    "rel": "related",
+    "note": "The other great answer to disorder: harmony with the Way rather than ritual and duty.",
+    "note_ro": "Celălalt mare răspuns la dezordine: armonia cu Calea, în locul ritualului și datoriei."
+   },
+   {
+    "id": "qin-unification",
+    "rel": "related",
+    "note": "Both texts and rival schools grew in the Warring States that Qin brought to an end.",
+    "note_ro": "Textele și școlile rivale au crescut în epoca Statelor Combatante, încheiată de dinastia Qin."
+   },
+   {
+    "id": "buddha",
+    "rel": "related",
+    "note": "When Buddhism reached China, translators borrowed Daoist words to explain it.",
+    "note_ro": "Când budismul a ajuns în China, traducătorii au împrumutat cuvinte taoiste ca să-l explice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Laozi",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/archives/Fall2017/entries/laozi/"
+   },
+   {
+    "title": "Ancient script rewrites history",
+    "publisher": "Harvard Gazette",
+    "url": "https://news.harvard.edu/gazette/story/2001/02/harvard-gazette-ancient-script-rewrites-history"
+   }
+  ],
+  "art": "sage-buffalo",
+  "i18n": {
+   "ro": {
+    "title": "Daodejing prinde contur",
+    "short": "Daodejing",
+    "label": "c. secolul al IV-lea î.Hr.",
+    "summary": "O carte chinezească scurtă, de vreo 5.000 de caractere, atribuită „Bătrânului Maestru”, Laozi, vorbește despre Dao, Calea de dincolo de toate lucrurile, și despre wuwei: a acționa fără a forța și fără lăcomie egoistă.",
+    "clue": "Cinci mii de semne despre o Cale care nu poate fi numită, puse pe seama unui înțelept care poate nici n-a existat.",
+    "significance": "Este textul întemeietor al taoismului și, alături de învățătura lui Confucius, unul dintre cei doi poli ai gândirii chineze; puține cărți au fost traduse atât de des. Tradiția face din Laozi un contemporan mai vârstnic al lui Confucius, dar mulți cercetători datează textul mai târziu și îl consideră compozit. Cele mai vechi copii, pe lamele de bambus, sunt din jurul anului 300 î.Hr.",
+    "tags": [
+     "taoism",
+     "Laozi",
+     "wuwei",
+     "China"
+    ]
+   }
+  }
+ },
+ {
+  "id": "sarmizegetusa-regia",
+  "title": "Sarmizegetusa, capital of the Dacians",
+  "short": "Sarmizegetusa",
+  "icon": "🏔️",
+  "date": {
+   "year": -50
+  },
+  "end": {
+   "year": 106
+  },
+  "label": "c. 1st century BCE – 106 CE",
+  "domains": [
+   "art",
+   "science"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "states",
+   "religion",
+   "technology"
+  ],
+  "tags": [
+   "Dacians",
+   "Orăștie Mountains",
+   "sanctuary",
+   "UNESCO"
+  ],
+  "summary": "High in the Orăștie Mountains, the Dacian kings rule from a fortified capital with stone walls, sanctuaries, ceramic water pipes and busy iron workshops. Beside the temples lies the “andesite sun”, a round paved disc of stone.",
+  "clue": "A mountain capital with ceramic water pipes and a stone “sun” set into the ground.",
+  "significance": "With five other Dacian fortresses it has been on the UNESCO World Heritage List since 1999. The workshops left hundreds of iron tools and weapons. What the sacred buildings meant is less clear: the stone disc has been read as an altar and as a sundial, and readings of the great circle as a calendar remain hypotheses. The Romans besieged and took the site in 105–106.",
+  "connections": [
+   {
+    "id": "burebista",
+    "rel": "caused_by",
+    "note": "Burebista moves the centre of Dacian power here near the end of his reign.",
+    "note_ro": "Burebista mută aici centrul puterii dacice spre sfârșitul domniei."
+   },
+   {
+    "id": "dacian-wars",
+    "rel": "related",
+    "note": "Trajan’s second war ends with the siege and capture of the capital.",
+    "note_ro": "Al doilea război al lui Traian se încheie cu asedierea și cucerirea capitalei."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Andesite Sun of Sarmizegetusa Regia",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/image/11545/andesite-sun-of-sarmizegetusa-regia/"
+   },
+   {
+    "title": "Sarmizegetusa Regia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sarmizegetusa_Regia"
+   },
+   {
+    "title": "Dacian Fortresses of the Orăștie Mountains",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dacian_Fortresses_of_the_Or%C4%83%C8%99tie_Mountains"
+   }
+  ],
+  "art": "andesite-sun",
+  "i18n": {
+   "ro": {
+    "title": "Sarmizegetusa, capitala dacilor",
+    "short": "Sarmizegetusa",
+    "label": "c. secolul I î.Hr. – 106 d.Hr.",
+    "summary": "Sus, în Munții Orăștiei, regii daci stăpânesc dintr-o capitală fortificată, cu ziduri de piatră, sanctuare, conducte de apă din ceramică și ateliere de fierărie pline de activitate. Lângă temple se află „soarele de andezit”, un disc de piatră pavat.",
+    "clue": "O capitală de munte cu conducte de apă din ceramică și un „soare” de piatră așezat în pământ.",
+    "significance": "Împreună cu alte cinci cetăți dacice, se află din 1999 pe lista patrimoniului mondial UNESCO. Atelierele au lăsat sute de unelte și arme de fier. Rostul construcțiilor sacre este mai puțin limpede: discul de piatră a fost socotit altar sau cadran solar, iar interpretarea marelui cerc drept calendar rămâne o ipoteză. Romanii au asediat și au cucerit așezarea în 105–106.",
+    "tags": [
+     "daci",
+     "Munții Orăștiei",
+     "sanctuar",
+     "UNESCO"
+    ]
+   }
+  }
+ },
+ {
+  "id": "augustus-principate",
+  "title": "Augustus becomes Rome’s first emperor",
+  "short": "Augustus",
+  "icon": "🏛️",
+  "date": {
+   "year": -27
+  },
+  "label": "27 BCE",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "IT"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Rome",
+   "Octavian",
+   "principate",
+   "Pax Romana"
+  ],
+  "summary": "After winning the civil wars that followed Julius Caesar’s murder, Octavian receives the name Augustus from the Senate. He calls himself princeps, “first citizen”, not king, and gathers the real power, above all over the army.",
+  "clue": "He never took the title of king: he preferred “first citizen”, while the legions swore their oath to him.",
+  "significance": "He rules until 14 CE and hands power to Tiberius without a new civil war, so one-man rule outlasts its founder. He turns the army into a standing professional force, and about two centuries of relative peace, the Pax Romana, are counted from his reign. The road there was bloody: hundreds, Cicero among them, were put to death in the proscriptions of the triumvirs, of whom he was one.",
+  "connections": [
+   {
+    "id": "fall-of-rome",
+    "rel": "led_to",
+    "note": "The imperial order he set up lasted in the West until 476.",
+    "note_ro": "Ordinea imperială pe care a instituit-o a durat în Apus până în 476."
+   },
+   {
+    "id": "spartacus",
+    "rel": "related",
+    "note": "Slave revolt and civil wars show the strains of the late Republic that his rule ended.",
+    "note_ro": "Răscoala sclavilor și războaiele civile arată tensiunile Republicii târzii, încheiată de domnia lui."
+   },
+   {
+    "id": "dacian-wars",
+    "rel": "related",
+    "note": "More than a century later, Trajan leads into Dacia the standing army that Augustus organised.",
+    "note_ro": "După mai bine de un secol, Traian duce în Dacia armata permanentă organizată de Augustus."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Principate of Augustus",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/article/2363/the-principate-of-augustus/"
+   },
+   {
+    "title": "Caesar Augustus",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://ebsco.com/research-starters/history/caesar-augustus"
+   }
+  ],
+  "art": "laurel-emperor",
+  "i18n": {
+   "ro": {
+    "title": "Augustus devine primul împărat al Romei",
+    "short": "Augustus",
+    "label": "27 î.Hr.",
+    "summary": "După ce câștigă războaiele civile izbucnite în urma asasinării lui Iulius Cezar, Octavian primește de la Senat numele de Augustus. Își spune princeps, „primul cetățean”, nu rege, și adună în mâini puterea reală, mai ales asupra armatei.",
+    "clue": "Nu și-a luat niciodată titlul de rege: a preferat „primul cetățean”, în timp ce legiunile îi jurau credință lui.",
+    "significance": "Domnește până în 14 d.Hr. și îi lasă puterea lui Tiberiu fără un nou război civil, astfel că domnia unuia singur îi supraviețuiește întemeietorului. Transformă armata într-o forță profesionistă permanentă, iar de la domnia lui se numără circa două secole de relativă pace, Pax Romana. Drumul până aici a fost sângeros: sute de oameni, între care Cicero, au fost uciși în proscripțiile triumvirilor, dintre care făcea parte.",
+    "tags": [
+     "Roma",
+     "Octavian",
+     "principat",
+     "Pax Romana"
+    ]
+   }
+  }
+ },
+ {
+  "id": "jesus-crucifixion",
+  "title": "Jesus is crucified in Jerusalem",
+  "short": "Jesus crucified",
+  "icon": "🐟",
+  "date": {
+   "year": 30
+  },
+  "label": "c. 30–33 CE",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "IL",
+   "PS"
+  ],
+  "scope": "global",
+  "topics": [
+   "religion"
+  ],
+  "tags": [
+   "Christianity",
+   "Jesus",
+   "Pontius Pilate",
+   "Judaea"
+  ],
+  "summary": "Jesus, a Jewish preacher, is executed by crucifixion on the orders of Pontius Pilate, the Roman governor of Judaea. His followers proclaim that he has risen from the dead, and their movement spreads from Jerusalem across the Roman world.",
+  "clue": "A preacher is put to death by a Roman governor; within three centuries, emperors grant freedom of worship to his followers.",
+  "significance": "From this movement grew Christianity, today the world’s largest religion. Historians almost universally accept the execution itself: Tacitus and Josephus both mention it, though the passage in Josephus was later touched up by copyists. The resurrection is a matter of faith, not something historians can establish, and the year, usually 30 or 33, is still debated.",
+  "connections": [
+   {
+    "id": "edict-of-milan",
+    "rel": "led_to",
+    "note": "Three centuries later, Constantine and Licinius grant Christians freedom of worship.",
+    "note_ro": "După trei secole, Constantin și Licinius le acordă creștinilor libertatea de cult."
+   },
+   {
+    "id": "aksum",
+    "rel": "led_to",
+    "note": "Christianity travels beyond Rome: King Ezana of Aksum adopts it.",
+    "note_ro": "Creștinismul trece dincolo de Roma: regele Ezana din Aksum îl adoptă."
+   },
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "The once persecuted faith later raises the great church of Constantinople.",
+    "note_ro": "Credința odinioară persecutată ridică mai târziu marea biserică din Constantinopol."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Crucifixion of Jesus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Death_of_Jesus"
+   },
+   {
+    "title": "Crucifixion of Jesus Christ",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/crucifixion-jesus-christ"
+   },
+   {
+    "title": "Christianity",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Christianity"
+   }
+  ],
+  "art": "fish-lamp",
+  "i18n": {
+   "ro": {
+    "title": "Isus este răstignit la Ierusalim",
+    "short": "Răstignirea lui Isus",
+    "label": "c. 30–33 d.Hr.",
+    "summary": "Isus, un predicator evreu, este executat prin răstignire din ordinul lui Pilat din Pont, guvernatorul roman al Iudeii. Ucenicii săi vestesc că a înviat din morți, iar mișcarea lor se răspândește din Ierusalim în lumea romană.",
+    "clue": "Un predicator este condamnat la moarte de un guvernator roman; în mai puțin de trei secole, împărații le acordă urmașilor lui libertate de cult.",
+    "significance": "Din această mișcare a crescut creștinismul, astăzi cea mai răspândită religie din lume. Istoricii acceptă aproape în unanimitate execuția: o menționează atât Tacit, cât și Iosephus Flavius, deși pasajul acestuia din urmă a fost retușat ulterior de copiști. Învierea ține de credință, nu de ceva ce istoricii pot stabili, iar anul, de regulă 30 sau 33, este încă discutat.",
+    "tags": [
+     "creștinism",
+     "Isus",
+     "Pilat din Pont",
+     "Iudeea"
+    ]
+   }
+  }
+ },
+ {
+  "id": "pompeii",
+  "title": "Vesuvius buries Pompeii",
+  "short": "Pompeii",
+  "icon": "🌋",
+  "date": {
+   "year": 79
+  },
+  "label": "79 CE",
+  "domains": [
+   "geography",
+   "art"
+  ],
+  "places": [
+   "IT"
+  ],
+  "scope": "regional",
+  "topics": [
+   "earth",
+   "culture"
+  ],
+  "tags": [
+   "Vesuvius",
+   "Herculaneum",
+   "eruption",
+   "Rome"
+  ],
+  "summary": "Vesuvius erupts and buries Pompeii, Herculaneum and the country around them under ash, pumice and hot flows. Pliny the Younger, then a teenager, later describes what he saw in two letters to the historian Tacitus.",
+  "clue": "A mountain buries Roman towns so quickly that figs, walnuts and pomegranates are still there to find.",
+  "significance": "The buried towns are one of the fullest records of everyday Roman life: houses, wall paintings, graffiti, even a loaf of bread still in its oven at Herculaneum. Pliny’s letters are so precise that volcanologists still call eruptions of this kind “Plinian”. The day is debated: the traditional 24 August comes from those letters, but autumn fruit, braziers and a charcoal note dated 17 October, found in 2018, point to late October; some researchers still defend August.",
+  "connections": [
+   {
+    "id": "augustus-principate",
+    "rel": "related",
+    "note": "The town’s last century was lived under the emperors who followed Augustus.",
+    "note_ro": "Ultimul secol al orașului s-a scurs sub împărații care i-au urmat lui Augustus."
+   },
+   {
+    "id": "tambora",
+    "rel": "related",
+    "note": "Another eruption known from records: Tambora, in 1815, cooled the climate far from where it happened.",
+    "note_ro": "O altă erupție cunoscută din mărturii: Tambora, în 1815, a răcit clima la mare distanță."
+   }
+  ],
+  "sources": [
+   {
+    "title": "New Thoughts on Pompeii’s Last Day",
+    "publisher": "Archaeology Magazine",
+    "url": "https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/"
+   },
+   {
+    "title": "When was Pompeii really destroyed? Experts can’t seem to agree",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/article/mount-vesuvius-eruption-pompeii"
+   },
+   {
+    "title": "Making 2,000-year-old Roman bread",
+    "publisher": "British Museum",
+    "url": "https://www.britishmuseum.org/blog/making-2000-year-old-roman-bread"
+   },
+   {
+    "title": "Pliny the Younger",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger"
+   }
+  ],
+  "art": "pine-cloud",
+  "i18n": {
+   "ro": {
+    "title": "Vezuviul îngroapă orașul Pompeii",
+    "short": "Pompeii",
+    "label": "79 d.Hr.",
+    "summary": "Vezuviul erupe și îngroapă Pompeii, Herculaneum și împrejurimile lor sub cenușă, piatră ponce și curgeri fierbinți. Pliniu cel Tânăr, pe atunci adolescent, descrie mai târziu ce a văzut în două scrisori către istoricul Tacit.",
+    "clue": "Un munte acoperă orașe romane atât de repede, încât se mai găsesc și azi smochine, nuci și rodii.",
+    "significance": "Orașele îngropate sunt una dintre cele mai bogate mărturii ale vieții romane de zi cu zi: case, picturi murale, inscripții pe ziduri, chiar și o pâine rămasă în cuptor la Herculaneum. Scrisorile lui Pliniu sunt atât de exacte, încât vulcanologii numesc și azi „pliniene” erupțiile de acest fel. Ziua este discutată: data tradițională, 24 august, vine din aceste scrisori, dar fructele de toamnă, vasele cu jar și o însemnare în cărbune datată 17 octombrie, găsită în 2018, indică sfârșitul lui octombrie; unii cercetători susțin în continuare luna august.",
+    "tags": [
+     "Vezuviu",
+     "Herculaneum",
+     "erupție",
+     "Roma"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nalanda",
+  "title": "Nalanda, a great Buddhist seat of learning",
+  "short": "Nalanda",
+  "icon": "📿",
+  "date": {
+   "year": 427
+  },
+  "end": {
+   "year": 1200
+  },
+  "label": "c. 427 – c. 1200 CE",
+  "domains": [
+   "philosophy",
+   "science"
+  ],
+  "places": [
+   "IN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Buddhism",
+   "monastery",
+   "Xuanzang",
+   "India"
+  ],
+  "summary": "In north-east India, under the Gupta king Kumaragupta, a monastery is founded that grows into a great residential centre of study. Monks from across Asia study Buddhist philosophy there, as well as logic, grammar, medicine and astronomy.",
+  "clue": "Chinese pilgrims crossed deserts and mountains to study at this monastery.",
+  "significance": "It passed knowledge on for some 800 years, and its plan and way of teaching influenced institutions across South and South-East Asia. Xuanzang spent about two years there and went home with 657 Sanskrit texts collected in India. Reports of 10,000 students are probably exaggerated. A raid by Bakhtiyar Khalji’s army around 1200 is often blamed for its end, but the decline was gradual: a Tibetan visitor still found people there in the 1230s.",
+  "connections": [
+   {
+    "id": "buddha",
+    "rel": "caused_by",
+    "note": "It was built to study and keep the teaching that began with the Buddha.",
+    "note_ro": "A fost ridicată pentru studiul și păstrarea învățăturii pornite de la Buddha."
+   },
+   {
+    "id": "xuanzang",
+    "rel": "related",
+    "note": "Nalanda was a high point of Xuanzang’s journey in search of texts.",
+    "note_ro": "Nalanda a fost un punct culminant al călătoriei lui Xuanzang în căutare de texte."
+   },
+   {
+    "id": "house-of-wisdom",
+    "rel": "related",
+    "note": "Another great centre where learning was gathered, taught and translated.",
+    "note_ro": "Un alt mare centru unde cunoașterea era adunată, predată și tradusă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Archaeological Site of Nalanda Mahavihara",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1502"
+   },
+   {
+    "title": "Nalanda mahavihara",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+   }
+  ],
+  "art": "brick-cells",
+  "i18n": {
+   "ro": {
+    "title": "Nalanda, mare centru de învățătură budistă",
+    "short": "Nalanda",
+    "label": "c. 427 – c. 1200 d.Hr.",
+    "summary": "În nord-estul Indiei, sub regele Kumaragupta din dinastia Gupta, este întemeiată o mănăstire care devine un mare centru de studiu cu internat. Călugări din toată Asia studiază aici filozofia budistă, dar și logica, gramatica, medicina și astronomia.",
+    "clue": "Pelerini chinezi au trecut deșerturi și munți ca să studieze la această mănăstire.",
+    "significance": "A transmis cunoaștere vreme de circa 800 de ani, iar planul și felul ei de a preda au influențat instituții din sudul și sud-estul Asiei. Xuanzang a stat aici vreo doi ani și s-a întors acasă cu 657 de texte sanscrite adunate din India. Relatările despre 10.000 de studenți sunt probabil exagerate. Sfârșitul ei este adesea pus pe seama unui raid al armatei lui Bakhtiyar Khalji, în jurul anului 1200, dar declinul a fost treptat: un vizitator tibetan încă mai găsea oameni acolo în anii 1230.",
+    "tags": [
+     "budism",
+     "mănăstire",
+     "Xuanzang",
+     "India"
+    ]
+   }
+  },
+  "lenses": [
+   "silk"
+  ]
+ },
+ {
+  "id": "justinian-plague",
+  "title": "The Justinianic Plague",
+  "short": "Justinian’s plague",
+  "icon": "🐀",
+  "date": {
+   "year": 541
+  },
+  "end": {
+   "year": 750
+  },
+  "label": "541 – c. 750 CE",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "europe",
+   "africa",
+   "asia"
+  ],
+  "scope": "continental",
+  "topics": [
+   "medicine",
+   "biology"
+  ],
+  "tags": [
+   "pandemic",
+   "plague",
+   "Yersinia pestis",
+   "Byzantium"
+  ],
+  "summary": "Plague reaches the Mediterranean in 541, in the reign of Emperor Justinian, and keeps returning in waves until about 750. Ancient DNA from graves as far away as England confirms that its cause was Yersinia pestis, the bacterium of the later Black Death.",
+  "clue": "An epidemic strikes the empire that had just raised Hagia Sophia, and keeps coming back for two hundred years.",
+  "significance": "It is the earliest pandemic of plague that is known both from written accounts and from the germ’s DNA. How deadly it was is sharply debated. The traditional view speaks of tens of millions of dead, a quarter or more of the late Roman population; a 2019 study of pollen, coins, papyri and burials found continuity rather than collapse and judged those figures exaggerated.",
+  "connections": [
+   {
+    "id": "black-death",
+    "rel": "related",
+    "note": "The same bacterium returns eight centuries later as the Black Death.",
+    "note_ro": "Aceeași bacterie revine după opt secole sub forma Morții Negre."
+   },
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "It reached Justinian’s empire only four years after Hagia Sophia was dedicated.",
+    "note_ro": "A ajuns în imperiul lui Iustinian la doar patru ani după sfințirea Sfintei Sofia."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Justinianic Plague: An inconsequential pandemic?",
+    "publisher": "PNAS / PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6926030"
+   },
+   {
+    "title": "Justinianic plague was nothing like flu and may have hit England before Constantinople",
+    "publisher": "University of Cambridge",
+    "url": "https://www.cam.ac.uk/research/news/justinianic-plague-was-nothing-like-flu-and-may-have-hit-england-before-constantinople"
+   }
+  ],
+  "art": "plague-ship",
+  "i18n": {
+   "ro": {
+    "title": "Ciuma lui Iustinian",
+    "short": "Ciuma lui Iustinian",
+    "label": "541 – c. 750 d.Hr.",
+    "summary": "Ciuma ajunge în bazinul mediteranean în 541, în timpul împăratului Iustinian, și revine în valuri până pe la 750. ADN-ul antic din morminte aflate tocmai în Anglia confirmă că a fost provocată de Yersinia pestis, bacteria de mai târziu a Morții Negre.",
+    "clue": "O epidemie lovește imperiul care tocmai ridicase Sfânta Sofia și tot revine timp de două sute de ani.",
+    "significance": "Este cea mai veche pandemie de ciumă cunoscută atât din relatări scrise, cât și din ADN-ul microbului. Cât de ucigătoare a fost se dispută aprins. Viziunea tradițională vorbește de zeci de milioane de morți, un sfert sau mai mult din populația romană târzie; un studiu din 2019 asupra polenului, monedelor, papirusurilor și mormintelor a găsit continuitate, nu prăbușire, și a socotit aceste cifre exagerate.",
+    "tags": [
+     "pandemie",
+     "ciumă",
+     "Yersinia pestis",
+     "Bizanț"
+    ]
+   }
+  }
+ },
+ {
+  "id": "borobudur",
+  "title": "Borobudur rises in Java",
+  "short": "Borobudur",
+  "icon": "🛕",
+  "date": {
+   "year": 780
+  },
+  "end": {
+   "year": 833
+  },
+  "label": "c. 780–833 CE",
+  "domains": [
+   "art",
+   "philosophy"
+  ],
+  "places": [
+   "ID"
+  ],
+  "scope": "regional",
+  "topics": [
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "Buddhism",
+   "Java",
+   "stupa",
+   "Sailendra"
+  ],
+  "summary": "Under the Sailendra dynasty, builders in central Java raise a stepped stone monument: five square terraces, three round platforms and a great stupa on top. Pilgrims walk upwards past 1,460 carved scenes to 72 openwork stupas, each holding a Buddha.",
+  "clue": "A stone mountain climbed level by level, from carved stories up to bare circles of bell-shaped shrines.",
+  "significance": "Its three zones are usually read as a Buddhist map of existence, from desire through form to formlessness, though some scholars question that scheme. Why it fell out of use is uncertain; power in Java moved east in the 10th century. It was cleared from 1814 and restored on a large scale with UNESCO’s help from 1975, when more than a million stones were taken apart.",
+  "connections": [
+   {
+    "id": "buddha",
+    "rel": "caused_by",
+    "note": "Its reliefs and statues teach the path that began with the Buddha.",
+    "note_ro": "Reliefurile și statuile lui înfățișează calea pornită de la Buddha."
+   },
+   {
+    "id": "nalanda",
+    "rel": "related",
+    "note": "Both belong to the wide Buddhist world that linked India with South-East Asia.",
+    "note_ro": "Amândouă țin de vasta lume budistă care lega India de Asia de Sud-Est."
+   },
+   {
+    "id": "angkor-wat",
+    "rel": "related",
+    "note": "Another great temple-mountain of South-East Asia, built three centuries later.",
+    "note_ro": "Un alt mare templu-munte din Asia de Sud-Est, ridicat trei secole mai târziu."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Borobudur Temple Compounds",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/592"
+   },
+   {
+    "title": "Borobudur",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Borobudur"
+   }
+  ],
+  "art": "bell-stupa",
+  "i18n": {
+   "ro": {
+    "title": "În Java se ridică Borobudur",
+    "short": "Borobudur",
+    "label": "c. 780–833 d.Hr.",
+    "summary": "Sub dinastia Sailendra, constructorii din centrul insulei Java ridică un monument de piatră în trepte: cinci terase pătrate, trei platforme rotunde și o mare stupă în vârf. Pelerinii urcă pe lângă 1.460 de scene sculptate până la 72 de stupe ajurate, fiecare adăpostind un Buddha.",
+    "clue": "Un munte de piatră urcat treaptă cu treaptă, de la povești sculptate până la cercuri goale de sanctuare în formă de clopot.",
+    "significance": "Cele trei zone ale lui sunt citite de obicei ca o hartă budistă a existenței, de la dorință, prin formă, la lipsa formei, deși unii cercetători contestă această schemă. Nu se știe sigur de ce a fost părăsit; în secolul al X-lea puterea din Java s-a mutat spre est. A fost degajat începând din 1814 și restaurat pe scară largă, cu ajutorul UNESCO, din 1975, când peste un milion de pietre au fost demontate.",
+    "tags": [
+     "budism",
+     "Java",
+     "stupă",
+     "Sailendra"
+    ]
+   }
+  }
+ },
+ {
+  "id": "chaco-great-houses",
+  "title": "The great houses of Chaco Canyon",
+  "short": "Chaco great houses",
+  "icon": "🏜️",
+  "date": {
+   "year": 850
+  },
+  "end": {
+   "year": 1150
+  },
+  "label": "c. 850–1150 CE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "regional",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "Pueblo",
+   "Chaco",
+   "Pueblo Bonito",
+   "New Mexico"
+  ],
+  "summary": "In a dry canyon in today’s New Mexico, ancestral Pueblo people build “great houses” of stone. The best known, Pueblo Bonito, is D-shaped and has more than 600 rooms, and long roads link the great houses to many more in the region.",
+  "clue": "D-shaped stone buildings with hundreds of rooms, joined by long roads across a desert.",
+  "significance": "By about 1050 Chaco was the economic and religious centre of the San Juan Basin, and its masonry is the earliest example of the Pueblo building tradition that continues today. Researchers have proposed that some doorways and markings follow the sun; how much was intended is debated. Great-house building stops between 1150 and 1250 as people move away. Their descendants include Pueblo peoples such as the Hopi, for whom the canyon still matters.",
+  "connections": [
+   {
+    "id": "cahokia",
+    "rel": "related",
+    "note": "In the same centuries, maize farmers on the Mississippi build the largest city north of Mexico.",
+    "note_ro": "În aceleași secole, cultivatorii de porumb de pe Mississippi ridică cel mai mare oraș de la nord de Mexic."
+   },
+   {
+    "id": "peopling-americas",
+    "rel": "caused_by",
+    "note": "Its builders descend from the first peoples who settled the Americas.",
+    "note_ro": "Constructorii lui sunt urmașii primelor populații care au ajuns în Americi."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Chaco Brief History",
+    "publisher": "US National Park Service",
+    "url": "https://www.nps.gov/chcu/learn/upload/Chaco-Brief-History.pdf"
+   },
+   {
+    "title": "Chaco Culture World Heritage Site",
+    "publisher": "US National Park Service",
+    "url": "https://www.nps.gov/articles/000/chaco-culture-world-heritage-site.htm"
+   }
+  ],
+  "art": "great-house",
+  "i18n": {
+   "ro": {
+    "title": "Marile case din Chaco Canyon",
+    "short": "Casele din Chaco",
+    "label": "c. 850–1150 d.Hr.",
+    "summary": "Într-un canion arid din actualul New Mexico, strămoșii popoarelor Pueblo ridică „case mari” de piatră. Cea mai cunoscută, Pueblo Bonito, are forma literei D și peste 600 de încăperi, iar drumuri lungi leagă casele mari de multe altele din regiune.",
+    "clue": "Clădiri de piatră în formă de D, cu sute de încăperi, legate prin drumuri lungi prin deșert.",
+    "significance": "Pe la 1050, Chaco era centrul economic și religios al bazinului San Juan, iar zidăria lui este cel mai vechi exemplu al tradiției de construcție Pueblo, care continuă și azi. Cercetătorii au propus că unele uși și semne urmăresc soarele; cât de intenționat a fost se discută. Construirea caselor mari încetează între 1150 și 1250, pe măsură ce oamenii pleacă. Printre urmașii lor se numără popoare pueblo precum hopi, pentru care canionul contează și astăzi.",
+    "tags": [
+     "Pueblo",
+     "Chaco",
+     "Pueblo Bonito",
+     "New Mexico"
+    ]
+   }
+  }
+ },
+ {
+  "id": "diamond-sutra",
+  "title": "The oldest dated printed book",
+  "short": "Diamond Sutra",
+  "icon": "📜",
+  "date": {
+   "year": 868
+  },
+  "label": "11 May 868",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "technology",
+   "religion"
+  ],
+  "tags": [
+   "printing",
+   "woodblock",
+   "Dunhuang",
+   "Buddhism"
+  ],
+  "summary": "A Chinese copy of the Diamond Sutra, a Buddhist text, is printed from carved wooden blocks on seven sheets joined into a scroll about 5 metres long. A note at the end says that Wang Jie had it made for free distribution, on behalf of his two parents.",
+  "clue": "A scroll that carries its own date of printing lay sealed for centuries in a cave on the Silk Road.",
+  "significance": "It is the earliest dated printed book that survives, nearly six centuries older than Gutenberg’s Bible, and its quality shows a craft already mature. It was kept with some 40,000 scrolls in a cave at Dunhuang, opened in 1900, and is now in the British Library.",
+  "connections": [
+   {
+    "id": "cai-lun-paper",
+    "rel": "caused_by",
+    "note": "Cheap, strong paper made printing books worthwhile.",
+    "note_ro": "Hârtia ieftină și rezistentă a făcut ca tipărirea cărților să merite."
+   },
+   {
+    "id": "movable-type",
+    "rel": "related",
+    "note": "The next Chinese step: movable characters of baked clay, in the 11th century.",
+    "note_ro": "Următorul pas chinezesc: caracterele mobile din lut ars, în secolul al XI-lea."
+   },
+   {
+    "id": "gutenberg",
+    "rel": "related",
+    "note": "Europe’s printed Bible followed nearly six centuries later, with metal type.",
+    "note_ro": "Biblia tipărită a Europei a urmat după aproape șase secole, cu litere de metal."
+   },
+   {
+    "id": "buddha",
+    "rel": "related",
+    "note": "The text is one of the best-known teachings of Mahayana Buddhism.",
+    "note_ro": "Textul este una dintre cele mai cunoscute învățături ale budismului Mahayana."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Buddhist texts: the Diamond Sutra",
+    "publisher": "International Dunhuang Programme, British Library",
+    "url": "https://idp.bl.uk/exhibition/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra"
+   },
+   {
+    "title": "The world’s earliest dated printed book: The Diamond Sutra, 868 CE",
+    "publisher": "Cabinet, University of Oxford",
+    "url": "https://www.cabinet.ox.ac.uk/worlds-earliest-dated-printed-book-diamond-sutra-868-ce"
+   }
+  ],
+  "art": "sutra-scroll",
+  "i18n": {
+   "ro": {
+    "title": "Cea mai veche carte tipărită datată",
+    "short": "Sutra Diamantului",
+    "label": "11 mai 868",
+    "summary": "O copie chinezească a Sutrei Diamantului, un text budist, este tipărită cu blocuri de lemn gravate pe șapte foi lipite într-un sul lung de circa 5 metri. O notă de la sfârșit spune că Wang Jie a pus să fie făcută pentru a fi împărțită gratuit, în numele părinților săi.",
+    "clue": "Un sul care își poartă data tipăririi a stat secole la rând zidit într-o peșteră de pe Drumul Mătăsii.",
+    "significance": "Este cea mai veche carte tipărită și datată care s-a păstrat, cu aproape șase secole mai veche decât Biblia lui Gutenberg, iar calitatea ei arată un meșteșug deja matur. A fost păstrată, alături de circa 40.000 de suluri, într-o peșteră de la Dunhuang, deschisă în 1900, și se află acum la British Library.",
+    "tags": [
+     "tipar",
+     "xilogravură",
+     "Dunhuang",
+     "budism"
+    ]
+   }
+  },
+  "lenses": [
+   "silk"
+  ]
+ },
+ {
+  "id": "baptism-of-rus",
+  "title": "Kyivan Rus’ adopts Christianity",
+  "short": "Baptism of Rus’",
+  "icon": "✝️",
+  "date": {
+   "year": 988
+  },
+  "label": "c. 988",
+  "domains": [
+   "philosophy",
+   "languages"
+  ],
+  "places": [
+   "UA",
+   "RU",
+   "BY"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "states",
+   "writing"
+  ],
+  "tags": [
+   "Volodymyr",
+   "Kyiv",
+   "Byzantium",
+   "Orthodoxy"
+  ],
+  "summary": "Prince Volodymyr of Kyiv is baptised, marries Anna, sister of the Byzantine emperor Basil II, has the pagan idols destroyed and, as the Primary Chronicle tells it, sends the people of Kyiv into the Dnieper to be baptised.",
+  "clue": "A prince has his idols thrown down and sends a whole city into the river.",
+  "significance": "The choice tied the East Slavs to Byzantine Christianity and, through a Slavonic liturgy, to a written culture of their own. Churches and schools followed, but the new faith spread slowly, with resistance strongest in the north. Ukraine, Russia and Belarus all trace their Christianity to this moment, and its legacy is still argued over.",
+  "connections": [
+   {
+    "id": "jesus-crucifixion",
+    "rel": "caused_by",
+    "note": "Part of the long spread of Christianity, here in its Byzantine form.",
+    "note_ro": "Face parte din lunga răspândire a creștinismului, aici în forma lui bizantină."
+   },
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "The chronicle says the prince’s envoys were dazzled by the worship in Constantinople’s great church.",
+    "note_ro": "Cronica spune că solii prințului au fost copleșiți de slujba din marea biserică a Constantinopolului."
+   },
+   {
+    "id": "constantinople",
+    "rel": "related",
+    "note": "After the Byzantine capital fell, Moscow came to present itself as heir to its faith.",
+    "note_ro": "După căderea capitalei bizantine, Moscova a ajuns să se prezinte drept moștenitoarea credinței ei."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Christianization of Ukraine",
+    "publisher": "Internet Encyclopedia of Ukraine",
+    "url": "https://www.encyclopediaofukraine.com/pages/c/h/christianizationofukraine.htm"
+   },
+   {
+    "title": "Christianization of Kievan Rus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baptism_of_Rus"
+   }
+  ],
+  "art": "river-baptism",
+  "i18n": {
+   "ro": {
+    "title": "Rusia Kieveană trece la creștinism",
+    "short": "Botezul Kievului",
+    "label": "c. 988",
+    "summary": "Prințul Volodimir al Kievului se botează, se căsătorește cu Ana, sora împăratului bizantin Vasile al II-lea, pune să fie distruși idolii păgâni și, după cum povestește cronica numită Povestea vremurilor de demult, îi trimite pe locuitorii Kievului în Nipru ca să fie botezați.",
+    "clue": "Un prinț își răstoarnă idolii și trimite un oraș întreg în râu.",
+    "significance": "Alegerea i-a legat pe slavii de răsărit de creștinismul bizantin și, prin liturghia în slavonă, de o cultură scrisă proprie. Au urmat biserici și școli, dar noua credință s-a răspândit încet, cu cea mai mare rezistență în nord. Ucraina, Rusia și Belarus își trag toate creștinismul din acest moment, iar moștenirea lui este încă disputată.",
+    "tags": [
+     "Volodimir",
+     "Kiev",
+     "Bizanț",
+     "ortodoxie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "norse-vinland",
+  "title": "Norse sailors reach North America",
+  "short": "Norse in America",
+  "icon": "⛵",
+  "date": {
+   "year": 1021
+  },
+  "label": "by 1021",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "CA",
+   "GL",
+   "IS"
+  ],
+  "scope": "continental",
+  "topics": [
+   "exploration"
+  ],
+  "tags": [
+   "Vikings",
+   "Vinland",
+   "Newfoundland",
+   "L’Anse aux Meadows"
+  ],
+  "summary": "Norse seafarers set up a base at L’Anse aux Meadows, on the northern tip of Newfoundland. Tree rings show that wood there was cut with metal tools, which the local peoples did not have, in the year 1021.",
+  "clue": "Centuries before Columbus, the rings of a tree record metal blades at work on a Canadian shore.",
+  "significance": "It is the only secure calendar date for Europeans across the Atlantic before Columbus. It was fixed in 2021 by counting tree rings outwards from the trace of a burst of cosmic radiation in 993. Icelandic texts of the 13th century tell of a land called Vinland, which may include this site. The presence led to no lasting settlement.",
+  "connections": [
+   {
+    "id": "columbus",
+    "rel": "related",
+    "note": "Columbus’s voyage of 1492, unlike the Norse visits, joined the two hemispheres for good.",
+    "note_ro": "Călătoria lui Columb din 1492, spre deosebire de vizitele nordice, a legat definitiv cele două emisfere."
+   },
+   {
+    "id": "peopling-americas",
+    "rel": "related",
+    "note": "People had lived in the Americas for many thousands of years before either arrived.",
+    "note_ro": "Oamenii trăiau în Americi de multe mii de ani înainte să ajungă unii sau alții."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Vikings lived in North America by at least the year 1021",
+    "publisher": "Science News",
+    "url": "https://www.sciencenews.org/article/vikings-north-america-date-newfoundland"
+   },
+   {
+    "title": "Researchers pinpoint when the Vikings came to Canada. It was exactly 1,000 years ago",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2021/10/21/1047797376/researchers-discovered-the-date-vikings-arrived-in-canada"
+   }
+  ],
+  "art": "striped-longship",
+  "i18n": {
+   "ro": {
+    "title": "Nordicii ajung în America de Nord",
+    "short": "Nordici în America",
+    "label": "până în 1021",
+    "summary": "Navigatori nordici își fac o bază la L’Anse aux Meadows, în vârful de nord al insulei Terra Nova. Inelele copacilor arată că lemn de acolo a fost tăiat în anul 1021 cu unelte de metal, pe care populațiile locale nu le aveau.",
+    "clue": "Cu secole înainte de Columb, inelele unui copac păstrează urma unor tăișuri de metal pe un țărm canadian.",
+    "significance": "Este singura dată calendaristică sigură pentru prezența europenilor dincolo de Atlantic înainte de Columb. A fost stabilită în 2021, numărând inelele de la urma unei rafale de radiație cosmică din 993 spre exterior. Texte islandeze din secolul al XIII-lea vorbesc despre un ținut numit Vinland, din care ar putea face parte și acest loc. Prezența lor nu a dus la o așezare durabilă.",
+    "tags": [
+     "vikingi",
+     "Vinland",
+     "Terra Nova",
+     "L’Anse aux Meadows"
+    ]
+   }
+  }
+ },
+ {
+  "id": "canon-of-medicine",
+  "title": "Ibn Sina completes the Canon of Medicine",
+  "short": "Canon of Medicine",
+  "icon": "⚗️",
+  "date": {
+   "year": 1025
+  },
+  "label": "c. 1025",
+  "domains": [
+   "science",
+   "languages"
+  ],
+  "places": [
+   "IR"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "writing"
+  ],
+  "tags": [
+   "Avicenna",
+   "Ibn Sina",
+   "pharmacology",
+   "Persia"
+  ],
+  "summary": "The Persian scholar Ibn Sina, known in Europe as Avicenna, sets out the medicine of his day in Arabic, in five books: general principles, simple drugs, diseases organ by organ, illnesses of the whole body, and compound remedies.",
+  "clue": "Five books by one doctor, written in Arabic in Persia, were still taught in European medical schools centuries later.",
+  "significance": "Translated into Latin, first by Gerard of Cremona in the 12th century, it was a standard authority in the Islamic world and in Europe for some five centuries. It gives rules for testing new drugs and treats tuberculosis as catching. Much of its theory rested on the four humours inherited from Greek medicine and was later overturned.",
+  "connections": [
+   {
+    "id": "hippocrates",
+    "rel": "caused_by",
+    "note": "Its theory of four humours goes back to the Greek medicine of the Hippocratic writings.",
+    "note_ro": "Teoria celor patru umori coboară din medicina greacă a scrierilor hipocratice."
+   },
+   {
+    "id": "house-of-wisdom",
+    "rel": "caused_by",
+    "note": "Arabic translations made at Baghdad and elsewhere put Greek medicine in his hands.",
+    "note_ro": "Traducerile în arabă făcute la Bagdad și în alte locuri i-au pus la îndemână medicina greacă."
+   },
+   {
+    "id": "vesalius",
+    "rel": "related",
+    "note": "Dissection, as practised by Vesalius, helped to loosen the hold of the old authorities.",
+    "note_ro": "Disecția, așa cum o practica Vesalius, a slăbit autoritatea vechilor maeștri."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Reflections on Avicenna’s impact on medicine: his reach beyond the middle east",
+    "publisher": "J. Community Hosp. Intern. Med. Perspect. (PubMed Central)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427450"
+   },
+   {
+    "title": "Canon of Medicine",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://ebsco.com/research-starters/literature-and-writing/canon-medicine"
+   }
+  ],
+  "art": "healing-flask",
+  "i18n": {
+   "ro": {
+    "title": "Ibn Sina încheie Canonul medicinei",
+    "short": "Canonul medicinei",
+    "label": "c. 1025",
+    "summary": "Învățatul persan Ibn Sina, cunoscut în Europa ca Avicenna, strânge în arabă medicina vremii sale în cinci cărți: principii generale, leacuri simple, boli pe organe, boli ale întregului corp și leacuri compuse.",
+    "clue": "Cinci cărți ale unui medic, scrise în arabă în Persia, încă se predau în școlile de medicină europene după secole.",
+    "significance": "Tradusă în latină, mai întâi de Gerard din Cremona în secolul al XII-lea, a fost o autoritate de bază în lumea islamică și în Europa vreme de circa cinci secole. Dă reguli pentru testarea leacurilor noi și tratează tuberculoza ca pe o boală care se ia. O mare parte din teoria ei se sprijinea pe cele patru umori moștenite din medicina greacă și a fost răsturnată mai târziu.",
+    "tags": [
+     "Avicenna",
+     "Ibn Sina",
+     "farmacologie",
+     "Persia"
+    ]
+   }
+  }
+ },
+ {
+  "id": "university-of-bologna",
+  "title": "A university grows at Bologna",
+  "short": "University of Bologna",
+  "icon": "🎓",
+  "date": {
+   "year": 1088
+  },
+  "label": "c. 1088",
+  "domains": [
+   "science",
+   "philosophy"
+  ],
+  "places": [
+   "IT"
+  ],
+  "scope": "continental",
+  "topics": [
+   "culture",
+   "writing"
+  ],
+  "tags": [
+   "university",
+   "law",
+   "students",
+   "Italy"
+  ],
+  "summary": "In Bologna, students of law from many lands gather around teachers such as Irnerius and band together in associations by place of origin, then in larger guilds. From this grows what is usually counted as Europe’s oldest university still at work.",
+  "clue": "Law students far from home form guilds and, in doing so, shape a lasting kind of institution.",
+  "significance": "The word universitas meant exactly such a guild. In the 1150s Frederick Barbarossa’s charter Authentica habita gave travelling scholars legal protection, and the university became a model copied across Europe and later the world. The year 1088 is a convention: a committee led by the poet Giosuè Carducci settled on it in the 19th century, and the true start cannot be fixed.",
+  "connections": [
+   {
+    "id": "copernicus",
+    "rel": "related",
+    "note": "Copernicus studied at Bologna and made some of his first observations there.",
+    "note_ro": "Copernic a studiat la Bologna și a făcut acolo unele dintre primele sale observații."
+   },
+   {
+    "id": "nalanda",
+    "rel": "related",
+    "note": "Nalanda had drawn students from far away centuries earlier.",
+    "note_ro": "Nalanda atrăsese studenți de departe cu secole mai devreme."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Nine centuries of history",
+    "publisher": "University of Bologna",
+    "url": "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history/nine-centuries-of-history"
+   },
+   {
+    "title": "University of Bologna",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bologna_University"
+   }
+  ],
+  "art": "two-towers",
+  "i18n": {
+   "ro": {
+    "title": "La Bologna se naște o universitate",
+    "short": "Universitatea Bologna",
+    "label": "c. 1088",
+    "summary": "La Bologna, studenți la drept veniți din multe țări se adună în jurul unor profesori precum Irnerius și se grupează în asociații după locul de origine, apoi în bresle mai mari. Din ele crește ceea ce este socotită de obicei cea mai veche universitate din Europa aflată încă în activitate.",
+    "clue": "Studenți la drept aflați departe de casă se unesc în bresle și dau astfel formă unui tip de instituție care a rezistat.",
+    "significance": "Cuvântul universitas însemna tocmai o asemenea breaslă. În anii 1150, privilegiul Authentica habita dat de Frederic Barbarossa le-a oferit învățaților aflați pe drumuri protecție juridică, iar universitatea a devenit un model copiat în toată Europa și apoi în lume. Anul 1088 este o convenție: l-a stabilit în secolul al XIX-lea o comisie condusă de poetul Giosuè Carducci, iar începutul real nu poate fi fixat.",
+    "tags": [
+     "universitate",
+     "drept",
+     "studenți",
+     "Italia"
+    ]
+   }
+  }
+ },
+ {
+  "id": "first-crusade",
+  "title": "The First Crusade takes Jerusalem",
+  "short": "First Crusade",
+  "icon": "🏰",
+  "date": {
+   "year": 1096
+  },
+  "end": {
+   "year": 1099
+  },
+  "label": "1096–1099",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "europe",
+   "TR",
+   "IL",
+   "PS"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "states"
+  ],
+  "tags": [
+   "crusades",
+   "Urban II",
+   "Jerusalem",
+   "Byzantium"
+  ],
+  "summary": "Pope Urban II, asked for help by the Byzantine emperor, calls at Clermont in 1095 for an armed expedition to the East. The crusaders cross Anatolia and Syria, take Jerusalem in July 1099 and massacre many of its Muslim and Jewish inhabitants.",
+  "clue": "A pope’s appeal at a church council in France ends, four years later, in slaughter inside a holy city.",
+  "significance": "It set up Latin states on the eastern shore of the Mediterranean and opened two centuries of crusading. On the way, in 1096, crusader bands attacked the Jews of the Rhineland towns. Old figures for the dead in Jerusalem are very likely exaggerated, but that there was a mass slaughter is not in doubt. The memory of these wars still weighs on relations between faiths.",
+  "connections": [
+   {
+    "id": "jesus-crucifixion",
+    "rel": "caused_by",
+    "note": "Jerusalem was the goal because of the places of Jesus’s death and resurrection.",
+    "note_ro": "Ierusalimul era ținta din pricina locurilor morții și învierii lui Isus."
+   },
+   {
+    "id": "hijra",
+    "rel": "related",
+    "note": "Jerusalem had been under Muslim rulers since the first century of Islam.",
+    "note_ro": "Ierusalimul se afla sub stăpâniri musulmane din primul secol al islamului."
+   },
+   {
+    "id": "constantinople",
+    "rel": "related",
+    "note": "A later crusade sacked Constantinople in 1204, weakening the city that fell in 1453.",
+    "note_ro": "O cruciadă ulterioară a jefuit Constantinopolul în 1204, slăbind orașul căzut în 1453."
+   }
+  ],
+  "sources": [
+   {
+    "title": "First Crusade",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/First_Crusade/"
+   },
+   {
+    "title": "Pope Urban II Calls the First Crusade",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/pope-urban-ii-calls-first-crusade"
+   }
+  ],
+  "art": "crusade-walls",
+  "i18n": {
+   "ro": {
+    "title": "Prima cruciadă cucerește Ierusalimul",
+    "short": "Prima cruciadă",
+    "label": "1096–1099",
+    "summary": "Papa Urban al II-lea, căruia împăratul bizantin îi ceruse ajutor, cheamă la Clermont, în 1095, la o expediție înarmată în Răsărit. Cruciații străbat Anatolia și Siria, cuceresc Ierusalimul în iulie 1099 și îi masacrează pe mulți dintre locuitorii musulmani și evrei.",
+    "clue": "Apelul unui papă la un conciliu din Franța se încheie, patru ani mai târziu, cu un măcel într-un oraș sfânt.",
+    "significance": "A creat state latine pe țărmul răsăritean al Mediteranei și a deschis două secole de cruciade. Pe drum, în 1096, cete de cruciați i-au atacat pe evreii din orașele de pe Rin. Cifrele vechi despre morții din Ierusalim sunt foarte probabil umflate, dar nu încape îndoială că a fost un masacru. Amintirea acestor războaie încă apasă asupra relațiilor dintre religii.",
+    "tags": [
+     "cruciade",
+     "Urban al II-lea",
+     "Ierusalim",
+     "Bizanț"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lalibela-churches",
+  "title": "The rock churches of Lalibela",
+  "short": "Lalibela churches",
+  "icon": "⛪",
+  "date": {
+   "year": 1200
+  },
+  "label": "c. 1200",
+  "domains": [
+   "art",
+   "philosophy"
+  ],
+  "places": [
+   "ET"
+  ],
+  "scope": "regional",
+  "topics": [
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "Ethiopia",
+   "Lalibela",
+   "rock-cut architecture",
+   "Zagwe"
+  ],
+  "summary": "In the Ethiopian highlands, eleven churches are cut downwards out of volcanic rock and hollowed out, some standing entirely free of the stone around them, others still joined to it. Tradition credits them to King Lalibela of the Zagwe dynasty, who reigned around 1200.",
+  "clue": "Churches built from the roof down, by taking stone away.",
+  "significance": "The complex is seen as a “New Jerusalem” and remains a great place of pilgrimage for the Ethiopian Orthodox Church, above all at Christmas. Its dating is unsettled: scholars generally see several phases of work between the 7th and 13th centuries, not the labour of one reign. It has been on the UNESCO World Heritage List since 1978.",
+  "connections": [
+   {
+    "id": "aksum",
+    "rel": "caused_by",
+    "note": "It continues the Christian kingship, and some of the architectural forms, of Aksum.",
+    "note_ro": "Continuă monarhia creștină și unele forme arhitecturale din Aksum."
+   },
+   {
+    "id": "great-zimbabwe",
+    "rel": "related",
+    "note": "Another great African work in stone of the same age, made in the opposite way: by piling it up.",
+    "note_ro": "O altă mare lucrare africană în piatră din aceeași epocă, făcută invers: prin zidire."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Rock-hewn Churches of Lalibela",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela"
+   },
+   {
+    "title": "Rock-Hewn Churches, Lalibela",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/ES/list/18"
+   }
+  ],
+  "art": "rock-church",
+  "i18n": {
+   "ro": {
+    "title": "Bisericile săpate în stâncă de la Lalibela",
+    "short": "Lalibela",
+    "label": "c. 1200",
+    "summary": "În podișul Etiopiei, unsprezece biserici sunt săpate de sus în jos în rocă vulcanică și scobite pe dinăuntru, unele complet desprinse de piatra din jur, altele încă lipite de ea. Tradiția le atribuie regelui Lalibela din dinastia Zagwe, care a domnit în jurul anului 1200.",
+    "clue": "Biserici construite de la acoperiș în jos, scoțând piatra.",
+    "significance": "Ansamblul este privit ca un „Nou Ierusalim” și rămâne un mare loc de pelerinaj al Bisericii Ortodoxe Etiopiene, mai ales de Crăciun. Datarea este nesigură: cercetătorii văd în general mai multe etape de lucru între secolele al VII-lea și al XIII-lea, nu munca unei singure domnii. Se află din 1978 pe lista patrimoniului mondial UNESCO.",
+    "tags": [
+     "Etiopia",
+     "Lalibela",
+     "arhitectură rupestră",
+     "Zagwe"
+    ]
+   }
+  }
+ },
+ {
+  "id": "sundiata-mali",
+  "title": "Sundiata Keita founds the Mali Empire",
+  "short": "Sundiata and Mali",
+  "icon": "🪘",
+  "date": {
+   "year": 1235
+  },
+  "label": "c. 1235",
+  "domains": [
+   "languages",
+   "geography"
+  ],
+  "places": [
+   "ML",
+   "GN"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "culture"
+  ],
+  "tags": [
+   "Mali",
+   "Sundiata",
+   "griots",
+   "oral tradition"
+  ],
+  "summary": "Around 1235, at Kirina, Sundiata Keita defeats Sumanguru, the king of Sosso, and goes on to build the Mali Empire. As tradition tells it, an assembly of clan chiefs proclaims him supreme ruler and lays down rules for public life, remembered as the Manden Charter.",
+  "clue": "His story was carried for centuries by singers, who tell how a victory made him ruler of rulers in West Africa.",
+  "significance": "Mali grew into the largest and richest state of West Africa in its time. Its founder is known above all from the epic passed on by griots, hereditary historians and musicians, written down much later; Arab writers do not always agree with it, so dates and details are approximate. The epic is still performed.",
+  "connections": [
+   {
+    "id": "mansa-musa",
+    "rel": "led_to",
+    "note": "The empire he founded is the one whose gold Mansa Musa carried to Cairo.",
+    "note_ro": "Imperiul întemeiat de el este cel al cărui aur l-a dus Mansa Musa la Cairo."
+   },
+   {
+    "id": "timbuktu",
+    "rel": "led_to",
+    "note": "Under Mali, Timbuktu grew as a city of trade and learning.",
+    "note_ro": "Sub stăpânirea Mali, Timbuktu a crescut ca oraș al negoțului și al învățăturii."
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Another great poem handed down by voice before it was written.",
+    "note_ro": "Un alt mare poem transmis prin viu grai înainte de a fi scris."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Sundiata Keita",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Sundiata_Keita/"
+   },
+   {
+    "title": "Sundiata Keita",
+    "publisher": "National Geographic Education",
+    "url": "https://education.nationalgeographic.org/resource/sundiata-keita/"
+   }
+  ],
+  "art": "kora-griot",
+  "i18n": {
+   "ro": {
+    "title": "Sundiata Keita întemeiază Imperiul Mali",
+    "short": "Sundiata și Mali",
+    "label": "c. 1235",
+    "summary": "În jurul anului 1235, la Kirina, Sundiata Keita îl învinge pe Sumanguru, regele statului Sosso, și apoi clădește Imperiul Mali. După cum spune tradiția, o adunare a căpeteniilor de clan îl proclamă conducător suprem și stabilește reguli pentru viața publică, rămase în memorie drept Carta Manden.",
+    "clue": "Povestea lui a fost dusă mai departe secole la rând de cântăreți, care spun cum o victorie l-a făcut stăpân peste stăpâni în Africa de Vest.",
+    "significance": "Mali a ajuns cel mai mare și mai bogat stat al Africii de Vest din vremea sa. Întemeietorul lui este cunoscut mai ales din epopeea transmisă de grioți, istorici și muzicieni din tată în fiu, scrisă mult mai târziu; autorii arabi nu sunt mereu de acord cu ea, așa că datele și amănuntele sunt aproximative. Epopeea se cântă și astăzi.",
+    "tags": [
+     "Mali",
+     "Sundiata",
+     "grioți",
+     "tradiție orală"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mongol-invasion-1241",
+  "title": "The Mongols overrun Hungary and Transylvania",
+  "short": "Mongols in 1241",
+  "icon": "🏹",
+  "date": {
+   "year": 1241
+  },
+  "end": {
+   "year": 1242
+  },
+  "label": "1241–1242",
+  "domains": [
+   "wars",
+   "geography"
+  ],
+  "places": [
+   "HU",
+   "RO"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Mongols",
+   "Transylvania",
+   "Mohi",
+   "Béla IV"
+  ],
+  "summary": "In 1241 Mongol armies break into the Kingdom of Hungary, which then included Transylvania, forcing the passes of the Carpathians in March, and on 11 April crush King Béla IV’s army at Mohi. Towns and villages are devastated before the invaders withdraw in 1242.",
+  "clue": "Horsemen from the far east break a king’s army in April and are gone the following year.",
+  "significance": "Estimates put the kingdom’s losses at 15–25% of its people, and in the plains many settlements were wiped out. In Transylvania the invasion wrecked the military system that had guarded the kingdom’s eastern side. The shock showed how few stone strongholds there were, and Béla IV’s reforms brought a wave of castle building. Why the Mongols left is still uncertain: the death of the Great Khan Ögedei is often cited, but a Cuman revolt, losses, hard sieges and lack of pasture may have counted too.",
+  "connections": [
+   {
+    "id": "mongol-empire",
+    "rel": "caused_by",
+    "note": "The westward campaign of the empire that Genghis Khan’s successors ruled.",
+    "note_ro": "Campania spre apus a imperiului condus de urmașii lui Ginghis Han."
+   },
+   {
+    "id": "marco-polo",
+    "rel": "related",
+    "note": "A generation later, the same Mongol empire let travellers like Marco Polo cross Asia.",
+    "note_ro": "O generație mai târziu, același imperiu mongol le îngăduia călătorilor ca Marco Polo să străbată Asia."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tudor Sălăgean, The Mongol Invasion of 1241–1242 in Transylvania: Military and Political Preliminaries",
+    "publisher": "Transylvanian Review",
+    "url": "https://dspace.bcucluj.ro/jspui/bitstream/123456789/181278/1/Supplement%203%202012%20T%20Salagean.pdf"
+   },
+   {
+    "title": "Battle of the Sajó River",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-sajo-river"
+   },
+   {
+    "title": "First Mongol invasion of Hungary",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary"
+   }
+  ],
+  "art": "mongol-arrows",
+  "i18n": {
+   "ro": {
+    "title": "Mongolii pustiesc Ungaria și Transilvania",
+    "short": "Mongolii în 1241",
+    "label": "1241–1242",
+    "summary": "În 1241, armatele mongole pătrund în Regatul Ungariei, din care făcea parte atunci și Transilvania, trecând prin pasurile Carpaților în martie, iar pe 11 aprilie zdrobesc armata regelui Béla al IV-lea la Mohi. Orașe și sate sunt pustiite până la retragerea invadatorilor, în 1242.",
+    "clue": "Călăreți veniți din Răsăritul îndepărtat sfărâmă în aprilie oastea unui rege și pleacă în anul următor.",
+    "significance": "Estimările pun pierderile regatului la 15–25% din populație, iar la câmpie multe așezări au fost șterse de pe fața pământului. În Transilvania, invazia a distrus sistemul militar care păzise flancul de răsărit al regatului. Șocul a arătat cât de puține erau cetățile de piatră, iar reformele lui Béla al IV-lea au adus un val de construcții fortificate. Nu se știe sigur de ce au plecat mongolii: este invocată adesea moartea marelui han Ögedei, dar pot fi contat și o revoltă a cumanilor, pierderile, asediile grele și lipsa pășunilor.",
+    "tags": [
+     "mongoli",
+     "Transilvania",
+     "Mohi",
+     "Béla al IV-lea"
+    ]
+   }
+  }
+ },
+ {
+  "id": "divine-comedy",
+  "title": "Dante writes the Divine Comedy",
+  "short": "Divine Comedy",
+  "icon": "✒️",
+  "date": {
+   "year": 1308
+  },
+  "end": {
+   "year": 1321
+  },
+  "label": "c. 1308–1321",
+  "domains": [
+   "art",
+   "languages"
+  ],
+  "places": [
+   "IT"
+  ],
+  "scope": "continental",
+  "topics": [
+   "culture",
+   "writing"
+  ],
+  "tags": [
+   "Dante",
+   "Florence",
+   "Italian",
+   "poetry"
+  ],
+  "summary": "Exiled for life from Florence, Dante composes a long poem in which he journeys through Hell, Purgatory and Paradise, in 100 cantos, with the Roman poet Virgil as his first guide. He writes it not in Latin, the language of learning, but in the Italian people speak.",
+  "clue": "An exile writes of a journey through three realms of the dead, in everyday speech instead of Latin.",
+  "significance": "Writing in the vernacular opened a serious work to a far wider public and helped make Dante’s Tuscan the basis of standard Italian. He died in Ravenna in 1321 without returning home; an amnesty offered in 1315 asked for a heavy fine and public penance, and he refused it.",
+  "connections": [
+   {
+    "id": "tale-of-genji",
+    "rel": "related",
+    "note": "Another masterpiece that showed what an everyday language could carry.",
+    "note_ro": "O altă capodoperă care a arătat cât poate duce limba de zi cu zi."
+   },
+   {
+    "id": "shakespeare",
+    "rel": "related",
+    "note": "Two writers whose works shaped the language of their countries.",
+    "note_ro": "Doi scriitori ale căror opere au modelat limba țărilor lor."
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Dante gives Homer a place of honour among the poets of the ancient world.",
+    "note_ro": "Dante îi dă lui Homer un loc de cinste între poeții lumii antice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Dante Alighieri",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Dante_Alighieri/"
+   },
+   {
+    "title": "Dante Alighieri",
+    "publisher": "Academy of American Poets",
+    "url": "https://poets.org/poet/dante-alighieri"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Divine Comedy",
+    "url": "https://en.wikipedia.org/wiki/Divine_Comedy"
+   }
+  ],
+  "art": "dante-laurel",
+  "i18n": {
+   "ro": {
+    "title": "Dante scrie Divina Comedie",
+    "short": "Divina Comedie",
+    "label": "c. 1308–1321",
+    "summary": "Izgonit pe viață din Florența, Dante compune un lung poem în care călătorește prin Infern, Purgatoriu și Paradis, în 100 de cânturi, avându-l ca prim ghid pe poetul roman Vergiliu. Îl scrie nu în latină, limba învățaților, ci în italiana vorbită de oameni.",
+    "clue": "Un exilat scrie despre o călătorie prin trei tărâmuri ale morților, în graiul de zi cu zi, nu în latină.",
+    "significance": "Scriind în limba poporului, a deschis o operă serioasă unui public mult mai larg și a ajutat ca graiul toscan al lui Dante să devină baza italienei literare. A murit la Ravenna în 1321, fără să se mai întoarcă acasă; amnistia oferită în 1315 cerea o amendă mare și o penitență publică, iar el a refuzat-o.",
+    "tags": [
+     "Dante",
+     "Florența",
+     "italiană",
+     "poezie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "joan-of-arc",
+  "title": "Joan of Arc helps lift the siege of Orléans",
+  "short": "Joan of Arc",
+  "icon": "⚜️",
+  "date": {
+   "year": 1429
+  },
+  "end": {
+   "year": 1431
+  },
+  "label": "1429–1431",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "FR",
+   "GB"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "religion",
+   "rights"
+  ],
+  "tags": [
+   "Joan of Arc",
+   "Hundred Years’ War",
+   "Orléans",
+   "trial"
+  ],
+  "summary": "A peasant girl of about 17 who says that heavenly voices guide her helps to lift the English siege of Orléans in 1429 and sees Charles VII crowned at Reims. Captured in 1430, she is tried for heresy at Rouen and burned on 30 May 1431.",
+  "clue": "A village girl in armour sees a king crowned and, two years later, is condemned as a heretic.",
+  "significance": "Her campaign revived the French cause in the Hundred Years’ War. More than twenty years after her death the sentence was annulled, and in 1920 the Church declared her a saint. The record of her trial preserves, unusually for the 15th century, the answers of a young woman with no schooling.",
+  "connections": [
+   {
+    "id": "gunpowder",
+    "rel": "related",
+    "note": "Cannon were by then changing sieges and battles in this war.",
+    "note_ro": "Tunurile schimbau deja asediile și bătăliile în acest război."
+   },
+   {
+    "id": "constantinople",
+    "rel": "related",
+    "note": "1453, the year the Byzantine capital fell, also saw the Hundred Years’ War end.",
+    "note_ro": "În 1453, anul căderii capitalei bizantine, s-a încheiat și Războiul de 100 de Ani."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Joan of Arc: warrior, heretic, saint, martyr",
+    "publisher": "National Geographic History",
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/joan-of-arc-warrior-heretic-saint-martyr"
+   },
+   {
+    "title": "Joan of Arc",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/topics/middle-ages/saint-joan-of-arc"
+   }
+  ],
+  "art": "joan-standard",
+  "i18n": {
+   "ro": {
+    "title": "Ioana d’Arc ajută la despresurarea orașului Orléans",
+    "short": "Ioana d’Arc",
+    "label": "1429–1431",
+    "summary": "O țărancă de vreo 17 ani, care spune că o călăuzesc glasuri din cer, ajută în 1429 la ridicarea asediului englez asupra orașului Orléans și îl vede pe Carol al VII-lea încoronat la Reims. Capturată în 1430, este judecată pentru erezie la Rouen și arsă pe rug la 30 mai 1431.",
+    "clue": "O fată de la sat, în armură, vede un rege încoronat și, doi ani mai târziu, este condamnată ca eretică.",
+    "significance": "Campania ei a reînsuflețit cauza franceză în Războiul de 100 de Ani. După mai bine de 20 de ani de la moartea ei, sentința a fost anulată, iar în 1920 Biserica a declarat-o sfântă. Actele procesului păstrează, ceea ce pentru secolul al XV-lea este rar, răspunsurile unei tinere fără carte.",
+    "tags": [
+     "Ioana d’Arc",
+     "Războiul de 100 de Ani",
+     "Orléans",
+     "proces"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hangul",
+  "title": "King Sejong gives Korean its own alphabet",
+  "short": "Hangul",
+  "icon": "🔡",
+  "date": {
+   "year": 1443
+  },
+  "end": {
+   "year": 1446
+  },
+  "label": "1443–1446",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "KR",
+   "KP"
+  ],
+  "scope": "regional",
+  "topics": [
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Hangul",
+   "Sejong",
+   "alphabet",
+   "Korea"
+  ],
+  "summary": "King Sejong of Korea presents a new alphabet of 28 letters, 17 consonants and 11 vowels, and in 1446 publishes it with an explanation. He writes that Korean sounds differ from Chinese characters, so many ordinary people cannot put their thoughts into writing.",
+  "clue": "A king designs a small set of letters so that his people can write the language they speak.",
+  "significance": "It is a rare writing system whose origin, date and purpose were written down at the time. Many in the elite, who wrote in Chinese characters, resisted it, and it lived on in popular fiction and women’s letters. Today, as Hangul, with 24 letters, it is the script of Korean, and South Korea marks Hangul Day on 9 October. A copy of the 1446 explanatory book has been in UNESCO’s Memory of the World register since 1997.",
+  "connections": [
+   {
+    "id": "phoenician-alphabet",
+    "rel": "related",
+    "note": "Both put sounds into a handful of signs that are quick to learn.",
+    "note_ro": "Amândouă pun sunetele în câteva semne ușor de învățat."
+   },
+   {
+    "id": "neacsu-letter",
+    "rel": "related",
+    "note": "Another step of a spoken language into writing.",
+    "note_ro": "Un alt pas al unei limbi vorbite către scris."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Sejong the Great",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Sejong_the_Great/"
+   },
+   {
+    "title": "Hunminjeongeum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hunminjeongeum"
+   }
+  ],
+  "art": "hangul-tiles",
+  "i18n": {
+   "ro": {
+    "title": "Regele Sejong dă coreenei un alfabet propriu",
+    "short": "Hangul",
+    "label": "1443–1446",
+    "summary": "Regele Sejong al Coreei prezintă un alfabet nou de 28 de litere, 17 consoane și 11 vocale, iar în 1446 îl publică însoțit de o explicație. El scrie că sunetele coreenei nu se potrivesc cu semnele chinezești, așa că mulți oameni de rând nu își pot așterne gândurile în scris.",
+    "clue": "Un rege concepe un set mic de litere pentru ca supușii lui să poată scrie limba pe care o vorbesc.",
+    "significance": "Este unul dintre puținele sisteme de scriere ale cărui origine, dată și scop au fost consemnate chiar atunci. Mulți din elită, care scriau cu caractere chinezești, i s-au împotrivit, iar el a supraviețuit în literatura populară și în scrisorile femeilor. Astăzi, sub numele de hangul și cu 24 de litere, este scrierea limbii coreene, iar Coreea de Sud sărbătorește Ziua Hangul pe 9 octombrie. Un exemplar al cărții explicative din 1446 este din 1997 în registrul UNESCO „Memoria lumii”.",
+    "tags": [
+     "hangul",
+     "Sejong",
+     "alfabet",
+     "Coreea"
+    ]
+   }
+  }
+ },
+ {
+  "id": "trajan-bridge",
+  "title": "Trajan’s bridge across the Danube",
+  "short": "Trajan’s Bridge",
+  "icon": "🌉",
+  "date": {
+   "year": 105
+  },
+  "label": "105",
+  "domains": [
+   "science",
+   "wars"
+  ],
+  "places": [
+   "RO",
+   "RS"
+  ],
+  "scope": "regional",
+  "topics": [
+   "technology",
+   "states"
+  ],
+  "tags": [
+   "Trajan",
+   "Apollodorus",
+   "Drobeta",
+   "Danube"
+  ],
+  "summary": "Between 103 and 105 the architect Apollodorus of Damascus builds for the emperor Trajan a bridge over the Danube at Drobeta, today Drobeta-Turnu Severin. Twenty piers carry wooden arches, and the whole structure is about 1.1 km long. It is ready for Trajan’s second war against the Dacians.",
+  "clue": "An emperor’s architect carries a road on wooden arches across a great river, just before a war.",
+  "significance": "The bridge let Roman armies and supplies cross the river in any season, and it is often considered the longest arch bridge, in span and total length, for more than a thousand years. The historian Cassius Dio writes that Hadrian later removed the upper structure, for fear that invaders would use it. The end piers can still be seen on the Romanian and Serbian banks.",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = 1 pier",
+   "rows": [
+    {
+     "label": "Piers in the river",
+     "n": 20
+    }
+   ]
+  },
+  "connections": [
+   {
+    "id": "dacian-wars",
+    "rel": "related",
+    "note": "The bridge was built between Trajan’s two Dacian wars and served the second.",
+    "note_ro": "Podul a fost construit între cele două războaie dacice ale lui Traian și a slujit celui de-al doilea."
+   },
+   {
+    "id": "tropaeum-traiani",
+    "rel": "related",
+    "note": "Another work by which Trajan’s reign marked the lower Danube.",
+    "note_ro": "O altă lucrare prin care domnia lui Traian și-a lăsat amprenta la Dunărea de Jos."
+   },
+   {
+    "id": "aurelian-retreat",
+    "rel": "related",
+    "note": "Some 165 years later Rome gave up Dacia, north of the river the bridge had crossed.",
+    "note_ro": "După vreo 165 de ani, Roma a părăsit Dacia, de la nord de fluviul pe care îl traversa podul."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Trajan's Bridge",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Trajan's_Bridge"
+   },
+   {
+    "title": "Apollodorus of Damascus",
+    "publisher": "Encyclopaedia Romana (University of Chicago)",
+    "url": "https://penelope.uchicago.edu/encyclopaedia_romana/imperialfora/trajan/apollodorus.html"
+   }
+  ],
+  "art": "trajan-bridge",
+  "i18n": {
+   "ro": {
+    "title": "Podul lui Traian peste Dunăre",
+    "short": "Podul lui Traian",
+    "label": "105",
+    "summary": "Între 103 și 105, arhitectul Apolodor din Damasc construiește pentru împăratul Traian un pod peste Dunăre la Drobeta, astăzi Drobeta-Turnu Severin. Douăzeci de piloni susțin arcade de lemn, iar întreaga construcție are aproximativ 1,1 km. Podul este gata pentru al doilea război al lui Traian împotriva dacilor.",
+    "clue": "Arhitectul unui împărat trece un drum pe arcade de lemn peste un fluviu mare, chiar înaintea unui război.",
+    "significance": "Podul permitea armatelor romane și proviziilor să treacă fluviul în orice anotimp și este adesea considerat cel mai lung pod cu arcade, ca deschidere și lungime totală, timp de peste o mie de ani. Istoricul Cassius Dio scrie că Hadrian i-a demontat mai târziu suprastructura, de teamă că îl vor folosi năvălitorii. Pilonii de la capete se văd și astăzi pe malul românesc și pe cel sârbesc.",
+    "tags": [
+     "Traian",
+     "Apolodor",
+     "Drobeta",
+     "Dunăre"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = 1 pilon",
+     "rows": [
+      "Piloni în fluviu"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "east-west-schism",
+  "title": "The East–West Schism",
+  "short": "Great Schism",
+  "icon": "🗝️",
+  "date": {
+   "year": 1054
+  },
+  "label": "1054",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "TR",
+   "IT"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion"
+  ],
+  "tags": [
+   "Orthodox",
+   "Catholic",
+   "Constantinople",
+   "excommunication"
+  ],
+  "summary": "In 1054 legates sent by Pope Leo IX lay a bull of excommunication on the altar of Hagia Sophia against Michael Cerularius, the patriarch of Constantinople, who answers by excommunicating them. The quarrel turns on the pope’s authority, on a phrase added to the Creed and on the bread used in communion.",
+  "clue": "Envoys leave a letter on a great church’s altar, and two halves of Christianity go separate ways.",
+  "significance": "The date became the symbol of the split between the Catholic and Orthodox Churches, although the two had been drifting apart for centuries and the break hardened only later, especially after crusaders sacked Constantinople in 1204. In 1965 Pope Paul VI and Patriarch Athenagoras I lifted the excommunications of 1054, but communion has not been restored.",
+  "connections": [
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "The bull of excommunication was laid on the altar of Hagia Sophia.",
+    "note_ro": "Bula de excomunicare a fost depusă pe altarul Sfintei Sofii."
+   },
+   {
+    "id": "baptism-of-rus",
+    "rel": "related",
+    "note": "Rus had taken its Christianity from Constantinople, and it stayed on the Eastern side.",
+    "note_ro": "Rusia Kieveană își luase creștinismul de la Constantinopol și a rămas de partea răsăriteană."
+   },
+   {
+    "id": "first-crusade",
+    "rel": "related",
+    "note": "In 1095 the Byzantine emperor still asked the West for soldiers against the Turks.",
+    "note_ro": "În 1095, împăratul bizantin încă cerea Apusului soldați împotriva turcilor."
+   },
+   {
+    "id": "reformation",
+    "rel": "related",
+    "note": "The next great split divided Western Christianity itself.",
+    "note_ro": "Următoarea mare ruptură avea să dezbine chiar creștinismul apusean."
+   }
+  ],
+  "sources": [
+   {
+    "title": "East–West Schism",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism"
+   },
+   {
+    "title": "Great Schism",
+    "publisher": "National Geographic Education",
+    "url": "https://education.nationalgeographic.org/resource/great-schism"
+   }
+  ],
+  "art": "split-keys",
+  "i18n": {
+   "ro": {
+    "title": "Marea Schismă dintre Răsărit și Apus",
+    "short": "Marea Schismă",
+    "label": "1054",
+    "summary": "În 1054, trimișii papei Leon al IX-lea depun pe altarul Sfintei Sofii o bulă de excomunicare împotriva patriarhului Constantinopolului, Mihail Cerularie, care răspunde excomunicându-i pe aceștia. Disputa privește autoritatea papei, o expresie adăugată în Crez și pâinea folosită la împărtășanie.",
+    "clue": "Niște soli lasă o scrisoare pe altarul unei mari biserici, iar două jumătăți ale creștinătății o iau pe drumuri diferite.",
+    "significance": "Data a devenit simbolul despărțirii dintre Biserica Catolică și cea Ortodoxă, deși cele două se îndepărtau de secole, iar ruptura s-a adâncit abia mai târziu, mai ales după ce cruciații au prădat Constantinopolul în 1204. În 1965, papa Paul al VI-lea și patriarhul Atenagora I au ridicat excomunicările din 1054, dar comuniunea nu a fost refăcută.",
+    "tags": [
+     "ortodox",
+     "catolic",
+     "Constantinopol",
+     "excomunicare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "norman-conquest",
+  "title": "The Norman Conquest of England",
+  "short": "Norman Conquest",
+  "icon": "🏰",
+  "date": {
+   "year": 1066
+  },
+  "label": "1066",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "GB",
+   "FR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Hastings",
+   "William the Conqueror",
+   "Domesday",
+   "castles"
+  ],
+  "summary": "In 1066 William, duke of Normandy, crosses the Channel with an army, defeats and kills King Harold at Hastings on 14 October and is crowned at Westminster on Christmas Day. Over the next years he crushes revolts, gives English land to his followers and covers the country with castles.",
+  "clue": "A duke from across the water wins one long day of battle and is crowned at Christmas.",
+  "significance": "The English-born landowning elite was almost wholly replaced, and French became the language of the court and the ruling class, leaving English with thousands of French words. In 1086 the Domesday survey recorded land and property in great detail. The violence, above all the devastation of the north in 1069–1070, caused great suffering.",
+  "connections": [
+   {
+    "id": "magna-carta",
+    "rel": "related",
+    "note": "Magna Carta later limited a monarchy that had been remade by the conquest.",
+    "note_ro": "Magna Carta a limitat mai târziu o monarhie refăcută de cucerire."
+   },
+   {
+    "id": "norse-vinland",
+    "rel": "related",
+    "note": "The Normans descended partly from Vikings, from the same Norse world whose sailors reached America.",
+    "note_ro": "Normanzii se trăgeau în parte din vikingi, din aceeași lume nordică ai cărei navigatori au ajuns în America."
+   },
+   {
+    "id": "shakespeare",
+    "rel": "related",
+    "note": "The English of Shakespeare’s plays carries many French words that arrived after 1066.",
+    "note_ro": "Engleza pieselor lui Shakespeare poartă multe cuvinte franțuzești venite după 1066."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Impact of the Norman Conquest of England",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/article/1323/the-impact-of-the-norman-conquest-of-england/"
+   },
+   {
+    "title": "Norman Conquest",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Norman_Conquest"
+   }
+  ],
+  "art": "norman-keep",
+  "i18n": {
+   "ro": {
+    "title": "Cucerirea normandă a Angliei",
+    "short": "Cucerirea normandă",
+    "label": "1066",
+    "summary": "În 1066, Wilhelm, ducele Normandiei, traversează Canalul Mânecii cu o armată, îl învinge și îl ucide pe regele Harold la Hastings, la 14 octombrie, și este încoronat la Westminster în ziua de Crăciun. În anii următori zdrobește răscoalele, împarte pământurile englezilor între oamenii săi și umple țara de castele.",
+    "clue": "Un duce venit de peste apă câștigă o bătălie care ține o zi întreagă și este încoronat de Crăciun.",
+    "significance": "Elita de proprietari de pământ născută în Anglia a fost aproape complet înlocuită, iar franceza a devenit limba curții și a clasei conducătoare, lăsând în engleză mii de cuvinte franțuzești. În 1086, ancheta Domesday a consemnat amănunțit pământurile și bunurile. Violențele, mai ales pustiirea nordului în 1069–1070, au provocat suferințe cumplite.",
+    "tags": [
+     "Hastings",
+     "Wilhelm Cuceritorul",
+     "Domesday",
+     "castele"
+    ]
+   }
+  }
+ },
+ {
+  "id": "liber-abaci",
+  "title": "Fibonacci’s Liber Abaci",
+  "short": "Liber Abaci",
+  "icon": "🔢",
+  "date": {
+   "year": 1202
+  },
+  "label": "1202",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "IT",
+   "DZ"
+  ],
+  "scope": "continental",
+  "topics": [
+   "mathematics",
+   "economy",
+   "writing"
+  ],
+  "tags": [
+   "Fibonacci",
+   "numerals",
+   "zero",
+   "merchants"
+  ],
+  "summary": "In 1202 Leonardo of Pisa, known as Fibonacci, completes a Latin book of calculation. As a boy in Bugia, today Béjaïa in Algeria, he learned to reckon with nine Indian figures and the sign for zero. He shows merchants how to use them for prices, profits and money changing, and sets the famous puzzle of the breeding rabbits.",
+  "clue": "A merchant’s son shows Europe how to count with ten signs, and poses a puzzle about rabbits.",
+  "significance": "The book helped to spread the Hindu–Arabic numerals in Europe, where Roman numerals and the counting board were the custom. The change was slow: it was not complete until the sixteenth century, sped up by printing. The number sequence from the rabbit puzzle, known much earlier in India, now bears Fibonacci’s name.",
+  "connections": [
+   {
+    "id": "zero-brahmagupta",
+    "rel": "caused_by",
+    "note": "The nine figures and the zero he teaches go back to Indian mathematics.",
+    "note_ro": "Cele nouă cifre și zeroul pe care le predă vin din matematica indiană."
+   },
+   {
+    "id": "house-of-wisdom",
+    "rel": "related",
+    "note": "Fibonacci drew on the algebra of scholars writing in Arabic.",
+    "note_ro": "Fibonacci s-a inspirat din algebra învățaților care scriau în arabă."
+   },
+   {
+    "id": "gutenberg",
+    "rel": "related",
+    "note": "Printing later sped up the spread of the new numerals.",
+    "note_ro": "Tiparul a grăbit mai târziu răspândirea noilor cifre."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Leonardo Pisano Fibonacci",
+    "publisher": "MacTutor History of Mathematics (University of St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+   },
+   {
+    "title": "Liber Abaci",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+   }
+  ],
+  "art": "rabbit-numerals",
+  "i18n": {
+   "ro": {
+    "title": "Liber Abaci a lui Fibonacci",
+    "short": "Liber Abaci",
+    "label": "1202",
+    "summary": "În 1202, Leonardo din Pisa, numit Fibonacci, încheie o carte de calcul scrisă în latină. Copil fiind, la Bugia, astăzi Béjaïa, în Algeria, învățase să socotească cu nouă cifre indiene și cu semnul pentru zero. Le arată negustorilor cum să le folosească la prețuri, câștiguri și schimb de bani și propune celebra problemă a iepurilor care se înmulțesc.",
+    "clue": "Fiul unui negustor îi arată Europei cum să numere cu zece semne și pune o problemă despre iepuri.",
+    "significance": "Cartea a ajutat la răspândirea cifrelor hindu-arabe în Europa, unde obișnuite erau cifrele romane și abacul. Schimbarea a fost lentă: s-a încheiat abia în secolul al XVI-lea, grăbită de tipar. Șirul de numere din problema iepurilor, cunoscut cu mult înainte în India, poartă astăzi numele lui Fibonacci.",
+    "tags": [
+     "Fibonacci",
+     "cifre",
+     "zero",
+     "negustori"
+    ]
+   }
+  }
+ }
+]

@@ -1,0 +1,541 @@
+{
+ "id": "sapiens",
+ "title": "From animals to gods: the Sapiens story",
+ "title_ro": "De la animale la zei: povestea Sapiens",
+ "intro": "This path follows the four parts of Yuval Noah Harari's book Sapiens: the Cognitive Revolution, the Agricultural Revolution, the unification of humankind and the Scientific Revolution. The notes are our own short summaries; for the full, provocative argument, read the book itself.",
+ "intro_ro": "Acest traseu urmează cele patru părți ale cărții Sapiens de Yuval Noah Harari: Revoluția cognitivă, Revoluția agricolă, unificarea omenirii și Revoluția științifică. Notele sunt rezumatele noastre scurte; pentru întregul argument, provocator, citește cartea.",
+ "source": {
+  "title": "Sapiens: A Brief History of Humankind",
+  "url": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind"
+ },
+ "steps": [
+  {
+   "id": "big-bang",
+   "chapter": "Prologue",
+   "chapter_ro": "Prolog",
+   "note": "Our story begins long before us, with physics: matter, energy, time and space appear, and within minutes the first atomic nuclei form.",
+   "note_ro": "Povestea noastră începe cu mult înaintea noastră, cu fizica: apar materia, energia, timpul și spațiul, iar în câteva minute se formează primele nuclee atomice.",
+   "think": {
+    "c": "significance",
+    "q": "Why might a history of humankind begin with the Big Bang? What does this starting point change about how we see ourselves?",
+    "q_ro": "De ce ar începe o istorie a omenirii cu Big Bangul? Ce schimbă acest punct de plecare în felul în care ne privim pe noi înșine?"
+   }
+  },
+  {
+   "id": "earliest-life",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Chemistry joins atoms into molecules; on the young Earth, some molecules began copying themselves. Biology starts here, with microbial mats that built layered stone mounds.",
+   "note_ro": "Chimia leagă atomii în molecule; pe Pământul tânăr, unele molecule au început să se copieze singure. Biologia începe aici, cu covoare microbiene care au clădit movile de piatră stratificată.",
+   "think": {
+    "c": "evidence",
+    "q": "The oldest traces of life are tiny fossils and chemical signals. Why do scientists still argue over whether they are real?",
+    "q_ro": "Cele mai vechi urme de viață sunt fosile minuscule și semnale chimice. De ce încă se contrazic oamenii de știință dacă sunt reale?"
+   }
+  },
+  {
+   "id": "first-hominins",
+   "chapter": "The Cognitive Revolution",
+   "chapter_ro": "Revoluția cognitivă",
+   "note": "After more than 3 billion years of evolution, an ape lineage parts from the chimpanzees and stands upright, yet remains an unremarkable animal for millions of years.",
+   "note_ro": "După peste 3 miliarde de ani de evoluție, o linie de maimuțe se desparte de cea a cimpanzeilor și se ridică în două picioare, dar rămâne un animal oarecare milioane de ani.",
+   "think": {
+    "c": "cause",
+    "q": "Walking upright came billions of years after life began. What advantages might it have offered, and what did it later make possible?",
+    "q_ro": "Mersul biped a apărut la miliarde de ani după începutul vieții. Ce avantaje ar fi putut oferi și ce a făcut posibil mai târziu?"
+   }
+  },
+  {
+   "id": "first-stone-tools",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Upright walking freed the hands. Hominins used them to strike sharp flakes from stone, perhaps to crack bones for marrow. Technology predates our own genus.",
+   "note_ro": "Mersul biped a eliberat mâinile. Homininii le-au folosit ca să desprindă așchii tăioase din piatră, poate pentru a sparge oase și a ajunge la măduvă. Tehnologia e mai veche decât genul Homo.",
+   "think": {
+    "c": "evidence",
+    "q": "How can archaeologists tell a deliberately struck stone flake from one broken by nature, and how sure can they be?",
+    "q_ro": "Cum deosebesc arheologii o așchie de piatră cioplită intenționat de una spartă de natură și cât de siguri pot fi?"
+   }
+  },
+  {
+   "id": "homo-erectus-dmanisi",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Carrying simple stone tools, early Homo erectus walked out of Africa and reached the Caucasus. Spread across Eurasia, isolated populations would evolve into several different human species.",
+   "note_ro": "Cu unelte simple de piatră, Homo erectus timpuriu a ieșit din Africa și a ajuns în Caucaz. Răspândite prin Eurasia, grupuri izolate aveau să evolueze în mai multe specii umane diferite.",
+   "think": {
+    "c": "continuity",
+    "q": "Compared with the first toolmakers, what changed when Homo erectus reached the Caucasus, and what stayed much the same?",
+    "q_ro": "Față de primii cioplitori de unelte, ce s-a schimbat când Homo erectus a ajuns în Caucaz și ce a rămas aproape la fel?"
+   }
+  },
+  {
+   "id": "control-of-fire",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Fire gave these wanderers warmth, protection and, above all, cooking. Cooked food is easier to digest, which may have allowed shorter guts and fed bigger, hungrier brains.",
+   "note_ro": "Focul le-a dat acestor drumeți căldură, protecție și, mai ales, mâncare gătită. Hrana gătită se digeră mai ușor, ceea ce poate a permis intestine mai scurte și creiere mai mari, mai flămânde.",
+   "think": {
+    "c": "cause",
+    "q": "Cooking may have helped shrink guts and grow brains. What other changes in daily life and society could fire have set in motion?",
+    "q_ro": "Gătitul ar fi putut micșora intestinele și mări creierul. Ce alte schimbări în viața de zi cu zi și în comunitate ar fi putut declanșa focul?"
+   }
+  },
+  {
+   "id": "neanderthals",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Big brains evolved along several branches. In Europe and western Asia arose the Neanderthals, strong, cold-adapted hunters. For most of our past, several human species shared the planet.",
+   "note_ro": "Creierele mari au evoluat pe mai multe ramuri. În Europa și vestul Asiei au apărut neanderthalienii, vânători puternici, adaptați la frig. Cea mai mare parte a trecutului nostru, mai multe specii umane au împărțit planeta.",
+   "think": {
+    "c": "perspective",
+    "q": "Neanderthals were long pictured as brutes. How did our own assumptions shape that image, and what do their remains really show?",
+    "q_ro": "Neanderthalienii au fost multă vreme înfățișați ca niște brute. Cum au modelat prejudecățile noastre această imagine și ce arată de fapt rămășițele lor?"
+   }
+  },
+  {
+   "id": "homo-sapiens",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "In Africa, another branch became us. Early Homo sapiens had faces much like ours, yet for a very long time they left few signs of any edge over their cousins.",
+   "note_ro": "În Africa, o altă ramură a devenit specia noastră. Primii Homo sapiens aveau chipuri asemănătoare cu ale noastre, dar foarte mult timp au lăsat puține semne că ar fi avut vreun avantaj față de verii lor.",
+   "think": {
+    "c": "significance",
+    "q": "For a very long time early Sapiens left few signs of being special. Does that change how significant their appearance seems? Why?",
+    "q_ro": "Foarte mult timp, primii Sapiens au lăsat puține semne că ar fi fost deosebiți. Schimbă asta importanța apariției lor? De ce?"
+   }
+  },
+  {
+   "id": "blombos-ochre",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Lines scratched into ochre at Blombos hint at symbols: marks that mean something beyond themselves. Harari speaks of a Cognitive Revolution; many archaeologists see these abilities building up more gradually.",
+   "note_ro": "Liniile gravate pe ocru la Blombos sugerează simboluri: semne care înseamnă mai mult decât ele însele. Harari vorbește despre o revoluție cognitivă; mulți arheologi văd aceste capacități formându-se treptat.",
+   "think": {
+    "c": "evidence",
+    "q": "Can a few lines scratched on ochre prove symbolic thought? What else would you want to find before being convinced?",
+    "q_ro": "Pot câteva linii zgâriate pe ocru să dovedească gândirea simbolică? Ce altceva ai vrea să găsești înainte să fii convins?"
+   }
+  },
+  {
+   "id": "out-of-africa",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "New ways of thinking and talking let larger bands cooperate and plan. Equipped with them, Sapiens left Africa in earnest and spread across Asia, meeting Neanderthals and Denisovans.",
+   "note_ro": "Noi feluri de a gândi și de a vorbi au permis unor cete mai mari să coopereze și să facă planuri. Astfel înzestrați, Sapiens au ieșit din Africa în număr mare și s-au răspândit prin Asia, întâlnindu-i pe neanderthalieni și pe denisoveni.",
+   "think": {
+    "c": "cause",
+    "q": "Sapiens had lived in Africa for ages before spreading worldwide. What might explain why the great dispersal came only now?",
+    "q_ro": "Sapiens trăiau de mult în Africa înainte să se răspândească în lume. Ce ar putea explica de ce marea migrație a venit abia acum?"
+   }
+  },
+  {
+   "id": "sahul",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Heading east, Sapiens island-hopped across wide stretches of open sea to reach Australia, a voyage that demanded boats, forward planning and teamwork on a new scale.",
+   "note_ro": "Îndreptându-se spre est, Sapiens au sărit din insulă în insulă peste întinderi largi de mare deschisă până în Australia, o călătorie care cerea bărci, planificare și colaborare la o scară nouă.",
+   "think": {
+    "c": "evidence",
+    "q": "No boats survive from the first voyage to Australia. How can we be confident people crossed open sea, and what remains uncertain?",
+    "q_ro": "Nu s-a păstrat nicio barcă din prima călătorie spre Australia. Cum putem fi siguri că oamenii au traversat marea și ce rămâne incert?"
+   }
+  },
+  {
+   "id": "megafauna-australia",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The newcomers met rhino-sized diprotodons, marsupial lions and giant flightless birds that had never faced humans. Within millennia most vanished; Harari argues Sapiens was largely to blame.",
+   "note_ro": "Nou-veniții au întâlnit diprotodoni cât rinocerii, lei marsupiali și păsări uriașe nezburătoare care nu mai văzuseră oameni. În câteva milenii, cele mai multe au dispărut; Harari susține că vina e în mare parte a lui Sapiens.",
+   "think": {
+    "c": "ethics",
+    "q": "If humans wiped out Australia's giant animals, can we blame foragers who could not foresee it? What lesson matters today?",
+    "q_ro": "Dacă oamenii au dus la dispariția animalelor uriașe ale Australiei, îi putem învinovăți pe vânătorii-culegători care nu puteau prevedea asta? Ce lecție contează azi?"
+   }
+  },
+  {
+   "id": "lion-man",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Minds that could plan deadly hunts could also invent. In Germany, a carver turned mammoth ivory into a lion-headed human. Harari argues such shared fictions let strangers cooperate.",
+   "note_ro": "Mințile care plănuiau vânători ucigătoare puteau și să inventeze. În Germania, un sculptor a transformat fildeșul de mamut într-un om cu cap de leu. Harari susține că astfel de ficțiuni împărtășite le permit străinilor să coopereze.",
+   "think": {
+    "c": "perspective",
+    "q": "What might the Lion-man have meant to those who carved and handled it, and why is it so hard for us to find out?",
+    "q_ro": "Ce ar fi putut însemna Omul-leu pentru cei care l-au sculptat și l-au ținut în mâini și de ce ne este atât de greu să aflăm?"
+   }
+  },
+  {
+   "id": "peopling-americas",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Cooperation and invention also conquered the cold. Sewing warm clothes and hunting in teams, Sapiens crossed from Siberia into the Americas during the last ice age.",
+   "note_ro": "Cooperarea și inventivitatea au învins și frigul. Coasând haine calde și vânând în echipă, Sapiens au trecut din Siberia în Americi în timpul ultimei ere glaciare.",
+   "think": {
+    "c": "evidence",
+    "q": "Footprints at White Sands pushed back the arrival of the first Americans. Why can a single find overturn a long-held view, or fail to?",
+    "q_ro": "Urmele de pași de la White Sands au împins mult înapoi sosirea primilor oameni în Americi. De ce poate o singură descoperire să răstoarne sau nu o idee veche?"
+   }
+  },
+  {
+   "id": "megafauna-americas",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The Australian pattern repeated. As hunters spread across the Americas, mammoths, giant ground sloths and native horses vanished, helped along by a warming climate.",
+   "note_ro": "Tiparul din Australia s-a repetat. Pe măsură ce vânătorii se răspândeau prin Americi, mamuții, leneșii uriași și caii nativi au dispărut, iar încălzirea climei a grăbit sfârșitul.",
+   "think": {
+    "c": "cause",
+    "q": "Hunters arrived as the climate warmed. How could you weigh human hunting against climate change as causes of these extinctions?",
+    "q_ro": "Vânătorii au sosit pe când clima se încălzea. Cum ai putea cântări vânătoarea și schimbările climatice drept cauze ale acestor dispariții?"
+   }
+  },
+  {
+   "id": "gobekli-tepe",
+   "chapter": "The Agricultural Revolution",
+   "chapter_ro": "Revoluția agricolă",
+   "note": "With the ice age over, foragers in Anatolia raised huge carved pillars before farming took hold. Feeding the builders may have pushed people to cultivate wild wheat nearby.",
+   "note_ro": "După sfârșitul erei glaciare, culegătorii din Anatolia au ridicat stâlpi uriași sculptați înainte ca agricultura să se impună. Hrănirea constructorilor i-a putut împinge să cultive grâul sălbatic din apropiere.",
+   "think": {
+    "c": "significance",
+    "q": "Göbekli Tepe was raised by foragers before farming. Why did this discovery upset the usual story of how civilisation began?",
+    "q_ro": "Göbekli Tepe a fost ridicat de vânători-culegători, înainte de agricultură. De ce a dat peste cap această descoperire povestea obișnuită despre începuturile civilizației?"
+   }
+  },
+  {
+   "id": "neolithic-revolution",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Wild wheat became a crop. Across the Fertile Crescent people sowed, harvested and settled. Harari argues farming fed more mouths but made most individual lives harder.",
+   "note_ro": "Grâul sălbatic a devenit cultură. În Semiluna Fertilă oamenii au semănat, au strâns recolte și s-au așezat în sate. Harari susține că agricultura a hrănit mai multe guri, dar a îngreunat viața majorității.",
+   "think": {
+    "c": "perspective",
+    "q": "Harari calls farming history's biggest fraud. Would the first farmers have agreed? Whose experience does each view leave out?",
+    "q_ro": "Harari numește agricultura cea mai mare înșelătorie a istoriei. Ar fi fost de acord primii agricultori? Ale cui experiențe lasă deoparte fiecare perspectivă?"
+   }
+  },
+  {
+   "id": "animal-domestication",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Settled farmers tamed animals too. Sheep, goats and cattle became walking larders: a triumph for their species, often a life of confinement for each animal.",
+   "note_ro": "Fermierii așezați au îmblânzit și animale. Oile, caprele și vitele au devenit cămări pe picioare: un triumf pentru specia lor, dar adesea o viață de captivitate pentru fiecare animal.",
+   "think": {
+    "c": "ethics",
+    "q": "Domestication made sheep and cattle hugely successful species, yet most lived confined lives. How should we judge this bargain?",
+    "q_ro": "Domesticirea a făcut din oi și vite specii de mare succes, dar cele mai multe animale au trăit în captivitate. Cum ar trebui să judecăm această înțelegere?"
+   }
+  },
+  {
+   "id": "cuneiform",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Surpluses of grain and livestock fed cities full of taxes, rations and debts too many to remember. Sumerian scribes pressed tallies into clay: writing began as bookkeeping.",
+   "note_ro": "Surplusul de grâne și de animale a hrănit orașe pline de taxe, rații și datorii, prea multe pentru a fi ținute minte. Scribii sumerieni au început să le noteze în lut: scrisul s-a născut ca evidență contabilă.",
+   "think": {
+    "c": "cause",
+    "q": "Writing began with tallies of grain and debts, not poems. Why did record-keeping, rather than storytelling, create the need for it?",
+    "q_ro": "Scrisul a început cu evidența grânelor și a datoriilor, nu cu poezii. De ce a creat nevoia de scris contabilitatea, și nu povestirea?"
+   }
+  },
+  {
+   "id": "silver-shekel",
+   "chapter": "The Unification of Humankind",
+   "chapter_ro": "Unificarea omenirii",
+   "note": "Written debts needed a shared measure of value. Mesopotamians paid in weighed silver, which even strangers accepted. Money became the first great force uniting distant peoples.",
+   "note_ro": "Datoriile scrise cereau o măsură comună a valorii. Mesopotamienii plăteau în argint cântărit, pe care îl acceptau chiar și străinii. Banii au devenit prima mare forță care unea popoare îndepărtate.",
+   "think": {
+    "c": "continuity",
+    "q": "Weighed silver gave strangers a shared measure of value. What changed in exchange, and what still depended on trust?",
+    "q_ro": "Argintul cântărit le-a oferit străinilor o măsură comună a valorii. Ce s-a schimbat în schimburi și ce depindea în continuare de încredere?"
+   }
+  },
+  {
+   "id": "sargon-akkad",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Wealth that could be counted could be taxed and seized. Sargon of Akkad conquered the Sumerian city-states and ruled many peoples as one: the second unifier, empire.",
+   "note_ro": "Bogăția care putea fi numărată putea fi și impozitată sau confiscată. Sargon din Akkad a cucerit cetățile sumeriene și a strâns mai multe popoare sub o singură stăpânire: al doilea unificator, imperiul.",
+   "think": {
+    "c": "perspective",
+    "q": "Sargon's inscriptions celebrate his conquests. How might a conquered Sumerian city have told the same story?",
+    "q_ro": "Inscripțiile lui Sargon îi slăvesc cuceririle. Cum ar fi povestit aceeași istorie un oraș sumerian cucerit?"
+   }
+  },
+  {
+   "id": "hammurabi",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Empires needed shared rules. Hammurabi carved his in stone, claiming the gods' backing for a fixed ladder of nobles, commoners and slaves that his subjects had to accept.",
+   "note_ro": "Imperiile aveau nevoie de reguli comune. Hammurabi și le-a săpat în piatră, invocând sprijinul zeilor pentru o ierarhie fixă de nobili, oameni de rând și sclavi, pe care supușii trebuiau s-o accepte.",
+   "think": {
+    "c": "ethics",
+    "q": "Hammurabi's punishments depended on the victim's rank. Should we judge his code by our standards or by his era's? Why?",
+    "q_ro": "Pedepsele din codul lui Hammurabi depindeau de rangul victimei. Ar trebui să-l judecăm după standardele noastre sau după cele ale epocii lui? De ce?"
+   }
+  },
+  {
+   "id": "lydian-coins",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Hammurabi's fines were paid in weighed silver, a slow business. Lydia's kings stamped standard metal pieces with a royal seal guaranteeing their value: the first coins.",
+   "note_ro": "Amenzile lui Hammurabi se plăteau în argint cântărit, o treabă anevoioasă. Regii Lidiei au ștanțat bucăți de metal standardizate cu un sigiliu regal care le garanta valoarea: primele monede.",
+   "think": {
+    "c": "continuity",
+    "q": "Compared with weighed silver, what did stamped coins change about buying and selling, and what stayed the same?",
+    "q_ro": "Față de argintul cântărit, ce au schimbat monedele ștanțate în vânzare și cumpărare și ce a rămas la fel?"
+   }
+  },
+  {
+   "id": "cyrus-persia",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Cyrus conquered Lydia, coins and all, and built an empire from the Aegean to Central Asia, claiming to rule for the good of all its peoples.",
+   "note_ro": "Cirus a cucerit Lidia, cu monede cu tot, și a clădit un imperiu de la Marea Egee până în Asia Centrală, pretinzând că domnește spre binele tuturor popoarelor sale.",
+   "think": {
+    "c": "evidence",
+    "q": "The Cyrus Cylinder presents Cyrus as a tolerant liberator. How far can a ruler's own propaganda serve as evidence?",
+    "q_ro": "Cilindrul lui Cirus îl prezintă ca pe un eliberator tolerant. În ce măsură poate propaganda unui conducător să servească drept dovadă?"
+   }
+  },
+  {
+   "id": "buddha",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The third unifier was universal belief. On the Ganges plain, the Buddha taught that suffering springs from craving and can end, a path open to anyone.",
+   "note_ro": "Al treilea unificator a fost credința universală. În câmpia Gangelui, Buddha a învățat că suferința se naște din dorințe și poate înceta, o cale deschisă oricui.",
+   "think": {
+    "c": "evidence",
+    "q": "The Buddha's teachings were written down centuries after his death. How does that limit what we can know about him?",
+    "q_ro": "Învățăturile lui Buddha au fost puse în scris la secole după moartea sa. Cum limitează asta ce putem ști despre el?"
+   }
+  },
+  {
+   "id": "edict-of-milan",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Missionary faiths travelled along imperial roads. Christianity, long persecuted, was made legal across the Roman Empire; within decades this monotheist faith became the empire's official religion.",
+   "note_ro": "Credințele misionare au călătorit pe drumurile imperiilor. Creștinismul, mult timp persecutat, a fost legalizat în tot Imperiul Roman; în câteva decenii, această credință monoteistă a devenit religia oficială a imperiului.",
+   "think": {
+    "c": "perspective",
+    "q": "How might a Christian, a priest of the old Roman gods and an emperor each have viewed the edict of 313?",
+    "q_ro": "Cum ar fi privit edictul din 313 un creștin, un preot al vechilor zei romani și un împărat?"
+   }
+  },
+  {
+   "id": "hijra",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Monotheism found a new universal voice in Arabia. From Muhammad's move to Medina grew a faith and an empire stretching, within a century, from Spain to Central Asia.",
+   "note_ro": "Monoteismul a găsit o nouă voce universală în Arabia. Din mutarea lui Mahomed la Medina s-au născut o credință și un imperiu care, într-un secol, se întindeau din Spania până în Asia Centrală.",
+   "think": {
+    "c": "significance",
+    "q": "Muslims count years from the Hijra, not from Muhammad's birth. What does that choice say about why this journey mattered?",
+    "q_ro": "Musulmanii își numără anii de la Hegira, nu de la nașterea lui Mahomed. Ce spune această alegere despre importanța acestei călătorii?"
+   }
+  },
+  {
+   "id": "columbus",
+   "chapter": "The Scientific Revolution",
+   "chapter_ro": "Revoluția științifică",
+   "note": "With Muslim and Venetian middlemen controlling the spice trade, Europeans sought a sea route to Asia. Columbus reached unknown islands but insisted he had found the Indies.",
+   "note_ro": "Cum negustorii musulmani și venețieni controlau comerțul cu mirodenii, europenii au căutat o cale maritimă spre Asia. Columb a dat de insule necunoscute, dar a susținut că ajunsese în Indii.",
+   "think": {
+    "c": "perspective",
+    "q": "Columbus's logbook survives; Taíno accounts of October 1492 do not. How does that imbalance shape the story we tell?",
+    "q_ro": "Jurnalul lui Columb s-a păstrat; relatările populației taíno despre octombrie 1492, nu. Cum modelează acest dezechilibru povestea pe care o spunem?"
+   }
+  },
+  {
+   "id": "waldseemuller-map",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Mapmakers admitted what Columbus would not: a whole continent had been missing from their knowledge. They named it after Vespucci. Harari sees such admissions as science's starting point.",
+   "note_ro": "Cartografii au recunoscut ce Columb refuzase: un continent întreg lipsise din cunoștințele lor. L-au numit după Vespucci. Harari vede în astfel de recunoașteri punctul de plecare al științei.",
+   "think": {
+    "c": "significance",
+    "q": "Why might a map admitting that a whole continent had been unknown matter as much as Columbus's voyage itself?",
+    "q_ro": "De ce ar putea o hartă care recunoaște că un continent întreg fusese necunoscut să conteze la fel de mult ca însăși călătoria lui Columb?"
+   }
+  },
+  {
+   "id": "conquest-aztecs",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Knowing they didn't know made Europeans hungry to explore and to take. A dozen years later, Cortés toppled the Aztec Empire with steel, horses, Indigenous allies and smallpox.",
+   "note_ro": "Conștienți că nu știu, europenii au devenit avizi să exploreze și să cucerească. După doar doisprezece ani, Cortés a doborât Imperiul Aztec cu oțel, cai, aliați indigeni și variolă.",
+   "think": {
+    "c": "cause",
+    "q": "A few hundred Spaniards toppled a vast empire. Which factors besides Spanish weapons best explain how this happened?",
+    "q_ro": "Câteva sute de spanioli au doborât un imperiu uriaș. Ce factori, în afară de armele spaniole, explică cel mai bine cum s-a întâmplat asta?"
+   }
+  },
+  {
+   "id": "atlantic-slave-trade",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Conquest and epidemics devastated Indigenous peoples just as sugar and silver promised fortunes. Europeans turned to Africa, shipping some 12 million enslaved people across the Atlantic.",
+   "note_ro": "Cuceririle și epidemiile au decimat popoarele indigene tocmai când zahărul și argintul promiteau averi. Europenii s-au întors spre Africa, transportând peste Atlantic circa 12 milioane de oameni înrobiți.",
+   "think": {
+    "c": "ethics",
+    "q": "Millions were enslaved for sugar and silver profits. What responsibilities, if any, do societies that benefited have today?",
+    "q_ro": "Milioane de oameni au fost înrobiți pentru profiturile din zahăr și argint. Ce responsabilități au astăzi, dacă au vreuna, societățile care au beneficiat?"
+   }
+  },
+  {
+   "id": "voc",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Such ventures needed huge sums up front. The Dutch pooled savings from thousands of shareholders into a company that, betting on future profits, raised armies and ruled colonies.",
+   "note_ro": "Asemenea aventuri cereau sume uriașe în avans. Olandezii au strâns economiile a mii de acționari într-o companie care, mizând pe profiturile viitoare, a ridicat armate și a condus colonii.",
+   "think": {
+    "c": "continuity",
+    "q": "Compared with Sargon's empire, what was new about a shareholder company waging war for profit, and what was old?",
+    "q_ro": "Față de imperiul lui Sargon, ce era nou la o companie de acționari care purta războaie pentru profit și ce era vechi?"
+   }
+  },
+  {
+   "id": "principia",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Betting on a richer tomorrow made sense if knowledge kept growing. Newton's laws backed that hope: a few equations explained cannonballs, tides and planets alike.",
+   "note_ro": "Să pariezi pe un viitor mai bogat avea sens doar dacă știința continua să avanseze. Legile lui Newton au susținut această speranță: câteva ecuații explicau deopotrivă ghiulelele, mareele și planetele.",
+   "think": {
+    "c": "cause",
+    "q": "How could Newton's equations encourage merchants and investors to believe the future would be richer than the past?",
+    "q_ro": "Cum au putut ecuațiile lui Newton să-i încurajeze pe negustori și investitori să creadă că viitorul va fi mai bogat decât trecutul?"
+   }
+  },
+  {
+   "id": "cook-endeavour",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Measuring the solar system needed distant observations. Cook sailed to Tahiti to time Venus crossing the Sun, carrying botanists and secret orders to seek new lands.",
+   "note_ro": "Ca să măsoare sistemul solar, astronomii aveau nevoie de observații din locuri îndepărtate. Cook a navigat spre Tahiti pentru a cronometra trecerea lui Venus prin fața Soarelui, cu botaniști la bord și ordine secrete de a căuta pământuri noi.",
+   "think": {
+    "c": "perspective",
+    "q": "Cook's crew recorded Tahiti in journals and drawings. How might Tahitians have seen the visitors, and where could we look?",
+    "q_ro": "Echipajul lui Cook a descris Tahiti în jurnale și desene. Cum i-ar fi putut vedea tahitienii pe vizitatori și unde am putea căuta răspunsul?"
+   }
+  },
+  {
+   "id": "steam-engine",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Empire brought raw materials; machines would process them. While Cook was at sea, Watt patented an efficient steam engine, turning coal's ancient sunlight into tireless motion.",
+   "note_ro": "Imperiul aducea materii prime; mașinile urmau să le prelucreze. Cât timp Cook era pe mare, Watt și-a patentat motorul cu abur eficient, care transforma lumina solară străveche din cărbune în mișcare neobosită.",
+   "think": {
+    "c": "continuity",
+    "q": "Before steam, work ran on muscle, wind and water. What did Watt's engine change quickly, and what changed only slowly?",
+    "q_ro": "Înainte de abur, munca se baza pe mușchi, vânt și apă. Ce a schimbat repede motorul lui Watt și ce s-a schimbat doar încet?"
+   }
+  },
+  {
+   "id": "wealth-of-nations",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Engines promised growing output, but was chasing profit moral? Adam Smith argued that self-interest, channelled through markets and reinvested profits, makes whole nations richer.",
+   "note_ro": "Motoarele promiteau o producție tot mai mare, dar era moral să urmărești profitul? Adam Smith a susținut că interesul personal, canalizat prin piețe și profituri reinvestite, îmbogățește națiuni întregi.",
+   "think": {
+    "c": "perspective",
+    "q": "Smith wrote for Britain's merchants and statesmen. How might a factory child or an enslaved worker have answered him?",
+    "q_ro": "Smith scria pentru negustorii și oamenii de stat ai Marii Britanii. Ce i-ar fi putut răspunde un copil dintr-o fabrică sau un om înrobit?"
+   }
+  },
+  {
+   "id": "origin-of-species",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Economists after Smith pondered competition for scarce resources. Reading Malthus, Darwin saw the same struggle in nature: variation plus selection, over vast time, makes new species.",
+   "note_ro": "Economiștii de după Smith au studiat concurența pentru resurse limitate. Citindu-l pe Malthus, Darwin a văzut aceeași luptă în natură: variația plus selecția, de-a lungul unui timp uriaș, creează specii noi.",
+   "think": {
+    "c": "significance",
+    "q": "Darwin made humans one animal among many. Why did this idea unsettle so many people, and does it still?",
+    "q_ro": "Darwin a făcut din om un animal printre altele. De ce a tulburat această idee atât de mulți oameni și îi mai tulbură și azi?"
+   }
+  },
+  {
+   "id": "trinity-test",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Darwin made humans one animal among many. Less than a century later, that animal held godlike power: physicists turned a few kilograms of plutonium into a desert sunrise.",
+   "note_ro": "Darwin a arătat că omul e doar un animal printre altele. În mai puțin de un secol, acel animal avea o putere aproape divină: fizicienii au transformat câteva kilograme de plutoniu într-un răsărit în deșert.",
+   "think": {
+    "c": "ethics",
+    "q": "The scientists at Trinity knew what the bomb was for. How should we weigh their responsibility against that of political leaders?",
+    "q_ro": "Oamenii de știință de la Trinity știau la ce va servi bomba. Cum ar trebui să cântărim responsabilitatea lor față de cea a liderilor politici?"
+   }
+  },
+  {
+   "id": "dna",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Having unlocked the atom, scientists turned to life's own code. Eight years after Trinity, the double helix revealed how cells store and copy the instructions that build organisms.",
+   "note_ro": "După ce au descuiat atomul, oamenii de știință s-au îndreptat spre codul vieții. La opt ani după Trinity, dublul helix a arătat cum celulele stochează și copiază instrucțiunile care construiesc organismele.",
+   "think": {
+    "c": "evidence",
+    "q": "An X-ray photo by Rosalind Franklin was key evidence for the double helix. How can an image prove a structure no one can see?",
+    "q_ro": "O fotografie cu raze X făcută de Rosalind Franklin a fost o dovadă-cheie pentru dubla spirală. Cum poate o imagine să dovedească o structură pe care nimeni n-o vede?"
+   }
+  },
+  {
+   "id": "dolly-sheep",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Understanding DNA, biologists learned to reprogram cells. Dolly, cloned from an adult sheep's cell, proved mammals could be copied. Natural selection now had a rival: deliberate human design.",
+   "note_ro": "Înțelegând ADN-ul, biologii au învățat să reprogrameze celule. Dolly, clonată dintr-o celulă de oaie adultă, a dovedit că mamiferele pot fi copiate. Selecția naturală avea acum un rival: proiectarea umană deliberată.",
+   "think": {
+    "c": "ethics",
+    "q": "Dolly showed that mammals could be cloned. Where would you draw the line between useful cloning and cloning we should refuse?",
+    "q_ro": "Dolly a arătat că mamiferele pot fi clonate. Unde ai trage linia între clonarea utilă și cea pe care ar trebui s-o refuzăm?"
+   }
+  },
+  {
+   "id": "human-genome",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Alongside cloning, a global project pursued a bigger prize: reading our own manual. Scientists spelled out some three billion letters of human DNA.",
+   "note_ro": "În paralel cu clonarea, un proiect global urmărea o miză și mai mare: citirea propriului nostru manual. Cercetătorii au descifrat circa trei miliarde de litere din ADN-ul uman.",
+   "think": {
+    "c": "significance",
+    "q": "Who gains most from reading the human genome: patients, scientists or companies? Will it matter for decades or for centuries?",
+    "q_ro": "Cine câștigă cel mai mult din citirea genomului uman: pacienții, cercetătorii sau companiile? Va conta peste decenii sau peste secole?"
+   }
+  },
+  {
+   "id": "neanderthal-genome",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The same sequencing tools could read ancient bones. Neanderthal DNA showed our ancestors interbred with them; most people outside Africa carry about 2%. Could extinct humans return?",
+   "note_ro": "Aceleași tehnici de secvențiere puteau citi oase străvechi. ADN-ul neanderthalian a arătat că strămoșii noștri s-au încrucișat cu ei; majoritatea oamenilor din afara Africii poartă circa 2%. Ar putea reveni oameni dispăruți?",
+   "think": {
+    "c": "continuity",
+    "q": "Neanderthal DNA lives on in most people today. Is their story one of extinction or of continuity? Why?",
+    "q_ro": "ADN-ul neanderthalian trăiește astăzi în majoritatea oamenilor. Este povestea lor una de dispariție sau de continuitate? De ce?"
+   }
+  },
+  {
+   "id": "crispr",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Reading genomes led to editing them. Borrowed from bacteria, CRISPR lets scientists cut and rewrite DNA precisely and cheaply, in crops, animals and, potentially, human embryos.",
+   "note_ro": "Citirea genomurilor a dus la editarea lor. Împrumutat de la bacterii, CRISPR le permite cercetătorilor să taie și să rescrie ADN-ul precis și ieftin, la plante, animale și, potențial, la embrioni umani.",
+   "think": {
+    "c": "ethics",
+    "q": "CRISPR makes editing genes cheap. Who should decide which edits are allowed, especially those passed on to future generations?",
+    "q_ro": "CRISPR face editarea genelor ieftină. Cine ar trebui să decidă ce modificări sunt permise, mai ales cele transmise generațiilor viitoare?"
+   }
+  },
+  {
+   "id": "generative-ai",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Sapiens can now redesign life, and machines now write, draw and converse. Harari closes by asking what we want to become; generative AI makes that question urgent.",
+   "note_ro": "Sapiens poate acum să reproiecteze viața, iar mașinile scriu, desenează și conversează. Harari încheie întrebându-se ce vrem să devenim; inteligența artificială generativă face întrebarea urgentă.",
+   "think": {
+    "c": "continuity",
+    "q": "From the Lion-man's shared myths to machines that write stories: what is truly new here, and what continues an old pattern?",
+    "q_ro": "De la miturile împărtășite ale Omului-leu la mașini care scriu povești: ce este cu adevărat nou aici și ce continuă un tipar vechi?"
+   }
+  }
+ ]
+}

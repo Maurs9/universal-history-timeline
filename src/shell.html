@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Universal History &amp; Learning Timeline</title>
+<meta name="description" content="Explore 13.8 billion years as rows of friendly pictograms: one row per domain, every event at its true moment, with study mode, spaced repetition and cause-and-effect links.">
+<!--
+  THESIS: History as an Isotype chart. Every event is a flat, friendly pictogram standing in its domain's row at
+  its true moment, so you read time left to right and subject top to bottom, then count, compare and recall.
+  Refuses the starfield scroller, the parchment strip, the pastel SaaS card list and our old card catalogue.
+  OWN-WORLD: Crisp chart white on a cool ground; six saturated Isotype inks (blue science, green language, ochre
+  geography, red wars, magenta art, violet ideas) that own their rows as pale bands; Jost, a Futura revival, as
+  the one typeface; pictograms drawn on a 48-unit grid in four tones; counts shown as repeated symbols.
+  STORY: See the whole of history at a glance, open a pictogram to learn why it mattered, follow its threads,
+  then flip cards face down and rate your recall.
+  FIRST VIEWPORT: Header (wordmark, search, Study, Review, Load JSON); filter rail; zoom presets and era chips;
+  six domain rows of animated pictograms with labels; time axis; whole-history mini chart.
+  FORM: Isotype pictorial statistics (#6 of the grounded list; seed 9ab4a04e); staging: portal aperture, where a
+  pictogram's circle grows into the detail sheet. Motion: LottieFiles motion-design skill, Playful archetype for
+  pictograms and celebrations, Corporate smoothness for navigation.
+
+  ARCHITECTURE: hybrid rendering. A <canvas> paints the dense layers (domain row bands, era columns, axis, spans,
+  cause-and-effect threads, overview). Only pictogram tiles that fit in view become DOM buttons, so the catalogue
+  can grow to thousands of events while staying accessible. Time maps through one function (linear years or
+  -log10 of years before now); switching scales animates between the two mappings. State lives in one object and
+  in localStorage (progress, notes, imports, preferences); a dirty-flag requestAnimationFrame loop redraws only what changed.
+-->
+<script>
+  (function(){try{var p=JSON.parse(localStorage.getItem('uhlt:prefs')||'{}');var t=p.theme||'auto';
+  if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+<style>
+/*@css*/
+</style>
+</head>
+
+<body>
+<a class="skip" href="#drawer" data-i="skipLink">Skip to timeline</a>
+
+<header class="top">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><span id="bm1"></span><span id="bm2"></span><span id="bm3"></span></div>
+    <h1 data-i="brand">Universal History <span>&amp; Learning Timeline</span></h1>
+  </div>
+  <div class="search" role="search">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Search events, places, ideas…" aria-label="Search the timeline" data-ia="placeholder:searchPh;aria-label:searchAria" autocomplete="off" spellcheck="false"
+      role="combobox" aria-controls="suggest" aria-expanded="false" aria-autocomplete="list">
+    <kbd aria-hidden="true">/</kbd>
+    <button type="button" class="s-close only-phone" id="searchClose" aria-label="Close search" data-ia="aria-label:searchClose">×</button>
+    <ul class="suggest" id="suggest" role="listbox" aria-label="Matching events" data-ia="aria-label:suggestAria" hidden></ul>
+  </div>
+  <div class="actions">
+    <button class="btn icon only-phone" id="searchBtn" aria-label="Search the timeline" data-ia="aria-label:searchAria"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.8 12.8 17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="btn" id="studyBtn" aria-pressed="false" title="Study mode: hide titles, dates or outcomes (S)" data-ia="title:studyTitle"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="11" height="13.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 2.5h8a3 3 0 0 1 3 3v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M6.2 9a2 2 0 1 1 2.8 1.8c-.6.3-1 .7-1 1.4M8 14.6v.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="lbl" data-i="studyLbl">Study mode</span></button>
+    <button class="btn primary" id="reviewBtn" title="Start a review session (R)"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.2 10.8A6.3 6.3 0 1 1 14.4 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.2 1.9v3.7h-3.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lbl" data-i="reviewLbl">Review</span><span class="badge" id="dueBadge" data-zero>0</span></button>
+    <button class="btn" id="learnBtn" title="Learn: exercises and your progress (E)" data-ia="title:learnT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.5 1.8 7.5 10 11.5l8.2-4L10 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 9.4v4c0 1.4 2.2 2.6 5 2.6s5-1.2 5-2.6v-4M18.2 7.5v4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="lbl" data-i="learnBtn">Learn</span></button>
+    <div class="seg langseg" role="group" aria-label="Language · Limba">
+      <button data-lang-set="en" lang="en" aria-pressed="false" title="English">EN</button>
+      <button data-lang-set="ro" lang="ro" aria-pressed="false" title="Română">RO</button>
+    </div>
+    <div class="menu-wrap">
+      <button class="btn icon" id="moreBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="moreMenu" aria-label="More options" data-ia="aria-label:moreAria"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4.5" cy="10" r="1.8"/><circle cx="10" cy="10" r="1.8"/><circle cx="15.5" cy="10" r="1.8"/></svg></button>
+      <div class="menu" id="moreMenu" role="menu" hidden>
+        <button role="menuitem" data-act="import" data-i="mImport">Load custom JSON…</button>
+        <button role="menuitem" data-act="wikidata" data-i="mWikidata">Import from Wikidata…</button>
+        <button role="menuitem" data-act="order-quiz" data-i="mOrder">Chronology quiz…</button>
+        <button role="menuitem" data-act="export" data-i="mExport">Export events &amp; progress</button>
+        <button role="menuitem" data-act="template" data-i="mTemplate">Download JSON template</button>
+        <button role="menuitem" data-act="copy-link" data-i="mCopyLink">Copy link to this view</button>
+        <hr>
+        <div class="m-label">Language · Limba</div>
+        <button role="menuitemradio" data-lang-set="en" lang="en" aria-checked="false">English</button>
+        <button role="menuitemradio" data-lang-set="ro" lang="ro" aria-checked="false">Română</button>
+        <hr>
+        <div class="m-label" data-i="mTheme">Theme</div>
+        <button role="menuitemradio" data-theme-set="auto" aria-checked="false" data-i="mAuto">Match system</button>
+        <button role="menuitemradio" data-theme-set="light" aria-checked="false" data-i="mLight">Light</button>
+        <button role="menuitemradio" data-theme-set="dark" aria-checked="false" data-i="mDark">Dark</button>
+        <hr>
+        <button role="menuitemcheckbox" class="only-phone" data-act="study" aria-checked="false" data-i="studyLbl">Study mode</button>
+        <button role="menuitem" data-act="welcome" data-i="mWelcome">Where to begin…</button>
+        <button role="menuitem" data-act="help" data-i="mHelp">Shortcuts &amp; how it works</button>
+        <hr>
+        <button role="menuitem" data-act="clear-custom" class="danger" data-i="mClear">Remove imported events</button>
+        <button role="menuitem" data-act="reset-progress" class="danger" data-i="mReset">Reset learning progress</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail" id="rail" aria-label="Filters" data-ia="aria-label:filtersBtn"></aside>
+
+  <main class="stage" id="main">
+    <div class="toolbar" role="toolbar" aria-label="Timeline controls" data-ia="aria-label:tbAria">
+      <button class="btn only-narrow" id="filtersBtn" aria-controls="rail" aria-expanded="false"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M6 10h8M8.5 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-i="filtersBtn">Filters</span> <span class="badge" id="filterPip" hidden></span></button>
+      <div class="seg presetseg" role="group" aria-label="Zoom level" data-ia="aria-label:zoomLevel">
+        <button data-preset="cosmic" aria-pressed="false" title="Big History: 13.8 billion years on a log scale (1)" data-ia="title:pCosmicT" data-i="pCosmic">Cosmic<span class="long"> &amp; geological</span></button>
+        <button data-preset="ancient" aria-pressed="false" title="12,500 BCE to 700 CE (2)" data-ia="title:pAncientT" data-i="pAncient">Prehistory<span class="long"> &amp; ancient</span></button>
+        <button data-preset="modern" aria-pressed="false" title="1380 to today (3)" data-ia="title:pModernT" data-i="pModern">Modern<span class="long"> &amp; granular</span></button>
+      </div>
+      <div class="seg modeseg" role="group" aria-label="Time scale" data-ia="aria-label:timeScale">
+        <button data-mode="log" aria-pressed="false" title="Each step left is ten times further back (L)" data-ia="title:logT" data-i="logL">Log<span class="long">arithmic</span></button>
+        <button data-mode="lin" aria-pressed="false" title="Equal years get equal width (L)" data-ia="title:linT" data-i="linL">Linear</button>
+      </div>
+      <button class="btn sm toggle" id="periodsBtn" aria-pressed="true" title="Show empires, dynasties and states as spans (P)" aria-label="Periods" data-ia="title:periodsT;aria-label:periodsBtn"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="11" height="4" rx="2"/><rect x="7" y="11" width="11" height="4" rx="2" opacity=".55"/></svg><span data-i="periodsBtn">Periods</span></button>
+      <span class="readout" id="readout"></span>
+      <span class="spacer"></span>
+      <div class="seg zoombar" id="zoomSeg" role="group" aria-label="Zoom">
+        <button data-zoom="out" aria-label="Zoom out" title="Zoom out (−)" data-ia="aria-label:zOut;title:zOutT">−</button>
+        <button data-zoom="in" aria-label="Zoom in" title="Zoom in (+)" data-ia="aria-label:zIn;title:zInT">+</button>
+        <button data-zoom="fit" aria-label="Fit all matching events" title="Fit all matching events (F)" data-ia="aria-label:zFit;title:zFitT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="seg viewseg" role="group" aria-label="View" data-ia="aria-label:viewAria">
+        <button data-view="drawer" aria-pressed="true" title="Timeline (V)" data-ia="title:vTimelineT" data-i="vTimeline">Timeline</button>
+        <button data-view="index" aria-pressed="false" title="Chronological list (V)" data-ia="title:vListT" data-i="vList">List</button>
+        <button data-view="map" aria-pressed="false" title="Map of where events happened (V)" data-ia="title:vMapT" data-i="vMap">Map</button>
+      </div>
+      <button class="btn icon only-phone" id="optsBtn" aria-expanded="false" aria-label="Zoom, scale and eras" data-ia="aria-label:optsAria"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h8M15 6h2M3 14h2M9 14h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="13" cy="6" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7" cy="14" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    </div>
+
+    <div class="studybar" id="studybar" hidden>
+      <strong data-i="studyLbl">Study mode</strong>
+      <span class="sb-hint" data-i="sbHide">Hide:</span>
+      <label><input type="checkbox" data-hide="title"> <span data-i="sbTitles">Titles</span></label>
+      <label><input type="checkbox" data-hide="date"> <span data-i="sbDates">Dates</span></label>
+      <label><input type="checkbox" data-hide="outcome"> <span data-i="sbWhy">Why it mattered</span></label>
+      <span class="sb-hint" data-i="sbHint">Open a pictogram, recall, reveal, then rate yourself.</span>
+      <button class="btn primary sm" data-act="review" data-i="startReview">Start review</button>
+    </div>
+
+    <nav class="eras" id="eras" aria-label="Jump to era" data-ia="aria-label:erasAria"></nav>
+
+    <div class="viewport">
+      <section class="chart" id="drawer" tabindex="0" aria-roledescription="timeline" data-ia="aria-roledescription:chartRole;aria-label:chartAria"
+        aria-label="Timeline chart with one row per domain. Drag or use arrow keys to move through time; plus and minus zoom; Tab moves between events.">
+        <canvas id="bg" aria-hidden="true"></canvas>
+        <div class="today" id="today" aria-hidden="true"></div>
+        <div class="cards" id="cards"></div>
+        <div class="stacks" id="stacks"></div>
+        <div class="periods" id="periods"></div>
+        <div class="rowlabels" id="rowLabels" aria-hidden="true"></div>
+        <div class="tip" id="tip" hidden></div>
+        <div class="note" id="note" hidden></div>
+      </section>
+      <section class="index" id="index" tabindex="-1" aria-label="Chronological list of events" data-ia="aria-label:listAria" hidden></section>
+      <section class="mapview" id="map" tabindex="-1" aria-label="Map of events" data-ia="aria-label:mapAria" hidden>
+        <div class="map-bar">
+          <div class="seg" role="group" aria-label="Region" data-ia="aria-label:regionAria">
+            <button data-region="world" aria-pressed="true" data-i="rWorld">World</button>
+            <button data-region="europe" aria-pressed="false" data-i="rEurope">Europe</button>
+            <button data-region="africa" aria-pressed="false" data-i="rAfrica">Africa</button>
+            <button data-region="asia" aria-pressed="false" data-i="rAsia">Asia</button>
+            <button data-region="americas" aria-pressed="false" data-i="rAmericas">Americas</button>
+            <button data-region="oceania" aria-pressed="false" data-i="rOceania">Oceania</button>
+          </div>
+          <span class="map-range" id="mapRange"></span>
+          <label class="map-all"><input type="checkbox" id="mapAll"> <span data-i="allTime">All time</span></label>
+        </div>
+        <div class="map-stage" id="mapStage">
+          <svg id="mapSvg" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><g id="mapLand"></g></svg>
+          <div class="pins" id="pins"></div>
+          <div class="tip" id="mapTip" hidden></div>
+          <div class="map-empty" id="mapEmpty" hidden><span data-i="mapEmpty">No matching events in this time window. Tick “All time” or widen the filters.</span></div>
+        </div>
+        <div class="map-tray" id="mapTray"></div>
+      </section>
+    </div>
+
+    <div class="overview" id="overview" role="slider" tabindex="0" aria-label="Whole-history overview on a log scale. Drag the window to move through time." data-ia="aria-label:ovAria"
+      aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="">
+      <canvas id="mini" aria-hidden="true"></canvas>
+    </div>
+    <footer class="status" id="status"></footer>
+    <p class="sr-only" id="liveMatch" role="status"></p>
+  </main>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<dialog class="pull" id="pull" aria-labelledby="pullTitle">
+  <div class="pull-bar" id="pullBar"></div>
+  <div class="pull-scroll" id="pullBody"></div>
+</dialog>
+
+<dialog class="modal" id="help" aria-labelledby="helpTitle">
+  <header><h2 id="helpTitle" data-i="mHelp">Shortcuts &amp; how it works</h2><button class="btn sm" data-close data-i="close">Close</button></header>
+  <div class="body" data-i="helpBody" tabindex="0">
+    <h3>Reading the chart</h3>
+    <p>Each row is a domain and each pictogram an event, placed at its moment in time. Hover a pictogram to see its full title and its causes and consequences as threads. Events too close together to show one by one become a tally under the row: one dot per event and a "10" token for every ten. Click a tally to list them or zoom in.</p>
+    <h3>Categories, book lenses and learning paths</h3>
+    <p><b>Categories</b> cut across the six rows: pick Biology, Chemistry, Physics, Medicine, Scientific discoveries, Inventions &amp; technology, Money &amp; trade and more; several categories combine with “or”. The <b>Sapiens lens</b> groups events by the periods of Yuval Noah Harari's <i>Sapiens: A Brief History of Humankind</i>: before humans, the human species, the Cognitive, Agricultural and Scientific revolutions, and the unification of humankind. The <b>Nexus · Homo Deus</b> lens follows his later books through the history of information networks: before humans, stories, documents, print, mass media and inorganic (computer and AI) networks. <b>Big History</b> follows David Christian's eight thresholds of increasing complexity, from the Big Bang to the modern revolution, and <b>Silk Roads</b>, inspired by Peter Frankopan's book, gathers the events of the trade, faith and power networks that linked Asia, Africa and Europe. <b>Learning paths</b> walk you through linked events one step at a time, explaining each link; use ← and → to move. Under “Connected events”, each link says why the two events belong together.</p>
+    <h3>Periods, map and links</h3>
+    <p><b>Periods</b> (empires, dynasties, states) run as grey bars above the rows; filter by a place to see its own. Click one to zoom to it. An event's sheet lists the periods it happened in. <b>Map</b> shows where the matching events in the current time window took place; tick “All time” to see everything. The address bar always links back to exactly what you see: copy it from the ⋯ menu or an event's link button.</p>
+    <h3>Keyboard</h3>
+    <dl class="keys">
+      <dt><kbd>/</kbd></dt><dd>Search</dd>
+      <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Move through time (chart focused) or between events</dd>
+      <dt><kbd>+</kbd> <kbd>−</kbd> <kbd>F</kbd></dt><dd>Zoom in, zoom out, fit all matching events</dd>
+      <dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Cosmic, prehistory &amp; ancient, modern zoom levels (inside an event: rate it)</dd>
+      <dt><kbd>L</kbd> · <kbd>V</kbd></dt><dd>Toggle log/linear scale · cycle timeline, list and map</dd>
+      <dt><kbd>P</kbd></dt><dd>Show or hide periods (empires, dynasties, states)</dd>
+      <dt><kbd>S</kbd> · <kbd>R</kbd></dt><dd>Toggle study mode · start a review session</dd>
+      <dt><kbd>E</kbd></dt><dd>Open Learn: today's session, exercises and your progress</dd>
+      <dt><kbd>Space</kbd></dt><dd>Reveal a hidden card</dd>
+      <dt><kbd>Backspace</kbd></dt><dd>Back to the previous event you followed</dd>
+    </dl>
+    <h3>The learning method</h3>
+    <ul>
+      <li><b>Active recall.</b> Study mode hides titles, dates or "why it mattered". Try to recall before you reveal; retrieving strengthens memory more than rereading.</li>
+      <li><b>Spaced repetition.</b> Rate each card <i>Difficult</i>, <i>Review soon</i> or <i>Mastered</i>; each button shows when the card will come back. The timing uses FSRS, an open, research-based scheduler that models how quickly you forget each card and brings it back just before you would, aiming for 90% recall: hard cards return within days, well-known ones after weeks or months. <i>Due for review</i> and the Review button bring cards back when they are due.</li>
+      <li><b>Elaborative interrogation.</b> Every event asks why it mattered and gives you space to explain it in your own words.</li>
+      <li><b>Causal linking.</b> Connected events show what led to what; follow them like a trail.</li>
+      <li><b>Dual coding.</b> Every event has its own animated pictogram, colour-coded by domain, and some show their numbers as Isotype counts.</li>
+      <li><b>Historical thinking.</b> Each step of a learning path asks one question built on Peter Seixas's six historical thinking concepts: significance, evidence, continuity and change, cause and consequence, perspective and the ethical dimension.</li>
+      <li><b>Chronology quiz.</b> At the end of a path chapter, after a review, or from the ⋯ menu, put five events in order and check yourself; the dates appear only after you check.</li>
+      <li><b>Interleaving.</b> Review sessions shuffle cards across eras and domains.</li>
+      <li><b>A daily plan.</b> <i>Learn</i> puts together about ten minutes: reviews that are due, a few new events to read and rate, then one exercise. It also shows what you know by era and subject, keeps your place on each learning path and saves a backup of your progress.</li>
+      <li><b>Exercises.</b> Under <i>Learn → Practise</i>, choose what to practise (everything, your filters, one era or recent mistakes), then an exercise.</li>
+    </ul>
+    <h3>Adding your own events</h3>
+    <p><b>Import from Wikidata</b> (⋯ menu) searches the open Wikidata database for battles, treaties, revolutions, earthquakes, epidemics and more, by country and years, and adds the ones you tick, with Wikipedia links in English and Romanian. It needs an internet connection; results are only as good as Wikidata's entries, so check them. Or use <b>Load custom JSON</b> (or drop a .json file anywhere). Imports are saved on this device and merge by <code>id</code>, so importing again updates events. <b>Download JSON template</b> gives a documented example. A minimal event:</p>
+    <pre>{ "events": [ {
+  "id": "union-1859", "title": "Union of Moldavia and Wallachia",
+  "short": "Union of 1859",       // optional chart caption; the title is used everywhere else
+  "date": { "year": 1859 },   // or "1859", "500 BCE", "66 Ma", { "ka": 300 }
+  "domains": ["wars"],        // science · languages · geography · wars · art · philosophy
+  "places": ["RO"],           // ISO country codes, continents or "global"
+  "art": "handshake",         // optional pictogram; guessed from the title if omitted
+  "summary": "…", "significance": "…",
+  "i18n": { "ro": { "title": "Unirea Principatelor", "short": "Unirea din 1859", "summary": "…" } },  // optional translations
+  "connections": [{ "id": "revolutions-1848", "rel": "caused_by" }],
+  "sources": [{ "title": "…", "publisher": "Wikipedia", "url": "https://…" }]
+} ] }</pre>
+    <h3>Architecture</h3>
+    <p>A canvas paints the dense layers (domain rows, era columns, axis, threads, overview); only pictograms that fit in view become buttons, so thousands of events stay fast and accessible. Time passes through one mapping (linear years, or −log₁₀ of years before now), so switching scales animates between mappings. Progress, notes, imports and preferences live in <code>localStorage</code>.</p>
+  </div>
+</dialog>
+
+<dialog class="modal wd" id="wd" aria-labelledby="wdTitle">
+  <header><h2 id="wdTitle" data-i="wdTitle">Import from Wikidata</h2><button class="btn sm" data-close data-i="close">Close</button></header>
+  <div class="body">
+    <p class="wd-intro" data-i="wdIntro">Search Wikidata, the free knowledge base behind Wikipedia, for more events. The most-linked results come first; tick the ones you want and import them. Needs an internet connection; facts are CC0.</p>
+    <form class="wd-form" id="wdForm">
+      <label><span data-i="wdType">Type</span><select id="wdType"></select></label>
+      <label><span data-i="wdCountry">Country</span><select id="wdCountry"></select></label>
+      <label class="wd-y"><span data-i="wdFrom">From year</span><input id="wdFrom" type="number" value="1300" step="1"></label>
+      <label class="wd-y"><span data-i="wdTo">To year</span><input id="wdTo" type="number" value="1950" step="1"></label>
+      <label class="wd-y"><span data-i="wdLimit">At most</span><select id="wdLimit"><option>25</option><option selected>50</option><option>100</option><option>200</option></select></label>
+      <button class="btn primary" id="wdGo" type="submit" data-i="wdSearch">Search</button>
+    </form>
+    <p class="wd-status" id="wdStatus" aria-live="polite"></p>
+    <ol class="wd-results" id="wdResults"></ol>
+    <div class="wd-foot"><button class="btn sm" id="wdAll" type="button" data-i="wdToggleAll">Select all / none</button><button class="btn primary" id="wdImport" type="button" disabled>Import</button></div>
+  </div>
+</dialog>
+
+<dialog class="modal ord" id="order" aria-labelledby="ordTitle">
+  <header><h2 id="ordTitle"><span data-i="ordTitle">Put them in order</span><small id="ordSub"></small></h2><button class="btn sm" data-close data-i="close">Close</button></header>
+  <div class="body">
+    <p class="ord-intro" data-i="ordIntro">Drag the events, or use the arrows, from earliest (top) to latest (bottom). Then check.</p>
+    <p class="ord-end" aria-hidden="true">↑ <span data-i="ordEarliest">Earliest</span></p>
+    <ol class="ord-list" id="ordList"></ol>
+    <p class="ord-end" aria-hidden="true">↓ <span data-i="ordLatest">Latest</span></p>
+    <div class="ord-foot"><p class="ord-status" id="ordStatus" aria-live="polite"></p><button class="btn primary" id="ordGo" type="button">Check order</button></div>
+  </div>
+</dialog>
+
+<dialog class="modal" id="notice" aria-labelledby="noticeTitle">
+  <header><h2 id="noticeTitle" data-i="importReport">Import report</h2><button class="btn sm" data-close data-i="close">Close</button></header>
+  <div class="body" id="noticeBody"></div>
+</dialog>
+
+<input type="file" id="file" accept=".json,application/json" multiple hidden>
+<div class="drop" id="drop" data-i="dropHint" hidden>Drop JSON to add events</div>
+<div id="toastHost" aria-live="polite"></div>
+
+<script type="application/json" id="seed">/*@events*/</script>
+
+<script>
+/*@js*/
+</script>
+</body>
+</html>
