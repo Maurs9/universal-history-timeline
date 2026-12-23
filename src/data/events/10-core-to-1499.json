@@ -5271,8 +5271,8 @@
    {
     "id": "olmec",
     "rel": "caused_by",
-    "note": "Maya writing and calendars built on Olmec precedents.",
-    "note_ro": "Scrierea și calendarele mayașe s-au bazat pe precedente olmece."
+    "note": "Maya writing and calendars grew from older Mesoamerican traditions, possibly Olmec ones.",
+    "note_ro": "Scrierea și calendarele mayașe au crescut din tradiții mezoamericane mai vechi, poate olmece."
    },
    {
     "id": "teotihuacan",
@@ -5297,6 +5297,11 @@
     "publisher": "Wikipedia",
     "title": "Maya script",
     "url": "https://en.wikipedia.org/wiki/Maya_script"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Maya civilization",
+    "url": "https://en.wikipedia.org/wiki/Maya_civilization"
    }
   ],
   "i18n": {
@@ -5491,7 +5496,7 @@
   ],
   "summary": "The ruler of the Mali Empire crosses the Sahara on pilgrimage to Mecca with a vast caravan. His gifts of gold in Cairo are said to have lowered its value there for years.",
   "clue": "A West African ruler gives away so much gold in Cairo that its price there falls.",
-  "significance": "Put Mali and Timbuktu on European and Arab maps; the 1375 Catalan Atlas shows him holding a gold nugget. Timbuktu grew into a centre of Islamic scholarship.",
+  "significance": "Put Mali and Timbuktu on European and Arab maps; the 1375 Catalan Atlas shows him holding up a round piece of gold. Timbuktu grew into a centre of Islamic scholarship.",
   "connections": [
    {
     "id": "great-zimbabwe",
@@ -5522,6 +5527,11 @@
     "publisher": "Wikipedia",
     "title": "Catalan Atlas",
     "url": "https://en.wikipedia.org/wiki/Catalan_Atlas"
+   },
+   {
+    "publisher": "British Library",
+    "title": "African kings on medieval and Renaissance maps",
+    "url": "https://www.bl.uk/stories/blogs/posts/african-kings-on-medieval-and-renaissance-maps"
    }
   ],
   "i18n": {
@@ -5530,7 +5540,7 @@
     "short": "Mansa Musa",
     "summary": "Conducătorul Imperiului Mali traversează Sahara în pelerinaj spre Mecca, cu o caravană uriașă. Se spune că aurul pe care l-a dăruit la Cairo a făcut să scadă acolo valoarea metalului ani de-a rândul.",
     "clue": "Un conducător vest-african dăruiește atât de mult aur la Cairo, încât prețul acestuia scade acolo.",
-    "significance": "A pus statul Mali și Timbuktu pe hărțile europene și arabe; Atlasul catalan din 1375 îl înfățișează ținând o pepită de aur. Timbuktu a devenit un centru al învățăturii islamice.",
+    "significance": "A pus statul Mali și Timbuktu pe hărțile europene și arabe; Atlasul catalan din 1375 îl înfățișează ținând un obiect rotund de aur. Timbuktu a devenit un centru al învățăturii islamice.",
     "label": "1324–1325",
     "tags": [
      "Imperiul Mali",
