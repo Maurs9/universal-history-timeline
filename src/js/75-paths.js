@@ -1,8 +1,8 @@
 /* ================= learning paths: a guided walk through linked events ================= */
 const PATHS = /*@paths*/.map(p => ({ ...p, art: { sapiens: 'lion-man', science: 'flask', 'homo-deus': 'ai-brain', 'big-history': 'bang', 'silk-roads': 'silk-bale', romania: 'union-three', rights: 'scales' }[p.id] || 'footprint' }));
-const PATH = Object.fromEntries(PATHS.map(p => [p.id, p]));
+const PATH = dict(Object.fromEntries(PATHS.map(p => [p.id, p])));
 // the furthest step reached on each path, so the hub can offer to continue
-let pathAt = store.get('paths', {});
+let pathAt = dict(Object.fromEntries(Object.entries(plain(store.get('paths', {}))).filter(([, v]) => Number.isFinite(v?.i))));
 function pathSeen(id, i, done) {
   const p = pathAt[id];
   pathAt[id] = { i: Math.max(p?.i || 0, i), done: !!(p?.done || done) };

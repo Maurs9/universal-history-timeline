@@ -58,7 +58,7 @@ const I18N = {
     confirmClear: v => `Remove ${v.n} imported event${v.n === 1 ? '' : 's'}? The built-in events and your progress stay.`, cleared: 'Imported events removed.',
     confirmReset: 'Erase every rating, note, answer and path place on this device? This cannot be undone.', progressReset: 'Learning progress reset.',
     impBadJson: 'not valid JSON', impNoList: 'expected an array of events, or an object with an "events" array', impItem: 'item {n}',
-    impAdded: '{n} added', impUpdated: '{n} updated', impSame: '{n} already in the timeline', impProg: '{n} review records merged', impNothing: 'Nothing was imported',
+    impAdded: '{n} added', impUpdated: '{n} updated', impSame: '{n} already in the timeline', impProg: v => `${v.n} review record${v.n === 1 ? '' : 's'} merged`, impNothing: 'Nothing was imported',
     impSkipped: '{n} skipped', impSession: 'kept for this session only because browser storage is full',
     impIssues: v => `${v.n} entr${v.n === 1 ? 'y' : 'ies'} could not be imported. Valid entries were added; fix these and load the file again.`,
     impMore: '…and {n} more in the browser console.', sugEmpty: 'No matching events. Try a place, a century or a keyword.',

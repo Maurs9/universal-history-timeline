@@ -7,8 +7,8 @@ const DOMAINS = [
   { key: 'art', lcc: 'N', name: 'Architecture & Art', short: 'Art', cv: 'art', icon: '🏛️', words: ['art', 'architecture', 'music', 'painting', 'sculpture', 'monument', 'building'] },
   { key: 'philosophy', lcc: 'B', name: 'Philosophy & Religion', short: 'Ideas', cv: 'philosophy', icon: '🕯️', words: ['philosophy', 'religion', 'law', 'ethic', 'myth', 'belief', 'theology'] },
 ];
-const DOMAIN = Object.fromEntries(DOMAINS.map(d => [d.key, d]));
-const DOMAIN_ALIAS = {};
+const DOMAIN = dict(Object.fromEntries(DOMAINS.map(d => [d.key, d])));
+const DOMAIN_ALIAS = dict();
 DOMAINS.forEach(d => [d.key, d.lcc, d.name, d.name.replace('&', 'and')].forEach(a => DOMAIN_ALIAS[fold(a)] = d.key));
 DOMAIN_ALIAS.architecture = 'art'; DOMAIN_ALIAS.literature = 'languages'; DOMAIN_ALIAS.climate = 'geography';
 DOMAIN_ALIAS.religion = 'philosophy'; DOMAIN_ALIAS.tech = 'science'; DOMAIN_ALIAS.revolts = 'wars';
@@ -24,10 +24,10 @@ const CONTINENTS = [
   { key: 'asia', name: 'Asia' }, { key: 'europe', name: 'Europe' }, { key: 'oceania', name: 'Oceania' },
 ];
 CONTINENTS.forEach(c => dual(c, 'name', c.name, RO.cont[c.key]));
-const CONT = Object.fromEntries(CONTINENTS.map(c => [c.key, c]));
-const CONT_ALIAS = { world: 'global', earth: 'global', cosmic: 'global', universe: 'global', worldwide: 'global', 'north america': 'americas',
+const CONT = dict(Object.fromEntries(CONTINENTS.map(c => [c.key, c])));
+const CONT_ALIAS = dict({ world: 'global', earth: 'global', cosmic: 'global', universe: 'global', worldwide: 'global', 'north america': 'americas',
   'south america': 'americas', america: 'americas', 'latin america': 'americas', caribbean: 'americas', 'middle east': 'asia', 'near east': 'asia',
-  australasia: 'oceania', pacific: 'oceania', mediterranean: 'europe' };
+  australasia: 'oceania', pacific: 'oceania', mediterranean: 'europe' });
 const CC = { af: 'africa', am: 'americas', as: 'asia', eu: 'europe', oc: 'oceania' };
 const COUNTRY_SRC = 'RO Romania eu|MD Moldova eu|FR France eu|DE Germany eu|GB United Kingdom eu|IT Italy eu|ES Spain eu|PT Portugal eu|GR Greece eu|' +
   'NL Netherlands eu|BE Belgium eu|CH Switzerland eu|AT Austria eu|PL Poland eu|CZ Czechia eu|SK Slovakia eu|HU Hungary eu|BG Bulgaria eu|RS Serbia eu|' +
@@ -41,7 +41,7 @@ const COUNTRY_SRC = 'RO Romania eu|MD Moldova eu|FR France eu|DE Germany eu|GB U
   'GH Ghana af|ML Mali af|SN Senegal af|TD Chad af|CD DR Congo af|RW Rwanda af|ZA South Africa af|ZW Zimbabwe af|MG Madagascar af|' +
   'US United States am|CA Canada am|MX Mexico am|GT Guatemala am|CU Cuba am|HT Haiti am|BS Bahamas am|CO Colombia am|VE Venezuela am|PE Peru am|' +
   'BR Brazil am|BO Bolivia am|CL Chile am|AR Argentina am|EC Ecuador am|PA Panama am|AU Australia oc|NZ New Zealand oc|PG Papua New Guinea oc|FJ Fiji oc|TO Tonga oc|WS Samoa oc|VU Vanuatu oc|SB Solomon Islands oc';
-const COUNTRIES = {}; const NAME_TO_CODE = {};
+const COUNTRIES = dict(), NAME_TO_CODE = dict();
 const mkCountry = (code, name, cont) => { const c = { code, cont }; Object.defineProperty(c, 'name', { get: () => (LANG === 'ro' && /^[A-Z]{2}$/.test(code) && roRegion(code)) || name, enumerable: true }); return c; };
 COUNTRY_SRC.split('|').forEach(row => {
   const parts = row.split(' '); const code = parts.shift(); const cont = parts.pop();
@@ -69,7 +69,7 @@ const placeIcon = p => CONT[p] ? (CONT[p].icon || '') : flag(p);
 const SCOPES = [['cosmic', 'Cosmic'], ['planetary', 'Planetary'], ['global', 'Global'], ['continental', 'Continental'], ['regional', 'Regional'],
   ['national', 'National'], ['local', 'Local']].map(([key, name]) => ({ key, name }));
 SCOPES.forEach(s => dual(s, 'name', s.name, RO.scope[s.key]));
-const SCOPE = Object.fromEntries(SCOPES.map(s => [s.key, s]));
+const SCOPE = dict(Object.fromEntries(SCOPES.map(s => [s.key, s])));
 
 /* topics: subject categories that cut across the six domain rows */
 const TOPIC_GROUPS = [
@@ -89,7 +89,7 @@ const TOPIC_GROUPS = [
 ];
 const TOPICS = TOPIC_GROUPS.flatMap(g => g.topics.map(([key, en, ro, art]) => { const o = { key, group: g.key, art }; dual(o, 'name', en, ro); return o; }));
 TOPIC_GROUPS.forEach(g => dual(g, 'name', g.en, g.ro));
-const TOPIC = Object.fromEntries(TOPICS.map(x => [x.key, x]));
+const TOPIC = dict(Object.fromEntries(TOPICS.map(x => [x.key, x])));
 // imports without "topics" get a best guess from their words and domains
 const TOPIC_GUESS = [[/\b(cell|gene|genom|dna|species|evolution|life|plant|animal|bacteri|microb)/, 'biology'], [/\b(chemi|element|molecul|reaction|oxygen|acid)/, 'chemistry'],
   [/\b(physic|atom|quantum|relativ|electr|magnet|nuclear|energy)/, 'physics'], [/\b(star|planet|galax|cosmic|universe|telescope|comet|moon)/, 'astronomy'],
@@ -177,13 +177,13 @@ function silkOf(e) {
   if (y < 1991) return 'oil';
   return 'new';
 }
-const mkLens = (key, list, prop, hash, of, tab, sub, tag) => ({ key, list, map: Object.fromEntries(list.map(s => [s.key, s])), prop, f: key, hash, of, tab, sub, tag, base: key === 'big' || key === 'silk' ? 1 : 0 });
-const LENSES = {
+const mkLens = (key, list, prop, hash, of, tab, sub, tag) => ({ key, list, map: dict(Object.fromEntries(list.map(s => [s.key, s]))), prop, f: key, hash, of, tab, sub, tag, base: key === 'big' || key === 'silk' ? 1 : 0 });
+const LENSES = dict({
   sapiens: mkLens('sapiens', SAPIENS, '_sap', 'sap', e => sapiensOf(e), 'lensSapiens', 'fSapiensSub', 'sapLens'),
   nexus: mkLens('nexus', NEXUS, '_nex', 'nex', e => nexusOf(e), 'lensNexus', 'fNexusSub', 'nexLens'),
   big: mkLens('big', BIGH, '_big', 'big', e => bigOf(e), 'lensBig', 'fBigSub', 'bigLens'),
   silk: mkLens('silk', SILKR, '_silk', 'silk', e => silkOf(e), 'lensSilk', 'fSilkSub', 'silkLens'),
-};
+});
 const LENS_KEYS = Object.keys(LENSES);
 function sapiensOf(e) {
   const y = e.y;
@@ -207,6 +207,6 @@ const ERAS = [
   { key: 'contemporary', name: 'Contemporary', a: 1945, b: NOW + 1 },
 ];
 ERAS.forEach(e => dual(e, 'name', e.name, RO.era[e.key]));
-const ERA = Object.fromEntries(ERAS.map(e => [e.key, e]));
+const ERA = dict(Object.fromEntries(ERAS.map(e => [e.key, e])));
 const eraOf = y => (ERAS.find(e => y >= e.a && y < e.b) || (y < ERAS[0].a ? ERAS[0] : ERAS[ERAS.length - 1])).key;
 

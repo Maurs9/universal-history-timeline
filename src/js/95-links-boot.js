@@ -1,7 +1,7 @@
 /* ================= shareable links =================
    The hash mirrors what you are looking at (open event, time window, layout, filters, search, language, map region),
    so the address bar is always a link back to this exact view. */
-const LAYOUT_NAME = { drawer: 'timeline', index: 'list', map: 'map' }, LAYOUT_KEY = { timeline: 'drawer', list: 'index', map: 'map' };
+const LAYOUT_NAME = { drawer: 'timeline', index: 'list', map: 'map' }, LAYOUT_KEY = dict({ timeline: 'drawer', list: 'index', map: 'map' });
 const rnd = (u, mode) => mode === 'log' ? +u.toFixed(4) : Math.round(u * 10) / 10;
 function stateToHash() {
   const f = state.f, h = new URLSearchParams(), v = state.view;
@@ -43,7 +43,7 @@ function applyHash(hash) {
   { const on = LENS_KEYS.find(k => h.has(LENSES[k].hash)); if (on) state.lens = on; }
   if (h.has('t') && !h.has('d')) f.domains = new Set(DOMAINS.map(d => d.key));
   f.status = ['all', 'due', 'new', 'difficult', 'review', 'mastered'].includes(h.get('st')) ? h.get('st') : h.has('t') ? 'all' : f.status;
-  if (h.has('q')) f.q = h.get('q');
+  if (h.has('q')) f.q = h.get('q').slice(0, 200);
   if (h.has('m')) state.region = h.get('m'); else if (h.get('view') === 'map') state.region = 'world';
   if (h.get('view') === 'map') state.mapAll = h.get('all') === '1';
   linkedPath = PATH[h.get('path')] ? { id: h.get('path'), i: Math.max(0, (+h.get('step') || 1) - 1) } : null;
@@ -73,7 +73,7 @@ function init() {
   try {
     JSON.parse($('#seed').textContent).events.forEach((r, i) => { try { seedEvents.push(normalizeEvent(r)); } catch (err) { console.warn('Seed event', i, err.message); } });
   } catch (err) { console.error('Seed catalog could not be read', err); }
-  store.get('custom', []).forEach(r => { try { customEvents.push(normalizeEvent(r)); } catch {} });
+  arr(store.get('custom', [])).forEach(r => { try { customEvents.push(normalizeEvent(r)); } catch {} });
   buildCatalog();
   $('#bm1').innerHTML = picto('bang'); $('#bm2').innerHTML = picto('pyramid'); $('#bm3').innerHTML = picto('book');
   mqDark.addEventListener('change', () => { if (state.theme === 'auto') applyTheme(); });

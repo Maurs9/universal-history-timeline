@@ -1,8 +1,8 @@
 /* ================= scales ================= */
-const SCALES = {
+const SCALES = dict({
   log: { to: y => -Math.log10(Math.max(NOW + 1 - y, 1)), from: u => NOW + 1 - Math.pow(10, -u), min: -10.2, max: 0, minSpan: 0.004 },
   lin: { to: y => y, from: u => u, min: -14.2e9, max: NOW + 12, minSpan: 2 },
-};
+});
 const uOf = (y, mode) => SCALES[mode].to(y);
 const yOf = (u, mode) => SCALES[mode].from(u);
 
@@ -16,25 +16,27 @@ const state = {
   hover: null, active: null, openConts: new Set(),
 };
 function loadPrefs() {
-  const p = store.get('prefs', null); if (!p) return;
-  if (p.theme) state.theme = p.theme;
+  const p = plain(store.get('prefs', null)), texts = v => arr(v).filter(x => typeof x === 'string');
+  if (['auto', 'light', 'dark'].includes(p.theme)) state.theme = p.theme;
   if (LANGS.includes(p.lang)) state.lang = p.lang;
   if (LENSES[p.lens]) state.lens = p.lens;
   if (['index', 'drawer', 'map'].includes(p.layout)) state.layout = p.layout;
   if (typeof p.region === 'string') state.region = p.region;
   state.mapAll = !!p.mapAll;
   if (typeof p.periods === 'boolean') state.periods = p.periods;
-  if (p.view && SCALES[p.view.mode] && isFinite(p.view.u0) && isFinite(p.view.u1)) state.view = p.view;
-  if (p.study) Object.assign(state.study, p.study);
+  if (SCALES[p.view?.mode] && Number.isFinite(p.view.u0) && Number.isFinite(p.view.u1)) state.view = clampView(p.view);
+  for (const k of Object.keys(state.study)) if (typeof p.study?.[k] === 'boolean') state.study[k] = p.study[k];
   if (p.f) {
-    if (Array.isArray(p.f.domains)) state.f.domains = new Set(p.f.domains.filter(d => DOMAIN[d]));
-    if (Array.isArray(p.f.places)) state.f.places = new Set(p.f.places);
+    // no row switched on is a choice; rows that no longer exist are not
+    const doms = Array.isArray(p.f.domains) && p.f.domains.filter(d => DOMAIN[d]);
+    if (doms && (doms.length || !p.f.domains.length)) state.f.domains = new Set(doms);
+    if (Array.isArray(p.f.places)) state.f.places = new Set(texts(p.f.places));
     if (Array.isArray(p.f.scopes)) state.f.scopes = new Set(p.f.scopes.filter(s => SCOPE[s]));
     if (Array.isArray(p.f.topics)) state.f.topics = new Set(p.f.topics.filter(s => TOPIC[s]));
     for (const k of LENS_KEYS) if (Array.isArray(p.f[k])) state.f[k] = new Set(p.f[k].filter(s => LENSES[k].map[s]));
-    if (typeof p.f.status === 'string') state.f.status = p.f.status;
+    if (['all', 'due', 'new', ...RATED].includes(p.f.status)) state.f.status = p.f.status;
   }
-  if (Array.isArray(p.openConts)) state.openConts = new Set(p.openConts);
+  if (Array.isArray(p.openConts)) state.openConts = new Set(texts(p.openConts));
 }
 let prefTimer = 0;
 function writePrefs() {

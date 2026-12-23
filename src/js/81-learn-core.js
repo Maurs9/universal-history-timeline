@@ -5,7 +5,7 @@ Object.assign(I18N.ro, { learnBtn: 'Învață', learnT: 'Învață: exerciții �
 const EXERCISES = [];
 // one entry per answer: [timestamp, kind, event id, 1 right / 0 wrong]; kind is an exercise key or 'review'
 const ACTIVITY_MAX = 4000;
-let activity = store.get('activity', []);
+let activity = arr(store.get('activity', [])).filter(a => Array.isArray(a) && Number.isFinite(a[0]));
 function logActivity(kind, id, ok) {
   activity.push([Date.now(), kind, id || '', ok ? 1 : 0]);
   if (activity.length > ACTIVITY_MAX) activity = activity.slice(-ACTIVITY_MAX);

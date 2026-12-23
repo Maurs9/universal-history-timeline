@@ -350,21 +350,12 @@ pullEl.addEventListener('click', ev => { if (hubEl.open && ev.target.closest('[d
 new MutationObserver(() => { if (hubEl.open) renderHub(); }).observe(document.documentElement, { attributeFilter: ['lang'] });
 
 /* ---------- moving the study record between browsers ---------- */
-const RATED = ['difficult', 'review', 'mastered'];
-function cleanProgress(v) {
-  if (!v || typeof v !== 'object' || !RATED.includes(v.s) || !Number.isFinite(v.due)) return null;
-  const h = arr(v.h).filter(x => Array.isArray(x) && Number.isFinite(x[0]) && RATED.includes(x[1])).slice(0, 12);
-  const p = { ...v, ivl: num(v.ivl) || 0, n: Math.max(num(v.n) || 0, h.length), h };
-  if (p.fs && !(p.fs.S > 0 && Number.isFinite(p.fs.D) && Number.isFinite(p.fs.last))) delete p.fs;
-  return p;
-}
 // asks first; returns how many rated events came in. Merging the same file twice changes nothing.
 function mergeRecord(data, file) {
-  const obj = v => v && typeof v === 'object' && !Array.isArray(v) ? v : {};
-  const prog = Object.entries(obj(data.progress)).map(([k, v]) => [k, cleanProgress(v)]).filter(x => x[1]);
-  const nts = Object.entries(obj(data.notes)).filter(([, v]) => typeof v === 'string' && v.trim());
+  const prog = Object.entries(plain(data.progress)).map(([k, v]) => [k, cleanProgress(v)]).filter(x => x[1]);
+  const nts = Object.entries(plain(data.notes)).filter(([, v]) => typeof v === 'string' && v.trim());
   const acts = arr(data.activity).filter(a => Array.isArray(a) && Number.isFinite(a[0]) && typeof a[1] === 'string' && typeof a[2] === 'string');
-  const paths = Object.entries(obj(data.paths)).filter(([k, v]) => PATH[k] && v && Number.isFinite(v.i));
+  const paths = Object.entries(plain(data.paths)).filter(([k, v]) => PATH[k] && v && Number.isFinite(v.i));
   if (!prog.length && !nts.length && !acts.length && !paths.length) return 0;
   if (!confirm(t('hbMerge', { f: file, r: prog.length, n: nts.length, a: acts.length }))) return 0;
   for (const [id, theirs] of prog) {

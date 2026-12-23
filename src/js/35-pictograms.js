@@ -229,12 +229,12 @@ const ART_GUESS = [[/\b(war|battle|siege|invasion|conquest|army)\b/, 'swords'], 
 const DOMAIN_ART = { science: 'atom', languages: 'book', geography: 'globe', wars: 'swords', art: 'palette', philosophy: 'scales' };
 const pgCache = new Map();
 function artOf(e) {
-  if (e.art && PG[e.art]) return e.art;
+  if (e.art && Object.hasOwn(PG, e.art)) return e.art;
   if (!e._artGuess) { const s = fold(e.title + ' ' + e.tags.join(' ')); e._artGuess = (ART_GUESS.find(([re]) => re.test(s)) || [])[1] || DOMAIN_ART[e.domains[0]]; }
   return e._artGuess;
 }
 function picto(key) {
-  if (!pgCache.has(key)) pgCache.set(key, `<svg class="pg" viewBox="0 0 48 48" aria-hidden="true" focusable="false">${(PG[key] || PG.atom)()}</svg>`);
+  if (!pgCache.has(key)) pgCache.set(key, `<svg class="pg" viewBox="0 0 48 48" aria-hidden="true" focusable="false">${(Object.hasOwn(PG, key) ? PG[key] : PG.atom)()}</svg>`);
   return pgCache.get(key);
 }
 const HABITAT = { space: ['bang', 'stars', 'disk', 'heliocentric', 'spacetime', 'lander', 'jwst', 'sputnik', 'black-hole', 'telescope', 'morning-star', 'collider', 'supernova'],
@@ -256,7 +256,7 @@ function heroScene(e) {
 /* Isotype count chart: each symbol is one unit; partial symbols are clipped, uncertain ones hatched */
 function countChart(e) {
   const k = e.count; if (!k || !Array.isArray(k.rows)) return '';
-  const sym = CS[k.symbol] || CS.square;
+  const sym = Object.hasOwn(CS, k.symbol) ? CS[k.symbol] : CS.square;
   let idx = 0;
   const rows = k.rows.map(r => {
     const n = Math.max(0, +r.n || 0), maybe = Math.max(0, +r.maybe || 0), total = r.of ? Math.max(+r.of, Math.ceil(n + maybe)) : Math.ceil(n + maybe);

@@ -97,6 +97,9 @@ function ixPage(era, size = 150, first = false) {
   return to - from;
 }
 
+// paper can't scroll for more: every row goes in before printing
+addEventListener('beforeprint', () => { if (state.layout === 'index') for (const er of ixGroups.keys()) ixPage(er, Infinity); });
+
 /* ================= chrome + status ================= */
 function scaleText() {
   const v = state.view;

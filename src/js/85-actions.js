@@ -167,7 +167,7 @@ function doAct(act) {
       } break;
     case 'reset-progress':
       if (confirm(t('confirmReset'))) {
-        progress = {}; notes = {}; activity = []; pathAt = {}; ['progress', 'notes', 'activity', 'paths', 'hubDay'].forEach(store.del); invalidate('filter', 'content', 'index'); toast(t('progressReset'));
+        progress = dict(); notes = dict(); activity = []; pathAt = dict(); ['progress', 'notes', 'activity', 'paths', 'hubDay'].forEach(store.del); invalidate('filter', 'content', 'index'); toast(t('progressReset'));
       } break;
     case 'review': case 'review-again': startReview(); break;
     case 'clear-filters': clearFilters(); break;

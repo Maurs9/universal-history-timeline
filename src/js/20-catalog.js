@@ -15,6 +15,14 @@ function txBundle(src) {
   if (src.count && typeof src.count === 'object') b.count = { unit: String(src.count.unit || ''), note: String(src.count.note || ''), rows: arr(src.count.rows).map(r => String(typeof r === 'object' && r ? r.label || '' : r || '')) };
   return Object.keys(b).length ? b : null;
 }
+function cleanCount(c) {
+  if (!c || typeof c !== 'object' || !Array.isArray(c.rows)) return null;
+  const text = v => typeof v === 'string' || typeof v === 'number' ? String(v) : '';
+  const rows = c.rows.filter(r => r && typeof r === 'object').slice(0, 24).map(r => {
+    const o = { label: text(r.label), n: +r.n || 0 }; ['maybe', 'of'].forEach(k => { if (+r[k]) o[k] = +r[k]; }); return o;
+  });
+  return rows.length ? { symbol: text(c.symbol), unit: text(c.unit), rows, note: text(c.note) } : null;
+}
 // copy the current language's texts onto the event, falling back to English field by field
 function localizeEvent(e) {
   const en = e.tx.en, b = (LANG !== 'en' && e.tx[LANG]) || {};
@@ -31,7 +39,7 @@ function normalizeEvent(raw) {
   let y = parseWhen(d);
   if (!Number.isFinite(y)) throw new Error(`"${title}": ${t('errDate')} ${JSON.stringify(d)}`);
   let y2 = parseWhen(raw.end ?? raw.endDate ?? raw.until ?? (d && typeof d === 'object' ? d.end : undefined));
-  y = Math.min(y, NOW);
+  y = clamp(y, -15e9, NOW);
   if (!Number.isFinite(y2) || y2 <= y) y2 = null; else y2 = Math.min(y2, NOW);
   const domains = [...new Set(arr(raw.domains ?? raw.domain ?? raw.category ?? raw.categories).map(domainKey).filter(Boolean))];
   if (!domains.length) throw new Error(`"${title}": ${t('errDomain')}`);
@@ -52,14 +60,14 @@ function normalizeEvent(raw) {
   const en = { title, short: String(raw.short || '').trim().slice(0, 40), label: String(raw.label || ''),
     tags: arr(raw.tags).map(String), summary: String(raw.summary ?? raw.description ?? ''), clue: String(raw.clue ?? raw.question ?? ''),
     significance: String(raw.significance ?? raw.why ?? raw.impact ?? ''),
-    count: raw.count && typeof raw.count === 'object' && Array.isArray(raw.count.rows) && raw.count.rows.length ? raw.count : null };
+    count: cleanCount(raw.count) };
   const tx = { en };
   LANGS.forEach(l => { if (l !== 'en') { const b = txBundle(raw.i18n?.[l]); if (b) { if (b.short) b.short = b.short.slice(0, 40); tx[l] = b; } } });
   let topics = [...new Set(arr(raw.topics ?? raw.categories_detail ?? raw.subjects).map(x => fold(x).trim()).filter(k => TOPIC[k]))].slice(0, 5);
   if (!topics.length) topics = guessTopics([title, en.tags.join(' '), en.summary].join(' '), domains);
   const e = {
     id: slug(raw.id || title) || slug(title), topics, icon: String(raw.icon || DOMAIN[domains[0]].icon).slice(0, 8),
-    y, y2, domains, places, scope, era: ERA[raw.era] ? raw.era : null, connections, sources,
+    y, y2, domains, places, scope, era: typeof raw.era === 'string' && ERA[raw.era] ? raw.era : null, connections, sources,
     art: /^[a-z0-9-]{1,40}$/.test(String(raw.art || '')) ? String(raw.art) : '',
     lenses: arr(raw.lenses).map(x => fold(String(x)).trim()).filter(k => k === 'silk'),
     tx, _approx: /^(c\.|ca\.|circa|by c\.|~)/i.test(en.label),
@@ -77,13 +85,26 @@ function exportShape(e) {
   return o;
 }
 
+/* ================= the study record =================
+   What is stored may come from an older version, a half-written save or a hand-edited backup. */
+const RATED = ['difficult', 'review', 'mastered'];
+function cleanProgress(v) {
+  if (!v || typeof v !== 'object' || !RATED.includes(v.s) || !Number.isFinite(num(v.due))) return null;
+  const h = arr(v.h).filter(x => Array.isArray(x) && Number.isFinite(x[0]) && RATED.includes(x[1])).slice(0, 12);
+  const p = { ...v, due: num(v.due), ivl: num(v.ivl) || 0, n: Math.max(num(v.n) || 0, h.length), h };
+  if (p.fs && !(p.fs.S > 0 && Number.isFinite(p.fs.D) && Number.isFinite(p.fs.last))) delete p.fs;
+  return p;
+}
+const readProgress = v => dict(Object.fromEntries(Object.entries(plain(v)).map(([k, p]) => [k, cleanProgress(p)]).filter(x => x[1])));
+const readNotes = v => dict(Object.fromEntries(Object.entries(plain(v)).filter(x => typeof x[1] === 'string')));
+
 /* ================= catalog ================= */
 // everything an event can be found by; built on first search, not for the whole catalogue at boot
 const searchText = e => e._s ??= fold([...Object.values(e.tx).flatMap(b => [b.title, b.short, b.summary, b.significance, b.label, (b.tags || []).join(' ')]),
   e.places.map(placeName).join(' '), e.domains.map(d => DOMAIN[d].name).join(' '), ERA[e._era].name,
   e.topics.map(k => fold(TOPIC[k].name) + ' ' + TOPIC_GROUPS.flatMap(g => g.topics).find(x => x[0] === k).slice(1, 3).join(' ')).join(' ')].join(' '));
 let seedEvents = [], customEvents = [], events = [], byId = new Map(), filtered = [];
-let progress = store.get('progress', {}), notes = store.get('notes', {});
+let progress = readProgress(store.get('progress', {})), notes = readNotes(store.get('notes', {}));
 function buildCatalog() {
   const map = new Map();
   seedEvents.forEach(e => map.set(e.id, e));
