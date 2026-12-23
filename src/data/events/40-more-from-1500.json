@@ -1800,6 +1800,11 @@
     "title": "How the groundbreaking Suez Canal forever transformed the world's shipping routes",
     "publisher": "Smithsonian Magazine",
     "url": "https://www.smithsonianmag.com/smart-news/how-the-groundbreaking-suez-canal-forever-transformed-the-worlds-shipping-routes-180985273/"
+   },
+   {
+    "title": "Britain and the Suez Canal",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/article/2925/britain-and-the-suez-canal/"
    }
   ],
   "art": "suez-ship",
@@ -2041,6 +2046,11 @@
     "title": "The Holocaust, 1933–1945",
     "publisher": "United Nations",
     "url": "https://un.org/en/holocaustremembrance/permanentexhibition/theholocaust1933-1945"
+   },
+   {
+    "title": "What is genocide?",
+    "publisher": "United States Holocaust Memorial Museum",
+    "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
    }
   ],
   "art": "memorial-candle",
@@ -2988,7 +2998,7 @@
   ],
   "summary": "After the president's plane is shot down on 6 April 1994, government forces and militias organise the killing of Tutsi and of Hutu who oppose them. In about a hundred days hundreds of thousands are murdered (estimates run from half a million to over a million), often by neighbours, while the United Nations withdraws most of its peacekeepers. A Tutsi-led rebel army ends the genocide.",
   "clue": "In a hundred days, neighbours turn on neighbours while the world's peacekeepers are pulled back.",
-  "significance": "An international tribunal gave the first conviction for genocide by an international court and held that rape could be an act of genocide; local gacaca courts tried many more. Why the world failed to act is still debated, and the failure has weighed on the United Nations ever since.",
+  "significance": "The international tribunal for Rwanda gave the first conviction for genocide ever handed down by an international court and held that rape could be an act of genocide; local gacaca courts tried many more. Why the world failed to act is still debated, and the failure has weighed on the United Nations ever since.",
   "connections": [
    {
     "id": "holocaust",
@@ -3034,7 +3044,7 @@
     "label": "aprilie–iulie 1994",
     "summary": "După doborârea avionului președintelui, la 6 aprilie 1994, forțele guvernamentale și milițiile organizează uciderea populației tutsi și a celor hutu care li se opun. În aproximativ o sută de zile sunt ucise sute de mii de persoane (estimările merg de la o jumătate de milion la peste un milion), adesea de propriii vecini, în timp ce ONU își retrage cea mai mare parte a trupelor de menținere a păcii. O armată rebelă condusă de tutsi pune capăt genocidului.",
     "clue": "Într-o sută de zile, vecini se întorc împotriva vecinilor, în timp ce trupele de pace ale lumii sunt retrase.",
-    "significance": "Un tribunal internațional a pronunțat prima condamnare pentru genocid dată de o instanță internațională și a stabilit că violul poate fi un act de genocid; tribunalele populare gacaca au judecat mult mai multe cazuri. Motivele pentru care lumea nu a intervenit sunt încă discutate, iar acest eșec apasă de atunci asupra Organizației Națiunilor Unite.",
+    "significance": "Tribunalul internațional pentru Rwanda a dat prima condamnare pentru genocid pronunțată de o instanță internațională și a stabilit că violul poate fi un act de genocid; tribunalele populare gacaca au judecat mult mai multe cazuri. Motivele pentru care lumea nu a intervenit sunt încă discutate, iar acest eșec apasă de atunci asupra Organizației Națiunilor Unite.",
     "tags": [
      "Rwanda",
      "tutsi",
@@ -3245,10 +3255,10 @@
     "note_ro": "Controlul asupra petrolului iranian alimentase decenii la rând resentimentul față de influența străină."
    },
    {
-    "id": "hijra",
+    "id": "russian-revolution",
     "rel": "related",
-    "note": "The new state claims its authority from the religion whose calendar begins with the Hijra.",
-    "note_ro": "Noul stat își revendică autoritatea din religia al cărei calendar începe cu Hegira."
+    "note": "As in 1917, a mass uprising ended a monarchy, and one organised group then took power.",
+    "note_ro": "Ca în 1917, o răscoală în masă a pus capăt unei monarhii, apoi un singur grup organizat a preluat puterea."
    }
   ],
   "sources": [
@@ -3383,7 +3393,7 @@
   ],
   "summary": "On 11 September 2001 members of the Islamist network al-Qaeda hijack four airliners. Two destroy the towers of the World Trade Center in New York, one hits the Pentagon and one crashes in a field in Pennsylvania. Nearly 3,000 people are killed.",
   "clue": "On a clear morning, hijacked passenger planes are turned into weapons.",
-  "significance": "The United States declared a 'war on terror', invaded Afghanistan in 2001 and, more disputably linked to the attacks, Iraq in 2003. NATO invoked its mutual-defence clause for the first time. Security checks and state surveillance grew in many countries, with lasting arguments over civil liberties.",
+  "significance": "The United States declared a 'war on terror', invaded Afghanistan in 2001 and, in 2003, Iraq, which it was later acknowledged had played no part in the attacks. NATO invoked its mutual-defence clause for the first time. Security checks and state surveillance grew in many countries, with lasting arguments over civil liberties.",
   "connections": [
    {
     "id": "great-game",
@@ -3408,6 +3418,11 @@
     "title": "25 years on, 9/11 continues to cast a long shadow over the US",
     "publisher": "Euronews",
     "url": "https://www.euronews.com/2026/09/11/25-years-on-911-continues-to-cast-a-long-shadow-over-the-us"
+   },
+   {
+    "title": "September 11 attacks",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/9/11"
    }
   ],
   "art": "twin-lights",
@@ -3418,7 +3433,7 @@
     "label": "11 septembrie 2001",
     "summary": "La 11 septembrie 2001, membri ai rețelei islamiste al-Qaida deturnează patru avioane de pasageri. Două distrug turnurile World Trade Center din New York, unul lovește Pentagonul, iar altul se prăbușește pe un câmp din Pennsylvania. Sunt ucise aproape 3.000 de persoane.",
     "clue": "Într-o dimineață senină, avioane de pasageri deturnate sunt transformate în arme.",
-    "significance": "Statele Unite au declarat „războiul împotriva terorismului”, au invadat Afganistanul în 2001 și, cu o legătură mai contestată cu atentatele, Irakul în 2003. NATO a invocat pentru prima dată clauza de apărare colectivă. Controalele de securitate și supravegherea de către stat au crescut în multe țări, cu dispute de durată despre libertățile civile.",
+    "significance": "Statele Unite au declarat „războiul împotriva terorismului”, au invadat Afganistanul în 2001, iar în 2003 Irakul, despre care s-a recunoscut ulterior că nu avusese niciun rol în atentate. NATO a invocat pentru prima dată clauza de apărare colectivă. Controalele de securitate și supravegherea de către stat au crescut în multe țări, cu dispute de durată despre libertățile civile.",
     "tags": [
      "al-Qaida",
      "terorism",
