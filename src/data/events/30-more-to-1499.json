@@ -1027,6 +1027,104 @@
   }
  },
  {
+  "id": "nazca-lines",
+  "title": "The Nazca lines are drawn",
+  "short": "Nazca lines",
+  "icon": "🐦",
+  "date": {
+   "year": -500
+  },
+  "end": {
+   "year": 500
+  },
+  "label": "c. 500 BCE–500 CE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "PE"
+  ],
+  "scope": "regional",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "geoglyphs",
+   "Peru",
+   "Andes",
+   "desert"
+  ],
+  "summary": "On a dry plain in southern Peru, people clear dark stones to expose paler ground and draw lines several kilometres long, geometric shapes and figures of animals, plants and imaginary beings.",
+  "clue": "A hummingbird and a monkey drawn so large on a desert floor that they are best seen from high above.",
+  "significance": "The geoglyphs cover about 450 km² and are usually read as ritual, perhaps tied to astronomy or water; no single explanation is proven. An AI-assisted survey in 2022–2023 added 303 figures, mostly small ones near paths, which suggests small figures and great lines were made for different audiences.",
+  "connections": [
+   {
+    "id": "caral",
+    "rel": "related",
+    "note": "An earlier chapter of the same Andean story of large communal works",
+    "note_ro": "Un capitol mai vechi al aceleiași povești andine a marilor lucrări colective"
+   },
+   {
+    "id": "inca",
+    "rel": "related",
+    "note": "Two thousand years later the Incas also organised the Andean landscape around sacred lines and places",
+    "note_ro": "După aproape două milenii, și incașii au organizat peisajul andin în jurul unor linii și locuri sacre"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Lines and Geoglyphs of Nasca and Palpa",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/700"
+   },
+   {
+    "title": "AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs and sheds light on their purpose",
+    "publisher": "Proceedings of the National Academy of Sciences",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208"
+   }
+  ],
+  "art": "nazca-hummingbird",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = 100 figurative geoglyphs",
+   "rows": [
+    {
+     "label": "Known before the 2022–2023 survey",
+     "n": 4.3
+    },
+    {
+     "label": "Added by that survey",
+     "n": 3.03
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Sunt trasate liniile de la Nazca",
+    "short": "Liniile de la Nazca",
+    "label": "c. 500 î.Hr.–500 d.Hr.",
+    "summary": "Pe o câmpie aridă din sudul Perului, oamenii dau la o parte pietrele închise la culoare ca să iasă la iveală solul mai deschis și trasează linii de mai mulți kilometri, forme geometrice și figuri de animale, plante și ființe închipuite.",
+    "clue": "Un colibri și o maimuță desenate atât de mari pe solul deșertului încât se văd cel mai bine de sus.",
+    "significance": "Geoglifele acoperă circa 450 km² și sunt interpretate de obicei ca rituale, poate legate de astronomie sau de apă; nicio explicație nu e dovedită. O cercetare sprijinită de inteligența artificială, din 2022–2023, a adăugat 303 figuri, mai ales mici, aflate lângă poteci, ceea ce sugerează că figurile mici și marile linii aveau publicuri diferite.",
+    "tags": [
+     "geoglife",
+     "Peru",
+     "Anzi",
+     "deșert"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = 100 de geoglife figurative",
+     "rows": [
+      "Cunoscute înainte de cercetarea din 2022–2023",
+      "Adăugate de această cercetare"
+     ]
+    }
+   }
+  }
+ },
+ {
   "id": "herodotus",
   "title": "Herodotus writes his Histories",
   "short": "Herodotus",
