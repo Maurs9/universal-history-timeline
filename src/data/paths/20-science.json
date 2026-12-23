@@ -285,8 +285,8 @@
    "id": "nuclear-fission",
    "chapter": null,
    "chapter_ro": null,
-   "note": "With the nucleus better understood, Meitner and Hahn found uranium nuclei can split, releasing huge energy, as Einstein's mass–energy equation predicted. Atoms could now power cities, or bombs.",
-   "note_ro": "Cu nucleul mai bine înțeles, Lise Meitner și Otto Hahn au descoperit că nucleele de uraniu se pot scinda, eliberând o energie uriașă, cum prezicea ecuația lui Einstein. Atomii puteau alimenta orașe sau bombe.",
+   "note": "With the nucleus better understood, Hahn and Strassmann found, and Meitner and Frisch explained, that uranium can split, releasing energy that Einstein's mass–energy equation accounts for. Atoms could now power cities, or bombs.",
+   "note_ro": "Cu nucleul mai bine înțeles, Hahn și Strassmann au descoperit, iar Meitner și Frisch au explicat, că uraniul se poate scinda, eliberând o energie pe care o explică ecuația masă–energie a lui Einstein. Atomii puteau alimenta orașe sau bombe.",
    "think": {
     "c": "ethics",
     "q": "Fission was found months before World War II. What responsibilities do scientists have when a discovery could become a weapon?",
@@ -334,11 +334,11 @@
    "chapter": null,
    "chapter_ro": null,
    "note": "As engineers learned to store information in switches, biologists found life stores its own in a molecule. DNA's double helix carries a four-letter code that copies itself.",
-   "note_ro": "Pe când inginerii învățau să stocheze informație în comutatoare, biologii au descoperit că viața își păstrează informația într-o moleculă. Dublul helix al ADN-ului poartă un cod din patru litere care se copiază singur.",
+   "note_ro": "Pe când inginerii învățau să stocheze informație în comutatoare, biologii au descoperit că viața își păstrează informația într-o moleculă. Dubla elice a ADN-ului poartă un cod din patru litere care se poate copia.",
    "think": {
     "c": "ethics",
-    "q": "Franklin's X-ray image was shown to Watson without her knowledge. How should credit for the double helix be shared and remembered?",
-    "q_ro": "Imaginea cu raze X a lui Rosalind Franklin i-a fost arătată lui Watson fără știrea ei. Cum ar trebui împărțit și amintit meritul pentru dubla spirală?"
+    "q": "Franklin's data, including an X-ray image, reached Watson and Crick without her knowledge. How should credit for the double helix be shared and remembered?",
+    "q_ro": "Datele lui Rosalind Franklin, inclusiv o imagine cu raze X, au ajuns la Watson și Crick fără știrea ei. Cum ar trebui împărțit și amintit meritul pentru dubla elice?"
    }
   },
   {
