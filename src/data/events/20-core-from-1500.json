@@ -10276,7 +10276,7 @@
   ],
   "summary": "In Seoul, AlphaGo, built by London-based Google DeepMind, defeats Lee Sedol, one of the world's strongest Go players, 4–1. It combines deep neural networks, tree search and learning from millions of games, including games against itself.",
   "clue": "In a five-game match in Seoul, a program's 37th move in game two strikes professional commentators as a mistake, then proves brilliant.",
-  "significance": "Go has more possible positions than there are atoms in the observable universe, and many experts had expected this milestone to be a decade away. Harari points to the surprising Move 37 as a sign that AI can reach ideas no human foresaw or fully grasps.",
+  "significance": "Go has more possible positions than there are atoms in the observable universe, and most experts had thought this milestone was still years, perhaps a decade, away. Harari points to the surprising Move 37 as a sign that AI can reach ideas no human foresaw or fully grasps.",
   "connections": [
    {
     "id": "alexnet",
@@ -10317,7 +10317,7 @@
     "label": "9–15 martie 2016",
     "summary": "La Seul, AlphaGo, creat de Google DeepMind, cu sediul la Londra, îl învinge cu 4–1 pe Lee Sedol, unul dintre cei mai puternici jucători de go din lume. Programul combină rețele neuronale profunde, căutarea în arbore și învățarea din milioane de partide, inclusiv jucate împotriva lui însuși.",
     "clue": "Într-un meci de cinci partide la Seul, a 37-a mutare a unui program în partida a doua le pare comentatorilor profesioniști o greșeală, dar se dovedește genială.",
-    "significance": "Go-ul are mai multe poziții posibile decât atomi în universul observabil, iar mulți experți se așteptau ca acest prag să fie atins abia peste un deceniu. Harari vede în surprinzătoarea mutare 37 un semn că IA poate ajunge la idei pe care niciun om nu le-a prevăzut sau nu le înțelege pe deplin.",
+    "significance": "Go-ul are mai multe poziții posibile decât atomi în universul observabil, iar cei mai mulți experți credeau că până la acest prag mai erau ani buni, poate un deceniu. Harari vede în surprinzătoarea mutare 37 un semn că IA poate ajunge la idei pe care niciun om nu le-a prevăzut sau nu le înțelege pe deplin.",
     "tags": [
      "inteligență artificială",
      "go",
@@ -10471,8 +10471,8 @@
    {
     "id": "voc",
     "rel": "related",
-    "note": "Dutch fleets raided the galleons and rivalled Spain for the trade of Asia.",
-    "note_ro": "Flotele olandeze atacau galioanele și rivalizau cu Spania pentru comerțul Asiei."
+    "note": "Dutch fleets tried to seize the galleons and rivalled Spain for the trade of Asia.",
+    "note_ro": "Flotele olandeze încercau să captureze galioanele și rivalizau cu Spania pentru comerțul Asiei."
    },
    {
     "id": "latin-independence",
