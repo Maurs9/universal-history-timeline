@@ -359,7 +359,7 @@
    "coal"
   ],
   "summary": "James Watt patents a separate condenser that makes steam engines far more efficient, soon powering mines, mills and, later, railways.",
-  "clue": "A Glasgow instrument-maker adds a separate condenser and quadruples an engine's efficiency.",
+  "clue": "A Glasgow instrument-maker adds a separate condenser and slashes the fuel an engine burns.",
   "significance": "Unlocked fossil-fuel energy at scale, driving the Industrial Revolution and the rise in atmospheric CO₂ measured since.",
   "connections": [
    {
@@ -393,7 +393,7 @@
     "title": "Mașina cu abur perfecționată a lui Watt",
     "short": "Mașina cu abur",
     "summary": "James Watt brevetează un condensator separat care face mașinile cu abur mult mai eficiente; acestea vor deveni curând forța motrice a minelor, a fabricilor și, mai târziu, a căilor ferate.",
-    "clue": "Un constructor de instrumente din Glasgow adaugă un condensator separat și mărește de patru ori randamentul unei mașini.",
+    "clue": "Un constructor de instrumente din Glasgow adaugă un condensator separat și reduce drastic combustibilul ars de o mașină.",
     "significance": "A făcut posibilă folosirea pe scară largă a energiei combustibililor fosili, fiind motorul Revoluției Industriale și al creșterii concentrației de CO₂ din atmosferă, măsurate de atunci încoace.",
     "label": "1769 (brevet)",
     "tags": [
@@ -594,6 +594,11 @@
     "publisher": "Wikipedia",
     "title": "Haitian Revolution",
     "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+   },
+   {
+    "publisher": "Bibliothèque nationale de France",
+    "title": "The 1802 expedition to Saint-Domingue and the Louisiana Purchase",
+    "url": "https://heritage.bnf.fr/france-ameriques/en/1802-expedition-saint-domingue-haiti-and-louisiana-purchase"
    }
   ],
   "art": "broken-chain",
@@ -1030,8 +1035,8 @@
    {
     "id": "insulin",
     "rel": "related",
-    "note": "Wartime occupation of Bucharest interrupted Paulescu's research on pancreatic extract.",
-    "note_ro": "Ocupația Bucureștiului în război a întrerupt cercetările lui Paulescu asupra extractului pancreatic."
+    "note": "The war interrupted Paulescu's research on pancreatic extract.",
+    "note_ro": "Războiul a întrerupt cercetările lui Paulescu asupra extractului pancreatic."
    }
   ],
   "sources": [
@@ -1702,7 +1707,7 @@
     "short": "Apollo 11",
     "summary": "Neil Armstrong și Buzz Aldrin aselenizează în Marea Liniștii, în timp ce Michael Collins rămâne pe orbită deasupra lor; aproximativ 600 de milioane de oameni privesc la televizor.",
     "clue": "Doi astronauți pășesc în Marea Liniștii, în timp ce un al treilea rămâne pe orbită deasupra lor.",
-    "significance": "Prima dată când oamenii au pășit pe o altă lume. A încheiat cursa spațială a Războiului Rece și, în epoca fotografiei „Earthrise”, a impus imaginea unei planete mici și fragile.",
+    "significance": "Prima dată când oamenii au pășit pe o altă lume. A încheiat cursa spațială a Războiului Rece și ține de epoca în care fotografia „Earthrise” a impus imaginea unei planete mici și fragile.",
     "label": "20 iulie 1969",
     "tags": [
      "spațiu",
@@ -1867,7 +1872,7 @@
    "internet",
    "information"
   ],
-  "summary": "At CERN, Tim Berners-Lee proposes and builds a hypertext system of URLs, HTTP and HTML. The first website goes online in 1991, and the software is released royalty-free in 1993.",
+  "summary": "At CERN, Tim Berners-Lee proposes and builds a hypertext system of URLs, HTTP and HTML. The first website goes online at CERN in December 1990, the Web opens to the wider internet in 1991, and the software is released royalty-free in 1993.",
   "clue": "A physicist at a Geneva laboratory invents URLs, HTTP and HTML so scientists can share documents.",
   "significance": "The biggest change in publishing since Gutenberg. It made the world's information linkable, including the sources cited in this catalog.",
   "connections": [
@@ -1894,6 +1899,11 @@
     "publisher": "Wikipedia",
     "title": "World Wide Web",
     "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "History of the World Wide Web",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web"
    }
   ],
   "art": "web",
@@ -1901,7 +1911,7 @@
    "ro": {
     "title": "World Wide Web",
     "short": "World Wide Web",
-    "summary": "La CERN, Tim Berners-Lee propune și construiește un sistem de hipertext bazat pe URL-uri, HTTP și HTML. Primul site web devine accesibil online în 1991, iar software-ul este pus la dispoziție fără redevențe în 1993.",
+    "summary": "La CERN, Tim Berners-Lee propune și construiește un sistem de hipertext bazat pe URL-uri, HTTP și HTML. Primul site web apare la CERN în decembrie 1990, Web-ul se deschide către restul internetului în 1991, iar software-ul este pus la dispoziție fără redevențe în 1993.",
     "clue": "Un fizician de la un laborator din Geneva inventează URL-urile, HTTP și HTML pentru ca oamenii de știință să poată partaja documente.",
     "significance": "Cea mai mare schimbare în domeniul publicării de la Gutenberg încoace. A permis legarea prin linkuri a informațiilor din întreaga lume, inclusiv a surselor citate în acest catalog.",
     "label": "1989–1991",
@@ -1939,7 +1949,7 @@
   ],
   "summary": "Nearly every nation agrees to hold global warming well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C.",
   "clue": "Nearly every nation signs on to keep warming 'well below 2 °C'.",
-  "significance": "The first near-universal climate treaty, built on national pledges reviewed every five years. Its targets are now the yardstick for climate policy.",
+  "significance": "The first near-universal climate treaty, built on national pledges reviewed every five years. Its targets are now the yardstick for climate policy, although the United States left the agreement again in January 2026.",
   "connections": [],
   "sources": [
    {
@@ -1951,6 +1961,11 @@
     "publisher": "Wikipedia",
     "title": "Paris Agreement",
     "url": "https://en.wikipedia.org/wiki/Paris_Agreement"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "United States withdrawals from the Paris Agreement",
+    "url": "https://en.wikipedia.org/wiki/United_States_withdrawals_from_the_Paris_Agreement"
    }
   ],
   "art": "thermometer",
@@ -1960,7 +1975,7 @@
     "short": "Acordul de la Paris",
     "summary": "Aproape toate statele lumii convin să mențină încălzirea globală mult sub 2 °C față de nivelul preindustrial și să depună eforturi pentru a o limita la 1,5 °C.",
     "clue": "Aproape toate statele semnează angajamentul de a menține încălzirea „mult sub 2 °C”.",
-    "significance": "Primul tratat aproape universal privind clima, bazat pe angajamente naționale revizuite la fiecare cinci ani. Obiectivele sale sunt acum etalonul politicilor climatice.",
+    "significance": "Primul tratat aproape universal privind clima, bazat pe angajamente naționale revizuite la fiecare cinci ani. Obiectivele sale sunt acum etalonul politicilor climatice, deși Statele Unite au ieșit din nou din acord în ianuarie 2026.",
     "label": "12 decembrie 2015",
     "tags": [
      "climă",
@@ -2420,6 +2435,11 @@
     "publisher": "Wikipedia",
     "title": "Michael the Brave",
     "url": "https://en.wikipedia.org/wiki/Michael_the_Brave"
+   },
+   {
+    "publisher": "Encyclopedia.com",
+    "title": "Michael the Brave",
+    "url": "https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/michael-brave"
    }
   ],
   "i18n": {
@@ -2713,7 +2733,7 @@
    "smallpox"
   ],
   "summary": "Edward Jenner inoculates a boy, James Phipps, with material from a cowpox sore and shows that he is then protected from smallpox. 'Vaccine' comes from vacca, Latin for cow.",
-  "clue": "A country doctor notices that milkmaids who caught cowpox seem safe from a deadly disease.",
+  "clue": "A country doctor puts to the test a local belief that a mild disease caught from cows protects against a deadly one.",
   "significance": "The first vaccine. Worldwide vaccination eventually eradicated smallpox in 1980, the only human disease wiped out so far.",
   "connections": [
    {
@@ -2751,6 +2771,11 @@
     "publisher": "World Health Organization",
     "title": "Smallpox",
     "url": "https://www.who.int/health-topics/smallpox"
+   },
+   {
+    "publisher": "Journal of the Royal Society of Medicine (PMC)",
+    "title": "Boylston: the myth of the milkmaid",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3758677"
    }
   ],
   "i18n": {
@@ -2758,7 +2783,7 @@
     "title": "Vaccinul lui Jenner împotriva variolei",
     "short": "Vaccinarea",
     "summary": "Edward Jenner îi inoculează unui băiat, James Phipps, materie prelevată dintr-o pustulă de variolă bovină și arată că acesta este apoi protejat împotriva variolei. Cuvântul „vaccin” vine din latinescul vacca, „vacă”.",
-    "clue": "Un medic de la țară observă că mulgătoarele care s-au molipsit de o boală a vacilor par ferite de o boală mortală.",
+    "clue": "Un medic de la țară pune la încercare o credință locală: o boală ușoară luată de la vaci ar feri de una mortală.",
     "significance": "Primul vaccin. Vaccinarea la nivel mondial a dus în cele din urmă la eradicarea variolei în 1980, singura boală umană eliminată până acum.",
     "label": "1796",
     "tags": [
@@ -2796,7 +2821,7 @@
    "industrialisation"
   ],
   "summary": "Japan's shogunate falls and power returns to the young Emperor Meiji. The new government ends the samurai's privileges and rapidly builds railways, factories, schools and a modern army.",
-  "clue": "A shogun steps down; four years later the country opens its first railway, from Tokyo to Yokohama.",
+  "clue": "A shogunate falls; four years later the country opens its first railway, from Tokyo to Yokohama.",
   "significance": "Japan became the first non-Western industrial power within a generation, with consequences that ran from victory over Russia in 1905 to imperial expansion and the Pacific War.",
   "connections": [
    {
@@ -2823,6 +2848,11 @@
     "publisher": "Wikipedia",
     "title": "Meiji Restoration",
     "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+   },
+   {
+    "publisher": "Columbia University, Asia for Educators",
+    "title": "The Meiji Restoration and Modernization",
+    "url": "https://afe.easia.columbia.edu/special/japan_1750_meiji.htm"
    }
   ],
   "i18n": {
@@ -2830,7 +2860,7 @@
     "title": "Restaurația Meiji",
     "short": "Meiji",
     "summary": "Shogunatul Japoniei cade, iar puterea revine tânărului împărat Meiji. Noul guvern pune capăt privilegiilor samurailor și construiește rapid căi ferate, fabrici, școli și o armată modernă.",
-    "clue": "Un shogun se retrage; patru ani mai târziu, țara își inaugurează prima cale ferată, de la Tokyo la Yokohama.",
+    "clue": "Un shogunat se prăbușește; patru ani mai târziu, țara își inaugurează prima cale ferată, de la Tokyo la Yokohama.",
     "significance": "În decursul unei generații, Japonia a devenit prima putere industrială non-occidentală, cu urmări care s-au întins de la victoria asupra Rusiei din 1905 până la expansiunea imperială și Războiul din Pacific.",
     "label": "1868",
     "tags": [
@@ -3105,6 +3135,11 @@
     "publisher": "Wikipedia",
     "title": "Russian Revolution",
     "url": "https://en.wikipedia.org/wiki/Russian_Revolution"
+   },
+   {
+    "publisher": "Encyclopedia.com",
+    "title": "Russian Revolutions of 1917",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/russian-revolutions-1917"
    }
   ],
   "i18n": {
@@ -3250,7 +3285,7 @@
    "communism"
   ],
   "summary": "After winning the Chinese Civil War, Mao Zedong proclaims the People's Republic from Tiananmen Gate in Beijing. The Nationalist government retreats to Taiwan.",
-  "clue": "A proclamation from the gate of the Forbidden City ends a long civil war.",
+  "clue": "A proclamation from an old imperial gate in Beijing comes as a long civil war is ending.",
   "significance": "Reunited mainland China under one government after a century of turmoil, setting the stage for the Great Leap Forward, the Cultural Revolution and, from 1978, rapid economic reform.",
   "connections": [
    {
@@ -3283,7 +3318,7 @@
     "title": "Este proclamată Republica Populară Chineză",
     "short": "Proclamarea RPC",
     "summary": "După ce câștigă Războiul Civil Chinez, Mao Zedong proclamă Republica Populară de pe Poarta Tiananmen din Beijing. Guvernul naționalist se retrage în Taiwan.",
-    "clue": "O declarație solemnă rostită de la poarta Orașului Interzis pune capăt unui lung război civil.",
+    "clue": "O proclamație rostită de pe o veche poartă imperială din Beijing vine pe când un lung război civil se încheie.",
     "significance": "A reunificat China continentală sub un singur guvern după un secol de frământări, pregătind terenul pentru Marele Salt Înainte, Revoluția Culturală și, din 1978, reforme economice rapide.",
     "label": "1 octombrie 1949",
     "tags": [
@@ -3717,7 +3752,7 @@
     "short": "Genomul uman",
     "summary": "Proiectul Genomului Uman, un program internațional, finalizează o secvență de referință a celor aproximativ 3 miliarde de „litere” ale ADN-ului din cromozomii umani, la 50 de ani după descoperirea dublei elice.",
     "clue": "Circa 3 miliarde de litere din „manualul de instrucțiuni” al corpului nostru, citite de un proiect internațional.",
-    "significance": "A făcut posibile medicina genetică, testele genetice de ascendență și noi studii despre evoluția umană, inclusiv cercetările de ADN antic asupra neandertalienilor și a primilor europeni.",
+    "significance": "A făcut posibile medicina genetică, testele genetice de ascendență și noi studii despre evoluția umană, inclusiv cercetările de ADN antic asupra neanderthalienilor și a primilor europeni.",
     "label": "2003 (secvență completă, fără lacune, în 2022)",
     "tags": [
      "genetică",
@@ -4163,7 +4198,7 @@
    "Menelik II",
    "Ethiopia"
   ],
-  "summary": "Emperor Menelik II's army, several times larger and largely armed with modern rifles, routs an invading Italian force of about 17,700 near Adwa in northern Ethiopia. Italy had claimed a protectorate through a disputed treaty.",
+  "summary": "Emperor Menelik II's army, several times larger and largely armed with modern rifles, routs an invading Italian force of roughly 15,000–18,000 near Adwa in northern Ethiopia. Italy had claimed a protectorate through a disputed treaty.",
   "clue": "Emperor Menelik II and Empress Taytu's army crushes a European invasion in 1896, keeping their country free.",
   "significance": "One of the most decisive defeats of a European army in Africa: Italy recognised Ethiopian independence that October. Ethiopia became a symbol of African freedom, and its green, yellow and red inspired the flags of many later African states.",
   "connections": [
@@ -4198,7 +4233,7 @@
     "title": "Etiopia învinge Italia la Adwa",
     "short": "Bătălia de la Adwa",
     "label": "1 martie 1896",
-    "summary": "Armata împăratului Menelik al II-lea, de câteva ori mai numeroasă și dotată în mare parte cu puști moderne, zdrobește o forță de invazie italiană de circa 17.700 de oameni lângă Adwa, în nordul Etiopiei. Italia pretindea un protectorat pe baza unui tratat disputat.",
+    "summary": "Armata împăratului Menelik al II-lea, de câteva ori mai numeroasă și dotată în mare parte cu puști moderne, zdrobește o forță de invazie italiană de circa 15.000–18.000 de oameni lângă Adwa, în nordul Etiopiei. Italia pretindea un protectorat pe baza unui tratat disputat.",
     "clue": "Armata împăratului Menelik al II-lea și a împărătesei Taytu zdrobește o invazie europeană în 1896, păstrându-și țara liberă.",
     "significance": "Una dintre cele mai decisive înfrângeri ale unei armate europene în Africa: în octombrie același an, Italia a recunoscut independența Etiopiei. Etiopia a devenit un simbol al libertății africane, iar culorile sale, verde, galben și roșu, au inspirat steagurile multor state africane de mai târziu.",
     "tags": [
@@ -4601,7 +4636,7 @@
     "title": "Brasília, o capitală construită de la zero",
     "short": "Brasília",
     "label": "21 aprilie 1960",
-    "summary": "Brazilia își inaugurează noua capitală pe platoul central slab populat, construită în mai puțin de patru ani. Planul lui Lúcio Costa, în formă de pasăre sau de avion, este umplut cu clădirile moderniste ale lui Oscar Niemeyer, precum turnurile gemene și cupolele Congresului Național.",
+    "summary": "Brazilia își inaugurează noua capitală pe platoul central slab populat, construită în mai puțin de patru ani. Pe planul lui Lúcio Costa, în formă de pasăre sau de avion, se înalță clădirile moderniste ale lui Oscar Niemeyer, precum turnurile gemene și cupolele Congresului Național.",
     "clue": "Un președinte promite „cincizeci de ani în cinci”, iar un oraș în formă de pasăre se înalță pe un platou îndepărtat din America de Sud.",
     "significance": "Mutarea sediului guvernului de la Rio de Janeiro spre centrul țării, obiectiv înscris încă în Constituția din 1891, urmărea dezvoltarea vastului interior al Braziliei. Reper al urbanismului modernist și sit al patrimoniului mondial din 1987, orașul este criticat și pentru că a fost gândit pentru mașini, nu pentru oameni.",
     "tags": [
@@ -5134,6 +5169,11 @@
     "title": "The map that changed the world",
     "publisher": "BBC News Magazine",
     "url": "https://news.bbc.co.uk/2/hi/uk_news/magazine/8328878.stm"
+   },
+   {
+    "publisher": "Library of Congress (2003)",
+    "title": "Library of Congress completes purchase of the Waldseemüller map",
+    "url": "https://www.loc.gov/item/prn-03-110/"
    }
   ],
   "art": "world-map",
@@ -5752,7 +5792,7 @@
    "J. Robert Oppenheimer",
    "New Mexico"
   ],
-  "summary": "At 5:29 a.m. in the New Mexico desert, Manhattan Project scientists led by J. Robert Oppenheimer detonate a plutonium implosion device, the 'Gadget'. Its blast, equal to roughly 20,000 tonnes of TNT, proves the design dropped on Nagasaki on 9 August.",
+  "summary": "At 5:29 a.m. in the New Mexico desert, Manhattan Project scientists led by J. Robert Oppenheimer detonate a plutonium implosion device, the 'Gadget'. Its blast, equal to about 25,000 tonnes of TNT by a recent reanalysis, proves the design dropped on Nagasaki on 9 August.",
   "clue": "Before dawn in the Jornada del Muerto desert, a plutonium device nicknamed 'the Gadget' turns the sand to green glass.",
   "significance": "It opened the nuclear age: within weeks atomic bombs destroyed Hiroshima and Nagasaki, and a nuclear arms race followed. Fallout drifted over nearby communities, who were neither warned nor evacuated.",
   "connections": [
@@ -5785,6 +5825,11 @@
     "title": "The Trinity Test",
     "publisher": "atomicarchive.com",
     "url": "https://www.atomicarchive.com/history/manhattan-project/p5s5.html"
+   },
+   {
+    "publisher": "Los Alamos National Laboratory",
+    "title": "Trinity by the numbers: the revised yield",
+    "url": "https://www.lanl.gov/media/publications/1663/0922-revising-trinity"
    }
   ],
   "art": "mushroom-cloud",
@@ -5793,7 +5838,7 @@
     "title": "Trinity, primul test al bombei atomice",
     "short": "Testul Trinity",
     "label": "16 iulie 1945",
-    "summary": "La 5:29 dimineața, în deșertul din New Mexico, oamenii de știință ai Proiectului Manhattan conduși de J. Robert Oppenheimer detonează un dispozitiv cu plutoniu prin implozie, „Gadget”. Explozia, echivalentă cu aproximativ 20.000 de tone de TNT, confirmă proiectul bombei lansate asupra orașului Nagasaki pe 9 august.",
+    "summary": "La 5:29 dimineața, în deșertul din New Mexico, oamenii de știință ai Proiectului Manhattan conduși de J. Robert Oppenheimer detonează un dispozitiv cu plutoniu prin implozie, „Gadget”. Explozia, echivalentă, potrivit unei reanalize recente, cu circa 25.000 de tone de TNT, confirmă proiectul bombei lansate asupra orașului Nagasaki pe 9 august.",
     "clue": "Înainte de zori, în deșertul Jornada del Muerto, un dispozitiv cu plutoniu poreclit „Gadget” transformă nisipul în sticlă verde.",
     "significance": "A deschis era nucleară: în câteva săptămâni, bombele atomice au distrus Hiroshima și Nagasaki, iar apoi a urmat cursa înarmărilor nucleare. Precipitațiile radioactive s-au abătut asupra comunităților din apropiere, care nu au fost nici avertizate, nici evacuate.",
     "tags": [
@@ -7369,7 +7414,7 @@
   ],
   "summary": "Werner Heisenberg (1925) and Erwin Schrödinger (1926) create two equivalent versions of a new mechanics of atoms, building on Planck, Einstein and Bohr. With Max Born's probabilities and Heisenberg's uncertainty principle (1927), chance becomes fundamental to physics.",
   "clue": "A theory in which an electron has no exact position and speed at once, prompting Einstein's objection that God 'does not throw dice'.",
-  "significance": "The most precisely tested theory in science, it explains chemistry, lasers and semiconductors. Without it there would be no transistor, microchip or MRI scanner.",
+  "significance": "One of the most precisely tested theories in science, it explains chemistry, lasers and semiconductors. Without it there would be no transistor, microchip or MRI scanner.",
   "connections": [
    {
     "id": "rutherford-nucleus",
@@ -7410,7 +7455,7 @@
     "label": "1925–1927",
     "summary": "Werner Heisenberg (1925) și Erwin Schrödinger (1926) creează două versiuni echivalente ale unei noi mecanici a atomilor, pornind de la Planck, Einstein și Bohr. Odată cu probabilitățile lui Max Born și principiul incertitudinii al lui Heisenberg (1927), hazardul devine fundamental în fizică.",
     "clue": "O teorie în care un electron nu are în același timp o poziție și o viteză exacte, ceea ce îl face pe Einstein să obiecteze că Dumnezeu „nu joacă zaruri”.",
-    "significance": "Cea mai precis verificată teorie din știință explică chimia, laserele și semiconductorii. Fără ea nu ar exista tranzistorul, microcipul sau aparatul RMN.",
+    "significance": "Una dintre cele mai precis verificate teorii din știință, explică chimia, laserele și semiconductorii. Fără ea nu ar exista tranzistorul, microcipul sau aparatul RMN.",
     "tags": [
      "fizică",
      "teoria cuantică",
@@ -7810,7 +7855,7 @@
     "title": "„Revoluția verde”",
     "short": "Revoluția verde",
     "label": "anii 1960",
-    "summary": "Grâul cu randament mare și pai scurt creat în Mexic de Norman Borlaug și „orezul-minune” IR8 al IRRI se răspândesc în Asia împreună cu irigațiile și îngrășămintele; în India, schimbarea este susținută de M. S. Swaminathan. Recolta de grâu a Indiei aproape se dublează între 1965 și 1972.",
+    "summary": "Grâul cu randament mare și pai scurt creat în Mexic de Norman Borlaug și „orezul-minune” IR8 al IRRI se răspândesc în Asia împreună cu irigațiile și îngrășămintele; în India, schimbarea este susținută de M. S. Swaminathan. Recolta de grâu a Indiei se dublează aproximativ între 1965 și 1972.",
     "clue": "Grâul pitic creat în Mexic ajută India să treacă, în doar un deceniu, de la teama de foamete la autosuficiența în cereale.",
     "significance": "Este creditată cu evitarea foametei în masă, într-o perioadă în care populația creștea rapid; Borlaug a primit Premiul Nobel pentru Pace în 1970. Criticii semnalează consumul mare de apă și substanțe chimice, scăderea diversității culturilor și beneficiile inegale pentru micii fermieri.",
     "tags": [
@@ -9077,7 +9122,7 @@
   ],
   "summary": "Engineer Aurel Vlaicu makes the first flight of his monoplane, built at the Army Arsenal in Bucharest, over Cotroceni. In 1912 he wins prizes at an international air meeting at Aspern, near Vienna.",
   "clue": "A Transylvanian engineer's arrow-shaped plane, built in an army workshop, takes to the air over a Bucharest airfield.",
-  "significance": "A founding moment of Romanian aviation; 17 June is Romania's National Aviation Day. Vlaicu died in 1913 trying to fly across the Carpathians.",
+  "significance": "A founding moment of Romanian aviation: from 1964 to 2004, 17 June was also marked as Aviation Day in its honour. Vlaicu died in 1913 trying to fly across the Carpathians.",
   "connections": [
    {
     "id": "wright-flyer",
@@ -9108,6 +9153,11 @@
     "title": "Aurel Vlaicu",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Aurel_Vlaicu"
+   },
+   {
+    "publisher": "Muzeul Municipiului București",
+    "title": "Orașul contemporan: Ziua Aviației Române",
+    "url": "https://muzeulbucurestiului.ro/orasul-contemporan-ziua-aviatiei-romane-istoric-si-actualitate/"
    }
   ],
   "art": "vlaicu-plane",
@@ -9118,7 +9168,7 @@
     "label": "17 iunie 1910",
     "summary": "Inginerul Aurel Vlaicu face primul zbor cu monoplanul său, construit la Arsenalul Armatei din București, deasupra câmpului de la Cotroceni. În 1912 câștigă premii la un miting aviatic internațional la Aspern, lângă Viena.",
     "clue": "Aparatul în formă de săgeată al unui inginer transilvănean, construit într-un atelier al armatei, se înalță deasupra unui aerodrom bucureștean.",
-    "significance": "Un moment fondator al aviației românești; 17 iunie este Ziua Aviației Române. Vlaicu a murit în 1913, încercând să treacă Carpații în zbor.",
+    "significance": "Un moment fondator al aviației românești: între 1964 și 2004, ziua de 17 iunie a fost marcată și ca Zi a Aviației în amintirea lui. Vlaicu a murit în 1913, încercând să treacă Carpații în zbor.",
     "tags": [
      "aviație",
      "Cotroceni",
@@ -9925,7 +9975,7 @@
     "short": "Deep Blue",
     "label": "11 mai 1997",
     "summary": "Într-o revanșă de șase partide la New York, calculatorul Deep Blue al IBM îl învinge pe campionul mondial de șah Garry Kasparov cu 3½–2½, câștigând ultima partidă pe 11 mai 1997. A fost primul meci pierdut de un campion mondial en titre în fața unui calculator, în condiții standard de turneu.",
-    "clue": "Un supercalculator construit special, care cântărește circa 200 de milioane de poziții pe secundă, își ia revanșa pentru înfrângerea din 1996 în fața campionului en titre.",
+    "clue": "Un supercalculator construit special, care evaluează circa 200 de milioane de poziții pe secundă, își ia revanșa pentru înfrângerea din 1996 în fața campionului en titre.",
     "significance": "Șahul fusese multă vreme considerat un vârf al intelectului uman, așa că rezultatul a devenit un simbol al mașinilor care îi depășesc pe oameni la anumite sarcini mentale. Totuși, mașina se baza pe căutare prin forță brută și pe reguli scrise de oameni, nu pe învățare.",
     "tags": [
      "inteligență artificială",
