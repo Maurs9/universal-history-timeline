@@ -2228,6 +2228,340 @@
   }
  },
  {
+  "id": "united-nations",
+  "title": "The United Nations",
+  "short": "United Nations",
+  "icon": "🇺🇳",
+  "date": {
+   "year": 1945
+  },
+  "label": "1945",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "US",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "UN Charter",
+   "peace",
+   "diplomacy",
+   "Security Council"
+  ],
+  "summary": "Delegates of 50 nations sign the Charter of the United Nations in San Francisco on 26 June 1945, and it comes into force on 24 October. Its aim is to prevent another world war; five powers get permanent seats and a veto in the Security Council.",
+  "clue": "Before the last war is even over, fifty countries sign a charter meant to prevent the next.",
+  "significance": "It became the main forum where almost every state talks to the others, with agencies for health, children, refugees and culture, and peacekeeping missions. The veto has often blocked it when great powers are involved. From 51 founding members it has grown to include almost every state in the world.",
+  "connections": [
+   {
+    "id": "ww2",
+    "rel": "caused_by",
+    "note": "The wartime alliance turned into a permanent organisation.",
+    "note_ro": "Alianța din timpul războiului s-a transformat într-o organizație permanentă."
+   },
+   {
+    "id": "udhr",
+    "rel": "led_to",
+    "note": "Three years later its General Assembly adopted the Universal Declaration.",
+    "note_ro": "Trei ani mai târziu, Adunarea Generală a adoptat Declarația Universală."
+   },
+   {
+    "id": "congress-vienna",
+    "rel": "related",
+    "note": "Another attempt by victors to keep the peace by regular consultation.",
+    "note_ro": "O altă încercare a învingătorilor de a păstra pacea prin consultări regulate."
+   }
+  ],
+  "sources": [
+   {
+    "title": "U.N. Charter signed",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/this-day-in-history/june-26/u-n-charter-signed"
+   },
+   {
+    "title": "Founding members of the United Nations",
+    "publisher": "UN Dag Hammarskjöld Library",
+    "url": "https://research.un.org/en/unmembers/founders"
+   }
+  ],
+  "art": "olive-globe",
+  "i18n": {
+   "ro": {
+    "title": "Organizația Națiunilor Unite",
+    "short": "ONU",
+    "label": "1945",
+    "summary": "Delegații a 50 de națiuni semnează la San Francisco, la 26 iunie 1945, Carta Organizației Națiunilor Unite, care intră în vigoare la 24 octombrie. Scopul ei este să prevină un nou război mondial; cinci puteri primesc locuri permanente și drept de veto în Consiliul de Securitate.",
+    "clue": "Înainte ca ultimul război să se termine de tot, cincizeci de țări semnează o cartă menită să-l prevină pe următorul.",
+    "significance": "A devenit principalul loc în care aproape toate statele vorbesc între ele, cu agenții pentru sănătate, copii, refugiați și cultură și cu misiuni de menținere a păcii. Dreptul de veto a blocat-o adesea când sunt implicate marile puteri. De la 51 de membri fondatori, a ajuns să cuprindă aproape toate statele lumii.",
+    "tags": [
+     "Carta ONU",
+     "pace",
+     "diplomație",
+     "Consiliul de Securitate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "collectivisation-romania",
+  "title": "Collectivisation in Romania",
+  "short": "Collectivisation",
+  "icon": "🚜",
+  "date": {
+   "year": 1949
+  },
+  "end": {
+   "year": 1962
+  },
+  "label": "1949–1962",
+  "domains": [
+   "geography",
+   "wars"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "farming",
+   "economy",
+   "rights"
+  ],
+  "tags": [
+   "agriculture",
+   "communism",
+   "peasants",
+   "coercion"
+  ],
+  "summary": "In March 1949 the communist government announces that peasant farms will be merged into collective farms on the Soviet model. Over thirteen years, pressure, quotas, arrests and deportations force most peasants to give up their land; in 1962 the campaign is declared complete.",
+  "clue": "Over thirteen years, peasants are pushed to sign away their own fields.",
+  "significance": "It ended family farming as the basis of village life and drove many people to the towns and factories. Peasants resisted, sometimes with open revolts that were crushed, and many thousands were arrested. After 1989 the land was returned, often in small, scattered plots that still shape Romanian agriculture.",
+  "connections": [
+   {
+    "id": "romania-republic-1947",
+    "rel": "caused_by",
+    "note": "With the monarchy gone, the communists could remake the countryside.",
+    "note_ro": "După înlăturarea monarhiei, comuniștii au putut remodela satul."
+   },
+   {
+    "id": "neolithic-revolution",
+    "rel": "related",
+    "note": "Farming households had been the basis of village life for thousands of years.",
+    "note_ro": "Gospodăriile agricole fuseseră temelia vieții satului de mii de ani."
+   },
+   {
+    "id": "romanian-revolution",
+    "rel": "related",
+    "note": "Land restitution was among the first changes after 1989.",
+    "note_ro": "Restituirea pământului a fost printre primele schimbări de după 1989."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Collectivization in Romania",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Collectivization_in_Romania"
+   },
+   {
+    "title": "Războiul colectivizării",
+    "publisher": "Adevărul",
+    "url": "https://adevarul.ro/stil-de-viata/cultura/razboiul-colectivizarii-cum-au-confiscat-1578148.html"
+   }
+  ],
+  "art": "tractor-field",
+  "i18n": {
+   "ro": {
+    "title": "Colectivizarea agriculturii în România",
+    "short": "Colectivizarea",
+    "label": "1949–1962",
+    "summary": "În martie 1949, guvernul comunist anunță că gospodăriile țărănești vor fi comasate în gospodării colective, după model sovietic. Timp de treisprezece ani, presiunile, cotele obligatorii, arestările și deportările îi silesc pe cei mai mulți țărani să renunțe la pământ; în 1962, campania este declarată încheiată.",
+    "clue": "Vreme de treisprezece ani, țăranii sunt împinși să-și cedeze propriile ogoare.",
+    "significance": "A pus capăt gospodăriei familiale ca temelie a vieții satului și i-a împins pe mulți spre orașe și fabrici. Țăranii au rezistat, uneori prin răscoale deschise, reprimate, iar multe mii au fost arestați. După 1989 pământul a fost restituit, adesea în parcele mici și risipite, care încă marchează agricultura românească.",
+    "tags": [
+     "agricultură",
+     "comunism",
+     "țărani",
+     "constrângere"
+    ]
+   }
+  }
+ },
+ {
+  "id": "things-fall-apart",
+  "title": "Things Fall Apart",
+  "short": "Things Fall Apart",
+  "icon": "📗",
+  "date": {
+   "year": 1958
+  },
+  "label": "1958",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "NG",
+   "africa"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "arts",
+   "rights"
+  ],
+  "tags": [
+   "Achebe",
+   "Nigeria",
+   "novel",
+   "colonialism"
+  ],
+  "summary": "The Nigerian writer Chinua Achebe publishes a novel about Okonkwo, a proud man in an Igbo village, as British missionaries and officials arrive. It tells colonisation from the side of those who were colonised, in English shaped by Igbo proverbs.",
+  "clue": "A novel shows a village's world from inside just as outsiders arrive to change it.",
+  "significance": "It answered European novels that had shown Africans as a backdrop without history or voices. It has sold more than 20 million copies, been translated into dozens of languages and is taught worldwide, and it opened the way for a generation of African writing in English.",
+  "connections": [
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "The novel is set in the years when Europe was carving up Africa.",
+    "note_ro": "Acțiunea se petrece în anii în care Europa își împărțea Africa."
+   },
+   {
+    "id": "year-of-africa",
+    "rel": "related",
+    "note": "It appeared as African countries were about to become independent.",
+    "note_ro": "A apărut când țările africane erau pe cale să devină independente."
+   },
+   {
+    "id": "don-quixote",
+    "rel": "related",
+    "note": "The novel form, born in Europe, is turned to tell another world's story.",
+    "note_ro": "Romanul, forma născută în Europa, ajunge să spună povestea altei lumi."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Things Fall Apart",
+    "publisher": "Penguin Random House",
+    "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/"
+   },
+   {
+    "title": "Things Fall Apart turns 60",
+    "publisher": "Mail & Guardian",
+    "url": "https://mg.co.za/friday/2018-10-05-things-fall-apart-turns-60/"
+   }
+  ],
+  "art": "cracked-pot",
+  "i18n": {
+   "ro": {
+    "title": "O lume se destramă",
+    "short": "O lume se destramă",
+    "label": "1958",
+    "summary": "Scriitorul nigerian Chinua Achebe publică un roman despre Okonkwo, un om mândru dintr-un sat igbo, în vremea sosirii misionarilor și funcționarilor britanici. Romanul povestește colonizarea din partea celor colonizați, într-o engleză modelată de proverbele igbo.",
+    "clue": "Un roman arată din interior lumea unui sat chiar când sosesc străinii care o vor schimba.",
+    "significance": "A fost un răspuns la romanele europene care îi arătau pe africani ca pe un decor fără istorie și fără voce. S-a vândut în peste 20 de milioane de exemplare, a fost tradus în zeci de limbi și se studiază în toată lumea, deschizând drumul unei generații de literatură africană în engleză.",
+    "tags": [
+     "Achebe",
+     "Nigeria",
+     "roman",
+     "colonialism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "year-of-africa",
+  "title": "The Year of Africa",
+  "short": "Year of Africa",
+  "icon": "🌍",
+  "date": {
+   "year": 1960
+  },
+  "label": "1960",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "africa",
+   "NG",
+   "CD",
+   "SN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "independence",
+   "decolonisation",
+   "Africa",
+   "Congo"
+  ],
+  "summary": "In a single year seventeen African countries become independent, most of them former French colonies, along with Nigeria, the Belgian Congo and Somalia. In December the UN General Assembly declares that colonialism must be brought to a speedy end.",
+  "clue": "In twelve months, seventeen new flags appear on one continent.",
+  "significance": "African states became a large voting bloc at the United Nations and changed its priorities. Independence did not end outside influence: the Congo fell into crisis within weeks, and many borders drawn by colonial powers remained.",
+  "connections": [
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "Most of the borders drawn after 1884 survived independence.",
+    "note_ro": "Cele mai multe granițe trasate după 1884 au supraviețuit independenței."
+   },
+   {
+    "id": "ghana-independence",
+    "rel": "caused_by",
+    "note": "Ghana's freedom in 1957 showed what could be done.",
+    "note_ro": "Libertatea obținută de Ghana în 1957 arătase că se poate."
+   },
+   {
+    "id": "united-nations",
+    "rel": "related",
+    "note": "The new states reshaped the General Assembly.",
+    "note_ro": "Noile state au schimbat fața Adunării Generale."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Africa's year of independence",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/africas-year-independence"
+   },
+   {
+    "title": "The wind of change that transformed a continent",
+    "publisher": "UN Africa Renewal",
+    "url": "https://africarenewal.un.org/en/magazine/wind-change-transformed-continent"
+   },
+   {
+    "title": "Year of Africa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Year_of_Africa"
+   }
+  ],
+  "art": "africa-stars",
+  "i18n": {
+   "ro": {
+    "title": "Anul Africii",
+    "short": "Anul Africii",
+    "label": "1960",
+    "summary": "Într-un singur an, șaptesprezece țări africane devin independente, cele mai multe foste colonii franceze, alături de Nigeria, Congo Belgian și Somalia. În decembrie, Adunarea Generală a ONU declară că trebuie pus capăt grabnic colonialismului.",
+    "clue": "În douăsprezece luni, pe un singur continent apar șaptesprezece steaguri noi.",
+    "significance": "Statele africane au devenit un bloc important de voturi la ONU și i-au schimbat prioritățile. Independența nu a pus capăt influențelor din afară: Congo a intrat în criză în câteva săptămâni, iar multe granițe trasate de puterile coloniale au rămas.",
+    "tags": [
+     "independență",
+     "decolonizare",
+     "Africa",
+     "Congo"
+    ]
+   }
+  }
+ },
+ {
   "id": "cuban-missile-crisis",
   "title": "The Cuban Missile Crisis",
   "short": "Cuban Missile Crisis",
@@ -2304,6 +2638,93 @@
      "arme nucleare",
      "Kennedy",
      "Hrușciov"
+    ]
+   }
+  }
+ },
+ {
+  "id": "march-on-washington",
+  "title": "The US civil rights movement",
+  "short": "Civil rights march",
+  "icon": "✊",
+  "date": {
+   "year": 1963
+  },
+  "end": {
+   "year": 1965
+  },
+  "label": "1963–1965",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights"
+  ],
+  "tags": [
+   "Martin Luther King",
+   "segregation",
+   "voting rights",
+   "protest"
+  ],
+  "summary": "On 28 August 1963 about 250,000 people march on Washington for jobs and freedom, and Martin Luther King Jr. tells them 'I have a dream'. Within two years Congress passes the Civil Rights Act (1964) and the Voting Rights Act (1965).",
+  "clue": "A quarter of a million people gather before a memorial, and a preacher speaks of a dream.",
+  "significance": "The two laws outlawed segregation in public places and discrimination in employment, and removed barriers that had kept most Black Southerners from voting. They came after years of boycotts, sit-ins and violence against activists, and did not end economic or racial inequality.",
+  "connections": [
+   {
+    "id": "us-civil-war",
+    "rel": "caused_by",
+    "note": "A century after abolition, the promise of equal citizenship was still unkept.",
+    "note_ro": "La un secol după abolire, promisiunea cetățeniei egale rămânea neîmplinită."
+   },
+   {
+    "id": "indian-independence",
+    "rel": "related",
+    "note": "King drew on Gandhi's method of nonviolent protest.",
+    "note_ro": "King s-a inspirat din metoda protestului nonviolent a lui Gandhi."
+   },
+   {
+    "id": "mandela",
+    "rel": "related",
+    "note": "South Africa's struggle against apartheid faced a similar question of equal rights.",
+    "note_ro": "Lupta Africii de Sud împotriva apartheidului punea o întrebare asemănătoare despre drepturi egale."
+   }
+  ],
+  "sources": [
+   {
+    "title": "March on Washington for Jobs and Freedom",
+    "publisher": "National Park Service",
+    "url": "https://www.nps.gov/articles/march-on-washington.htm"
+   },
+   {
+    "title": "50th anniversary of the March on Washington",
+    "publisher": "US National Archives",
+    "url": "https://www.archives.gov/press/press-releases/2013/nr13-125.html"
+   },
+   {
+    "title": "The Civil Rights Act and the Voting Rights Act",
+    "publisher": "USHistory.org",
+    "url": "https://ushistory.org/US/54e.asp"
+   }
+  ],
+  "art": "placards",
+  "i18n": {
+   "ro": {
+    "title": "Mișcarea pentru drepturi civile din SUA",
+    "short": "Drepturi civile în SUA",
+    "label": "1963–1965",
+    "summary": "La 28 august 1963, circa 250.000 de oameni mărșăluiesc la Washington pentru locuri de muncă și libertate, iar Martin Luther King Jr. le spune „Am un vis”. În doi ani, Congresul adoptă Legea drepturilor civile (1964) și Legea dreptului de vot (1965).",
+    "clue": "Un sfert de milion de oameni se adună în fața unui memorial, iar un pastor vorbește despre un vis.",
+    "significance": "Cele două legi au interzis segregarea în locurile publice și discriminarea la angajare și au înlăturat piedicile care îi țineau pe cei mai mulți afro-americani din Sud departe de vot. Au venit după ani de boicoturi, ocupări pașnice și violențe împotriva activiștilor și nu au pus capăt inegalităților economice sau rasiale.",
+    "tags": [
+     "Martin Luther King",
+     "segregare",
+     "drept de vot",
+     "protest"
     ]
    }
   }
@@ -2576,6 +2997,12 @@
     "note_ro": "Lumea promisese în 1948 să prevină și să pedepsească genocidul."
    },
    {
+    "id": "united-nations",
+    "rel": "related",
+    "note": "The UN's failure to act led to deep criticism and reforms.",
+    "note_ro": "Pasivitatea ONU a atras critici aspre și reforme."
+   },
+   {
     "id": "radio-broadcasting",
     "rel": "related",
     "note": "A private radio station spread hatred against the Tutsi.",
@@ -2659,6 +3086,12 @@
     "rel": "related",
     "note": "Romania's NATO membership put the alliance's border next to the war.",
     "note_ro": "Apartenența României la NATO a adus granița alianței lângă război."
+   },
+   {
+    "id": "united-nations",
+    "rel": "related",
+    "note": "The General Assembly condemned the invasion; Russia's veto blocked the Security Council.",
+    "note_ro": "Adunarea Generală a condamnat invazia; vetoul Rusiei a blocat Consiliul de Securitate."
    }
   ],
   "sources": [
@@ -2692,6 +3125,232 @@
      "Rusia",
      "război",
      "suveranitate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "gagarin",
+  "title": "Gagarin orbits the Earth",
+  "short": "Gagarin in space",
+  "icon": "🚀",
+  "date": {
+   "year": 1961
+  },
+  "label": "12 April 1961",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "KZ",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "space",
+   "exploration",
+   "technology"
+  ],
+  "tags": [
+   "Vostok",
+   "cosmonaut",
+   "space race",
+   "Soviet Union"
+  ],
+  "summary": "On 12 April 1961 the Soviet cosmonaut Yuri Gagarin, aged 27, circles the Earth once in the Vostok 1 capsule and lands safely. The whole flight lasts 108 minutes.",
+  "clue": "A 27-year-old pilot goes all the way round the world in less than two hours.",
+  "significance": "It showed that a human being could survive launch, weightlessness and return. It was a triumph for the Soviet Union in its rivalry with the United States, which answered weeks later by setting the goal of landing a man on the Moon.",
+  "connections": [
+   {
+    "id": "sputnik",
+    "rel": "caused_by",
+    "note": "The rocket that had launched a satellite could now carry a person.",
+    "note_ro": "Racheta care lansase un satelit putea acum duce un om."
+   },
+   {
+    "id": "apollo-11",
+    "rel": "led_to",
+    "note": "The American answer was to aim for the Moon.",
+    "note_ro": "Răspunsul american a fost să țintească Luna."
+   }
+  ],
+  "sources": [
+   {
+    "title": "April 1961: the first human entered space",
+    "publisher": "NASA",
+    "url": "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/"
+   },
+   {
+    "title": "First human orbits Earth",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/first-human-orbits-earth"
+   }
+  ],
+  "art": "vostok-orbit",
+  "i18n": {
+   "ro": {
+    "title": "Gagarin pe orbita Pământului",
+    "short": "Gagarin în spațiu",
+    "label": "12 aprilie 1961",
+    "summary": "La 12 aprilie 1961, cosmonautul sovietic Iuri Gagarin, în vârstă de 27 de ani, face un ocol al Pământului în capsula Vostok 1 și aterizează cu bine. Tot zborul durează 108 minute.",
+    "clue": "Un pilot de 27 de ani ocolește toată planeta în mai puțin de două ore.",
+    "significance": "A arătat că un om poate supraviețui lansării, imponderabilității și întoarcerii. A fost un triumf al Uniunii Sovietice în rivalitatea cu Statele Unite, care au răspuns după câteva săptămâni, fixându-și ținta de a duce un om pe Lună.",
+    "tags": [
+     "Vostok",
+     "cosmonaut",
+     "cursa spațială",
+     "Uniunea Sovietică"
+    ]
+   }
+  }
+ },
+ {
+  "id": "iranian-revolution",
+  "title": "The Iranian Revolution",
+  "short": "Iranian Revolution",
+  "icon": "👑",
+  "date": {
+   "year": 1978
+  },
+  "end": {
+   "year": 1979
+  },
+  "label": "1978–1979",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "IR"
+  ],
+  "scope": "global",
+  "topics": [
+   "states",
+   "religion"
+  ],
+  "tags": [
+   "Khomeini",
+   "Shah",
+   "Islamic Republic",
+   "protest"
+  ],
+  "summary": "After a year of mass protests and strikes, Shah Mohammad Reza Pahlavi leaves Iran in January 1979. Ayatollah Khomeini returns from exile in February, and a referendum held at the turn of April approves an Islamic Republic.",
+  "clue": "A monarch with a strong army flies abroad, and an elderly cleric comes home to crowds.",
+  "significance": "It replaced a monarchy allied with the United States with a republic in which a senior cleric has the final word. It was followed by a break with Washington and a long war with Iraq, and it encouraged political Islam far beyond Iran. Many who had marched for freedom, women among them, soon faced new restrictions and repression.",
+  "connections": [
+   {
+    "id": "persian-oil-1908",
+    "rel": "related",
+    "note": "Control of Iran's oil had fed resentment of foreign influence for decades.",
+    "note_ro": "Controlul asupra petrolului iranian alimentase decenii la rând resentimentul față de influența străină."
+   },
+   {
+    "id": "hijra",
+    "rel": "related",
+    "note": "The new state claims its authority from the religion whose calendar begins with the Hijra.",
+    "note_ro": "Noul stat își revendică autoritatea din religia al cărei calendar începe cu Hegira."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Iranian revolution: a timeline of events",
+    "publisher": "Brookings Institution",
+    "url": "https://www.brookings.edu/articles/the-iranian-revolution-a-timeline-of-events"
+   },
+   {
+    "title": "Iran becomes an Islamic Republic",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/politics-and-government/iran-becomes-islamic-republic"
+   }
+  ],
+  "art": "crown-fallen",
+  "i18n": {
+   "ro": {
+    "title": "Revoluția iraniană",
+    "short": "Revoluția iraniană",
+    "label": "1978–1979",
+    "summary": "După un an de proteste și greve de masă, șahul Mohammad Reza Pahlavi părăsește Iranul în ianuarie 1979. Ayatollahul Khomeini se întoarce din exil în februarie, iar un referendum organizat la cumpăna dintre martie și aprilie aprobă Republica Islamică.",
+    "clue": "Un monarh cu o armată puternică pleacă în străinătate, iar un cleric în vârstă este întâmpinat acasă de mulțimi.",
+    "significance": "A înlocuit o monarhie aliată cu Statele Unite cu o republică în care ultimul cuvânt îl are un cleric de rang înalt. Au urmat ruptura de Washington și un război lung cu Irakul, iar revoluția a încurajat islamul politic mult dincolo de Iran. Mulți dintre cei care mărșăluiseră pentru libertate, printre ei femei, s-au lovit curând de noi restricții și de represiune.",
+    "tags": [
+     "Khomeini",
+     "șah",
+     "Republica Islamică",
+     "protest"
+    ]
+   }
+  }
+ },
+ {
+  "id": "brasov-revolt",
+  "title": "The Brașov revolt",
+  "short": "Brașov revolt",
+  "icon": "✊",
+  "date": {
+   "year": 1987
+  },
+  "label": "15 November 1987",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights",
+   "states",
+   "economy"
+  ],
+  "tags": [
+   "workers",
+   "Ceaușescu",
+   "protest",
+   "Securitate"
+  ],
+  "summary": "On 15 November 1987 workers at the Red Flag lorry works in Brașov march to the county headquarters of the Communist Party, joined by townspeople, shouting against hunger, cold and Ceaușescu. The regime crushes the protest the same day; some 300 people are arrested and many beaten, and dozens are convicted and sent to work elsewhere.",
+  "clue": "Factory workers leave their shift angry about pay and bread, and end up shouting against the dictator.",
+  "significance": "It was one of the largest open protests against Ceaușescu's rule before 1989. The regime presented it as hooliganism to hide its political meaning. It showed how far shortages had worn away fear, two years before the revolution.",
+  "connections": [
+   {
+    "id": "romanian-revolution",
+    "rel": "led_to",
+    "note": "Two years later the anger that surfaced here spread across the country.",
+    "note_ro": "Doi ani mai târziu, furia izbucnită aici a cuprins toată țara."
+   },
+   {
+    "id": "romania-republic-1947",
+    "rel": "caused_by",
+    "note": "It was a revolt against the one-party state set up after the war.",
+    "note_ro": "A fost o revoltă împotriva statului cu partid unic instaurat după război."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Revolta muncitorilor de la Brașov",
+    "publisher": "Radio Europa Liberă",
+    "url": "https://romania.rferl.org/a/revolta-muncitori-brasov-/31564303.html"
+   },
+   {
+    "title": "Brașov rebellion",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bra%C8%99ov_rebellion"
+   }
+  ],
+  "art": "tampa-crowd",
+  "i18n": {
+   "ro": {
+    "title": "Revolta de la Brașov",
+    "short": "Revolta de la Brașov",
+    "label": "15 noiembrie 1987",
+    "summary": "La 15 noiembrie 1987, muncitorii de la uzina de autocamioane Steagul Roșu din Brașov pornesc spre sediul județean al Partidului Comunist, li se alătură locuitori ai orașului și strigă împotriva foamei, a frigului și a lui Ceaușescu. Regimul înăbușă protestul în aceeași zi; aproximativ 300 de oameni sunt arestați și mulți bătuți, iar zeci sunt condamnați și trimiși să muncească în alte locuri.",
+    "clue": "Niște muncitori pornesc nemulțumiți de salarii și de pâine și ajung să strige împotriva dictatorului.",
+    "significance": "A fost unul dintre cele mai mari proteste deschise împotriva regimului Ceaușescu dinainte de 1989. Puterea l-a prezentat drept huliganism, ca să-i ascundă sensul politic. A arătat cât de mult tociseră lipsurile frica, cu doi ani înainte de revoluție.",
+    "tags": [
+     "muncitori",
+     "Ceaușescu",
+     "protest",
+     "Securitate"
     ]
    }
   }
