@@ -771,8 +771,8 @@
    {
     "id": "homo-floresiensis",
     "rel": "related",
-    "note": "Flores 'hobbits' vanished soon after Sapiens reached the region, one of several lost cousins.",
-    "note_ro": "Hobbiții din Flores au dispărut curând după sosirea lui Sapiens, încă o rudă pierdută."
+    "note": "Flores 'hobbits' vanished about when Sapiens reached the region, one of several lost cousins; drought may have played a part.",
+    "note_ro": "Hobbiții din Flores au dispărut cam când Sapiens ajungea în regiune, încă o rudă pierdută; seceta ar fi putut juca și ea un rol."
    }
   ],
   "sources": [
@@ -795,6 +795,11 @@
     "publisher": "Smithsonian Magazine",
     "title": "A 67,800-year-old stencil may be the world’s oldest known rock art",
     "url": "https://www.smithsonianmag.com/smart-news/can-you-see-the-faded-outline-of-a-hand-archaeologists-say-this-67800-year-old-stencil-may-be-the-worlds-oldest-known-rock-art-180988054/"
+   },
+   {
+    "publisher": "University of Wollongong",
+    "title": "Severe drought linked to the decline of the hobbits 61,000 years ago",
+    "url": "https://www.uow.edu.au/media/2025/severe-drought-linked-to-the-decline-of-the-hobbits-61000-years-ago.php"
    }
   ],
   "art": "skull",
@@ -839,7 +844,7 @@
   ],
   "summary": "A jawbone from the 'Cave with Bones' in Romania's southwestern Carpathians is among the oldest modern human fossils in Europe. Its DNA reveals a Neanderthal ancestor only four to six generations back.",
   "clue": "A jawbone in a Carpathian cave carries the DNA of a Neanderthal great-great-grandparent.",
-  "significance": "Direct proof that incoming modern humans and Neanderthals interbred in Europe, which is part of why most people alive today carry some Neanderthal DNA.",
+  "significance": "Direct proof that incoming modern humans and Neanderthals were still interbreeding in Europe. This population left little trace in later Europeans; the Neanderthal DNA most people carry today comes mainly from earlier mixing.",
   "connections": [
    {
     "id": "chauvet",
@@ -858,6 +863,11 @@
     "publisher": "Wikipedia",
     "title": "Peștera cu Oase",
     "url": "https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase"
+   },
+   {
+    "publisher": "PubMed Central (Fu et al., 2015)",
+    "title": "An early modern human from Romania with a recent Neanderthal ancestor",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/4537386"
    }
   ],
   "art": "jaw",
@@ -867,7 +877,7 @@
     "short": "Peștera cu Oase",
     "summary": "O mandibulă din Peștera cu Oase, situată în Carpații din sud-vestul României, se numără printre cele mai vechi fosile de oameni moderni din Europa. ADN-ul său dezvăluie un strămoș neanderthalian cu doar patru până la șase generații în urmă.",
     "clue": "O mandibulă dintr-o grotă carpatică poartă ADN-ul unui stră-străbunic neanderthalian.",
-    "significance": "Dovadă directă că oamenii moderni nou-veniți s-au încrucișat cu neanderthalienii în Europa, ceea ce explică în parte de ce majoritatea oamenilor care trăiesc azi poartă puțin ADN neanderthalian.",
+    "significance": "Dovadă directă că oamenii moderni nou-veniți încă se încrucișau cu neanderthalienii în Europa. Această populație a lăsat puține urme la europenii de mai târziu; ADN-ul neanderthalian purtat azi de majoritatea oamenilor provine mai ales din încrucișări mai vechi.",
     "label": "acum c. 42.000–37.000 de ani",
     "tags": [
      "evoluția umană",
@@ -1182,7 +1192,7 @@
   ],
   "summary": "Farmers between the Carpathians and the Dnieper build some of Europe's largest prehistoric settlements, some with thousands of houses, and paint spiralling polychrome pottery.",
   "clue": "Spiral-painted pottery and 'mega-sites' of thousands of houses, between the Carpathians and the Dnieper.",
-  "significance": "Shows that very large communities existed in Neolithic Europe before the first Mesopotamian cities, which complicates simple stories about how urban life began.",
+  "significance": "Shows that very large communities existed in Neolithic Europe as early as the first Mesopotamian cities, or earlier, which complicates simple stories about how urban life began.",
   "connections": [
    {
     "id": "indo-european",
@@ -1207,6 +1217,11 @@
     "publisher": "Wikipedia (Romanian)",
     "title": "Cultura Cucuteni",
     "url": "https://ro.wikipedia.org/wiki/Cultura_Cucuteni"
+   },
+   {
+    "publisher": "National Museum of the History of Ukraine (Google Arts & Culture)",
+    "title": "The wonderland of the Cucuteni-Trypillia culture",
+    "url": "https://artsandculture.google.com/story/the-wonderland-of-the-cucuteni-trypillia-culture-national-museum-of-the-history-of-ukraine/MwWhDX1ENQSGog"
    }
   ],
   "art": "spiral-pot",
@@ -1216,7 +1231,7 @@
     "short": "Cucuteni",
     "summary": "Agricultorii dintre Carpați și Nipru construiesc unele dintre cele mai mari așezări preistorice din Europa, câteva cu mii de case, și pictează ceramică policromă decorată cu spirale.",
     "clue": "Ceramică pictată cu spirale și „mega-situri” cu mii de case, între Carpați și Nipru.",
-    "significance": "Arată că în Europa neolitică existau comunități foarte mari înaintea primelor orașe mesopotamiene, ceea ce complică explicațiile simple despre începuturile vieții urbane.",
+    "significance": "Arată că în Europa neolitică existau comunități foarte mari încă de pe vremea primelor orașe mesopotamiene sau chiar dinaintea lor, ceea ce complică explicațiile simple despre începuturile vieții urbane.",
     "label": "c. 5500–2750 î.Hr.",
     "tags": [
      "neolitic",
@@ -1254,7 +1269,7 @@
    "migration",
    "Yamnaya"
   ],
-  "summary": "Herders of the Pontic–Caspian steppe, the Yamnaya, spread west and east with wagons and horses. Most linguists link this movement to the spread of Proto-Indo-European.",
+  "summary": "Herders of the Pontic–Caspian steppe, the Yamnaya, spread west and east with wagons and herds; how much they already rode horses is debated. Most linguists link this movement to the spread of Proto-Indo-European.",
   "clue": "Herders with wagons on the steppe carry a language ancestral to English, Romanian, Hindi and Persian.",
   "significance": "Nearly half of humanity now speaks an Indo-European language. The family tree of these languages doubles as a map of ancient migrations.",
   "connections": [
@@ -1286,6 +1301,11 @@
     "publisher": "Wikipedia",
     "title": "Proto-Indo-Europeans",
     "url": "https://en.wikipedia.org/wiki/Proto-Indo-Europeans"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Yamnaya culture",
+    "url": "https://en.wikipedia.org/wiki/Yamnaya_culture"
    }
   ],
   "art": "speech",
@@ -1293,7 +1313,7 @@
    "ro": {
     "title": "Limbile indo-europene se răspândesc din stepă",
     "short": "Limbi indo-europene",
-    "summary": "Păstorii din stepa pontico-caspică, Yamnaya, se răspândesc spre vest și spre est cu căruțe și cai. Majoritatea lingviștilor leagă această migrație de răspândirea limbii proto-indo-europene.",
+    "summary": "Păstorii din stepa pontico-caspică, Yamnaya, se răspândesc spre vest și spre est cu căruțe și turme; cât de mult călăreau deja cai este disputat. Majoritatea lingviștilor leagă această migrație de răspândirea limbii proto-indo-europene.",
     "clue": "Păstori cu căruțe din stepă poartă o limbă din care descind engleza, româna, hindi și persana.",
     "significance": "Aproape jumătate din omenire vorbește azi o limbă indo-europeană. Arborele genealogic al acestor limbi este totodată o hartă a migrațiilor antice.",
     "label": "c. 3300–2500 î.Hr. (expansiunea Yamnaya)",
@@ -1796,7 +1816,7 @@
    "Axial Age",
    "education"
   ],
-  "summary": "A minor official in the state of Lu teaches that social harmony rests on virtuous rulers, ritual propriety, learning and respect within families.",
+  "summary": "A scholar who for a time held office in the state of Lu teaches that social harmony rests on virtuous rulers, ritual propriety, learning and respect within families.",
   "clue": "A teacher from the state of Lu whose sayings were gathered in the Analects.",
   "significance": "Confucian thought became the backbone of Chinese education and government for two thousand years and shaped Korea, Japan and Vietnam. It belongs to the 'Axial Age' alongside the Buddha and the Greek philosophers.",
   "connections": [
@@ -1829,7 +1849,7 @@
    "ro": {
     "title": "Confucius predă în Lu",
     "short": "Confucius",
-    "summary": "Un funcționar mărunt din statul Lu predă învățătura potrivit căreia armonia socială se sprijină pe conducători virtuoși, pe respectarea ritualurilor, pe studiu și pe respectul din sânul familiei.",
+    "summary": "Un cărturar care a fost un timp dregător în statul Lu predă învățătura potrivit căreia armonia socială se sprijină pe conducători virtuoși, pe respectarea ritualurilor, pe studiu și pe respectul din sânul familiei.",
     "clue": "Un învățător din statul Lu ale cărui spuse au fost adunate în Analecte.",
     "significance": "Gândirea confucianistă a devenit coloana vertebrală a educației și guvernării chineze timp de două mii de ani și a modelat Coreea, Japonia și Vietnamul. Face parte din „Epoca Axială”, alături de Buddha și de filozofii greci.",
     "label": "551–479 î.Hr.",
@@ -2082,8 +2102,8 @@
    {
     "id": "neacsu-letter",
     "rel": "led_to",
-    "note": "Roman conquest Latinised Dacia, origin of the Romanian language Neacșu wrote.",
-    "note_ro": "Cucerirea romană a latinizat Dacia, de unde provine limba română în care scria Neacșu."
+    "note": "Roman rule began Dacia's Latinisation, which most Romanian historians see as the root of Neacșu's language.",
+    "note_ro": "Stăpânirea romană a început latinizarea Daciei, în care istoricii români văd de regulă rădăcina limbii lui Neacșu."
    }
   ],
   "sources": [
@@ -2149,7 +2169,7 @@
    "late antiquity"
   ],
   "summary": "The Germanic general Odoacer deposes Romulus Augustulus, usually counted as the last emperor in the West. The eastern half of the empire carries on from Constantinople for nearly a thousand years.",
-  "clue": "A Germanic general deposes a teenage emperor nicknamed 'little Augustus'.",
+  "clue": "A Germanic general deposes a young emperor nicknamed 'little Augustus'.",
   "significance": "Conventionally marks the end of antiquity in Western Europe. Power fragmented into Germanic kingdoms while the Church preserved Latin learning: the matrix of medieval Europe.",
   "connections": [
    {
@@ -2175,6 +2195,11 @@
     "publisher": "Wikipedia",
     "title": "Fall of the Western Roman Empire",
     "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Romulus Augustulus",
+    "url": "https://en.wikipedia.org/wiki/Romulus_Augustulus"
    }
   ],
   "art": "eagle",
@@ -2183,7 +2208,7 @@
     "title": "Căderea Imperiului Roman de Apus",
     "short": "Căderea Romei",
     "summary": "Generalul germanic Odoacru îl detronează pe Romulus Augustulus, socotit de regulă ultimul împărat din Apus. Jumătatea răsăriteană a imperiului dăinuie, cu capitala la Constantinopol, încă aproape o mie de ani.",
-    "clue": "Un general germanic detronează un împărat adolescent poreclit „micul Augustus”.",
+    "clue": "Un general germanic detronează un împărat foarte tânăr, poreclit „micul Augustus”.",
     "significance": "Marchează convențional sfârșitul Antichității în Europa de Vest. Puterea s-a fragmentat în regate germanice, în timp ce Biserica a păstrat învățătura latină: matricea Europei medievale.",
     "label": "476 d.Hr.",
     "tags": [
@@ -2289,7 +2314,7 @@
   ],
   "summary": "In Abbasid Baghdad scholars translate Greek, Persian and Indian works into Arabic. Al-Khwarizmi writes the book on al-jabr that gives algebra its name.",
   "clue": "A Baghdad scholar whose name gives us 'algorithm' and whose book gives us 'algebra'.",
-  "significance": "Preserved and extended ancient knowledge. Hindu–Arabic numerals and algebra reached Europe through these works, underpinning later science and modern computing.",
+  "significance": "Preserved and extended ancient knowledge. Hindu–Arabic numerals and algebra reached Europe through these works, underpinning later science and modern computing. Historians now debate how much of an academy the House of Wisdom really was.",
   "connections": [
    {
     "id": "copernicus",
@@ -2322,7 +2347,7 @@
     "short": "Casa Înțelepciunii",
     "summary": "În Bagdadul abbasid, învățații traduc în arabă lucrări grecești, persane și indiene. Al-Khwarizmi scrie cartea despre al-jabr care dă numele algebrei.",
     "clue": "Un învățat din Bagdad al cărui nume ne-a dat cuvântul „algoritm” și a cărui carte ne-a dat cuvântul „algebră”.",
-    "significance": "A păstrat și a dezvoltat cunoașterea antică. Cifrele indo-arabe și algebra au ajuns în Europa prin aceste lucrări, stând la baza științei de mai târziu și a informaticii moderne.",
+    "significance": "A păstrat și a dezvoltat cunoașterea antică. Cifrele indo-arabe și algebra au ajuns în Europa prin aceste lucrări, stând la baza științei de mai târziu și a informaticii moderne. Istoricii dezbat astăzi în ce măsură Casa Înțelepciunii a fost cu adevărat o academie.",
     "label": "c. 820 d.Hr.",
     "tags": [
      "matematică",
@@ -2380,6 +2405,11 @@
     "publisher": "Wikipedia",
     "title": "The Tale of Genji",
     "url": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Murasaki Shikibu",
+    "url": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
    }
   ],
   "art": "fan",
@@ -2506,7 +2536,7 @@
    "steppe"
   ],
   "summary": "Temüjin unites the Mongol tribes and is proclaimed Genghis Khan. His successors build the largest contiguous land empire in history, from Korea to eastern Europe.",
-  "clue": "A steppe leader named Temüjin unites the tribes and takes a new title meaning 'universal ruler'.",
+  "clue": "A steppe leader named Temüjin unites the tribes and takes a new title, often read as 'universal ruler'.",
   "significance": "Devastating conquest also linked Eurasia: trade, technologies and ideas, and later the plague, moved along routes the Mongols secured.",
   "connections": [
    {
@@ -2526,6 +2556,11 @@
     "publisher": "Wikipedia",
     "title": "Mongol Empire",
     "url": "https://en.wikipedia.org/wiki/Mongol_Empire"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Genghis Khan",
+    "url": "https://en.wikipedia.org/wiki/Genghis_Khan"
    }
   ],
   "art": "rider",
@@ -2534,7 +2569,7 @@
     "title": "Ginghis-Han întemeiază Imperiul Mongol",
     "short": "Imperiul Mongol",
     "summary": "Temüjin unește triburile mongole și este proclamat Ginghis-Han. Urmașii săi construiesc cel mai întins imperiu cu teritoriu continuu din istorie, din Coreea până în Europa de Est.",
-    "clue": "Un conducător al stepei pe nume Temüjin unește triburile și ia un nou titlu care înseamnă „conducător universal”.",
+    "clue": "Un conducător al stepei pe nume Temüjin unește triburile și ia un nou titlu, tălmăcit adesea drept „conducător universal”.",
     "significance": "Cucerirea devastatoare a legat totodată Eurasia: comerțul, tehnologiile și ideile, iar mai târziu ciuma, au circulat pe rutele pe care mongolii le făcuseră sigure.",
     "label": "1206",
     "tags": [
@@ -2665,7 +2700,7 @@
    "demography"
   ],
   "summary": "Plague caused by the bacterium Yersinia pestis sweeps from Central Asia across the Mediterranean and Europe, killing perhaps a third to a half of Europe's population.",
-  "clue": "A bacterium carried along trade routes kills up to half of Europe in four years.",
+  "clue": "A bacterium carried along trade routes kills a third or more of Europe's people in about four years.",
   "significance": "Labour shortages raised wages and loosened serfdom in Western Europe, shook faith in authority and reshaped economies. It remains the benchmark for pandemics.",
   "connections": [
    {
@@ -2705,14 +2740,14 @@
      "of": 6
     }
    ],
-   "note": "Estimates range from a third to a half of the population."
+   "note": "Estimates mostly run from a third to a half of the population; some reach 60%."
   },
   "i18n": {
    "ro": {
     "title": "Ciuma Neagră",
     "short": "Ciuma Neagră",
     "summary": "Ciuma provocată de bacteria Yersinia pestis se răspândește din Asia Centrală prin Mediterana și Europa, ucigând probabil între o treime și jumătate din populația Europei.",
-    "clue": "O bacterie purtată pe rutele comerciale ucide până la jumătate din populația Europei în patru ani.",
+    "clue": "O bacterie purtată pe rutele comerciale ucide cel puțin o treime din populația Europei în circa patru ani.",
     "significance": "Lipsa brațelor de muncă a dus la creșterea salariilor și a slăbit iobăgia în Europa de Vest, a zdruncinat încrederea în autorități și a remodelat economiile. Rămâne termenul de comparație pentru pandemii.",
     "label": "1347–1351",
     "tags": [
@@ -2722,7 +2757,7 @@
     ],
     "count": {
      "unit": "Fiecare figură = o șesime din populația Europei",
-     "note": "Estimările variază între o treime și jumătate din populație.",
+     "note": "Estimările merg de regulă de la o treime la jumătate din populație; unele ajung la 60%.",
      "rows": [
       "Morți"
      ]
