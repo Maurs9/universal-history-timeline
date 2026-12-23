@@ -1939,7 +1939,7 @@
   ],
   "summary": "Nearly every nation agrees to hold global warming well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C.",
   "clue": "Nearly every nation signs on to keep warming 'well below 2 °C'.",
-  "significance": "The first near-universal climate treaty, built on national pledges reviewed every five years. Its targets are now the yardstick for climate policy.",
+  "significance": "The first near-universal climate treaty, built on national pledges reviewed every five years. Its targets are now the yardstick for climate policy, although the United States left the agreement again in January 2026.",
   "connections": [],
   "sources": [
    {
@@ -1951,6 +1951,11 @@
     "publisher": "Wikipedia",
     "title": "Paris Agreement",
     "url": "https://en.wikipedia.org/wiki/Paris_Agreement"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "United States withdrawals from the Paris Agreement",
+    "url": "https://en.wikipedia.org/wiki/United_States_withdrawals_from_the_Paris_Agreement"
    }
   ],
   "art": "thermometer",
@@ -1960,7 +1965,7 @@
     "short": "Acordul de la Paris",
     "summary": "Aproape toate statele lumii convin să mențină încălzirea globală mult sub 2 °C față de nivelul preindustrial și să depună eforturi pentru a o limita la 1,5 °C.",
     "clue": "Aproape toate statele semnează angajamentul de a menține încălzirea „mult sub 2 °C”.",
-    "significance": "Primul tratat aproape universal privind clima, bazat pe angajamente naționale revizuite la fiecare cinci ani. Obiectivele sale sunt acum etalonul politicilor climatice.",
+    "significance": "Primul tratat aproape universal privind clima, bazat pe angajamente naționale revizuite la fiecare cinci ani. Obiectivele sale sunt acum etalonul politicilor climatice, deși Statele Unite au ieșit din nou din acord în ianuarie 2026.",
     "label": "12 decembrie 2015",
     "tags": [
      "climă",
@@ -9077,7 +9082,7 @@
   ],
   "summary": "Engineer Aurel Vlaicu makes the first flight of his monoplane, built at the Army Arsenal in Bucharest, over Cotroceni. In 1912 he wins prizes at an international air meeting at Aspern, near Vienna.",
   "clue": "A Transylvanian engineer's arrow-shaped plane, built in an army workshop, takes to the air over a Bucharest airfield.",
-  "significance": "A founding moment of Romanian aviation; 17 June is Romania's National Aviation Day. Vlaicu died in 1913 trying to fly across the Carpathians.",
+  "significance": "A founding moment of Romanian aviation: from 1964 to 2004, 17 June was also marked as Aviation Day in its honour. Vlaicu died in 1913 trying to fly across the Carpathians.",
   "connections": [
    {
     "id": "wright-flyer",
@@ -9108,6 +9113,11 @@
     "title": "Aurel Vlaicu",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Aurel_Vlaicu"
+   },
+   {
+    "publisher": "Muzeul Municipiului București",
+    "title": "Orașul contemporan: Ziua Aviației Române",
+    "url": "https://muzeulbucurestiului.ro/orasul-contemporan-ziua-aviatiei-romane-istoric-si-actualitate/"
    }
   ],
   "art": "vlaicu-plane",
@@ -9118,7 +9128,7 @@
     "label": "17 iunie 1910",
     "summary": "Inginerul Aurel Vlaicu face primul zbor cu monoplanul său, construit la Arsenalul Armatei din București, deasupra câmpului de la Cotroceni. În 1912 câștigă premii la un miting aviatic internațional la Aspern, lângă Viena.",
     "clue": "Aparatul în formă de săgeată al unui inginer transilvănean, construit într-un atelier al armatei, se înalță deasupra unui aerodrom bucureștean.",
-    "significance": "Un moment fondator al aviației românești; 17 iunie este Ziua Aviației Române. Vlaicu a murit în 1913, încercând să treacă Carpații în zbor.",
+    "significance": "Un moment fondator al aviației românești: între 1964 și 2004, ziua de 17 iunie a fost marcată și ca Zi a Aviației în amintirea lui. Vlaicu a murit în 1913, încercând să treacă Carpații în zbor.",
     "tags": [
      "aviație",
      "Cotroceni",
