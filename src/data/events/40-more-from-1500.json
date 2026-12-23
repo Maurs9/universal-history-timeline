@@ -1,0 +1,827 @@
+[
+ {
+  "id": "columbian-exchange",
+  "title": "The Columbian Exchange",
+  "short": "Columbian Exchange",
+  "icon": "🌽",
+  "date": {
+   "year": 1500
+  },
+  "end": {
+   "year": 1800
+  },
+  "label": "c. 1500–1800",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "americas",
+   "europe",
+   "africa",
+   "asia"
+  ],
+  "scope": "global",
+  "topics": [
+   "farming",
+   "biology",
+   "exploration"
+  ],
+  "tags": [
+   "maize",
+   "potato",
+   "smallpox",
+   "horses"
+  ],
+  "summary": "After 1492, plants, animals and diseases that had been separated for thousands of years cross the Atlantic. Maize, potatoes, tomatoes and tobacco go east; wheat, horses, cattle, smallpox and measles go west.",
+  "clue": "Europe gets the potato and the Americas get the horse, but one side also receives smallpox.",
+  "significance": "It changed what most of humanity eats: maize and potatoes fed fast-growing populations in Europe, Africa and Asia, and today's mămăligă is made from an American grain. In the Americas, epidemics together with conquest and forced labour caused one of the worst population collapses in history; the figures are still debated. The historian Alfred Crosby named the process in 1972.",
+  "connections": [
+   {
+    "id": "columbus",
+    "rel": "caused_by",
+    "note": "Columbus's voyage joined two worlds that had developed apart.",
+    "note_ro": "Călătoria lui Columb a legat două lumi care evoluaseră separat."
+   },
+   {
+    "id": "conquest-aztecs",
+    "rel": "related",
+    "note": "Smallpox struck Tenochtitlan while the Spanish and their allies fought for it.",
+    "note_ro": "Variola a lovit Tenochtitlanul în timp ce spaniolii și aliații lor luptau pentru el."
+   },
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "related",
+    "note": "Diseases and plantations in the Americas drove the demand for enslaved Africans.",
+    "note_ro": "Bolile și plantațiile din Americi au alimentat cererea de africani înrobiți."
+   },
+   {
+    "id": "smallpox-eradicated",
+    "rel": "related",
+    "note": "The disease that crossed in the 16th century was finally wiped out in 1980.",
+    "note_ro": "Boala care a traversat oceanul în secolul al XVI-lea a fost în cele din urmă eradicată în 1980."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Columbian exchange",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Columbian_exchange"
+   },
+   {
+    "title": "Alfred W. Crosby on the Columbian Exchange",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/history/alfred-w-crosby-on-the-columbian-exchange-98116477/?all"
+   }
+  ],
+  "art": "maize-wheat",
+  "i18n": {
+   "ro": {
+    "title": "Schimbul columbian",
+    "short": "Schimbul columbian",
+    "label": "c. 1500–1800",
+    "summary": "După 1492, plante, animale și boli care fuseseră separate mii de ani traversează Atlanticul. Porumbul, cartoful, roșiile și tutunul merg spre est; grâul, caii, vitele, variola și rujeola merg spre vest.",
+    "clue": "Europa primește cartoful, iar Americile primesc calul, dar una dintre părți primește și variola.",
+    "significance": "A schimbat ceea ce mănâncă cea mai mare parte a omenirii: porumbul și cartoful au hrănit populații în creștere rapidă din Europa, Africa și Asia, iar mămăliga de azi se face dintr-o cereală americană. În Americi, epidemiile, împreună cu cucerirea și munca forțată, au provocat unul dintre cele mai grave colapsuri demografice din istorie; cifrele sunt încă discutate. Istoricul Alfred Crosby a dat fenomenului acest nume în 1972.",
+    "tags": [
+     "porumb",
+     "cartof",
+     "variolă",
+     "cai"
+    ]
+   }
+  }
+ },
+ {
+  "id": "doja-revolt",
+  "title": "Dózsa's peasant war",
+  "short": "Dózsa revolt",
+  "icon": "🌾",
+  "date": {
+   "year": 1514
+  },
+  "label": "1514",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "RO",
+   "HU"
+  ],
+  "scope": "regional",
+  "topics": [
+   "rights",
+   "farming"
+  ],
+  "tags": [
+   "serfdom",
+   "crusade",
+   "Transylvania",
+   "peasants"
+  ],
+  "summary": "A crusade against the Ottomans turns into a peasant war when landlords try to call the recruits back to the harvest. Led by György Dózsa (Gheorghe Doja), the rebels attack manors across the kingdom of Hungary until a noble army crushes them at Temesvár (Timișoara).",
+  "clue": "An army gathered to fight the Ottomans turns its weapons on its own landlords.",
+  "significance": "The revenge was aimed at the whole peasantry. The Diet of 1514 tied serfs more firmly to the land and forbade them to bear arms, restrictions that shaped rural life for about three centuries, though they were unevenly enforced. Dózsa was executed with deliberate cruelty, and later movements remembered him as a symbol of revolt.",
+  "connections": [
+   {
+    "id": "horea-revolt",
+    "rel": "related",
+    "note": "In 1784 Transylvanian serfs rose again, this time led by Horea, Cloșca and Crișan.",
+    "note_ro": "În 1784 iobagii din Transilvania s-au ridicat din nou, de data aceasta conduși de Horea, Cloșca și Crișan."
+   },
+   {
+    "id": "peasant-revolt-1907",
+    "rel": "related",
+    "note": "Land and labour obligations still drove Romanian peasants to revolt four centuries later.",
+    "note_ro": "Pământul și obligațiile de muncă îi împingeau încă la răscoală pe țăranii români patru secole mai târziu."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hungarian Peasants' Revolt",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/hungarian-peasants-revolt"
+   },
+   {
+    "title": "Dozsa, György",
+    "publisher": "Encyclopædia Britannica, 1911 (Wikisource)",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dozsa,_Gy%C3%B6rgy"
+   },
+   {
+    "title": "György Dózsa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gy%C3%B6rgy_D%C3%B3zsa"
+   }
+  ],
+  "art": "flail-cross",
+  "i18n": {
+   "ro": {
+    "title": "Răscoala lui Gheorghe Doja",
+    "short": "Răscoala lui Doja",
+    "label": "1514",
+    "summary": "O cruciadă împotriva otomanilor se transformă într-un război țărănesc când nobilii încearcă să-i cheme pe recruți înapoi la seceriș. Conduși de Gheorghe Doja (György Dózsa), răsculații atacă domeniile nobiliare din regatul Ungariei, până când o armată a nobilimii îi zdrobește la Timișoara.",
+    "clue": "O armată strânsă ca să lupte cu otomanii își întoarce armele împotriva propriilor stăpâni.",
+    "significance": "Răzbunarea a vizat întreaga țărănime. Dieta din 1514 i-a legat și mai strâns pe iobagi de pământ și le-a interzis să poarte arme, restricții care au marcat viața satului vreme de aproximativ trei secole, deși au fost aplicate inegal. Doja a fost executat cu o cruzime deliberată, iar mișcările de mai târziu l-au păstrat ca simbol al revoltei.",
+    "tags": [
+     "iobăgie",
+     "cruciadă",
+     "Transilvania",
+     "țărani"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mughal-empire",
+  "title": "The Mughal Empire",
+  "short": "Mughal Empire",
+  "icon": "🕌",
+  "date": {
+   "year": 1526
+  },
+  "end": {
+   "year": 1857
+  },
+  "label": "1526–1857",
+  "domains": [
+   "wars",
+   "art"
+  ],
+  "places": [
+   "IN",
+   "PK"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "religion",
+   "arts"
+  ],
+  "tags": [
+   "Babur",
+   "Akbar",
+   "India",
+   "Panipat"
+  ],
+  "summary": "Babur, a prince from Central Asia descended from Timur, defeats the Sultan of Delhi at Panipat in 1526, helped by firearms and cannon. His grandson Akbar (ruled 1556–1605) turns the conquest into a lasting empire that covers much of the Indian subcontinent.",
+  "clue": "A prince from Central Asia wins with cannon outside Delhi; his grandson invites scholars of many faiths to argue before him.",
+  "significance": "Akbar built a strong administration, held weekly religious debates with Muslims, Hindus, Jains, Christians, Jews and Zoroastrians, and set up painting workshops that blended Persian, Indian and European styles. Around 1700 the empire had roughly 150 million people and was among the world's great producers of cotton cloth. Later rulers reversed some of that tolerance, and after 1707 it broke into regional states, opening the way for the East India Company.",
+  "connections": [
+   {
+    "id": "gunpowder",
+    "rel": "caused_by",
+    "note": "Cannon and matchlocks gave Babur's smaller army the advantage at Panipat.",
+    "note_ro": "Tunurile și archebuzele i-au dat armatei mai mici a lui Babur avantajul la Panipat."
+   },
+   {
+    "id": "taj-mahal",
+    "rel": "led_to",
+    "note": "Akbar's grandson Shah Jahan built the empire's best-known monument.",
+    "note_ro": "Nepotul lui Akbar, Șah Jahan, a ridicat cel mai cunoscut monument al imperiului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Art of the Mughals before 1600",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600"
+   },
+   {
+    "title": "Mughal Empire",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mughal_Empire"
+   }
+  ],
+  "art": "jharokha",
+  "i18n": {
+   "ro": {
+    "title": "Imperiul Mogul",
+    "short": "Imperiul Mogul",
+    "label": "1526–1857",
+    "summary": "Babur, un prinț din Asia Centrală, urmaș al lui Timur, îl învinge pe sultanul de Delhi la Panipat în 1526, ajutat de armele de foc și de tunuri. Nepotul său Akbar (domnie 1556–1605) transformă cucerirea într-un imperiu durabil, care acoperă o mare parte a subcontinentului indian.",
+    "clue": "Un prinț din Asia Centrală învinge cu tunurile lângă Delhi; nepotul său cheamă învățați de mai multe religii să dezbată în fața lui.",
+    "significance": "Akbar a construit o administrație puternică, a ținut săptămânal dezbateri religioase cu musulmani, hinduși, jainiști, creștini, evrei și zoroastrieni și a înființat ateliere de pictură care îmbinau stiluri persane, indiene și europene. În jurul anului 1700 imperiul avea circa 150 de milioane de locuitori și era unul dintre marii producători mondiali de pânză de bumbac. Unii urmași au renunțat la o parte din această toleranță, iar după 1707 imperiul s-a fărâmițat în state regionale, deschizând calea Companiei Indiilor de Est.",
+    "tags": [
+     "Babur",
+     "Akbar",
+     "India",
+     "Panipat"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tokugawa-japan",
+  "title": "Tokugawa Japan",
+  "short": "Tokugawa Japan",
+  "icon": "🏯",
+  "date": {
+   "year": 1603
+  },
+  "end": {
+   "year": 1868
+  },
+  "label": "1603–1868",
+  "domains": [
+   "wars",
+   "art"
+  ],
+  "places": [
+   "JP"
+  ],
+  "scope": "national",
+  "topics": [
+   "states",
+   "arts"
+  ],
+  "tags": [
+   "shogun",
+   "Edo",
+   "isolation",
+   "peace"
+  ],
+  "summary": "Tokugawa Ieyasu becomes shogun in 1603. His family governs from Edo (now Tokyo) for more than 250 years, makes the lords spend every other year there, and restricts foreign contact mainly to Chinese and Dutch traders at Nagasaki.",
+  "clue": "One family keeps a whole country at peace for two and a half centuries and lets very few foreigners in.",
+  "significance": "After generations of civil war came a long peace. Edo passed a million inhabitants in the 18th century and was probably the largest city in the world; literacy spread, and merchants paid for new arts such as kabuki theatre and woodblock prints. Historians now stress that the country was not sealed off: trade and ideas still entered through a few controlled gates.",
+  "connections": [
+   {
+    "id": "meiji",
+    "rel": "led_to",
+    "note": "Pressure from abroad and discontent at home ended shogunal rule in 1868.",
+    "note_ro": "Presiunile din afară și nemulțumirile din interior au pus capăt shogunatului în 1868."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Art of the Edo Period (1615–1868)",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/art-of-the-edo-period-1615-1868"
+   },
+   {
+    "title": "Edo period",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Edo_period"
+   }
+  ],
+  "art": "aoi-mon",
+  "i18n": {
+   "ro": {
+    "title": "Japonia Tokugawa",
+    "short": "Japonia Tokugawa",
+    "label": "1603–1868",
+    "summary": "Tokugawa Ieyasu devine shogun în 1603. Familia sa guvernează din Edo (azi Tokyo) timp de peste 250 de ani, îi obligă pe seniori să locuiască acolo din doi în doi ani și limitează contactele externe mai ales la negustorii chinezi și olandezi din Nagasaki.",
+    "clue": "O singură familie ține o țară întreagă în pace două secole și jumătate și lasă foarte puțini străini să intre.",
+    "significance": "După generații de războaie civile a urmat o pace îndelungată. Edo a depășit un milion de locuitori în secolul al XVIII-lea și era probabil cel mai mare oraș din lume; știința de carte s-a răspândit, iar negustorii au susținut arte noi, precum teatrul kabuki și stampele. Istoricii subliniază azi că țara nu era închisă ermetic: comerțul și ideile intrau în continuare prin câteva porți controlate.",
+    "tags": [
+     "shogun",
+     "Edo",
+     "izolare",
+     "pace"
+    ]
+   }
+  }
+ },
+ {
+  "id": "don-quixote",
+  "title": "Don Quixote",
+  "short": "Don Quixote",
+  "icon": "📖",
+  "date": {
+   "year": 1605
+  },
+  "end": {
+   "year": 1615
+  },
+  "label": "1605 and 1615",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "ES"
+  ],
+  "scope": "continental",
+  "topics": [
+   "writing",
+   "arts"
+  ],
+  "tags": [
+   "Cervantes",
+   "novel",
+   "Spain",
+   "chivalry"
+  ],
+  "summary": "Miguel de Cervantes publishes the first part of Don Quixote in 1605: a country gentleman, his head full of chivalric romances, rides out as a knight with his neighbour Sancho Panza as squire. The second part follows in 1615, after someone else had published a fake sequel.",
+  "clue": "A man who has read too many tales of knights takes windmills for giants.",
+  "significance": "It is often called the first modern novel: its characters change as they talk and suffer, and it keeps asking how far the stories we read shape what we see. It mocked the romances of its day and outlived them, was translated into nearly every written language, and gave Spanish its nickname, the language of Cervantes.",
+  "connections": [
+   {
+    "id": "gutenberg",
+    "rel": "caused_by",
+    "note": "Printing had turned romances of chivalry into popular reading, the target of the satire.",
+    "note_ro": "Tiparul făcuse din romanele cavalerești o lectură populară, ținta satirei."
+   },
+   {
+    "id": "shakespeare",
+    "rel": "related",
+    "note": "In the same decades Shakespeare was reshaping English drama.",
+    "note_ro": "În aceleași decenii, Shakespeare transforma teatrul englez."
+   },
+   {
+    "id": "tale-of-genji",
+    "rel": "related",
+    "note": "Six centuries earlier, a Japanese court novel had already explored its characters' inner lives.",
+    "note_ro": "Cu șase secole mai devreme, un roman de curte japonez explorase deja viața interioară a personajelor."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Cervantes' Don Quixote: A Celebration of the Spanish Language",
+    "publisher": "Library of Congress",
+    "url": "https://blogs.loc.gov/international-collections/2016/05/cervantes-don-quixote-a-celebration-of-the-spanish-language/"
+   },
+   {
+    "title": "Don Quixote",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+   }
+  ],
+  "art": "windmill-knight",
+  "i18n": {
+   "ro": {
+    "title": "Don Quijote",
+    "short": "Don Quijote",
+    "label": "1605 și 1615",
+    "summary": "Miguel de Cervantes publică în 1605 prima parte din Don Quijote: un mic nobil de țară, cu capul plin de romane cavalerești, pornește ca un cavaler rătăcitor, avându-l ca scutier pe vecinul său Sancho Panza. A doua parte apare în 1615, după ce altcineva publicase o continuare falsă.",
+    "clue": "Un om care a citit prea multe povești cu cavaleri ia morile de vânt drept uriași.",
+    "significance": "Este socotit adesea primul roman modern: personajele sale se schimbă pe măsură ce vorbesc și suferă, iar cartea întreabă mereu cât ne modelează poveștile pe care le citim ceea ce vedem. A luat în râs romanele vremii și le-a supraviețuit, a fost tradusă în aproape toate limbile scrise și a dat spaniolei supranumele de limba lui Cervantes.",
+    "tags": [
+     "Cervantes",
+     "roman",
+     "Spania",
+     "cavalerie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lisbon-earthquake",
+  "title": "The Lisbon earthquake",
+  "short": "Lisbon earthquake",
+  "icon": "🌊",
+  "date": {
+   "year": 1755
+  },
+  "label": "1 November 1755",
+  "domains": [
+   "geography",
+   "philosophy"
+  ],
+  "places": [
+   "PT",
+   "MA"
+  ],
+  "scope": "continental",
+  "topics": [
+   "earth",
+   "states",
+   "religion"
+  ],
+  "tags": [
+   "tsunami",
+   "Enlightenment",
+   "Pombal",
+   "Voltaire"
+  ],
+  "summary": "On the morning of All Saints' Day a great earthquake, followed by a tsunami and fires, wrecks Lisbon and also strikes Morocco. Estimates of the dead range from about 15,000 to 50,000.",
+  "clue": "On a holy day, candles lit in churches help set a shaken capital ablaze, and Europe argues about why.",
+  "significance": "The minister who became the Marquis of Pombal rebuilt the centre with straight streets and timber frames designed to sway without breaking, an early kind of seismic engineering, and sent parishes questions about the shaking, a forerunner of seismology. Voltaire used the disaster, in a poem and in Candide, to attack the claim that all is for the best.",
+  "connections": [
+   {
+    "id": "encyclopedie",
+    "rel": "related",
+    "note": "The disaster struck while the Enlightenment was asking reason to explain the world.",
+    "note_ro": "Dezastrul a lovit tocmai când Iluminismul îi cerea rațiunii să explice lumea."
+   },
+   {
+    "id": "vrancea-1977",
+    "rel": "related",
+    "note": "Romania's own great quake showed how much building methods matter.",
+    "note_ro": "Marele cutremur din România a arătat cât de mult contează felul în care se construiește."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Great Lisbon Earthquake",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/great-lisbon-earthquake"
+   },
+   {
+    "title": "1755 Lisbon earthquake",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+   }
+  ],
+  "art": "carmo-arches",
+  "i18n": {
+   "ro": {
+    "title": "Cutremurul de la Lisabona",
+    "short": "Cutremurul din Lisabona",
+    "label": "1 noiembrie 1755",
+    "summary": "În dimineața Zilei Tuturor Sfinților, un mare cutremur, urmat de un tsunami și de incendii, devastează Lisabona și lovește și Marocul. Estimările numărului de morți variază între circa 15.000 și 50.000.",
+    "clue": "Într-o zi de sărbătoare, lumânările aprinse în biserici ajută la incendierea unei capitale zguduite, iar Europa se întreabă de ce.",
+    "significance": "Ministrul devenit marchizul de Pombal a reconstruit centrul cu străzi drepte și schelete de lemn gândite să se legene fără să se rupă, o formă timpurie de inginerie antiseismică, și le-a trimis parohiilor întrebări despre zguduituri, un început al seismologiei. Voltaire a folosit dezastrul, într-un poem și în Candide, ca să atace ideea că totul este spre bine.",
+    "tags": [
+     "tsunami",
+     "Iluminism",
+     "Pombal",
+     "Voltaire"
+    ]
+   }
+  }
+ },
+ {
+  "id": "encyclopedie",
+  "title": "The Encyclopédie",
+  "short": "Encyclopédie",
+  "icon": "📚",
+  "date": {
+   "year": 1751
+  },
+  "end": {
+   "year": 1772
+  },
+  "label": "1751–1772",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "FR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "writing",
+   "technology",
+   "discovery"
+  ],
+  "tags": [
+   "Diderot",
+   "Enlightenment",
+   "reference",
+   "censorship"
+  ],
+  "summary": "In Paris, Denis Diderot, at first with Jean d'Alembert, edits an illustrated dictionary of the sciences, arts and trades. More than 140 contributors supply over 70,000 articles, in 17 volumes of text and 11 of engraved plates.",
+  "clue": "A Paris team sets out to put all knowledge, crafts included, into one set of books, and the authorities try to stop it.",
+  "significance": "It treated workshops and machines as seriously as theology, and invited readers to judge claims by reason and evidence. In 1759 its licence was withdrawn; work went on half in secret, with protectors at court. Critics later blamed it for the French Revolution, though how much it caused is still debated.",
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "led_to",
+    "note": "Its habit of questioning authority helped prepare the ideas of 1789.",
+    "note_ro": "Obiceiul de a pune autoritatea sub semnul întrebării a pregătit ideile din 1789."
+   },
+   {
+    "id": "transylvanian-school",
+    "rel": "related",
+    "note": "The same Enlightenment reached Romanian scholars through Vienna and Rome.",
+    "note_ro": "Același Iluminism a ajuns la învățații români prin Viena și Roma."
+   }
+  ],
+  "sources": [
+   {
+    "title": "ARTFL Encyclopédie: Collaborative Translation Project",
+    "publisher": "ARTFL Project, University of Chicago",
+    "url": "https://encyclopedie.uchicago.edu/node/18"
+   },
+   {
+    "title": "Encyclopédie",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"
+   }
+  ],
+  "art": "plate-volumes",
+  "count": {
+   "symbol": "book",
+   "unit": "Each book = 1 volume",
+   "rows": [
+    {
+     "label": "Text",
+     "n": 17
+    },
+    {
+     "label": "Engraved plates",
+     "n": 11
+    }
+   ],
+   "note": "Published between 1751 and 1772."
+  },
+  "i18n": {
+   "ro": {
+    "title": "Enciclopedia lui Diderot",
+    "short": "Enciclopedia",
+    "label": "1751–1772",
+    "summary": "La Paris, Denis Diderot, la început împreună cu Jean d'Alembert, conduce un dicționar ilustrat al științelor, artelor și meșteșugurilor. Peste 140 de colaboratori scriu peste 70.000 de articole, în 17 volume de text și 11 volume de planșe gravate.",
+    "clue": "O echipă din Paris își propune să adune toată cunoașterea, inclusiv meșteșugurile, într-o singură serie de cărți, iar autoritățile încearcă să o oprească.",
+    "significance": "A tratat atelierele și mașinile la fel de serios ca teologia și i-a invitat pe cititori să judece afirmațiile cu rațiunea și dovezile. În 1759 i s-a retras privilegiul de tipărire; lucrul a continuat pe jumătate în secret, cu protectori la curte. Criticii au învinuit-o mai târziu pentru Revoluția Franceză, deși cât a contribuit este încă discutat.",
+    "tags": [
+     "Diderot",
+     "Iluminism",
+     "dicționar",
+     "cenzură"
+    ],
+    "count": {
+     "unit": "Fiecare carte = 1 volum",
+     "note": "Publicate între 1751 și 1772.",
+     "rows": [
+      "Text",
+      "Planșe gravate"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "transylvanian-school",
+  "title": "The Transylvanian School",
+  "short": "Transylvanian School",
+  "icon": "🐺",
+  "date": {
+   "year": 1780
+  },
+  "end": {
+   "year": 1820
+  },
+  "label": "c. 1780–1820",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "writing",
+   "rights"
+  ],
+  "tags": [
+   "Latin origin",
+   "grammar",
+   "Supplex",
+   "Enlightenment"
+  ],
+  "summary": "Greek Catholic scholars such as Samuil Micu, Gheorghe Șincai, Petru Maior and Ion Budai-Deleanu write histories, grammars and dictionaries to show the Roman origin of the Romanians. In 1791 the petition Supplex Libellus Valachorum asks the emperor to give them the same rights as Transylvania's other nations; it is refused.",
+  "clue": "Priests and scholars in Habsburg Transylvania use grammar and history as arguments for equal rights.",
+  "significance": "Their 1780 grammar, printed in Vienna, is seen as a starting point of modern literary Romanian, and they argued for writing the language in Latin letters. Their history gave the national movement its case for equality. Some of their Latin purism went too far, playing down the Slavic and other layers of the language.",
+  "connections": [
+   {
+    "id": "horea-revolt",
+    "rel": "related",
+    "note": "Horea's rising of 1784 had shown how tense the question of Romanians' rights was.",
+    "note_ro": "Răscoala lui Horea din 1784 arătase cât de încordată era problema drepturilor românilor."
+   },
+   {
+    "id": "descriptio-moldaviae",
+    "rel": "related",
+    "note": "Cantemir had already argued for the Romanians' Roman roots.",
+    "note_ro": "Cantemir susținuse deja rădăcinile romane ale românilor."
+   },
+   {
+    "id": "neacsu-letter",
+    "rel": "related",
+    "note": "Since at least 1521, Romanian had been written in Cyrillic letters.",
+    "note_ro": "Cel puțin din 1521, româna fusese scrisă cu litere chirilice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Den Latinske Skole i Transsylvanien",
+    "publisher": "Lex (Den Store Danske)",
+    "url": "https://lex.dk/Den_Latinske_Skole_i_Transsylvanien"
+   },
+   {
+    "title": "Transylvanian School",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Transylvanian_School"
+   },
+   {
+    "title": "Supplex Libellus Valachorum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Supplex_Libellus_Valachorum"
+   },
+   {
+    "title": "Elementa linguae daco-romanae sive valachicae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Elementa_linguae_daco-romanae_sive_valachicae"
+   }
+  ],
+  "art": "she-wolf",
+  "i18n": {
+   "ro": {
+    "title": "Școala Ardeleană",
+    "short": "Școala Ardeleană",
+    "label": "c. 1780–1820",
+    "summary": "Învățați greco-catolici precum Samuil Micu, Gheorghe Șincai, Petru Maior și Ion Budai-Deleanu scriu istorii, gramatici și dicționare ca să arate originea romană a românilor. În 1791, petiția Supplex Libellus Valachorum îi cere împăratului pentru ei aceleași drepturi ca ale celorlalte națiuni din Transilvania; cererea este respinsă.",
+    "clue": "Preoți și cărturari din Transilvania habsburgică folosesc gramatica și istoria ca argumente pentru drepturi egale.",
+    "significance": "Gramatica lor din 1780, tipărită la Viena, este socotită un punct de plecare al limbii române literare moderne, iar ei au susținut scrierea limbii cu litere latine. Istoria scrisă de ei a dat mișcării naționale argumentele pentru egalitate. O parte din purismul lor latinist a mers prea departe, minimalizând straturile slave și de altă origine ale limbii.",
+    "tags": [
+     "origine latină",
+     "gramatică",
+     "Supplex",
+     "Iluminism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "wollstonecraft",
+  "title": "A Vindication of the Rights of Woman",
+  "short": "Wollstonecraft",
+  "icon": "📕",
+  "date": {
+   "year": 1792
+  },
+  "label": "1792",
+  "domains": [
+   "philosophy",
+   "languages"
+  ],
+  "places": [
+   "GB"
+  ],
+  "scope": "continental",
+  "topics": [
+   "rights",
+   "writing"
+  ],
+  "tags": [
+   "feminism",
+   "education",
+   "women",
+   "Enlightenment"
+  ],
+  "summary": "Mary Wollstonecraft argues that women appear less rational than men only because they are denied the same education. She calls for serious schooling for girls and a national system in which boys and girls learn together.",
+  "clue": "A London writer answers a French plan that would educate girls mainly for the home.",
+  "significance": "It carried the Enlightenment's claim of equal reason to half of humanity. Reviews were largely favourable at first; her reputation collapsed after her husband's frank memoir of 1798. Nineteenth-century campaigners recovered it, and it is now read as a founding text of feminism.",
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "caused_by",
+    "note": "The Revolution's debate on rights and schooling prompted the book.",
+    "note_ro": "Dezbaterea Revoluției despre drepturi și școală a provocat cartea."
+   },
+   {
+    "id": "nz-suffrage",
+    "rel": "related",
+    "note": "A century later, New Zealand became the first self-governing country to give women the vote.",
+    "note_ro": "Un secol mai târziu, Noua Zeelandă a devenit prima țară cu autoguvernare care a dat femeilor drept de vot."
+   }
+  ],
+  "sources": [
+   {
+    "title": "A Vindication of the Rights of Woman, by Mary Wollstonecraft, 1792",
+    "publisher": "Library of Parliament, Canada",
+    "url": "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/About/Spotlight/RareBooks/Archives/AVindicationoftheRightsofWoman"
+   },
+   {
+    "title": "Mary Wollstonecraft's A Vindication of the Rights of Woman",
+    "publisher": "University of Ottawa Library",
+    "url": "https://uottawa.ca/library/news-all/mary-wollstonecrafts-vindication-rights-woman"
+   },
+   {
+    "title": "A Vindication of the Rights of Woman",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman"
+   }
+  ],
+  "art": "woman-book",
+  "i18n": {
+   "ro": {
+    "title": "O pledoarie pentru drepturile femeii",
+    "short": "Wollstonecraft",
+    "label": "1792",
+    "summary": "Mary Wollstonecraft susține că femeile par mai puțin raționale decât bărbații doar pentru că li se refuză aceeași educație. Cere școală serioasă pentru fete și un sistem național în care băieții și fetele să învețe împreună.",
+    "clue": "O scriitoare din Londra răspunde unui plan francez care le-ar fi educat pe fete mai ales pentru viața de acasă.",
+    "significance": "A extins ideea iluministă a rațiunii egale asupra jumătății omenirii. Recenziile au fost la început în mare parte favorabile; reputația autoarei s-a prăbușit după memoriile sincere publicate de soțul ei în 1798. Militantele din secolul al XIX-lea au redescoperit cartea, citită azi ca text fondator al feminismului.",
+    "tags": [
+     "feminism",
+     "educație",
+     "femei",
+     "Iluminism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "napoleonic-code",
+  "title": "The Napoleonic Code",
+  "short": "Napoleonic Code",
+  "icon": "⚖️",
+  "date": {
+   "year": 1804
+  },
+  "label": "21 March 1804",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "FR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "civil law",
+   "Napoleon",
+   "property",
+   "equality"
+  ],
+  "summary": "France gets a single civil code in place of a patchwork of feudal and local customs. It sets out, in plain numbered articles, the law of persons, property and inheritance: equal before the law for male citizens, with the husband as head of the family.",
+  "clue": "A general turned ruler gives his country one book of civil law that half of Europe will borrow.",
+  "significance": "It made law written, public and the same for everyone in the country, and spread with French armies and later by imitation: Romania's Civil Code of 1864 followed it closely and lasted until 2011. It also wrote women's subordination into law, giving wives very few rights.",
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "caused_by",
+    "note": "The Code fixed in law many of the Revolution's civil changes, and undid others.",
+    "note_ro": "Codul a consfințit multe dintre schimbările civile ale Revoluției și a anulat altele."
+   },
+   {
+    "id": "hammurabi",
+    "rel": "related",
+    "note": "Both are collections of law promulgated by a ruler and made public.",
+    "note_ro": "Ambele sunt culegeri de legi promulgate de un conducător și făcute publice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "La promulgation du Code civil des Français, 21 mars 1804",
+    "publisher": "Fondation Napoléon (napoleon.org)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-promulgation-du-code-civil-des-francais-21-mars-1804/"
+   },
+   {
+    "title": "Napoleonic Code",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Napoleonic_Code"
+   }
+  ],
+  "art": "code-n",
+  "i18n": {
+   "ro": {
+    "title": "Codul civil al lui Napoleon",
+    "short": "Codul Napoleon",
+    "label": "21 martie 1804",
+    "summary": "Franța primește un singur cod civil în locul unui mozaic de cutume feudale și locale. El stabilește, în articole numerotate, dreptul persoanelor, al proprietății și al moștenirii: egalitate în fața legii pentru cetățenii bărbați, cu soțul în fruntea familiei.",
+    "clue": "Un general ajuns conducător îi dă țării sale o carte de drept civil pe care o va împrumuta jumătate din Europa.",
+    "significance": "A făcut legea scrisă, publică și aceeași pentru toți în țară și s-a răspândit odată cu armatele franceze, apoi prin imitație: Codul civil român din 1864 l-a urmat îndeaproape și a rămas în vigoare până în 2011. A înscris însă în lege și subordonarea femeilor, soțiile având foarte puține drepturi.",
+    "tags": [
+     "drept civil",
+     "Napoleon",
+     "proprietate",
+     "egalitate"
+    ]
+   }
+  }
+ }
+]
