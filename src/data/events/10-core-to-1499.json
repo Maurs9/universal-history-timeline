@@ -542,8 +542,8 @@
    {
     "id": "megafauna-australia",
     "rel": "related",
-    "note": "Mass extinctions once came from asteroids; with Sapiens, a single species became the cause.",
-    "note_ro": "Extincțiile în masă veneau odinioară din asteroizi; odată cu Sapiens, o specie a devenit cauza."
+    "note": "Mass extinctions once came from asteroids; with Sapiens, a single species could be the cause.",
+    "note_ro": "Extincțiile în masă veneau odinioară din asteroizi; odată cu Sapiens, o singură specie a putut fi cauza."
    }
   ],
   "sources": [
@@ -759,8 +759,8 @@
    {
     "id": "chauvet",
     "rel": "led_to",
-    "note": "Sapiens' symbolic minds produced the earliest great cave art.",
-    "note_ro": "Mintea simbolică a lui Sapiens a creat cea mai veche mare artă rupestră."
+    "note": "Sapiens' symbolic minds produced cave art from Indonesia to France.",
+    "note_ro": "Mintea simbolică a lui Sapiens a creat artă rupestră din Indonezia până în Franța."
    },
    {
     "id": "neanderthals",
@@ -790,6 +790,11 @@
     "publisher": "Wikipedia",
     "title": "Jebel Irhoud",
     "url": "https://en.wikipedia.org/wiki/Jebel_Irhoud"
+   },
+   {
+    "publisher": "Smithsonian Magazine",
+    "title": "A 67,800-year-old stencil may be the world’s oldest known rock art",
+    "url": "https://www.smithsonianmag.com/smart-news/can-you-see-the-faded-outline-of-a-hand-archaeologists-say-this-67800-year-old-stencil-may-be-the-worlds-oldest-known-rock-art-180988054/"
    }
   ],
   "art": "skull",
@@ -902,8 +907,8 @@
    {
     "id": "gobekli-tepe",
     "rel": "led_to",
-    "note": "Shared imagined worlds, first painted in caves, later inspired monumental temples.",
-    "note_ro": "Lumile imaginare comune, pictate întâi în peșteri, au inspirat apoi temple monumentale."
+    "note": "Shared imagined worlds, painted in caves, were much later carved in stone at monumental sites.",
+    "note_ro": "Lumile imaginare comune, pictate în peșteri, au fost mult mai târziu sculptate în piatră în situri monumentale."
    }
   ],
   "sources": [
@@ -1867,8 +1872,8 @@
    {
     "id": "french-revolution",
     "rel": "led_to",
-    "note": "The Athenian ideal of citizens ruling themselves inspired the revolutionaries of 1789.",
-    "note_ro": "Idealul atenian al cetățenilor care se guvernează singuri i-a inspirat pe revoluționarii din 1789."
+    "note": "Athenian democracy was one of the ancient models the revolutionaries of 1789 argued over.",
+    "note_ro": "Democrația ateniană a fost unul dintre modelele antice pe care le-au disputat revoluționarii din 1789."
    },
    {
     "id": "enescu-oedipe",
@@ -2096,6 +2101,11 @@
     "publisher": "Wikipedia",
     "title": "Trajan's Column",
     "url": "https://en.wikipedia.org/wiki/Trajan%27s_Column"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Origin of the Romanians",
+    "url": "https://en.wikipedia.org/wiki/Origin_of_the_Romanians"
    }
   ],
   "art": "trajan-column",
@@ -2138,7 +2148,7 @@
    "Rome",
    "late antiquity"
   ],
-  "summary": "The Germanic general Odoacer deposes Romulus Augustulus, the last emperor in the West. The eastern half of the empire carries on from Constantinople for nearly a thousand years.",
+  "summary": "The Germanic general Odoacer deposes Romulus Augustulus, usually counted as the last emperor in the West. The eastern half of the empire carries on from Constantinople for nearly a thousand years.",
   "clue": "A Germanic general deposes a teenage emperor nicknamed 'little Augustus'.",
   "significance": "Conventionally marks the end of antiquity in Western Europe. Power fragmented into Germanic kingdoms while the Church preserved Latin learning: the matrix of medieval Europe.",
   "connections": [
@@ -2172,7 +2182,7 @@
    "ro": {
     "title": "Căderea Imperiului Roman de Apus",
     "short": "Căderea Romei",
-    "summary": "Generalul germanic Odoacru îl detronează pe Romulus Augustulus, ultimul împărat din Apus. Jumătatea răsăriteană a imperiului dăinuie, cu capitala la Constantinopol, încă aproape o mie de ani.",
+    "summary": "Generalul germanic Odoacru îl detronează pe Romulus Augustulus, socotit de regulă ultimul împărat din Apus. Jumătatea răsăriteană a imperiului dăinuie, cu capitala la Constantinopol, încă aproape o mie de ani.",
     "clue": "Un general germanic detronează un împărat adolescent poreclit „micul Augustus”.",
     "significance": "Marchează convențional sfârșitul Antichității în Europa de Vest. Puterea s-a fragmentat în regate germanice, în timp ce Biserica a păstrat învățătura latină: matricea Europei medievale.",
     "label": "476 d.Hr.",
@@ -3064,14 +3074,14 @@
    "architecture"
   ],
   "summary": "After a fire, Chartres is rebuilt in about 26 years with flying buttresses that let its walls become walls of stained glass.",
-  "clue": "Flying buttresses let a French cathedral replace walls with 150 stained-glass windows.",
+  "clue": "Flying buttresses let a French cathedral replace walls with more than 150 stained-glass windows.",
   "significance": "A model of High Gothic: engineering in service of light. Its glass also worked as a picture-book for people who could not read.",
   "connections": [
    {
     "id": "hagia-sophia",
-    "rel": "caused_by",
-    "note": "Gothic builders pursued the heavenly light that Hagia Sophia's dome first captured.",
-    "note_ro": "Constructorii gotici au căutat lumina divină pe care cupola Sfintei Sofia o captase întâi."
+    "rel": "related",
+    "note": "Centuries after Hagia Sophia's builders, Gothic masons also used light to suggest heaven.",
+    "note_ro": "La secole după constructorii Sfintei Sofia, meșterii gotici au folosit și ei lumina pentru a evoca cerul."
    },
    {
     "id": "sistine-chapel",
@@ -3098,7 +3108,7 @@
     "title": "Catedrala din Chartres și stilul gotic",
     "short": "Chartres",
     "summary": "După un incendiu, catedrala din Chartres este reconstruită în circa 26 de ani, cu arcuri butante care permit ca zidurile sale să devină ziduri de vitralii.",
-    "clue": "Arcurile butante permit unei catedrale franceze să înlocuiască zidurile cu 150 de vitralii.",
+    "clue": "Arcurile butante permit unei catedrale franceze să înlocuiască zidurile cu peste 150 de vitralii.",
     "significance": "Un model al goticului înalt: ingineria în slujba luminii. Vitraliile sale funcționau și ca o carte cu imagini pentru cei care nu știau să citească.",
     "label": "1194–c. 1220",
     "tags": [
@@ -3224,8 +3234,8 @@
    {
     "id": "great-oxidation",
     "rel": "related",
-    "note": "Oxygen destroyed warming methane, causing an earlier global freeze long before Snowball Earth.",
-    "note_ro": "Oxigenul a distrus metanul care încălzea planeta, provocând o înghețare globală mult mai veche."
+    "note": "Oxygen destroyed warming methane, probably helping cause an earlier global freeze long before Snowball Earth.",
+    "note_ro": "Oxigenul a distrus metanul care încălzea planeta, contribuind probabil la o înghețare globală mult mai veche."
    },
    {
     "id": "cambrian-explosion",
@@ -3288,7 +3298,7 @@
    "plants",
    "Ordovician"
   ],
-  "summary": "Fossil spores show that small plants related to liverworts were growing on land by the Middle Ordovician. Their roots and decay began turning bare rock into soil.",
+  "summary": "Fossil spores show that small plants related to liverworts were growing on land by the Middle Ordovician. Their growth and decay began turning bare rock into soil; DNA-based estimates put the first land plants earlier still.",
   "clue": "Tiny green pioneers, relatives of mosses and liverworts, leave the water and start making soil.",
   "significance": "Land plants built soils, changed the chemistry of the air and opened the continents to animals. Every forest, meadow and crop descends from these pioneers.",
   "connections": [
@@ -3315,13 +3325,18 @@
     "publisher": "Wikipedia",
     "title": "Ordovician",
     "url": "https://en.wikipedia.org/wiki/Ordovician"
+   },
+   {
+    "publisher": "Natural History Museum",
+    "title": "Plant life on Earth is much older than we thought",
+    "url": "https://nhm.ac.uk/discover/news/2018/february/plant-life-on-earth-is-much-older-than-we-thought.html"
    }
   ],
   "i18n": {
    "ro": {
     "title": "Plantele colonizează uscatul",
     "short": "Plante pe uscat",
-    "summary": "Sporii fosili arată că plante mici, înrudite cu hepaticele, creșteau pe uscat încă din Ordovicianul mijlociu. Rădăcinile și resturile lor în descompunere au început să transforme roca goală în sol.",
+    "summary": "Sporii fosili arată că plante mici, înrudite cu hepaticele, creșteau pe uscat încă din Ordovicianul mijlociu. Creșterea lor și resturile în descompunere au început să transforme roca goală în sol; estimările bazate pe ADN plasează primele plante de uscat și mai devreme.",
     "clue": "Mici pionieri verzi, rude ale mușchilor și ale hepaticelor, părăsesc apa și încep să formeze sol.",
     "significance": "Plantele terestre au creat solurile, au schimbat chimia aerului și au făcut continentele accesibile animalelor. Fiecare pădure, pajiște și cultură agricolă descinde din acești pionieri.",
     "label": "c. 470 de milioane de ani în urmă",
@@ -3501,7 +3516,7 @@
   ],
   "summary": "Small, fast, two-legged dinosaurs such as Eoraptor and Herrerasaurus appear in rocks of the Late Triassic, notably in Argentina's Ischigualasto valley and in southern Brazil.",
   "clue": "Small two-legged hunters appear in the Triassic rocks of Argentina's 'Valley of the Moon'.",
-  "significance": "After the Great Dying cleared the way, dinosaurs dominated life on land for more than 160 million years. Birds are their living descendants.",
+  "significance": "After the Great Dying, dinosaurs began as one group among many. After another mass extinction about 201 million years ago they dominated life on land until 66 million years ago. Birds are their living descendants.",
   "connections": [
    {
     "id": "great-dying",
@@ -3512,8 +3527,8 @@
    {
     "id": "chicxulub",
     "rel": "led_to",
-    "note": "The asteroid ended some 165 million years of dinosaur dominance.",
-    "note_ro": "Asteroidul a pus capăt celor circa 165 de milioane de ani de dominație a dinozaurilor."
+    "note": "The asteroid ended the dinosaurs’ long dominance; only birds survived.",
+    "note_ro": "Asteroidul a pus capăt lungii dominații a dinozaurilor; au supraviețuit doar păsările."
    }
   ],
   "sources": [
@@ -3526,6 +3541,11 @@
     "publisher": "Wikipedia",
     "title": "Eoraptor",
     "url": "https://en.wikipedia.org/wiki/Eoraptor"
+   },
+   {
+    "publisher": "Natural History Museum",
+    "title": "The Triassic Period: the rise of the dinosaurs",
+    "url": "https://www.nhm.ac.uk/discover/the-triassic-period-the-rise-of-the-dinosaurs.html"
    }
   ],
   "i18n": {
@@ -3534,7 +3554,7 @@
     "short": "Primii dinozauri",
     "summary": "Dinozauri mici, rapizi și bipezi, precum Eoraptor și Herrerasaurus, apar în rocile Triasicului târziu, mai ales în valea Ischigualasto din Argentina și în sudul Braziliei.",
     "clue": "Mici vânători bipezi apar în rocile triasice din „Valea Lunii”, în Argentina.",
-    "significance": "După ce Marea Extincție le-a făcut loc, dinozaurii au dominat viața pe uscat timp de peste 160 de milioane de ani. Păsările sunt descendenții lor de astăzi.",
+    "significance": "După Marea Extincție, dinozaurii au fost la început un grup printre multe altele. După o altă extincție în masă, acum circa 201 milioane de ani, au dominat viața pe uscat până acum 66 de milioane de ani. Păsările sunt descendenții lor de astăzi.",
     "label": "c. 231 de milioane de ani în urmă",
     "tags": [
      "evoluție",
@@ -3592,6 +3612,11 @@
     "publisher": "Wikipedia",
     "title": "Flowering plant",
     "url": "https://en.wikipedia.org/wiki/Flowering_plant"
+   },
+   {
+    "publisher": "Philosophical Transactions of the Royal Society B (Friis, Pedersen & Crane, 2010)",
+    "title": "Diversity in obscurity: fossil flowers and the early history of angiosperms",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2838257"
    }
   ],
   "i18n": {
@@ -3712,7 +3737,7 @@
    "animals",
    "Bonn-Oberkassel"
   ],
-  "summary": "Grey wolves living near hunter-gatherers become the first domesticated animal. DNA from remains in Britain and Turkey shows dogs living with people about 15,800 years ago, and one buried with two people at Bonn-Oberkassel in Germany about 14,000 years ago is among the oldest undisputed burials.",
+  "summary": "Grey wolves living near hunter-gatherers become the first domesticated animal. DNA from remains in Turkey shows dogs living with people about 15,800 years ago, and from Gough’s Cave in Britain about 14,300; one buried with two people at Bonn-Oberkassel in Germany about 14,000 years ago is among the oldest undisputed burials.",
   "clue": "A sick puppy is nursed for weeks, then buried beside two humans near Bonn.",
   "significance": "The first animal partnership, long before farming. Dogs helped with hunting, herding and guarding, and changed how people lived alongside other species.",
   "connections": [
@@ -3739,7 +3764,7 @@
    "ro": {
     "title": "Câinii devin însoțitorii noștri",
     "short": "Câinii",
-    "summary": "Lupii cenușii care trăiesc în preajma vânătorilor-culegători devin primul animal domesticit. ADN-ul din resturi găsite în Marea Britanie și în Turcia arată că acum circa 15.800 de ani câinii trăiau deja alături de oameni, iar unul îngropat împreună cu doi oameni la Bonn-Oberkassel, în Germania, acum circa 14.000 de ani, ține de cele mai vechi înmormântări incontestabile.",
+    "summary": "Lupii cenușii care trăiesc în preajma vânătorilor-culegători devin primul animal domesticit. ADN-ul din resturi găsite în Turcia arată că acum circa 15.800 de ani câinii trăiau deja alături de oameni, iar cel de la Gough’s Cave, în Marea Britanie, acum circa 14.300 de ani; unul îngropat împreună cu doi oameni la Bonn-Oberkassel, în Germania, acum circa 14.000 de ani, ține de cele mai vechi înmormântări incontestabile.",
     "clue": "Un cățel bolnav este îngrijit săptămâni la rând, apoi îngropat alături de doi oameni lângă Bonn.",
     "significance": "Primul parteneriat cu un animal, cu mult înainte de agricultură. Câinii au ajutat la vânătoare, la păstorit și la pază și au schimbat felul în care oamenii trăiau alături de alte specii.",
     "label": "cel târziu acum c. 15.800 de ani (posibil mult mai devreme)",
@@ -4004,7 +4029,7 @@
    "wagons"
   ],
   "summary": "Wheeled vehicles appear almost at once from Mesopotamia to Central Europe. The Bronocice pot from Poland shows a wagon, and the Ljubljana Marshes wheel from Slovenia is the oldest wooden wheel yet found.",
-  "clue": "A pot from southern Poland is painted with one of the earliest pictures of a wagon.",
+  "clue": "A pot from southern Poland is scratched with one of the earliest pictures of a wagon.",
   "significance": "Wheels transformed transport, farming and war and, as the potter's wheel, craft production. Wagons helped steppe herders spread across Eurasia.",
   "connections": [
    {
@@ -4042,7 +4067,7 @@
     "title": "Roata",
     "short": "Roata",
     "summary": "Vehiculele cu roți apar aproape simultan din Mesopotamia până în Europa Centrală. Vasul de la Bronocice, din Polonia, înfățișează un car, iar roata din mlaștinile Ljubljanei, din Slovenia, este cea mai veche roată de lemn descoperită până acum.",
-    "clue": "Un vas din sudul Poloniei este pictat cu una dintre cele mai vechi imagini ale unui car.",
+    "clue": "Pe un vas din sudul Poloniei este incizată una dintre cele mai vechi imagini ale unui car.",
     "significance": "Roata a transformat transportul, agricultura și războiul, iar roata olarului a schimbat producția meșteșugărească. Carele i-au ajutat pe păstorii din stepă să se răspândească în toată Eurasia.",
     "label": "c. 3500 î.Hr.",
     "tags": [
@@ -4250,6 +4275,11 @@
     "publisher": "Wikipedia",
     "title": "Epic of Gilgamesh",
     "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+   },
+   {
+    "publisher": "World History Encyclopedia",
+    "title": "The Eternal Life of Gilgamesh",
+    "url": "https://www.worldhistory.org/article/192/the-epic-of-gilgamesh/"
    }
   ],
   "i18n": {
@@ -4368,8 +4398,8 @@
    "sculpture",
    "Olmec"
   ],
-  "summary": "On Mexico's Gulf Coast the Olmec carve giant basalt heads, up to about 3 m tall and probably portraits of rulers, at centres such as San Lorenzo and La Venta.",
-  "clue": "Basalt heads taller than a person, each wearing a helmet-like headdress, on Mexico's Gulf Coast.",
+  "summary": "On Mexico's Gulf Coast the Olmec carve giant basalt heads, up to about 3.4 m tall and probably portraits of rulers, at centres such as San Lorenzo and La Venta.",
+  "clue": "Giant basalt heads, the largest far taller than a person, each wearing a helmet-like headdress, on Mexico's Gulf Coast.",
   "significance": "Often called the 'mother culture' of Mesoamerica, the Olmec pioneered ideas later shared by the Maya and Aztecs: ceremonial centres, the ball game and calendrical ritual.",
   "connections": [
    {
@@ -4401,8 +4431,8 @@
    "ro": {
     "title": "Capetele colosale olmece",
     "short": "Capete olmece",
-    "summary": "Pe coasta Golfului Mexic, olmecii sculptează capete uriașe din bazalt, înalte de până la circa 3 m și probabil portrete ale conducătorilor, în centre precum San Lorenzo și La Venta.",
-    "clue": "Chipuri de bazalt mai înalte decât un om, fiecare purtând o podoabă de cap asemănătoare unei căști, pe coasta mexicană a Golfului.",
+    "summary": "Pe coasta Golfului Mexic, olmecii sculptează capete uriașe din bazalt, înalte de până la circa 3,4 m și probabil portrete ale conducătorilor, în centre precum San Lorenzo și La Venta.",
+    "clue": "Chipuri uriașe de bazalt, cele mai mari mult mai înalte decât un om, fiecare purtând o podoabă de cap asemănătoare unei căști, pe coasta mexicană a Golfului.",
     "significance": "Adesea numiți „cultura-mamă” a Mezoamericii, olmecii au deschis drumul unor idei preluate apoi de mayași și azteci: centrele ceremoniale, jocul cu mingea și ritualurile calendaristice.",
     "label": "c. 1200–400 î.Hr.",
     "tags": [
@@ -5199,7 +5229,7 @@
     "title": "Orașele și scrierea mayașilor din perioada clasică",
     "short": "Epoca maya clasică",
     "summary": "Orașe-stat maya precum Tikal, Calakmul și Palenque înalță piramide-templu și consemnează faptele regilor lor într-un sistem complet de scriere, datându-le cu ajutorul calendarului Numărătorii Lungi și al unui sistem de numerație pozițional care include zero.",
-    "clue": "State-cetate din pădurea tropicală folosesc sute de glife și numără zilele cu bare și puncte, inclusiv cu un semn pentru zero.",
+    "clue": "Orașe-stat din pădurea tropicală folosesc sute de glife și numără zilele cu bare și puncte, inclusiv cu un semn pentru zero.",
     "significance": "Unul dintre puținele sisteme de scriere inventate independent în lume. Astronomia și matematica maya, inclusiv conceptul de zero, s-au numărat printre cele mai avansate din lumea antică.",
     "label": "c. 250–900 d.Hr.",
     "tags": [
@@ -6393,8 +6423,8 @@
    {
     "id": "megafauna-australia",
     "rel": "related",
-    "note": "Māori hunted the giant moa to extinction within two centuries, repeating Australia's pattern.",
-    "note_ro": "Maorii au vânat moa uriașe până la dispariție în două secole, repetând tiparul australian."
+    "note": "Māori hunted the giant moa to extinction within two centuries, one of the clearest cases of people wiping out large animals.",
+    "note_ro": "Maorii au vânat moa uriașe până la dispariție în două secole, unul dintre cele mai clare cazuri în care oamenii au distrus animale mari."
    }
   ],
   "sources": [
@@ -6460,20 +6490,20 @@
    {
     "id": "out-of-africa",
     "rel": "related",
-    "note": "A far later exit, by our own species, Homo sapiens",
-    "note_ro": "O ieșire mult mai târzie, a propriei noastre specii, Homo sapiens"
+    "note": "A far later exit, by our own species, Homo sapiens.",
+    "note_ro": "O ieșire mult mai târzie, a propriei noastre specii, Homo sapiens."
    },
    {
     "id": "control-of-fire",
     "rel": "related",
-    "note": "Homo erectus, probably the first fire user, is the Dmanisi species",
-    "note_ro": "Homo erectus, probabil primul care a folosit focul, este specia de la Dmanisi"
+    "note": "Homo erectus, probably the first fire user, is the Dmanisi species.",
+    "note_ro": "Homo erectus, probabil primul care a folosit focul, este specia de la Dmanisi."
    },
    {
     "id": "homo-floresiensis",
     "rel": "related",
-    "note": "Flores's tiny humans may descend from such early travellers",
-    "note_ro": "Oamenii minusculi de pe Flores ar putea descinde din astfel de călători timpurii"
+    "note": "Flores's tiny humans may descend from such early travellers.",
+    "note_ro": "Oamenii minusculi de pe Flores ar putea descinde din astfel de călători timpurii."
    }
   ],
   "sources": [
@@ -6543,20 +6573,20 @@
    {
     "id": "out-of-africa",
     "rel": "related",
-    "note": "Spreading modern humans met them and interbred with them",
-    "note_ro": "Oamenii moderni aflați în expansiune i-au întâlnit și s-au încrucișat cu ei"
+    "note": "Spreading modern humans met them and interbred with them.",
+    "note_ro": "Oamenii moderni aflați în expansiune i-au întâlnit și s-au încrucișat cu ei."
    },
    {
     "id": "pestera-cu-oase",
     "rel": "related",
-    "note": "A Romanian jawbone carries DNA from a recent Neanderthal ancestor",
-    "note_ro": "O mandibulă din România poartă ADN de la un strămoș neanderthalian apropiat"
+    "note": "A Romanian jawbone carries DNA from a recent Neanderthal ancestor.",
+    "note_ro": "O mandibulă din România poartă ADN de la un strămoș neanderthalian apropiat."
    },
    {
     "id": "neanderthal-genome",
     "rel": "related",
-    "note": "Their genome, read in 2010, revealed interbreeding with our species",
-    "note_ro": "Genomul lor, descifrat în 2010, a dezvăluit încrucișarea cu specia noastră"
+    "note": "Their genome, read in 2010, revealed interbreeding with our species.",
+    "note_ro": "Genomul lor, descifrat în 2010, a dezvăluit încrucișarea cu specia noastră."
    }
   ],
   "sources": [
@@ -6625,20 +6655,20 @@
    {
     "id": "homo-erectus-dmanisi",
     "rel": "related",
-    "note": "Their ancestors were among early humans who left Africa long before",
-    "note_ro": "Strămoșii lor s-au numărat printre oamenii timpurii care părăsiseră Africa cu mult înainte"
+    "note": "Their ancestors were among early humans who left Africa long before.",
+    "note_ro": "Strămoșii lor s-au numărat printre oamenii timpurii care părăsiseră Africa cu mult înainte."
    },
    {
     "id": "neanderthals",
     "rel": "related",
-    "note": "Another human species alive at the same time as Homo sapiens",
-    "note_ro": "O altă specie umană care trăia în aceeași epocă cu Homo sapiens"
+    "note": "Another human species alive at the same time as Homo sapiens.",
+    "note_ro": "O altă specie umană care trăia în aceeași epocă cu Homo sapiens."
    },
    {
     "id": "sahul",
     "rel": "related",
-    "note": "Modern humans island-hopping toward Australia crossed the same region",
-    "note_ro": "Oamenii moderni care treceau din insulă în insulă spre Australia au străbătut aceeași regiune"
+    "note": "Modern humans island-hopping toward Australia crossed the same region.",
+    "note_ro": "Oamenii moderni care treceau din insulă în insulă spre Australia au străbătut aceeași regiune."
    }
   ],
   "sources": [
@@ -6705,20 +6735,20 @@
    {
     "id": "homo-sapiens",
     "rel": "caused_by",
-    "note": "Made by early Homo sapiens, a species that arose in Africa",
-    "note_ro": "Realizate de Homo sapiens timpurii, o specie apărută în Africa"
+    "note": "Made by early Homo sapiens, a species that arose in Africa.",
+    "note_ro": "Realizate de Homo sapiens timpurii, o specie apărută în Africa."
    },
    {
     "id": "lion-man",
     "rel": "related",
-    "note": "Both reveal minds able to create and share symbols",
-    "note_ro": "Ambele dezvăluie minți capabile să creeze și să împărtășească simboluri"
+    "note": "Both reveal minds able to create and share symbols.",
+    "note_ro": "Ambele dezvăluie minți capabile să creeze și să împărtășească simboluri."
    },
    {
     "id": "chauvet",
     "rel": "related",
-    "note": "Later, far richer art born of the same symbolic capacity",
-    "note_ro": "Artă ulterioară, mult mai bogată, născută din aceeași capacitate simbolică"
+    "note": "Later, far richer art born of the same symbolic capacity.",
+    "note_ro": "Artă ulterioară, mult mai bogată, născută din aceeași capacitate simbolică."
    }
   ],
   "sources": [
@@ -6785,20 +6815,20 @@
    {
     "id": "blombos-ochre",
     "rel": "related",
-    "note": "Earlier symbols in Africa; here symbolism becomes imaginary beings",
-    "note_ro": "Simboluri mai vechi din Africa; aici simbolismul devine ființe imaginare"
+    "note": "Earlier symbols in Africa; here symbolism becomes imaginary beings.",
+    "note_ro": "Simboluri mai vechi din Africa; aici simbolismul devine ființe imaginare."
    },
    {
     "id": "chauvet",
     "rel": "related",
-    "note": "Ice Age art made by Europe's first modern humans",
-    "note_ro": "Artă din epoca glaciară, creată de primii oameni moderni ai Europei"
+    "note": "Ice Age art made by Europe's first modern humans.",
+    "note_ro": "Artă din epoca glaciară, creată de primii oameni moderni ai Europei."
    },
    {
     "id": "gobekli-tepe",
     "rel": "related",
-    "note": "Shared beliefs later inspire monumental ritual sites",
-    "note_ro": "Credințele împărtășite inspiră mai târziu mari situri rituale"
+    "note": "Shared beliefs later inspire monumental ritual sites.",
+    "note_ro": "Credințele împărtășite inspiră mai târziu mari situri rituale."
    }
   ],
   "sources": [
@@ -6867,14 +6897,14 @@
    {
     "id": "sahul",
     "rel": "caused_by",
-    "note": "The extinctions follow the arrival of the first people",
-    "note_ro": "Extincțiile urmează sosirii primilor oameni"
+    "note": "The extinctions follow the arrival of the first people.",
+    "note_ro": "Extincțiile urmează sosirii primilor oameni."
    },
    {
     "id": "megafauna-americas",
     "rel": "related",
-    "note": "A similar wave of losses after people reach the Americas",
-    "note_ro": "Un val asemănător de dispariții după sosirea oamenilor în Americi"
+    "note": "A similar wave of losses after people reach the Americas.",
+    "note_ro": "Un val asemănător de dispariții după sosirea oamenilor în Americi."
    }
   ],
   "sources": [
@@ -6943,20 +6973,20 @@
    {
     "id": "peopling-americas",
     "rel": "caused_by",
-    "note": "Hunting by newly arrived people may have helped cause them",
-    "note_ro": "Vânătoarea practicată de nou-veniți ar fi putut contribui la ele"
+    "note": "Hunting by newly arrived people may have helped cause them.",
+    "note_ro": "Vânătoarea practicată de nou-veniți ar fi putut contribui la ele."
    },
    {
     "id": "megafauna-australia",
     "rel": "related",
-    "note": "An earlier, similar wave of extinctions after people arrive",
-    "note_ro": "Un val anterior și asemănător de extincții după sosirea oamenilor"
+    "note": "An earlier, similar wave of extinctions after people arrive.",
+    "note_ro": "Un val anterior și asemănător de extincții după sosirea oamenilor."
    },
    {
     "id": "last-glacial-maximum",
     "rel": "related",
-    "note": "The end of the ice age brought abrupt climate swings",
-    "note_ro": "Sfârșitul erei glaciare a adus oscilații climatice bruște"
+    "note": "The end of the ice age brought abrupt climate swings.",
+    "note_ro": "Sfârșitul erei glaciare a adus oscilații climatice bruște."
    }
   ],
   "sources": [
@@ -7028,20 +7058,20 @@
    {
     "id": "neolithic-revolution",
     "rel": "related",
-    "note": "Crops and livestock were tamed side by side in the same hills",
-    "note_ro": "Plantele și animalele au fost domesticite în paralel, pe aceleași dealuri"
+    "note": "Crops and livestock were tamed side by side in the same hills.",
+    "note_ro": "Plantele și animalele au fost domesticite în paralel, pe aceleași dealuri."
    },
    {
     "id": "dog-domestication",
     "rel": "related",
-    "note": "Dogs were domesticated thousands of years earlier, by hunter-gatherers",
-    "note_ro": "Câinii fuseseră domesticiți cu mii de ani mai devreme, de vânători-culegători"
+    "note": "Dogs were domesticated thousands of years earlier, by hunter-gatherers.",
+    "note_ro": "Câinii fuseseră domesticiți cu mii de ani mai devreme, de vânători-culegători."
    },
    {
     "id": "catalhoyuk",
     "rel": "related",
-    "note": "An early town whose people herded sheep and goats",
-    "note_ro": "O așezare timpurie ai cărei locuitori creșteau oi și capre"
+    "note": "An early town whose people herded sheep and goats.",
+    "note_ro": "O așezare timpurie ai cărei locuitori creșteau oi și capre."
    }
   ],
   "sources": [
@@ -7108,20 +7138,20 @@
    {
     "id": "neolithic-revolution",
     "rel": "related",
-    "note": "The same shift had happened earlier in the Fertile Crescent",
-    "note_ro": "Aceeași schimbare avusese loc mai devreme în Semiluna Fertilă"
+    "note": "The same shift had happened earlier in the Fertile Crescent.",
+    "note_ro": "Aceeași schimbare avusese loc mai devreme în Semiluna Fertilă."
    },
    {
     "id": "olmec",
     "rel": "led_to",
-    "note": "Maize farming fed Mesoamerica's first civilisations",
-    "note_ro": "Cultivarea porumbului a hrănit primele civilizații din Mezoamerica"
+    "note": "Maize farming fed Mesoamerica's first civilisations.",
+    "note_ro": "Cultivarea porumbului a hrănit primele civilizații din Mezoamerica."
    },
    {
     "id": "oracle-bones",
     "rel": "led_to",
-    "note": "Millet and rice farming supported Shang China",
-    "note_ro": "Cultivarea meiului și a orezului a susținut China dinastiei Shang"
+    "note": "Millet and rice farming supported Shang China.",
+    "note_ro": "Cultivarea meiului și a orezului a susținut China dinastiei Shang."
    }
   ],
   "sources": [
@@ -7188,20 +7218,20 @@
    {
     "id": "cuneiform",
     "rel": "related",
-    "note": "Scribes recorded accounts and prices in silver on clay",
-    "note_ro": "Scribii consemnau pe tăblițe de lut socoteli și prețuri în argint"
+    "note": "Scribes recorded accounts and prices in silver on clay.",
+    "note_ro": "Scribii consemnau pe tăblițe de lut socoteli și prețuri în argint."
    },
    {
     "id": "hammurabi",
     "rel": "related",
-    "note": "The code sets fines and fees in shekels of silver",
-    "note_ro": "Codul stabilește amenzi și plăți în sicli de argint"
+    "note": "The code sets fines and fees in shekels of silver.",
+    "note_ro": "Codul stabilește amenzi și plăți în sicli de argint."
    },
    {
     "id": "lydian-coins",
     "rel": "led_to",
-    "note": "Stamped coins later replace weighing out silver",
-    "note_ro": "Monedele ștanțate vor înlocui mai târziu cântărirea argintului"
+    "note": "Stamped coins later replace weighing out silver.",
+    "note_ro": "Monedele ștanțate vor înlocui mai târziu cântărirea argintului."
    }
   ],
   "sources": [
@@ -7270,20 +7300,20 @@
    {
     "id": "cuneiform",
     "rel": "related",
-    "note": "Akkadian scribes adapted Sumerian cuneiform to run the state",
-    "note_ro": "Scribii akkadieni au adaptat scrierea cuneiformă sumeriană pentru a conduce statul"
+    "note": "Akkadian scribes adapted Sumerian cuneiform to run the state.",
+    "note_ro": "Scribii akkadieni au adaptat scrierea cuneiformă sumeriană pentru a conduce statul."
    },
    {
     "id": "hammurabi",
     "rel": "led_to",
-    "note": "Later Mesopotamian rulers built on Sargon's model of empire",
-    "note_ro": "Conducătorii mesopotamieni de mai târziu au urmat modelul imperial al lui Sargon"
+    "note": "Later Mesopotamian rulers built on Sargon's model of empire.",
+    "note_ro": "Conducătorii mesopotamieni de mai târziu au urmat modelul imperial al lui Sargon."
    },
    {
     "id": "cyrus-persia",
     "rel": "related",
-    "note": "A later, far larger empire across the Near East",
-    "note_ro": "Un imperiu ulterior, mult mai mare, întins peste Orientul Apropiat"
+    "note": "A later, far larger empire across the Near East.",
+    "note_ro": "Un imperiu ulterior, mult mai mare, întins peste Orientul Apropiat."
    }
   ],
   "sources": [
@@ -7352,14 +7382,14 @@
    {
     "id": "silver-shekel",
     "rel": "caused_by",
-    "note": "Coins standardise the old practice of weighing out silver",
-    "note_ro": "Monedele standardizează vechiul obicei de a cântări argintul"
+    "note": "Coins standardise the old practice of weighing out silver.",
+    "note_ro": "Monedele standardizează vechiul obicei de a cântări argintul."
    },
    {
     "id": "cyrus-persia",
     "rel": "related",
-    "note": "Cyrus conquers Lydia, and Persia takes up coinage",
-    "note_ro": "Cirus cucerește Lidia, iar Persia preia baterea monedelor"
+    "note": "Cyrus conquers Lydia, and Persia takes up coinage.",
+    "note_ro": "Cirus cucerește Lidia, iar Persia preia baterea monedelor."
    }
   ],
   "sources": [
@@ -7429,20 +7459,20 @@
    {
     "id": "sargon-akkad",
     "rel": "related",
-    "note": "An early model of one ruler over many peoples",
-    "note_ro": "Un model timpuriu: un singur conducător peste multe popoare"
+    "note": "An early model of one ruler over many peoples.",
+    "note_ro": "Un model timpuriu: un singur conducător peste multe popoare."
    },
    {
     "id": "marathon",
     "rel": "led_to",
-    "note": "Persian expansion toward Greece leads to the Greco-Persian Wars",
-    "note_ro": "Expansiunea persană spre Grecia duce la războaiele greco-persane"
+    "note": "Persian expansion toward Greece leads to the Greco-Persian Wars.",
+    "note_ro": "Expansiunea persană spre Grecia duce la războaiele greco-persane."
    },
    {
     "id": "alexander",
     "rel": "led_to",
-    "note": "Alexander conquers the empire Cyrus founded",
-    "note_ro": "Alexandru cucerește imperiul întemeiat de Cirus"
+    "note": "Alexander conquers the empire Cyrus founded.",
+    "note_ro": "Alexandru cucerește imperiul întemeiat de Cirus."
    }
   ],
   "sources": [
@@ -7512,20 +7542,20 @@
    {
     "id": "hagia-sophia",
     "rel": "led_to",
-    "note": "Christian emperors later build Constantinople's great church",
-    "note_ro": "Împărații creștini vor construi mai târziu marea biserică a Constantinopolului"
+    "note": "Christian emperors later build Constantinople's great church.",
+    "note_ro": "Împărații creștini vor construi mai târziu marea biserică a Constantinopolului."
    },
    {
     "id": "aksum",
     "rel": "related",
-    "note": "Aksum's king adopts Christianity in the same era",
-    "note_ro": "Regele din Aksum adoptă creștinismul în aceeași epocă"
+    "note": "Aksum's king adopts Christianity in the same era.",
+    "note_ro": "Regele din Aksum adoptă creștinismul în aceeași epocă."
    },
    {
     "id": "fall-of-rome",
     "rel": "related",
-    "note": "The church outlived the fall of the western empire",
-    "note_ro": "Biserica a supraviețuit căderii imperiului de Apus"
+    "note": "The church outlived the fall of the western empire.",
+    "note_ro": "Biserica a supraviețuit căderii imperiului de Apus."
    }
   ],
   "sources": [
@@ -7594,20 +7624,20 @@
    {
     "id": "principia",
     "rel": "led_to",
-    "note": "Newton set out the Principia as Euclid-style geometric proofs",
-    "note_ro": "Newton a construit „Principia” din demonstrații geometrice în stilul lui Euclid"
+    "note": "Newton set out the Principia as Euclid-style geometric proofs.",
+    "note_ro": "Newton a construit „Principia” din demonstrații geometrice în stilul lui Euclid."
    },
    {
     "id": "house-of-wisdom",
     "rel": "related",
-    "note": "Baghdad scholars translated the Elements into Arabic, preserving and extending it",
-    "note_ro": "Învățații din Bagdad au tradus „Elementele” în arabă, păstrându-le și dezvoltându-le"
+    "note": "Baghdad scholars translated the Elements into Arabic, preserving and extending it.",
+    "note_ro": "Învățații din Bagdad au tradus „Elementele” în arabă, păstrându-le și dezvoltându-le."
    },
    {
     "id": "general-relativity",
     "rel": "related",
-    "note": "Einstein's curved spacetime uses geometries that drop Euclid's parallel postulate",
-    "note_ro": "Spațiu-timpul curbat al lui Einstein folosește geometrii fără postulatul paralelelor"
+    "note": "Einstein's curved spacetime uses geometries that drop Euclid's parallel postulate.",
+    "note_ro": "Spațiu-timpul curbat al lui Einstein folosește geometrii fără postulatul paralelelor."
    }
   ],
   "sources": [
@@ -7672,20 +7702,20 @@
    {
     "id": "house-of-wisdom",
     "rel": "related",
-    "note": "Indian numerals and zero reached Baghdad, where al-Khwarizmi explained them",
-    "note_ro": "Cifrele indiene și zeroul au ajuns la Bagdad, unde al-Khwarizmi le-a explicat"
+    "note": "Indian numerals and zero reached Baghdad, where al-Khwarizmi explained them.",
+    "note_ro": "Cifrele indiene și zeroul au ajuns la Bagdad, unde al-Khwarizmi le-a explicat."
    },
    {
     "id": "maya-classic",
     "rel": "related",
-    "note": "The Maya independently invented a zero for their calendar counts",
-    "note_ro": "Mayașii au inventat independent un zero pentru socotelile lor calendaristice"
+    "note": "The Maya independently invented a zero for their calendar counts.",
+    "note_ro": "Mayașii au inventat independent un zero pentru socotelile lor calendaristice."
    },
    {
     "id": "cuneiform",
     "rel": "related",
-    "note": "Babylonian cuneiform later had a placeholder sign, but no true zero",
-    "note_ro": "Scrierea cuneiformă babiloniană a avut mai târziu un semn de poziție, dar nu un zero adevărat"
+    "note": "Babylonian cuneiform later had a placeholder sign, but no true zero.",
+    "note_ro": "Scrierea cuneiformă babiloniană a avut mai târziu un semn de poziție, dar nu un zero adevărat."
    }
   ],
   "sources": [
@@ -7755,20 +7785,20 @@
    {
     "id": "constantinople",
     "rel": "led_to",
-    "note": "Ottoman cannons battered Constantinople's walls in 1453",
-    "note_ro": "Tunurile otomane au bătut zidurile Constantinopolului în 1453"
+    "note": "Ottoman cannons battered Constantinople's walls in 1453.",
+    "note_ro": "Tunurile otomane au bătut zidurile Constantinopolului în 1453."
    },
    {
     "id": "mongol-empire",
     "rel": "related",
-    "note": "Mongol campaigns probably helped carry gunpowder weapons west across Eurasia",
-    "note_ro": "Campaniile mongole au ajutat probabil la răspândirea armelor de foc spre vest"
+    "note": "Mongol campaigns probably helped carry gunpowder weapons west across Eurasia.",
+    "note_ro": "Campaniile mongole au ajutat probabil la răspândirea armelor de foc spre vest."
    },
    {
     "id": "movable-type",
     "rel": "related",
-    "note": "Another Song-era Chinese invention of the 1040s that later transformed Europe",
-    "note_ro": "O altă invenție chineză din epoca Song, din anii 1040, care a transformat apoi Europa"
+    "note": "Bi Sheng's type dates from the 1040s, when China also wrote down its first gunpowder formulas.",
+    "note_ro": "Caracterele lui Bi Sheng datează din anii 1040, când China a consemnat și primele rețete de praf de pușcă."
    }
   ],
   "sources": [
@@ -8582,8 +8612,8 @@
    {
     "id": "alexander",
     "rel": "related",
-    "note": "Alexander had conquered Sogdiana and married Roxana, a Sogdian noblewoman.",
-    "note_ro": "Alexandru cucerise Sogdiana și se căsătorise cu Roxana, o nobilă sogdiană."
+    "note": "Alexander had conquered Sogdiana and married Roxana, a noblewoman from Sogdiana or Bactria.",
+    "note_ro": "Alexandru cucerise Sogdiana și se căsătorise cu Roxana, o nobilă din Sogdiana sau Bactria."
    },
    {
     "id": "xuanzang",
