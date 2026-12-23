@@ -1397,7 +1397,7 @@
   ],
   "summary": "High in the Orăștie Mountains, the Dacian kings rule from a fortified capital with stone walls, sanctuaries, ceramic water pipes and busy iron workshops. Beside the temples lies the “andesite sun”, a round paved disc of stone.",
   "clue": "A mountain capital with ceramic water pipes and a stone “sun” set into the ground.",
-  "significance": "With five other Dacian fortresses it has been on the UNESCO World Heritage List since 1999. The workshops left hundreds of iron tools and weapons. What the sacred buildings meant is less clear: the stone disc seems to have served as a sundial, but readings of the great circle as a calendar remain hypotheses. The Romans besieged and took the site in 105–106.",
+  "significance": "With five other Dacian fortresses it has been on the UNESCO World Heritage List since 1999. The workshops left hundreds of iron tools and weapons. What the sacred buildings meant is less clear: the stone disc has been read as an altar and as a sundial, and readings of the great circle as a calendar remain hypotheses. The Romans besieged and took the site in 105–106.",
   "connections": [
    {
     "id": "burebista",
@@ -1413,6 +1413,11 @@
    }
   ],
   "sources": [
+   {
+    "title": "Andesite Sun of Sarmizegetusa Regia",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/image/11545/andesite-sun-of-sarmizegetusa-regia/"
+   },
    {
     "title": "Sarmizegetusa Regia",
     "publisher": "Wikipedia",
@@ -1432,7 +1437,7 @@
     "label": "c. secolul I î.Hr. – 106 d.Hr.",
     "summary": "Sus, în Munții Orăștiei, regii daci stăpânesc dintr-o capitală fortificată, cu ziduri de piatră, sanctuare, conducte de apă din ceramică și ateliere de fierărie pline de activitate. Lângă temple se află „soarele de andezit”, un disc de piatră pavat.",
     "clue": "O capitală de munte cu conducte de apă din ceramică și un „soare” de piatră așezat în pământ.",
-    "significance": "Împreună cu alte cinci cetăți dacice, se află din 1999 pe lista patrimoniului mondial UNESCO. Atelierele au lăsat sute de unelte și arme de fier. Rostul construcțiilor sacre este mai puțin limpede: discul de piatră pare să fi servit drept cadran solar, dar interpretarea marelui cerc drept calendar rămâne o ipoteză. Romanii au asediat și au cucerit așezarea în 105–106.",
+    "significance": "Împreună cu alte cinci cetăți dacice, se află din 1999 pe lista patrimoniului mondial UNESCO. Atelierele au lăsat sute de unelte și arme de fier. Rostul construcțiilor sacre este mai puțin limpede: discul de piatră a fost socotit altar sau cadran solar, iar interpretarea marelui cerc drept calendar rămâne o ipoteză. Romanii au asediat și au cucerit așezarea în 105–106.",
     "tags": [
      "daci",
      "Munții Orăștiei",
@@ -1629,7 +1634,7 @@
   ],
   "summary": "Vesuvius erupts and buries Pompeii, Herculaneum and the country around them under ash, pumice and hot flows. Pliny the Younger, then a teenager, later describes what he saw in two letters to the historian Tacitus.",
   "clue": "A mountain buries Roman towns so quickly that figs, walnuts and pomegranates are still there to find.",
-  "significance": "The buried towns are one of the fullest records of everyday Roman life: houses, wall paintings, graffiti, even food. Pliny’s letters are thought to be the first surviving description of a volcanic eruption. The day is debated: the traditional 24 August comes from those letters, but autumn fruit, braziers and a charcoal note dated 17 October, found in 2018, point to late October; some researchers still defend August.",
+  "significance": "The buried towns are one of the fullest records of everyday Roman life: houses, wall paintings, graffiti, even a loaf of bread still in its oven at Herculaneum. Pliny’s letters are thought to be the first surviving description of a volcanic eruption. The day is debated: the traditional 24 August comes from those letters, but autumn fruit, braziers and a charcoal note dated 17 October, found in 2018, point to late October; some researchers still defend August.",
   "connections": [
    {
     "id": "augustus-principate",
@@ -1651,9 +1656,14 @@
     "url": "https://archaeology.org/news/2018/10/16/181016-pompeii-date-inscription/"
    },
    {
-    "title": "The eruption of Mount Vesuvius and the fate of Pompeii",
+    "title": "When was Pompeii really destroyed? Experts can’t seem to agree",
     "publisher": "National Geographic",
     "url": "https://www.nationalgeographic.com/history/article/mount-vesuvius-eruption-pompeii"
+   },
+   {
+    "title": "Making 2,000-year-old Roman bread",
+    "publisher": "British Museum",
+    "url": "https://www.britishmuseum.org/blog/making-2000-year-old-roman-bread"
    }
   ],
   "art": "round-loaf",
@@ -1664,7 +1674,7 @@
     "label": "79 d.Hr.",
     "summary": "Vezuviul erupe și îngroapă Pompeii, Herculaneum și împrejurimile lor sub cenușă, piatră ponce și curgeri fierbinți. Pliniu cel Tânăr, pe atunci adolescent, descrie mai târziu ce a văzut în două scrisori către istoricul Tacit.",
     "clue": "Un munte acoperă orașe romane atât de repede, încât se mai găsesc și azi smochine, nuci și rodii.",
-    "significance": "Orașele îngropate sunt una dintre cele mai bogate mărturii ale vieții romane de zi cu zi: case, picturi murale, inscripții pe ziduri, chiar și mâncare. Scrisorile lui Pliniu sunt considerate prima descriere păstrată a unei erupții vulcanice. Ziua este discutată: data tradițională, 24 august, vine din aceste scrisori, dar fructele de toamnă, vasele cu jar și o însemnare în cărbune datată 17 octombrie, găsită în 2018, indică sfârșitul lui octombrie; unii cercetători susțin în continuare luna august.",
+    "significance": "Orașele îngropate sunt una dintre cele mai bogate mărturii ale vieții romane de zi cu zi: case, picturi murale, inscripții pe ziduri, chiar și o pâine rămasă în cuptor la Herculaneum. Scrisorile lui Pliniu sunt considerate prima descriere păstrată a unei erupții vulcanice. Ziua este discutată: data tradițională, 24 august, vine din aceste scrisori, dar fructele de toamnă, vasele cu jar și o însemnare în cărbune datată 17 octombrie, găsită în 2018, indică sfârșitul lui octombrie; unii cercetători susțin în continuare luna august.",
     "tags": [
      "Vezuviu",
      "Herculaneum",
@@ -2299,8 +2309,8 @@
   ],
   "sources": [
    {
-    "title": "Avicenna and the Canon of Medicine",
-    "publisher": "PubMed Central",
+    "title": "Reflections on Avicenna’s impact on medicine: his reach beyond the middle east",
+    "publisher": "J. Community Hosp. Intern. Med. Perspect. (PubMed Central)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427450"
    },
    {
@@ -2798,6 +2808,162 @@
      "Florența",
      "italiană",
      "poezie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "joan-of-arc",
+  "title": "Joan of Arc helps lift the siege of Orléans",
+  "short": "Joan of Arc",
+  "icon": "⚜️",
+  "date": {
+   "year": 1429
+  },
+  "end": {
+   "year": 1431
+  },
+  "label": "1429–1431",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "FR",
+   "GB"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "religion",
+   "rights"
+  ],
+  "tags": [
+   "Joan of Arc",
+   "Hundred Years’ War",
+   "Orléans",
+   "trial"
+  ],
+  "summary": "A peasant girl of about 17 who says that heavenly voices guide her helps to lift the English siege of Orléans in 1429 and sees Charles VII crowned at Reims. Captured in 1430, she is tried for heresy at Rouen and burned on 30 May 1431.",
+  "clue": "A village girl in armour sees a king crowned and, two years later, is condemned as a heretic.",
+  "significance": "Her campaign revived the French cause in the Hundred Years’ War. More than twenty years after her death the sentence was annulled, and in 1920 the Church declared her a saint. The record of her trial preserves the answers of a young woman of the 15th century who was not schooled, in a war that others wrote about for her.",
+  "connections": [
+   {
+    "id": "gunpowder",
+    "rel": "related",
+    "note": "Cannon were by then changing sieges and battles in this war",
+    "note_ro": "Tunurile schimbau deja asediile și bătăliile în acest război"
+   },
+   {
+    "id": "constantinople",
+    "rel": "related",
+    "note": "1453, the year the Byzantine capital fell, also saw the Hundred Years’ War end",
+    "note_ro": "În 1453, anul căderii capitalei bizantine, s-a încheiat și Războiul de 100 de Ani"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Joan of Arc: warrior, heretic, saint, martyr",
+    "publisher": "National Geographic History",
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/joan-of-arc-warrior-heretic-saint-martyr"
+   },
+   {
+    "title": "Joan of Arc",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/topics/middle-ages/saint-joan-of-arc"
+   }
+  ],
+  "art": "joan-standard",
+  "i18n": {
+   "ro": {
+    "title": "Ioana d’Arc ajută la despresurarea orașului Orléans",
+    "short": "Ioana d’Arc",
+    "label": "1429–1431",
+    "summary": "O țărancă de vreo 17 ani, care spune că o călăuzesc glasuri din cer, ajută în 1429 la ridicarea asediului englez asupra orașului Orléans și îl vede pe Carol al VII-lea încoronat la Reims. Capturată în 1430, este judecată pentru erezie la Rouen și arsă pe rug la 30 mai 1431.",
+    "clue": "O fată de la sat, în armură, vede un rege încoronat și, doi ani mai târziu, este condamnată ca eretică.",
+    "significance": "Campania ei a reînsuflețit cauza franceză în Războiul de 100 de Ani. După mai bine de 20 de ani de la moartea ei, sentința a fost anulată, iar în 1920 Biserica a declarat-o sfântă. Actele procesului păstrează răspunsurile unei tinere fără carte din secolul al XV-lea, despre un război pe care l-au povestit alții.",
+    "tags": [
+     "Ioana d’Arc",
+     "Războiul de 100 de Ani",
+     "Orléans",
+     "proces"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hangul",
+  "title": "King Sejong gives Korean its own alphabet",
+  "short": "Hangul",
+  "icon": "🇰🇷",
+  "date": {
+   "year": 1443
+  },
+  "end": {
+   "year": 1446
+  },
+  "label": "1443–1446",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "KR",
+   "KP"
+  ],
+  "scope": "regional",
+  "topics": [
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Hangul",
+   "Sejong",
+   "alphabet",
+   "Korea"
+  ],
+  "summary": "King Sejong of Korea presents a new alphabet of 28 letters, 17 consonants and 11 vowels, and in 1446 publishes it with an explanation. He writes that Korean sounds differ from Chinese characters, so many ordinary people cannot put their thoughts into writing.",
+  "clue": "A king designs a small set of letters so that his people can write the language they speak.",
+  "significance": "It is a rare writing system whose origin, date and purpose were written down at the time. Many in the elite, who wrote in Chinese characters, resisted it, and it lived on in popular fiction and women’s letters. Today, as Hangul, with 24 letters, it is the script of Korean, and South Korea marks Hangul Day on 9 October. A copy of the 1446 explanatory book has been in UNESCO’s Memory of the World register since 1997.",
+  "connections": [
+   {
+    "id": "phoenician-alphabet",
+    "rel": "related",
+    "note": "Both put sounds into a handful of signs that are quick to learn",
+    "note_ro": "Amândouă pun sunetele în câteva semne ușor de învățat"
+   },
+   {
+    "id": "neacsu-letter",
+    "rel": "related",
+    "note": "Another step of a spoken language into writing",
+    "note_ro": "Un alt pas al unei limbi vorbite către scris"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Sejong the Great",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Sejong_the_Great/"
+   },
+   {
+    "title": "Hunminjeongeum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hunminjeongeum"
+   }
+  ],
+  "art": "hangul-tiles",
+  "i18n": {
+   "ro": {
+    "title": "Regele Sejong dă coreenei un alfabet propriu",
+    "short": "Hangul",
+    "label": "1443–1446",
+    "summary": "Regele Sejong al Coreei prezintă un alfabet nou de 28 de litere, 17 consoane și 11 vocale, iar în 1446 îl publică însoțit de o explicație. El scrie că sunetele coreenei nu se potrivesc cu semnele chinezești, așa că mulți oameni de rând nu își pot așterne gândurile în scris.",
+    "clue": "Un rege născocește un set mic de litere pentru ca supușii lui să poată scrie limba pe care o vorbesc.",
+    "significance": "Este unul dintre puținele sisteme de scriere ale cărui origine, dată și scop au fost consemnate chiar atunci. Mulți din elită, care scriau cu caractere chinezești, i s-au împotrivit, iar el a supraviețuit în literatura populară și în scrisorile femeilor. Astăzi, sub numele de hangul și cu 24 de litere, este scrierea limbii coreene, iar Coreea de Sud sărbătorește Ziua Hangul pe 9 octombrie. Un exemplar al cărții explicative din 1446 este din 1997 în registrul UNESCO „Memoria lumii”.",
+    "tags": [
+     "hangul",
+     "Sejong",
+     "alfabet",
+     "Coreea"
     ]
    }
   }
