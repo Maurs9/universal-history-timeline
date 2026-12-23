@@ -60,7 +60,12 @@ function ordMove(id, d) {
   renderOrder(id, btn);
 }
 ordGo.addEventListener('click', () => {
-  if (!ord.checked) { ord.checked = true; renderOrder(); return; }
+  if (!ord.checked) {
+    ord.checked = true; renderOrder();
+    const sorted = ord.ids.slice().sort((a, b) => byId.get(a).y - byId.get(b).y);
+    ord.ids.forEach((id, i) => logActivity('order', id, sorted[i] === id));
+    return;
+  }
   openOrder(ord.src, ord.from);
 });
 ordList.addEventListener('click', ev => {
