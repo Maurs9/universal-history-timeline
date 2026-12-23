@@ -7387,7 +7387,7 @@
   ],
   "summary": "In Lydia, in western Anatolia, lumps of electrum, a natural alloy of gold and silver, are made to fixed weights and stamped with a lion's head, so they can be counted rather than weighed. King Croesus later issues separate gold and silver coins.",
   "clue": "Pale gold-silver nuggets from the Pactolus river at Sardis are cut to set weights and marked with a roaring lion; a king named Croesus follows with pure gold.",
-  "significance": "Coins guaranteed by a ruler's stamp spread quickly to Greek cities and Persia and became the model for most of the world's money for over two thousand years. Coinage also arose independently in China and India at around the same time.",
+  "significance": "Coins guaranteed by a ruler's stamp spread quickly to Greek cities and Persia and became the model for most of the world's money for over two thousand years. China, and probably India, developed coins independently at around the same time.",
   "connections": [
    {
     "id": "silver-shekel",
@@ -7409,9 +7409,14 @@
     "url": "https://en.wikipedia.org/wiki/Lydia"
    },
    {
-    "title": "Coinage",
-    "publisher": "World History Encyclopedia",
-    "url": "https://www.worldhistory.org/coinage/"
+    "publisher": "Sardis Expedition (J. H. Kroll, 2010)",
+    "title": "The Coins of Sardis",
+    "url": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "History of coins",
+    "url": "https://en.wikipedia.org/wiki/History_of_coins"
    }
   ],
   "art": "coin-lion",
@@ -7422,7 +7427,7 @@
     "label": "c. 630–600 î.Hr.",
     "summary": "În Lidia, în vestul Anatoliei, bucăți de electrum, un aliaj natural de aur și argint, sunt aduse la greutăți fixe și ștanțate cu un cap de leu, astfel încât să poată fi numărate, nu cântărite. Regele Cresus emite mai târziu monede separate de aur și de argint.",
     "clue": "Pepite palide de aur și argint din râul Pactol, la Sardes, sunt tăiate la greutăți stabilite și marcate cu un leu care rage; un rege pe nume Cresus continuă cu aur pur.",
-    "significance": "Monedele garantate de ștampila unui conducător s-au răspândit repede în cetățile grecești și în Persia și au devenit modelul pentru cea mai mare parte a banilor lumii vreme de peste două milenii. Moneda a apărut independent și în China și India, cam în aceeași perioadă.",
+    "significance": "Monedele garantate de ștampila unui conducător s-au răspândit repede în cetățile grecești și în Persia și au devenit modelul pentru cea mai mare parte a banilor lumii vreme de peste două milenii. China, și probabil India, au creat monede în mod independent cam în aceeași perioadă.",
     "tags": [
      "monedă",
      "bani",
