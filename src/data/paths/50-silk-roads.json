@@ -85,8 +85,8 @@
    "id": "xuanzang",
    "chapter": null,
    "chapter_ro": null,
-   "note": "Older faiths still travelled too. The monk Xuanzang walked from China to India to fetch Buddhist texts, and his record describes the kingdoms along the way, just as Islam began to spread.",
-   "note_ro": "Și credințele mai vechi încă se mai deplasau. Călugărul Xuanzang a mers pe jos din China până în India după texte budiste, iar relatarea lui descrie regatele de pe drum, chiar când islamul începea să se răspândească.",
+   "note": "Older faiths still travelled too. The monk Xuanzang travelled overland from China to India to fetch Buddhist texts, and his record describes the kingdoms along the way, just as Islam began to spread.",
+   "note_ro": "Și credințele mai vechi încă se mai deplasau. Călugărul Xuanzang a călătorit pe uscat din China până în India după texte budiste, iar relatarea lui descrie regatele de pe drum, chiar când islamul începea să se răspândească.",
    "think": {
     "c": "evidence",
     "q": "Xuanzang's record describes cities that have long vanished. How far can we trust a pilgrim's account as evidence?",
@@ -134,7 +134,7 @@
    "chapter": "Roads of heaven and hell",
    "chapter_ro": "Drumurile raiului și ale iadului",
    "note": "Then steppe nomads united most of Eurasia. Genghis Khan's conquests were brutal, yet the empire that followed protected trade and moved goods, people and ideas across a continent.",
-   "note_ro": "Apoi nomazii stepei au unit cea mai mare parte a Eurasiei. Cuceririle lui Ginghis Han au fost brutale, dar imperiul care a urmat a protejat negoțul și a purtat bunuri, oameni și idei de-a lungul unui continent.",
+   "note_ro": "Apoi nomazii stepei au unit cea mai mare parte a Eurasiei. Cuceririle lui Ginghis-Han au fost brutale, dar imperiul care a urmat a protejat negoțul și a purtat bunuri, oameni și idei de-a lungul unui continent.",
    "think": {
     "c": "ethics",
     "q": "The Mongols killed millions yet made the roads safer for trade. How should we weigh destruction against connection?",
@@ -169,8 +169,8 @@
    "id": "black-death",
    "chapter": null,
    "chapter_ro": null,
-   "note": "The same roads carried disease. Plague spread from Central Asia to the Black Sea, then on to Europe and the Middle East, killing perhaps a third of their people.",
-   "note_ro": "Aceleași drumuri au purtat și boala. Ciuma s-a răspândit din Asia Centrală la Marea Neagră, apoi mai departe în Europa și Orientul Mijlociu, ucigând poate o treime din locuitori.",
+   "note": "The same roads carried disease. Plague spread from Central Asia to the Black Sea, then on to Europe and the Middle East, killing perhaps a third or more of their people.",
+   "note_ro": "Aceleași drumuri au purtat și boala. Ciuma s-a răspândit din Asia Centrală la Marea Neagră, apoi mai departe în Europa și Orientul Mijlociu, ucigând poate o treime din locuitori sau chiar mai mult.",
    "think": {
     "c": "cause",
     "q": "Why did the connections that brought wealth also make the Black Death so fast and so deadly?",
