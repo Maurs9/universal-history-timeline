@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "hamangia-thinker",
+  "title": "The Thinker of Hamangia",
+  "short": "Hamangia Thinker",
+  "icon": "🤔",
+  "date": {
+   "year": -5000
+  },
+  "label": "c. 5000 BCE",
+  "domains": [
+   "art",
+   "philosophy"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "culture"
+  ],
+  "tags": [
+   "Neolithic",
+   "figurine",
+   "Cernavodă",
+   "Dobruja"
+  ],
+  "summary": "People of the Hamangia culture, between the Danube and the Black Sea, place two small fired-clay figures in a grave at Cernavodă: a seated man with his head in his hands, about 11.5 cm tall, and a seated woman.",
+  "clue": "A clay figure the size of a hand sits with elbows on knees, found in a grave near the Danube.",
+  "significance": "Found in 1956, the pair has become one of the best-known works of European prehistory. What it meant is unknown: the excavator, Dumitru Berciu, saw a magical or religious purpose, others a mourner or a male and female pair. The nickname comes from Rodin’s sculpture, not from anything the makers left.",
+  "connections": [
+   {
+    "id": "cucuteni",
+    "rel": "related",
+    "note": "A neighbouring Neolithic culture to the north, known for painted pottery and very large settlements",
+    "note_ro": "O cultură neolitică vecină, la nord, cunoscută pentru ceramica pictată și pentru așezările foarte mari"
+   },
+   {
+    "id": "neolithic-revolution",
+    "rel": "caused_by",
+    "note": "Farming, which spread into Europe from south-west Asia, underpins settled communities like Hamangia",
+    "note_ro": "Agricultura, răspândită în Europa din sud-vestul Asiei, stă la baza comunităților stabile precum Hamangia"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Thinker of Hamangia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thinker_of_Hamangia"
+   },
+   {
+    "title": "Thinkers of Cernavodă: Mysterious Stone Age figurines discovered in a 7,000-year-old grave in Romania",
+    "publisher": "Live Science",
+    "url": "https://www.livescience.com/archaeology/thinkers-of-cernavoda-mysterious-stone-age-figurines-discovered-in-a-7-000-year-old-grave-in-romania"
+   }
+  ],
+  "art": "clay-thinker",
+  "i18n": {
+   "ro": {
+    "title": "Gânditorul de la Hamangia",
+    "short": "Gânditorul",
+    "label": "c. 5000 î.Hr.",
+    "summary": "Oamenii culturii Hamangia, dintre Dunăre și Marea Neagră, depun într-un mormânt de la Cernavodă două statuete mici din lut ars: un bărbat așezat, cu capul sprijinit în mâini, înalt de circa 11,5 cm, și o femeie așezată.",
+    "clue": "O figurină de lut cât palma stă cu coatele pe genunchi și a fost găsită într-un mormânt lângă Dunăre.",
+    "significance": "Descoperită în 1956, perechea a devenit una dintre cele mai cunoscute opere ale preistoriei europene. Nu știm ce însemna: cel care a săpat situl, Dumitru Berciu, îi atribuia un rost magic sau religios, alții văd un om îndoliat sau o pereche bărbat–femeie. Porecla vine de la sculptura lui Rodin, nu de la ceva lăsat de autori.",
+    "tags": [
+     "neolitic",
+     "statuetă",
+     "Cernavodă",
+     "Dobrogea"
+    ]
+   }
+  }
+ },
+ {
+  "id": "varna-gold",
+  "title": "The gold of Varna",
+  "short": "Varna gold",
+  "icon": "🪙",
+  "date": {
+   "year": -4600
+  },
+  "end": {
+   "year": -4200
+  },
+  "label": "c. 4600–4200 BCE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "BG"
+  ],
+  "scope": "continental",
+  "topics": [
+   "economy",
+   "culture"
+  ],
+  "tags": [
+   "Copper Age",
+   "gold",
+   "burials",
+   "inequality"
+  ],
+  "summary": "By a lake on the Black Sea coast, a Copper Age community buries some of its dead with gold: among the oldest worked gold known. About 3,000 pieces, some 6 kg in all, have come out of the cemetery.",
+  "clue": "A Black Sea cemetery where a few graves glitter with some of the oldest gold ornaments on Earth.",
+  "significance": "Just four graves held about three quarters of the gold, early and clear evidence of steep differences in rank in prehistoric Europe. The excavators’ reading of a male-led hierarchy challenges Marija Gimbutas’s picture of an egalitarian “Old Europe”; why the culture collapsed around 4000 BCE is still debated.",
+  "connections": [
+   {
+    "id": "hamangia-thinker",
+    "rel": "related",
+    "note": "Two neighbouring cultures on the western Black Sea coast, one remembered for clay figures, one for gold",
+    "note_ro": "Două culturi vecine de pe țărmul vestic al Mării Negre: una amintită pentru figurine de lut, cealaltă pentru aur"
+   },
+   {
+    "id": "cucuteni",
+    "rel": "related",
+    "note": "A contemporary society north of the Danube that built very large settlements but left far less sign of rank",
+    "note_ro": "O societate contemporană de la nord de Dunăre, cu așezări foarte mari, dar cu mult mai puține semne de ierarhie"
+   },
+   {
+    "id": "lydian-coins",
+    "rel": "related",
+    "note": "Four thousand years later, gold and silver became money struck with a mark",
+    "note_ro": "Patru mii de ani mai târziu, aurul și argintul au devenit monede marcate"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Mystery of the Varna Gold: What Caused These Ancient Societies to Disappear?",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/travel/varna-bulgaria-gold-graves-social-hierarchy-prehistoric-archaelogy-smithsonian-journeys-travel-quarterly-180958733/"
+   },
+   {
+    "title": "Varna Necropolis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Varna_Necropolis"
+   }
+  ],
+  "art": "varna-scepter",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = a quarter of the cemetery’s gold",
+   "rows": [
+    {
+     "label": "In just four graves",
+     "n": 3,
+     "of": 4
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Aurul de la Varna",
+    "short": "Aurul de la Varna",
+    "label": "c. 4600–4200 î.Hr.",
+    "summary": "Lângă un lac de pe țărmul Mării Negre, o comunitate din epoca cuprului își îngroapă unii morți cu aur, printre cel mai vechi aur prelucrat cunoscut. Din necropolă au ieșit circa 3.000 de piese, în total vreo 6 kg.",
+    "clue": "O necropolă de la Marea Neagră în care câteva morminte strălucesc de unele dintre cele mai vechi podoabe de aur din lume.",
+    "significance": "Doar patru morminte adunau circa trei sferturi din aur, o dovadă timpurie și limpede a unor mari diferențe de rang în Europa preistorică. Interpretarea arheologilor, o ierarhie condusă de bărbați, contrazice imaginea Marijei Gimbutas despre o „Europă Veche” egalitară; cauzele prăbușirii culturii, în jurul anului 4000 î.Hr., sunt încă discutate.",
+    "tags": [
+     "epoca cuprului",
+     "aur",
+     "morminte",
+     "inegalitate"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = un sfert din aurul necropolei",
+     "rows": [
+      "În doar patru morminte"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "budj-bim-eels",
+  "title": "The eel farms of Budj Bim",
+  "short": "Budj Bim eel traps",
+  "icon": "🐟",
+  "date": {
+   "year": -4600
+  },
+  "label": "from at least c. 4600 BCE",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "AU"
+  ],
+  "scope": "regional",
+  "topics": [
+   "farming",
+   "technology"
+  ],
+  "tags": [
+   "Aboriginal Australia",
+   "Gunditjmara",
+   "aquaculture",
+   "eels"
+  ],
+  "summary": "In south-eastern Australia the Gunditjmara people shape an old lava flow into channels, weirs and ponds that steer and hold eels, and catch them in long woven baskets. The system is used for at least 6,600 years.",
+  "clue": "Stone channels on a lava field guide eels into woven traps, on a continent often said to have had no farming.",
+  "significance": "One of the oldest and largest aquaculture systems known. With the remains of many round stone houses, it shows Aboriginal people engineering their landscape for a reliable food supply, against the old picture of nothing but wandering foragers. UNESCO listed it in 2019 for its Aboriginal cultural value.",
+  "connections": [
+   {
+    "id": "neolithic-revolution",
+    "rel": "related",
+    "note": "A different route to a dependable food supply: managing water and fish instead of sowing grain",
+    "note_ro": "O altă cale spre o hrană sigură: stăpânirea apei și a peștelui în locul semănării cerealelor"
+   },
+   {
+    "id": "farming-many-cradles",
+    "rel": "related",
+    "note": "More evidence that people shaped their food sources independently in many parts of the world",
+    "note_ro": "O dovadă în plus că oamenii și-au modelat sursele de hrană independent, în multe părți ale lumii"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Budj Bim Cultural Landscape",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1577/"
+   },
+   {
+    "title": "Budj Bim Cultural Landscape",
+    "publisher": "National Museum of Australia",
+    "url": "https://nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"
+   }
+  ],
+  "art": "eel-weir",
+  "i18n": {
+   "ro": {
+    "title": "Fermele de anghile de la Budj Bim",
+    "short": "Anghilele din Budj Bim",
+    "label": "de la cel puțin c. 4600 î.Hr.",
+    "summary": "În sud-estul Australiei, poporul Gunditjmara transformă o veche curgere de lavă în canale, stăvilare și iazuri care dirijează și păstrează anghilele, apoi le prinde în coșuri lungi împletite. Sistemul este folosit cel puțin 6.600 de ani.",
+    "clue": "Canale de piatră pe un câmp de lavă împing anghilele în capcane împletite, pe un continent despre care se spune adesea că nu a avut agricultură.",
+    "significance": "Este unul dintre cele mai vechi și mai întinse sisteme de acvacultură cunoscute. Alături de urmele multor case rotunde de piatră, arată că aborigenii își amenajau peisajul ca să aibă hrană sigură, contrar vechii imagini a unor simpli culegători rătăcitori. UNESCO l-a înscris în patrimoniu în 2019 pentru valoarea sa culturală aborigenă.",
+    "tags": [
+     "aborigenii australieni",
+     "Gunditjmara",
+     "acvacultură",
+     "anghile"
+    ]
+   }
+  }
+ },
+ {
+  "id": "enheduanna",
+  "title": "Enheduanna, the first author known by name",
+  "short": "Enheduanna",
+  "icon": "🌙",
+  "date": {
+   "year": -2300
+  },
+  "label": "c. 2300 BCE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "IQ"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "women",
+   "poetry",
+   "Ur",
+   "Akkad"
+  ],
+  "summary": "Enheduanna, daughter of Sargon of Akkad, serves as high priestess of the moon god Nanna at Ur. Hymns to the goddess Inanna and a cycle of 42 temple hymns are attributed to her, and in some she names herself.",
+  "clue": "A king’s daughter and high priestess signs her own poetry, long before Homer.",
+  "significance": "She is the earliest author we can name, and a woman. A stone disk found at Ur in 1927 shows her leading a rite, so her existence is secure. Her authorship is debated: the copies of the poems were made centuries later, and some scholars think they were composed for or about her.",
+  "connections": [
+   {
+    "id": "sargon-akkad",
+    "rel": "caused_by",
+    "note": "Sargon made his daughter high priestess at Ur, tying the Sumerian south to his new empire",
+    "note_ro": "Sargon și-a făcut fiica mare preoteasă la Ur, legând sudul sumerian de noul său imperiu"
+   },
+   {
+    "id": "cuneiform",
+    "rel": "caused_by",
+    "note": "Her hymns survive because scribes copied them in cuneiform on clay",
+    "note_ro": "Imnurile ei au supraviețuit pentru că scribii le-au copiat cu scriere cuneiformă pe lut"
+   },
+   {
+    "id": "gilgamesh",
+    "rel": "related",
+    "note": "Both belong to Mesopotamia’s earliest literature, one signed, one anonymous",
+    "note_ro": "Ambele țin de cea mai veche literatură mesopotamiană: una semnată, cealaltă anonimă"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Priestess, Poet, Politician",
+    "publisher": "Archaeology Magazine",
+    "url": "https://archaeology.org/issues/november-december-2022/features/akkadians-enheduanna-poet-politician/"
+   },
+   {
+    "title": "Enheduanna",
+    "publisher": "World History Encyclopedia",
+    "url": "https://worldhistory.org/Enheduanna/"
+   }
+  ],
+  "art": "ur-disk",
+  "i18n": {
+   "ro": {
+    "title": "Enheduanna, primul autor cunoscut pe nume",
+    "short": "Enheduanna",
+    "label": "c. 2300 î.Hr.",
+    "summary": "Enheduanna, fiica lui Sargon din Akkad, este mare preoteasă a zeului lunii, Nanna, la Ur. Îi sunt atribuite imnuri către zeița Inanna și un ciclu de 42 de imnuri pentru temple, iar în unele își spune numele.",
+    "clue": "O fiică de rege și mare preoteasă își semnează poemele, cu mult înainte de Homer.",
+    "significance": "Este cel mai vechi autor pe care îl putem numi, și este o femeie. Un disc de piatră găsit la Ur în 1927 o arată conducând un ritual, deci existența ei e sigură. Paternitatea textelor e discutată: copiile poemelor sunt cu secole mai târzii, iar unii specialiști cred că au fost compuse pentru ea sau despre ea.",
+    "tags": [
+     "femei",
+     "poezie",
+     "Ur",
+     "Akkad"
+    ]
+   }
+  }
+ },
+ {
+  "id": "rigveda",
+  "title": "The hymns of the Rigveda are composed",
+  "short": "Rigveda",
+  "icon": "🕉️",
+  "date": {
+   "year": -1500
+  },
+  "end": {
+   "year": -1000
+  },
+  "label": "c. 1500–1000 BCE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "IN",
+   "PK"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Sanskrit",
+   "Vedas",
+   "oral tradition",
+   "hymns"
+  ],
+  "summary": "In north-western South Asia, poets compose 1,028 Sanskrit hymns to gods such as Indra and Agni, later gathered into ten books. For centuries they are handed down by memory alone, with elaborate methods of recitation.",
+  "clue": "More than a thousand hymns, carried for centuries in human memory before anyone wrote them down.",
+  "significance": "The oldest text of Hinduism and one of the oldest in any Indo-European language, still recited today. Its transmission shows how exact an oral culture can be. The dating is contested, since it rests mainly on the language itself; the oldest surviving manuscripts date from about the 11th century CE.",
+  "connections": [
+   {
+    "id": "indo-european",
+    "rel": "caused_by",
+    "note": "Its Sanskrit belongs to the Indo-European family that spread from the steppe",
+    "note_ro": "Sanscrita sa face parte din familia indo-europeană răspândită din stepă"
+   },
+   {
+    "id": "mohenjo-daro",
+    "rel": "related",
+    "note": "Composed after the great Indus cities had declined, in the same broad region",
+    "note_ro": "A fost compus după declinul marilor orașe de pe Indus, în aceeași mare regiune"
+   },
+   {
+    "id": "buddha",
+    "rel": "led_to",
+    "note": "The Vedic ritual tradition is the background against which the Buddha and others taught",
+    "note_ro": "Tradiția rituală vedică este fundalul pe care au predicat Buddha și alți învățători"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Rigveda",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rigved"
+   },
+   {
+    "title": "Tradition of Vedic chanting",
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+   }
+  ],
+  "art": "fire-hymn",
+  "count": {
+   "symbol": "book",
+   "unit": "Each book = 100 schools of Vedic recitation",
+   "rows": [
+    {
+     "label": "Once (over 1,000)",
+     "n": 10
+    },
+    {
+     "label": "Surviving (13)",
+     "n": 0.13
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Sunt compuse imnurile din Rigveda",
+    "short": "Rigveda",
+    "label": "c. 1500–1000 î.Hr.",
+    "summary": "În nord-vestul Asiei de Sud, poeți compun în sanscrită 1.028 de imnuri către zei precum Indra și Agni, adunate mai târziu în zece cărți. Secole la rând, ele se transmit numai din memorie, prin tehnici de recitare foarte elaborate.",
+    "clue": "Peste o mie de imnuri, purtate secole la rând în memoria oamenilor înainte ca cineva să le scrie.",
+    "significance": "Este cel mai vechi text al hinduismului și unul dintre cele mai vechi în orice limbă indo-europeană, recitat și astăzi. Transmiterea lui arată cât de exactă poate fi o cultură orală. Datarea e disputată, fiindcă se sprijină mai ales pe limbă; cele mai vechi manuscrise păstrate datează de prin secolul al XI-lea d.Hr.",
+    "tags": [
+     "sanscrită",
+     "Vede",
+     "tradiție orală",
+     "imnuri"
+    ],
+    "count": {
+     "unit": "Fiecare carte = 100 de școli de recitare vedică",
+     "rows": [
+      "Odinioară (peste 1.000)",
+      "Păstrate (13)"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "hatshepsut",
+  "title": "Hatshepsut rules Egypt as pharaoh",
+  "short": "Hatshepsut",
+  "icon": "👑",
+  "date": {
+   "year": -1479
+  },
+  "end": {
+   "year": -1458
+  },
+  "label": "c. 1479–1458 BCE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "exploration",
+   "economy"
+  ],
+  "tags": [
+   "women",
+   "pharaoh",
+   "Punt",
+   "Deir el-Bahri"
+  ],
+  "summary": "Regent for the child Thutmose III, Hatshepsut takes a king’s full titles and rules for about two decades. She builds a terraced temple at Deir el-Bahri and sends ships to the land of Punt, which return with myrrh trees, gold and ivory.",
+  "clue": "A woman pharaoh, sometimes shown with a false beard, sends a fleet south for incense trees.",
+  "significance": "One of the few women to rule Egypt as king, in a reign of building and trade. Thutmose III later had her images and name removed from many monuments, and she was largely forgotten until modern scholars pieced her story together. Why he did it is still argued over.",
+  "connections": [
+   {
+    "id": "giza",
+    "rel": "related",
+    "note": "A thousand years after the Great Pyramid, royal memory is built as a terraced temple against a cliff",
+    "note_ro": "La o mie de ani după Marea Piramidă, memoria regală ia forma unui templu în terase, sprijinit de stâncă"
+   },
+   {
+    "id": "hammurabi",
+    "rel": "related",
+    "note": "Two centuries earlier in Babylon, kingship was also presented as a gift of the gods",
+    "note_ro": "Cu două secole mai devreme, la Babilon, și puterea regală era prezentată drept dar al zeilor"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hatshepsut",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/culture/article/hatshepsut"
+   },
+   {
+    "title": "Hatshepsut",
+    "publisher": "Digital Egypt, University College London",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt//chronology/hatshepsut.html"
+   },
+   {
+    "title": "The Temple of Hatshepsut",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/article/1100/the-temple-of-hatshepsut/"
+   }
+  ],
+  "art": "punt-ship",
+  "i18n": {
+   "ro": {
+    "title": "Hatshepsut domnește ca faraon",
+    "short": "Hatshepsut",
+    "label": "c. 1479–1458 î.Hr.",
+    "summary": "Regentă pentru copilul Tutmes al III-lea, Hatshepsut își ia toate titlurile de rege și conduce Egiptul vreme de circa două decenii. Ridică un templu în terase la Deir el-Bahari și trimite corăbii în țara Punt, care se întorc cu arbori de smirnă, aur și fildeș.",
+    "clue": "O femeie faraon, înfățișată uneori cu barbă falsă, trimite o flotă spre sud după arbori de tămâie.",
+    "significance": "A fost una dintre puținele femei care au condus Egiptul ca rege, într-o domnie a construcțiilor și a comerțului. Mai târziu, Tutmes al III-lea a pus să i se șteargă chipul și numele de pe multe monumente, iar ea a fost aproape uitată până când cercetătorii moderni i-au refăcut povestea. Motivele lui sunt încă discutate.",
+    "tags": [
+     "femei",
+     "faraon",
+     "Punt",
+     "Deir el-Bahari"
+    ]
+   }
+  }
+ },
+ {
+  "id": "akhenaten",
+  "title": "Akhenaten raises the Sun disk above all gods",
+  "short": "Akhenaten",
+  "icon": "☀️",
+  "date": {
+   "year": -1353
+  },
+  "end": {
+   "year": -1336
+  },
+  "label": "c. 1353–1336 BCE",
+  "domains": [
+   "philosophy",
+   "art"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "regional",
+  "topics": [
+   "religion",
+   "states"
+  ],
+  "tags": [
+   "pharaoh",
+   "Aten",
+   "Amarna",
+   "monotheism"
+  ],
+  "summary": "Amenhotep IV renames himself Akhenaten, makes the Aten (the light of the Sun disk) the state god, builds a new capital at Amarna and closes the old temples. Royal art turns to a strikingly new, elongated style.",
+  "clue": "A pharaoh changes his name, moves his capital and worships a disk whose rays end in little hands.",
+  "significance": "An abrupt religious revolution imposed from the throne, often called the earliest attempt at monotheism, though scholars disagree about whether it was that. It did not outlast him: Tutankhamun restored the old gods, and later rulers pulled down his buildings and struck out his name.",
+  "connections": [
+   {
+    "id": "hatshepsut",
+    "rel": "related",
+    "note": "Two rulers of the same dynasty whose names later kings tried to erase",
+    "note_ro": "Doi suverani din aceeași dinastie ale căror nume au fost șterse de urmași"
+   },
+   {
+    "id": "bronze-age-collapse",
+    "rel": "related",
+    "note": "His court wrote to the great powers of a Bronze Age world that would break up about 150 years later",
+    "note_ro": "Curtea lui coresponda cu marile puteri ale unei lumi a bronzului care avea să se destrame peste vreo 150 de ani"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Akhenaten",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/akhenaten/"
+   },
+   {
+    "title": "Akhenaten: The Mysteries of Religious Revolution",
+    "publisher": "American Research Center in Egypt",
+    "url": "https://arce.org/?p=2454"
+   }
+  ],
+  "art": "aten-rays",
+  "i18n": {
+   "ro": {
+    "title": "Akhenaton pune Discul solar mai presus de toți zeii",
+    "short": "Akhenaton",
+    "label": "c. 1353–1336 î.Hr.",
+    "summary": "Amenhotep al IV-lea își ia numele Akhenaton, face din Aton (lumina discului solar) zeul statului, ridică o capitală nouă la Amarna și închide vechile temple. Arta regală trece la un stil izbitor de nou, cu forme alungite.",
+    "clue": "Un faraon își schimbă numele, își mută capitala și venerează un disc cu raze terminate în mânuțe.",
+    "significance": "O revoluție religioasă bruscă, impusă de pe tron, numită adesea prima încercare de monoteism, deși specialiștii nu sunt de acord că asta a fost. Nu i-a supraviețuit: Tutankhamon a repus vechii zei, iar suveranii de mai târziu i-au dărâmat construcțiile și i-au șters numele.",
+    "tags": [
+     "faraon",
+     "Aton",
+     "Amarna",
+     "monoteism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "kadesh-treaty",
+  "title": "Egypt and the Hittites sign a peace treaty",
+  "short": "Egypt–Hittite peace",
+  "icon": "🤝",
+  "date": {
+   "year": -1259
+  },
+  "label": "c. 1259 BCE",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "EG",
+   "TR",
+   "SY"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "writing"
+  ],
+  "tags": [
+   "diplomacy",
+   "Ramesses II",
+   "Hattusili III",
+   "Kadesh"
+  ],
+  "summary": "Some fifteen years after their armies fought at Kadesh, Ramesses II and the Hittite king Hattusili III agree to lasting peace, help against attackers and the return of fugitives. Each side keeps the text in its own records.",
+  "clue": "Two great kings of the Bronze Age promise peace and mutual help; both copies of the deal can still be read.",
+  "significance": "The oldest peace treaty between states whose text survives from both sides: Egyptian hieroglyphs on temple walls and Akkadian clay tablets from the Hittite capital. The silver originals are lost. A copper replica hangs at the United Nations. Some references date it to 1269 BCE on an older chronology.",
+  "connections": [
+   {
+    "id": "bronze-age-collapse",
+    "rel": "related",
+    "note": "Within about a century the Hittite state that signed it was gone",
+    "note_ro": "În circa un secol, statul hitit care l-a semnat dispăruse"
+   },
+   {
+    "id": "cuneiform",
+    "rel": "caused_by",
+    "note": "Akkadian in cuneiform was the diplomatic language of the age",
+    "note_ro": "Akkadiana scrisă cu cuneiforme era limba diplomației din epocă"
+   },
+   {
+    "id": "akhenaten",
+    "rel": "related",
+    "note": "His archive at Amarna shows the same world of letters between great kings, a century earlier",
+    "note_ro": "Arhiva sa de la Amarna arată aceeași lume a scrisorilor dintre marii regi, cu un secol mai devreme"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Egyptian–Hittite peace treaty",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Kadesh"
+   },
+   {
+    "title": "Researchers in Turkey have unearthed an ancient fragment inscribed with the world’s oldest peace treaty",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-in-turkey-have-unearthed-an-ancient-fragment-inscribed-with-the-worlds-oldest-peace-treaty-180989554/"
+   },
+   {
+    "title": "Replica of Peace Treaty between Hattusilis and Ramses II",
+    "publisher": "United Nations Gifts",
+    "url": "https://www.un.org/ungifts/node/615"
+   }
+  ],
+  "art": "two-seal-treaty",
+  "i18n": {
+   "ro": {
+    "title": "Egiptul și hitiții încheie un tratat de pace",
+    "short": "Pacea egipteano-hitită",
+    "label": "c. 1259 î.Hr.",
+    "summary": "La vreo cincisprezece ani după bătălia de la Kadeș, Ramses al II-lea și regele hitit Hattusili al III-lea convin o pace durabilă, ajutor în caz de atac și predarea fugarilor. Fiecare parte păstrează textul în propriile arhive.",
+    "clue": "Doi mari regi din epoca bronzului își promit pace și ajutor reciproc; învoiala se poate citi și azi în ambele variante.",
+    "significance": "Este cel mai vechi tratat de pace între state al cărui text s-a păstrat de la ambele părți: hieroglife pe zidurile templelor egiptene și tăblițe de lut în akkadiană din capitala hitită. Originalele de argint s-au pierdut. O copie din cupru este expusă la sediul ONU. Unele lucrări îl datează în 1269 î.Hr., după o cronologie mai veche.",
+    "tags": [
+     "diplomație",
+     "Ramses al II-lea",
+     "Hattusili al III-lea",
+     "Kadeș"
+    ]
+   }
+  }
+ },
+ {
+  "id": "olympic-games",
+  "title": "The first recorded Olympic Games",
+  "short": "Olympic Games",
+  "icon": "🏅",
+  "date": {
+   "year": -776
+  },
+  "label": "776 BCE (traditional)",
+  "domains": [
+   "philosophy",
+   "art"
+  ],
+  "places": [
+   "GR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "sport",
+   "Olympia",
+   "Zeus",
+   "truce"
+  ],
+  "summary": "At the sanctuary of Zeus at Olympia, Koroibos of Elis wins a foot race, the first victory on record. Every four years Greeks from rival cities gather there, under a sacred truce, to compete for a wreath of wild olive.",
+  "clue": "A single sprint at a sanctuary of Zeus starts a list of champions kept for more than a thousand years.",
+  "significance": "The Games gave quarrelling cities a shared calendar and identity: Greeks counted years by Olympiads. The programme grew to 18 contests, until Theodosius I ended them in 393 or 394 CE; they were revived in 1896. The date 776 BCE is tradition, and the Games’ real beginning cannot be fixed.",
+  "connections": [
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Around the same age, epic poems celebrated athletic contests and the glory of winning",
+    "note_ro": "Cam în aceeași vreme, poemele epice celebrau întrecerile atletice și gloria victoriei"
+   },
+   {
+    "id": "athenian-democracy",
+    "rel": "related",
+    "note": "Athens and other rival city-states met at Olympia whatever their form of government",
+    "note_ro": "Atena și alte cetăți rivale se întâlneau la Olimpia, oricare le-ar fi fost forma de guvernare"
+   },
+   {
+    "id": "edict-of-milan",
+    "rel": "related",
+    "note": "The Christianising of the empire that began with toleration ended in bans on the old festivals",
+    "note_ro": "Creștinarea imperiului, începută prin toleranță, s-a încheiat cu interzicerea vechilor sărbători"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ancient Olympic Games",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Olympic_Games/"
+   },
+   {
+    "title": "When did the Games begin and end?",
+    "publisher": "Perseus Digital Library, Tufts University",
+    "url": "https://static.perseus.tufts.edu/Olympics/faq11.html"
+   }
+  ],
+  "art": "olive-sprinter",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = one kind of contest",
+   "rows": [
+    {
+     "label": "776 BCE",
+     "n": 1
+    },
+    {
+     "label": "Fullest programme",
+     "n": 18
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Primele Jocuri Olimpice consemnate",
+    "short": "Jocurile Olimpice",
+    "label": "776 î.Hr. (tradițional)",
+    "summary": "La sanctuarul lui Zeus din Olimpia, Coroibos din Elida câștigă o cursă de alergare, prima victorie consemnată. Din patru în patru ani, greci din cetăți rivale se adună acolo, sub un armistițiu sacru, pentru o cunună de măslin sălbatic.",
+    "clue": "O singură cursă la un sanctuar al lui Zeus deschide o listă de campioni ținută mai bine de o mie de ani.",
+    "significance": "Jocurile au dat unor cetăți mereu în conflict un calendar și o identitate comune: grecii numărau anii pe olimpiade. Programul a ajuns la 18 probe, până când Teodosiu I le-a pus capăt în 393 sau 394 d.Hr.; au fost reluate în 1896. Anul 776 î.Hr. ține de tradiție, iar începutul real al Jocurilor nu poate fi stabilit.",
+    "tags": [
+     "sport",
+     "Olimpia",
+     "Zeus",
+     "armistițiu"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = o probă",
+     "rows": [
+      "776 î.Hr.",
+      "Programul cel mai bogat"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "histria",
+  "title": "Greeks from Miletus found Histria",
+  "short": "Histria",
+  "icon": "🏺",
+  "date": {
+   "year": -650
+  },
+  "label": "7th century BCE",
+  "domains": [
+   "geography",
+   "art"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "exploration",
+   "economy"
+  ],
+  "tags": [
+   "Black Sea",
+   "Greek colony",
+   "Dobruja",
+   "Getae"
+  ],
+  "summary": "Settlers from Miletus found a port near the mouths of the Danube and trade with the Getae inland and with cities across the Aegean. Ancient writers put the founding at about 657 or 630 BCE.",
+  "clue": "Traders from an Ionian city set up a harbour near the Danube’s mouths, the first town on what is now Romanian soil.",
+  "significance": "The oldest urban settlement on Romanian territory. It drew the lower Danube into Mediterranean trade and writing, and struck the first coins known there, silver drachmas, around 480 BCE. It lasted through Greek, Roman and Byzantine times until the 7th century CE; Vasile Pârvan began excavating it in 1914.",
+  "connections": [
+   {
+    "id": "lydian-coins",
+    "rel": "related",
+    "note": "Coinage, invented in Anatolia, reached the lower Danube through Greek cities like Histria",
+    "note_ro": "Moneda, inventată în Anatolia, a ajuns la Dunărea de Jos prin cetăți grecești precum Histria"
+   },
+   {
+    "id": "phoenician-alphabet",
+    "rel": "related",
+    "note": "The Greeks carried their alphabet, adapted from the Phoenician one, to their colonies",
+    "note_ro": "Grecii și-au dus în colonii alfabetul, adaptat după cel fenician"
+   },
+   {
+    "id": "burebista",
+    "rel": "related",
+    "note": "The Greek cities of the Black Sea coast came under Burebista’s power for a time",
+    "note_ro": "Cetățile grecești de la Marea Neagră au ajuns o vreme sub puterea lui Burebista"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Histria (ancient city)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Histria_(ancient_city)"
+   },
+   {
+    "title": "Histria",
+    "publisher": "History Hit",
+    "url": "https://www.historyhit.com/locations/histria/"
+   }
+  ],
+  "art": "harbour-amphora",
+  "i18n": {
+   "ro": {
+    "title": "Grecii din Milet întemeiază Histria",
+    "short": "Histria",
+    "label": "secolul al VII-lea î.Hr.",
+    "summary": "Coloniști din Milet întemeiază un port aproape de gurile Dunării și fac negoț cu geții din interior și cu orașe din toată Marea Egee. Autorii antici datează întemeierea în jurul anului 657 sau 630 î.Hr.",
+    "clue": "Negustori dintr-un oraș ionian ridică un port lângă gurile Dunării, primul oraș de pe pământul României de azi.",
+    "significance": "Este cea mai veche așezare urbană de pe teritoriul României. A legat Dunărea de Jos de comerțul și scrisul mediteraneean și a bătut, în jurul anului 480 î.Hr., primele monede cunoscute aici, drahme de argint. A dăinuit în epoca greacă, romană și bizantină până în secolul al VII-lea d.Hr.; Vasile Pârvan a început săpăturile în 1914.",
+    "tags": [
+     "Marea Neagră",
+     "colonie greacă",
+     "Dobrogea",
+     "geți"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ashurbanipal-library",
+  "title": "Ashurbanipal’s library at Nineveh",
+  "short": "Nineveh library",
+  "icon": "📚",
+  "date": {
+   "year": -650
+  },
+  "end": {
+   "year": -612
+  },
+  "label": "c. 650–612 BCE",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "IQ"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "discovery"
+  ],
+  "tags": [
+   "Assyria",
+   "cuneiform",
+   "library",
+   "Gilgamesh"
+  ],
+  "summary": "The Assyrian king Ashurbanipal, who boasted that he could read old and difficult texts, gathers at Nineveh a great collection of tablets: literature, omens, medicine, mathematics and word lists. In 612 BCE the city is sacked and burned.",
+  "clue": "A king who boasts of reading ancient script fills his palace with clay books; the fire that ends his empire helps save them.",
+  "significance": "More than 30,000 tablets and fragments, now mostly in the British Museum, are a main source for Mesopotamian thought. Found from 1850 by Austen Henry Layard and Hormuzd Rassam, they returned the Epic of Gilgamesh to the world; a flood story read in 1872 caused a sensation for its likeness to Noah’s.",
+  "connections": [
+   {
+    "id": "gilgamesh",
+    "rel": "related",
+    "note": "The fullest surviving version of the epic comes from this library",
+    "note_ro": "Cea mai completă variantă păstrată a epopeii provine din această bibliotecă"
+   },
+   {
+    "id": "cuneiform",
+    "rel": "caused_by",
+    "note": "Two and a half thousand years of cuneiform learning could be collected on clay",
+    "note_ro": "Două milenii și jumătate de învățătură cuneiformă au putut fi adunate pe lut"
+   },
+   {
+    "id": "library-alexandria",
+    "rel": "related",
+    "note": "A later royal ambition to gather knowledge, written on perishable papyrus",
+    "note_ro": "O ambiție regală de mai târziu de a aduna cunoașterea, scrisă însă pe papirus perisabil"
+   }
+  ],
+  "sources": [
+   {
+    "title": "The ancient library of Nineveh",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/article/ancient-assyria-library-nineveh"
+   },
+   {
+    "title": "Library of Ashurbanipal",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Library_of_Ashurbanipal/"
+   }
+  ],
+  "art": "tablet-shelves",
+  "i18n": {
+   "ro": {
+    "title": "Biblioteca lui Assurbanipal de la Ninive",
+    "short": "Biblioteca din Ninive",
+    "label": "c. 650–612 î.Hr.",
+    "summary": "Regele asirian Assurbanipal, care se lăuda că poate citi texte vechi și grele, strânge la Ninive o mare colecție de tăblițe: literatură, preziceri, medicină, matematică și liste de cuvinte. În 612 î.Hr. orașul este prădat și incendiat.",
+    "clue": "Un rege mândru că descifrează scrieri vechi își umple palatul cu cărți de lut; focul care îi distruge imperiul ajută la salvarea lor.",
+    "significance": "Peste 30.000 de tăblițe și fragmente, aflate azi mai ales la British Museum, sunt o sursă de căpătâi pentru gândirea mesopotamiană. Descoperite din 1850 de Austen Henry Layard și Hormuzd Rassam, au redat lumii Epopeea lui Ghilgameș; o poveste a potopului, citită în 1872, a făcut senzație prin asemănarea cu cea a lui Noe.",
+    "tags": [
+     "Asiria",
+     "cuneiforme",
+     "bibliotecă",
+     "Ghilgameș"
+    ]
+   }
+  }
+ },
+ {
+  "id": "panini-grammar",
+  "title": "Panini’s grammar of Sanskrit",
+  "short": "Panini’s grammar",
+  "icon": "🔤",
+  "date": {
+   "year": -500
+  },
+  "label": "6th–4th century BCE",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "PK",
+   "IN"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "mathematics",
+   "discovery"
+  ],
+  "tags": [
+   "Sanskrit",
+   "linguistics",
+   "grammar",
+   "formal rules"
+  ],
+  "summary": "Panini, born near the upper Indus, describes Sanskrit in the Ashtadhyayi: eight chapters of nearly 4,000 very short rules that build correct words and sentences from basic elements, step by step.",
+  "clue": "Some four thousand terse rules, memorised like verse, generate an entire language.",
+  "significance": "The earliest systematic grammar of any language to survive. It fixed classical Sanskrit for two millennia, inspired 19th-century European linguistics, and its rule notation is comparable in power to the Backus form used to define programming languages. His dates are uncertain: estimates span about three centuries.",
+  "connections": [
+   {
+    "id": "rigveda",
+    "rel": "caused_by",
+    "note": "The wish to keep sacred speech exact helped drive Indian study of language",
+    "note_ro": "Dorința de a păstra exact cuvântul sacru a stimulat studiul indian al limbii"
+   },
+   {
+    "id": "euclid-elements",
+    "rel": "related",
+    "note": "Two ancient systems that derive much from little by explicit rules",
+    "note_ro": "Două sisteme antice care obțin mult din puțin, prin reguli explicite"
+   },
+   {
+    "id": "turing-test",
+    "rel": "related",
+    "note": "Describing language by formal rules later became a foundation of computing",
+    "note_ro": "Descrierea limbii prin reguli formale a devenit mai târziu o temelie a informaticii"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Panini",
+    "publisher": "MacTutor, University of St Andrews",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Panini/"
+   },
+   {
+    "title": "Pāṇini Composes a Sanskrit Grammar",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/panini-composes-sanskrit-work-grammar"
+   }
+  ],
+  "art": "rule-tree",
+  "i18n": {
+   "ro": {
+    "title": "Gramatica sanscrită a lui Panini",
+    "short": "Gramatica lui Panini",
+    "label": "secolele VI–IV î.Hr.",
+    "summary": "Panini, născut lângă cursul superior al Indusului, descrie sanscrita în „Ashtadhyayi”: opt capitole cu aproape 4.000 de reguli foarte scurte, care construiesc pas cu pas cuvinte și propoziții corecte din elemente de bază.",
+    "clue": "Vreo patru mii de reguli concise, învățate pe de rost ca niște versuri, generează o limbă întreagă.",
+    "significance": "Este cea mai veche gramatică sistematică păstrată a unei limbi. A fixat sanscrita clasică pentru două milenii, a inspirat lingvistica europeană din secolul al XIX-lea, iar notația regulilor sale se compară ca putere cu forma Backus, folosită la definirea limbajelor de programare. Datele vieții lui sunt nesigure: estimările se întind pe circa trei secole.",
+    "tags": [
+     "sanscrită",
+     "lingvistică",
+     "gramatică",
+     "reguli formale"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nazca-lines",
+  "title": "The Nazca lines are drawn",
+  "short": "Nazca lines",
+  "icon": "🐦",
+  "date": {
+   "year": -500
+  },
+  "end": {
+   "year": 500
+  },
+  "label": "c. 500 BCE–500 CE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "PE"
+  ],
+  "scope": "regional",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "geoglyphs",
+   "Peru",
+   "Andes",
+   "desert"
+  ],
+  "summary": "On a dry plain in southern Peru, people clear dark stones to expose paler ground and draw lines several kilometres long, geometric shapes and figures of animals, plants and imaginary beings.",
+  "clue": "A hummingbird and a monkey drawn so large on a desert floor that they are best seen from high above.",
+  "significance": "The geoglyphs cover about 450 km² and are usually read as ritual, perhaps tied to astronomy or water; no single explanation is proven. An AI-assisted survey in 2022–2023 added 303 figures, mostly small ones near paths, which suggests small figures and great lines were made for different audiences.",
+  "connections": [
+   {
+    "id": "caral",
+    "rel": "related",
+    "note": "An earlier chapter of the same Andean story of large communal works",
+    "note_ro": "Un capitol mai vechi al aceleiași povești andine a marilor lucrări colective"
+   },
+   {
+    "id": "inca",
+    "rel": "related",
+    "note": "Two thousand years later the Incas also organised the Andean landscape around sacred lines and places",
+    "note_ro": "După aproape două milenii, și incașii au organizat peisajul andin în jurul unor linii și locuri sacre"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Lines and Geoglyphs of Nasca and Palpa",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/700"
+   },
+   {
+    "title": "AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs and sheds light on their purpose",
+    "publisher": "Proceedings of the National Academy of Sciences",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208"
+   }
+  ],
+  "art": "nazca-hummingbird",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = 100 figurative geoglyphs",
+   "rows": [
+    {
+     "label": "Known before the 2022–2023 survey",
+     "n": 4.3
+    },
+    {
+     "label": "Added by that survey",
+     "n": 3.03
+    }
+   ]
+  },
+  "i18n": {
+   "ro": {
+    "title": "Sunt trasate liniile de la Nazca",
+    "short": "Liniile de la Nazca",
+    "label": "c. 500 î.Hr.–500 d.Hr.",
+    "summary": "Pe o câmpie aridă din sudul Perului, oamenii dau la o parte pietrele închise la culoare ca să iasă la iveală solul mai deschis și trasează linii de mai mulți kilometri, forme geometrice și figuri de animale, plante și ființe închipuite.",
+    "clue": "Un colibri și o maimuță desenate atât de mari pe solul deșertului încât se văd cel mai bine de sus.",
+    "significance": "Geoglifele acoperă circa 450 km² și sunt interpretate de obicei ca rituale, poate legate de astronomie sau de apă; nicio explicație nu e dovedită. O cercetare sprijinită de inteligența artificială, din 2022–2023, a adăugat 303 figuri, mai ales mici, aflate lângă poteci, ceea ce sugerează că figurile mici și marile linii aveau publicuri diferite.",
+    "tags": [
+     "geoglife",
+     "Peru",
+     "Anzi",
+     "deșert"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = 100 de geoglife figurative",
+     "rows": [
+      "Cunoscute înainte de cercetarea din 2022–2023",
+      "Adăugate de această cercetare"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "herodotus",
+  "title": "Herodotus writes his Histories",
+  "short": "Herodotus",
+  "icon": "🗺️",
+  "date": {
+   "year": -430
+  },
+  "label": "c. 430 BCE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "GR",
+   "TR"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing"
+  ],
+  "tags": [
+   "history",
+   "Halicarnassus",
+   "Persian Wars",
+   "inquiry"
+  ],
+  "summary": "Herodotus of Halicarnassus (now Bodrum) sets down his “inquiries”: how Greeks and Persians came to war, with long accounts of Egypt, Scythia and other peoples, drawn from travel and from what he was told.",
+  "clue": "A traveller from Asia Minor calls his book “inquiries”, and the Greek word becomes our name for the study of the past.",
+  "significance": "The first great prose history to survive: it looks for causes, compares accounts and says when the author doubts them. Cicero called him the father of history; critics called him the father of lies. Some tales are fantasy and some places he probably never saw, so historians test him against archaeology.",
+  "connections": [
+   {
+    "id": "marathon",
+    "rel": "caused_by",
+    "note": "The wars with Persia, Marathon among them, are what he set out to explain",
+    "note_ro": "Războaiele cu Persia, între care Marathon, sunt ceea ce și-a propus să explice"
+   },
+   {
+    "id": "cyrus-persia",
+    "rel": "related",
+    "note": "His stories of Cyrus shaped the European image of Persia for centuries",
+    "note_ro": "Povestirile lui despre Cyrus au modelat secole la rând imaginea Europei despre Persia"
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Like Homer he preserves great deeds, but in prose and by asking people",
+    "note_ro": "Ca Homer, păstrează amintirea faptelor mari, dar în proză și întrebând oamenii"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Herodotus",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/herodotus/"
+   },
+   {
+    "title": "Herodotus",
+    "publisher": "Livius",
+    "url": "https://livius.org/articles/person/herodotus/herodotus-2"
+   }
+  ],
+  "art": "inquiry-compass",
+  "i18n": {
+   "ro": {
+    "title": "Herodot își scrie „Istoriile”",
+    "short": "Herodot",
+    "label": "c. 430 î.Hr.",
+    "summary": "Herodot din Halicarnas (azi Bodrum) își așterne „cercetările”: cum au ajuns grecii și perșii la război, cu ample descrieri ale Egiptului, Sciției și ale altor popoare, adunate din călătorii și din ce i s-a povestit.",
+    "clue": "Un călător din Asia Mică își numește cartea „cercetări”, iar cuvântul grecesc ajunge să numească studiul trecutului.",
+    "significance": "Este prima mare istorie în proză păstrată: caută cauze, compară relatări și spune când autorul se îndoiește de ele. Cicero l-a numit părintele istoriei; criticii, părintele minciunilor. Unele povești sunt fantezie, iar unele locuri probabil nu le-a văzut, așa că istoricii îl verifică prin arheologie.",
+    "tags": [
+     "istorie",
+     "Halicarnas",
+     "războaiele medice",
+     "cercetare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hippocrates",
+  "title": "Hippocratic medicine looks for natural causes",
+  "short": "Hippocratic medicine",
+  "icon": "⚕️",
+  "date": {
+   "year": -400
+  },
+  "label": "c. 400 BCE",
+  "domains": [
+   "science",
+   "philosophy"
+  ],
+  "places": [
+   "GR"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "biology"
+  ],
+  "tags": [
+   "Hippocrates",
+   "Kos",
+   "epilepsy",
+   "brain"
+  ],
+  "summary": "Greek doctors in the tradition of Hippocrates of Kos record symptoms and seek causes in the body and its surroundings. One treatise argues that epilepsy, the “sacred disease”, is no more divine than any other and begins in the brain.",
+  "clue": "A doctor writes that the “sacred” disease is no more sacred than the rest, and blames the brain.",
+  "significance": "A decisive step towards medicine based on observation instead of divine punishment, with a tradition of professional duty remembered in the Hippocratic Oath. The theory was often wrong (phlegm and other humours shaped treatment for some two thousand years), and who wrote which text is unknown.",
+  "connections": [
+   {
+    "id": "herodotus",
+    "rel": "related",
+    "note": "The same Greek habit of asking for causes, applied to the body instead of the past",
+    "note_ro": "Aceeași deprindere greacă de a căuta cauze, aplicată corpului în locul trecutului"
+   },
+   {
+    "id": "vesalius",
+    "rel": "related",
+    "note": "Ancient medical authority held until anatomists checked it against dissection",
+    "note_ro": "Autoritatea medicinei antice a ținut până când anatomiștii au verificat-o prin disecție"
+   },
+   {
+    "id": "pasteur",
+    "rel": "related",
+    "note": "Germ theory finally replaced explanations by bodily humours",
+    "note_ro": "Teoria germenilor a înlocuit în cele din urmă explicațiile prin umori"
+   }
+  ],
+  "sources": [
+   {
+    "title": "On the Sacred Disease",
+    "publisher": "Internet Classics Archive, MIT",
+    "url": "https://classics.mit.edu/Hippocrates/sacred.html"
+   },
+   {
+    "title": "On the Sacred Disease",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/On_the_Sacred_Disease"
+   }
+  ],
+  "art": "brain-head",
+  "i18n": {
+   "ro": {
+    "title": "Medicina hipocratică caută cauze naturale",
+    "short": "Medicina hipocratică",
+    "label": "c. 400 î.Hr.",
+    "summary": "Medici greci din tradiția lui Hipocrate din Kos notează simptomele și caută cauzele în corp și în mediul din jur. Un tratat susține că epilepsia, „boala sacră”, nu e cu nimic mai divină decât altele și pornește din creier.",
+    "clue": "Un medic scrie că boala „sacră” nu e mai sacră decât celelalte și dă vina pe creier.",
+    "significance": "Un pas hotărâtor spre o medicină bazată pe observație, nu pe ideea de pedeapsă divină, cu o tradiție a datoriei profesionale amintită prin jurământul lui Hipocrate. Teoria greșea adesea (flegma și celelalte umori au dictat tratamentele vreo două mii de ani) și nu se știe cine a scris fiecare text.",
+    "tags": [
+     "Hipocrate",
+     "Kos",
+     "epilepsie",
+     "creier"
+    ]
+   }
+  }
+ },
+ {
+  "id": "daodejing",
+  "title": "The Daodejing takes shape",
+  "short": "Daodejing",
+  "icon": "☯️",
+  "date": {
+   "year": -350
+  },
+  "label": "c. 4th century BCE",
+  "domains": [
+   "philosophy",
+   "languages"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "global",
+  "topics": [
+   "religion",
+   "writing"
+  ],
+  "tags": [
+   "Daoism",
+   "Laozi",
+   "wuwei",
+   "China"
+  ],
+  "summary": "A short Chinese book of about 5,000 characters, credited to the “Old Master” Laozi, teaches the Dao, the Way behind all things, and wuwei: acting without forcing or selfish grasping.",
+  "clue": "Five thousand characters on a Way that cannot be named, credited to a sage who may never have lived.",
+  "significance": "The founding text of Daoism, and with Confucius’s teaching one of the two poles of Chinese thought; few books have been translated so often. Tradition makes Laozi an older contemporary of Confucius, but many scholars date the text later and see a composite. The oldest copies, on bamboo slips, date to about 300 BCE.",
+  "connections": [
+   {
+    "id": "confucius",
+    "rel": "related",
+    "note": "The other great answer to disorder: harmony with the Way rather than ritual and duty",
+    "note_ro": "Celălalt mare răspuns la dezordine: armonia cu Calea, în locul ritualului și datoriei"
+   },
+   {
+    "id": "qin-unification",
+    "rel": "related",
+    "note": "Both texts and rival schools grew in the Warring States that Qin brought to an end",
+    "note_ro": "Textele și școlile rivale au crescut în epoca Statelor Combatante, încheiată de dinastia Qin"
+   },
+   {
+    "id": "buddha",
+    "rel": "related",
+    "note": "When Buddhism reached China, translators borrowed Daoist words to explain it",
+    "note_ro": "Când budismul a ajuns în China, traducătorii au împrumutat cuvinte taoiste ca să-l explice"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Laozi",
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/archives/Fall2017/entries/laozi/"
+   },
+   {
+    "title": "Ancient script rewrites history",
+    "publisher": "Harvard Gazette",
+    "url": "https://news.harvard.edu/gazette/story/2001/02/harvard-gazette-ancient-script-rewrites-history"
+   }
+  ],
+  "art": "sage-buffalo",
+  "i18n": {
+   "ro": {
+    "title": "Ia formă Daodejing",
+    "short": "Daodejing",
+    "label": "c. secolul al IV-lea î.Hr.",
+    "summary": "O carte chinezească scurtă, de vreo 5.000 de caractere, atribuită „Bătrânului Maestru”, Laozi, vorbește despre Dao, Calea de dincolo de toate lucrurile, și despre wuwei: a acționa fără a forța și fără lăcomie egoistă.",
+    "clue": "Cinci mii de semne despre o Cale care nu poate fi numită, puse pe seama unui înțelept care poate nici n-a existat.",
+    "significance": "Este textul întemeietor al taoismului și, alături de învățătura lui Confucius, unul dintre cei doi poli ai gândirii chineze; puține cărți au fost traduse atât de des. Tradiția face din Laozi un contemporan mai vârstnic al lui Confucius, dar mulți cercetători datează textul mai târziu și îl consideră compozit. Cele mai vechi copii, pe lamele de bambus, sunt din jurul anului 300 î.Hr.",
+    "tags": [
+     "taoism",
+     "Laozi",
+     "wuwei",
+     "China"
+    ]
+   }
+  }
+ }
+]
