@@ -1574,6 +1574,11 @@
     "title": "Crucifixion of Jesus Christ",
     "publisher": "EBSCO Research Starters",
     "url": "https://www.ebsco.com/research-starters/history/crucifixion-jesus-christ"
+   },
+   {
+    "title": "Christianity",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Christianity"
    }
   ],
   "art": "fish-lamp",
@@ -1623,7 +1628,7 @@
   ],
   "summary": "Vesuvius erupts and buries Pompeii, Herculaneum and the country around them under ash, pumice and hot flows. Pliny the Younger, then a teenager, later describes what he saw in two letters to the historian Tacitus.",
   "clue": "A mountain buries Roman towns so quickly that figs, walnuts and pomegranates are still there to find.",
-  "significance": "The buried towns are one of the fullest records of everyday Roman life: houses, wall paintings, graffiti, even a loaf of bread still in its oven at Herculaneum. Pliny’s letters are thought to be the first surviving description of a volcanic eruption. The day is debated: the traditional 24 August comes from those letters, but autumn fruit, braziers and a charcoal note dated 17 October, found in 2018, point to late October; some researchers still defend August.",
+  "significance": "The buried towns are one of the fullest records of everyday Roman life: houses, wall paintings, graffiti, even a loaf of bread still in its oven at Herculaneum. Pliny’s letters are so precise that volcanologists still call eruptions of this kind “Plinian”. The day is debated: the traditional 24 August comes from those letters, but autumn fruit, braziers and a charcoal note dated 17 October, found in 2018, point to late October; some researchers still defend August.",
   "connections": [
    {
     "id": "augustus-principate",
@@ -1653,6 +1658,11 @@
     "title": "Making 2,000-year-old Roman bread",
     "publisher": "British Museum",
     "url": "https://www.britishmuseum.org/blog/making-2000-year-old-roman-bread"
+   },
+   {
+    "title": "Pliny the Younger",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger"
    }
   ],
   "art": "pine-cloud",
@@ -1663,7 +1673,7 @@
     "label": "79 d.Hr.",
     "summary": "Vezuviul erupe și îngroapă Pompeii, Herculaneum și împrejurimile lor sub cenușă, piatră ponce și curgeri fierbinți. Pliniu cel Tânăr, pe atunci adolescent, descrie mai târziu ce a văzut în două scrisori către istoricul Tacit.",
     "clue": "Un munte acoperă orașe romane atât de repede, încât se mai găsesc și azi smochine, nuci și rodii.",
-    "significance": "Orașele îngropate sunt una dintre cele mai bogate mărturii ale vieții romane de zi cu zi: case, picturi murale, inscripții pe ziduri, chiar și o pâine rămasă în cuptor la Herculaneum. Scrisorile lui Pliniu sunt considerate prima descriere păstrată a unei erupții vulcanice. Ziua este discutată: data tradițională, 24 august, vine din aceste scrisori, dar fructele de toamnă, vasele cu jar și o însemnare în cărbune datată 17 octombrie, găsită în 2018, indică sfârșitul lui octombrie; unii cercetători susțin în continuare luna august.",
+    "significance": "Orașele îngropate sunt una dintre cele mai bogate mărturii ale vieții romane de zi cu zi: case, picturi murale, inscripții pe ziduri, chiar și o pâine rămasă în cuptor la Herculaneum. Scrisorile lui Pliniu sunt atât de exacte, încât vulcanologii numesc și azi „pliniene” erupțiile de acest fel. Ziua este discutată: data tradițională, 24 august, vine din aceste scrisori, dar fructele de toamnă, vasele cu jar și o însemnare în cărbune datată 17 octombrie, găsită în 2018, indică sfârșitul lui octombrie; unii cercetători susțin în continuare luna august.",
     "tags": [
      "Vezuviu",
      "Herculaneum",
@@ -1895,8 +1905,8 @@
   "sources": [
    {
     "title": "Borobudur Temple Compounds",
-    "publisher": "UNESCO Silk Roads Programme",
-    "url": "https://en.unesco.org/silkroad/silk-road-themes/world-heritage-sites/borobudur-temple-compounds"
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/592"
    },
    {
     "title": "Borobudur",
@@ -1954,7 +1964,7 @@
   ],
   "summary": "In a dry canyon in today’s New Mexico, ancestral Pueblo people build “great houses” of stone. The best known, Pueblo Bonito, is D-shaped and has more than 600 rooms, and long roads link the great houses to many more in the region.",
   "clue": "D-shaped stone buildings with hundreds of rooms, joined by long roads across a desert.",
-  "significance": "By about 1050 Chaco was the economic and religious centre of the San Juan Basin, and its masonry is the earliest example of the Pueblo building tradition that continues today. Researchers have proposed that some doorways and markings follow the sun; how much was intended is debated. Great-house building stops between 1150 and 1250 as people move away. Their descendants include the Pueblo peoples and the Hopi, for whom the canyon still matters.",
+  "significance": "By about 1050 Chaco was the economic and religious centre of the San Juan Basin, and its masonry is the earliest example of the Pueblo building tradition that continues today. Researchers have proposed that some doorways and markings follow the sun; how much was intended is debated. Great-house building stops between 1150 and 1250 as people move away. Their descendants include Pueblo peoples such as the Hopi, for whom the canyon still matters.",
   "connections": [
    {
     "id": "cahokia",
@@ -1989,7 +1999,7 @@
     "label": "c. 850–1150 d.Hr.",
     "summary": "Într-un canion arid din actualul New Mexico, strămoșii popoarelor Pueblo ridică „case mari” de piatră. Cea mai cunoscută, Pueblo Bonito, are forma literei D și peste 600 de încăperi, iar drumuri lungi leagă casele mari de multe altele din regiune.",
     "clue": "Clădiri de piatră în formă de D, cu sute de încăperi, legate prin drumuri lungi prin deșert.",
-    "significance": "Pe la 1050, Chaco era centrul economic și religios al bazinului San Juan, iar zidăria lui este cel mai vechi exemplu al tradiției de construcție Pueblo, care continuă și azi. Cercetătorii au propus că unele uși și semne urmăresc soarele; cât de intenționat a fost se discută. Construirea caselor mari încetează între 1150 și 1250, pe măsură ce oamenii pleacă. Printre urmașii lor se numără popoarele Pueblo și hopi, pentru care canionul contează și astăzi.",
+    "significance": "Pe la 1050, Chaco era centrul economic și religios al bazinului San Juan, iar zidăria lui este cel mai vechi exemplu al tradiției de construcție Pueblo, care continuă și azi. Cercetătorii au propus că unele uși și semne urmăresc soarele; cât de intenționat a fost se discută. Construirea caselor mari încetează între 1150 și 1250, pe măsură ce oamenii pleacă. Printre urmașii lor se numără popoare pueblo precum hopi, pentru care canionul contează și astăzi.",
     "tags": [
      "Pueblo",
      "Chaco",
