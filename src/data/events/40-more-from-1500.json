@@ -3822,7 +3822,10 @@
   "short": "2008 Crisis",
   "icon": "📉",
   "date": {
-   "year": 2008
+   "year": 2007
+  },
+  "end": {
+   "year": 2009
   },
   "label": "2007–2009",
   "domains": [
@@ -3831,8 +3834,7 @@
   ],
   "places": [
    "US",
-   "GB",
-   "RO"
+   "global"
   ],
   "scope": "global",
   "topics": [
@@ -3853,7 +3855,7 @@
     "id": "romania-eu",
     "rel": "related",
     "note": "Soon after joining the European Union, Romania saw its economy shrink in 2009.",
-    "note_ro": "La scurt timp după aderarea la Uniunea Europeană, România a avut în 2009 o economie în scădere."
+    "note_ro": "La scurt timp după aderarea la Uniunea Europeană, economia României s-a contractat în 2009."
    },
    {
     "id": "wealth-of-nations",
@@ -3886,7 +3888,7 @@
     "short": "Criza din 2008",
     "label": "2007–2009",
     "summary": "Bănci americane dăduseră multe împrumuturi unor cumpărători de case care nu le puteau rambursa și vânduseră mai departe aceste datorii în toată lumea. Când prețul locuințelor a scăzut, pierderile s-au răspândit, iar la 15 septembrie 2008 banca Lehman Brothers a dat faliment. Creditul a înghețat, iar guvernele au cheltuit sume uriașe ca să oprească prăbușirea sistemului bancar.",
-    "clue": "Împrumuturi proaste pentru case, trecute de la o bancă la alta, doboară o firmă celebră și gripează economia lumii.",
+    "clue": "Împrumuturi proaste pentru case, trecute de la o bancă la alta, doboară o firmă celebră și blochează economia lumii.",
     "significance": "A urmat o recesiune mondială adâncă, cu milioane de locuri de muncă pierdute; în Statele Unite șomajul a crescut de la sub 5% la 10%. Statele au înăsprit regulile bancare, iar băncile centrale au cumpărat active pe scară uriașă. Economiștii se mai contrazic în privința cât au cântărit dobânzile mici, reglementarea slabă și creditarea riscantă.",
     "tags": [
      "Lehman Brothers",
@@ -3974,7 +3976,7 @@
     "label": "2010–2012",
     "summary": "În decembrie 2010, autoincendierea lui Mohamed Bouazizi, un tânăr vânzător ambulant din Tunisia, declanșează proteste împotriva corupției, sărăciei și dictaturii. Ele se răspândesc în lumea arabă. Conducători cad în Tunisia, Egipt, Libia și Yemen, în Bahrain protestele sunt înăbușite, iar în Siria se transformă în război civil.",
     "clue": "Gestul disperat al unui tânăr negustor umple piețele cu oameni, dintr-o țară în alta.",
-    "significance": "Speranțele din 2011 au fost în cea mai mare parte dezamăgite: Libia, Siria și Yemen s-au afundat în războaie lungi, iar Egiptul a revenit în 2013 la un regim militar. Tunisia a organizat alegeri libere, dar a alunecat mai târziu spre puterea unui singur om. Rețelele sociale i-au ajutat pe oameni să se organizeze și să răspândească vești, deși istoricii nu se înțeleg asupra măsurii.",
+    "significance": "Speranțele din 2011 au fost în cea mai mare parte dezamăgite: Libia, Siria și Yemen s-au afundat în războaie lungi, iar Egiptul a revenit în 2013 la un regim militar. Tunisia a organizat alegeri libere, dar a alunecat mai târziu spre puterea unui singur om. Rețelele sociale i-au ajutat pe oameni să se organizeze și să răspândească vești, deși istoricii nu sunt de acord cât de mult.",
     "tags": [
      "proteste",
      "Tunisia",
