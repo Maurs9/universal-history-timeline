@@ -1530,6 +1530,12 @@
     "rel": "related",
     "note": "It was among the reforms of the years just before the Union.",
     "note_ro": "A fost una dintre reformele din anii de dinaintea Unirii."
+   },
+   {
+    "id": "holocaust-romania",
+    "rel": "related",
+    "note": "Less than a century later, the Romanian state deported thousands of Roma to Transnistria.",
+    "note_ro": "La mai puțin de un secol, statul român a deportat mii de romi în Transnistria."
    }
   ],
   "sources": [
@@ -2013,6 +2019,12 @@
     "note_ro": "Războiul i-a oferit regimului nazist paravanul și teritoriile pentru uciderea în masă."
    },
    {
+    "id": "holocaust-romania",
+    "rel": "related",
+    "note": "Romania carried out its own killings and deportations.",
+    "note_ro": "România a comis propriile masacre și deportări."
+   },
+   {
     "id": "udhr",
     "rel": "led_to",
     "note": "The crimes moved the new United Nations to set out universal human rights.",
@@ -2045,6 +2057,474 @@
      "evrei",
      "Germania nazistă",
      "Auschwitz"
+    ]
+   }
+  }
+ },
+ {
+  "id": "holocaust-romania",
+  "title": "The Holocaust in Romania",
+  "short": "Holocaust in Romania",
+  "icon": "🕯️",
+  "date": {
+   "year": 1941
+  },
+  "end": {
+   "year": 1944
+  },
+  "label": "1941–1944",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "RO",
+   "MD",
+   "UA"
+  ],
+  "scope": "regional",
+  "topics": [
+   "rights",
+   "states",
+   "religion"
+  ],
+  "tags": [
+   "Iași pogrom",
+   "Transnistria",
+   "Antonescu",
+   "deportation"
+  ],
+  "summary": "Under Ion Antonescu's government, allied with Nazi Germany, Romanian soldiers, police and officials kill and deport Jews. In the Iași pogrom of June 1941 thousands are shot or die in sealed trains. From 1941, Jews from Bessarabia and Bukovina, and in 1942 about 25,000 Roma, are deported to Transnistria, where many die of hunger, disease and shootings.",
+  "clue": "A wartime government allied with Germany runs its own massacres and deportations, beginning with a city's Jews in June.",
+  "significance": "Between 280,000 and 380,000 Romanian and Ukrainian Jews were killed or died in areas under Romanian administration, according to the international commission chaired by Elie Wiesel (2004), and about 11,000 of the deported Roma died. From 1942 Antonescu stopped plans to send Jews to German camps, so most Jews of the Old Kingdom survived. The Jews of northern Transylvania, then under Hungary, were deported to Auschwitz in 1944. The commission, set up by the Romanian state, concluded that direct responsibility falls on the Antonescu government.",
+  "connections": [
+   {
+    "id": "holocaust",
+    "rel": "related",
+    "note": "It was part of the wider murder of Europe's Jews, carried out by Romanian authorities.",
+    "note_ro": "A făcut parte din uciderea evreilor Europei, fiind comisă de autoritățile române."
+   },
+   {
+    "id": "losses-1940",
+    "rel": "caused_by",
+    "note": "The 1940 loss of Bessarabia was turned into false accusations against Jews.",
+    "note_ro": "Pierderea Basarabiei în 1940 a fost întoarsă în acuzații false împotriva evreilor."
+   },
+   {
+    "id": "august-1944",
+    "rel": "related",
+    "note": "Antonescu was removed on 23 August 1944 and later tried and executed.",
+    "note_ro": "Antonescu a fost înlăturat la 23 august 1944, apoi judecat și executat."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Final report: executive summary",
+    "publisher": "International Commission on the Holocaust in Romania (Yad Vashem)",
+    "url": "https://www.yadvashem.org/yv/pdf-drupal/en/report/english/executive-summary.pdf"
+   },
+   {
+    "title": "Final report: findings and recommendations",
+    "publisher": "International Commission on the Holocaust in Romania (Yad Vashem)",
+    "url": "https://www.yadvashem.org/yv/pdf-drupal/en/report/english/findings-recommendations.pdf"
+   }
+  ],
+  "art": "boxcar",
+  "i18n": {
+   "ro": {
+    "title": "Holocaustul în România",
+    "short": "Holocaustul în România",
+    "label": "1941–1944",
+    "summary": "Sub guvernul lui Ion Antonescu, aliat cu Germania nazistă, militari, jandarmi, polițiști și funcționari români ucid și deportează evrei. În pogromul de la Iași, din iunie 1941, mii de oameni sunt împușcați sau mor în trenuri sigilate. Din 1941, evreii din Basarabia și Bucovina, iar în 1942 circa 25.000 de romi sunt deportați în Transnistria, unde mulți mor de foame, de boli și împușcați.",
+    "clue": "Un guvern aliat cu Germania în război organizează propriile masacre și deportări, începând în iunie cu evreii unui oraș.",
+    "significance": "Între 280.000 și 380.000 de evrei români și ucraineni au fost uciși sau au murit în zonele aflate sub administrație românească, potrivit comisiei internaționale conduse de Elie Wiesel (2004), iar circa 11.000 dintre romii deportați au murit. Din 1942, Antonescu a oprit planurile de trimitere a evreilor în lagărele germane, așa că majoritatea evreilor din Vechiul Regat au supraviețuit. Evreii din nordul Transilvaniei, aflat atunci sub Ungaria, au fost deportați la Auschwitz în 1944. Comisia, înființată de statul român, a conchis că responsabilitatea directă revine guvernului Antonescu.",
+    "tags": [
+     "pogromul de la Iași",
+     "Transnistria",
+     "Antonescu",
+     "deportare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hiroshima-nagasaki",
+  "title": "Hiroshima and Nagasaki",
+  "short": "Hiroshima, Nagasaki",
+  "icon": "🕊️",
+  "date": {
+   "year": 1945
+  },
+  "label": "6 and 9 August 1945",
+  "domains": [
+   "wars",
+   "science"
+  ],
+  "places": [
+   "JP"
+  ],
+  "scope": "global",
+  "topics": [
+   "physics",
+   "states",
+   "technology"
+  ],
+  "tags": [
+   "atomic bomb",
+   "Japan",
+   "nuclear weapons",
+   "civilians"
+  ],
+  "summary": "The United States drops an atomic bomb on Hiroshima on 6 August 1945 and another on Nagasaki three days later. Whole districts vanish in seconds; by the end of 1945 somewhere between 110,000 and 210,000 people are dead, by differing estimates, most of them civilians.",
+  "clue": "Two cities in one week learn what a single bomb can now do.",
+  "significance": "Japan surrendered days later, though how far the bombs, rather than the Soviet entry into the war, caused it is still debated. Radiation sickness and cancers followed survivors for decades. The attacks remain the only use of nuclear weapons in war, and their memory underpins efforts to ban them.",
+  "connections": [
+   {
+    "id": "trinity-test",
+    "rel": "caused_by",
+    "note": "The bomb had been tested in New Mexico three weeks earlier.",
+    "note_ro": "Bomba fusese testată în New Mexico cu trei săptămâni mai devreme."
+   },
+   {
+    "id": "ww2",
+    "rel": "related",
+    "note": "The bombings came in the last days of the war.",
+    "note_ro": "Bombardamentele au avut loc în ultimele zile ale războiului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Counting the dead at Hiroshima and Nagasaki",
+    "publisher": "Bulletin of the Atomic Scientists",
+    "url": "https://thebulletin.org/2020/08/counting-the-dead-at-hiroshima-and-nagasaki/"
+   },
+   {
+    "title": "Debate over Japan's surrender",
+    "publisher": "Atomic Heritage Foundation",
+    "url": "https://ahf.nuclearmuseum.org/ahf/history/debate-over-japanese-surrender"
+   }
+  ],
+  "art": "genbaku-dome",
+  "i18n": {
+   "ro": {
+    "title": "Hiroshima și Nagasaki",
+    "short": "Hiroshima și Nagasaki",
+    "label": "6 și 9 august 1945",
+    "summary": "Statele Unite lansează o bombă atomică asupra Hiroshimei la 6 august 1945 și alta asupra orașului Nagasaki trei zile mai târziu. Cartiere întregi dispar în câteva secunde; până la sfârșitul anului 1945 mor, după estimări diferite, între 110.000 și 210.000 de oameni, majoritatea civili.",
+    "clue": "Într-o singură săptămână, două orașe află ce poate face acum o singură bombă.",
+    "significance": "Japonia a capitulat la câteva zile după aceea, deși cât au cântărit bombele față de intrarea în război a Uniunii Sovietice este încă discutat. Boala de iradiere și cancerele i-au urmărit pe supraviețuitori decenii întregi. Rămân singura folosire a armelor nucleare în război, iar memoria lor susține eforturile de interzicere a lor.",
+    "tags": [
+     "bombă atomică",
+     "Japonia",
+     "arme nucleare",
+     "civili"
+    ]
+   }
+  }
+ },
+ {
+  "id": "chernobyl",
+  "title": "The Chernobyl disaster",
+  "short": "Chernobyl",
+  "icon": "☢️",
+  "date": {
+   "year": 1986
+  },
+  "label": "26 April 1986",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "UA",
+   "BY"
+  ],
+  "scope": "continental",
+  "topics": [
+   "earth",
+   "technology",
+   "physics"
+  ],
+  "tags": [
+   "nuclear accident",
+   "radiation",
+   "Soviet Union",
+   "evacuation"
+  ],
+  "summary": "During a safety test, reactor 4 at the Chernobyl nuclear plant in Soviet Ukraine explodes and burns, spreading radioactive fallout across Europe. More than 100,000 people are evacuated that year, and hundreds of thousands are moved or resettled in all.",
+  "clue": "A test meant to prove a reactor safe blows it apart.",
+  "significance": "Plant workers and firefighters died of radiation sickness within months, and thousands of childhood thyroid cancers followed; estimates of later cancer deaths vary widely. It left an exclusion zone around the plant, changed reactor safety worldwide and weakened trust in the Soviet state.",
+  "connections": [
+   {
+    "id": "nuclear-fission",
+    "rel": "caused_by",
+    "note": "The power of fission, used to make electricity, escaped control.",
+    "note_ro": "Energia fisiunii, folosită pentru electricitate, a scăpat de sub control."
+   },
+   {
+    "id": "ussr-dissolution",
+    "rel": "related",
+    "note": "It came just as Gorbachev's reforms began and tested the state's promise of openness.",
+    "note_ro": "A venit chiar când începeau reformele lui Gorbaciov și a pus la încercare promisiunea de transparență a statului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Chernobyl Accident 1986",
+    "publisher": "World Nuclear Association",
+    "url": "https://world-nuclear.org/Information-Library/Safety-and-Security/Safety-of-plants/Chernobyl-Accident"
+   },
+   {
+    "title": "Radiation: the Chernobyl accident",
+    "publisher": "World Health Organization",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-chernobyl-accident"
+   }
+  ],
+  "art": "reactor-trefoil",
+  "i18n": {
+   "ro": {
+    "title": "Accidentul de la Cernobîl",
+    "short": "Cernobîl",
+    "label": "26 aprilie 1986",
+    "summary": "În timpul unui test de siguranță, reactorul 4 al centralei nucleare de la Cernobîl, din Ucraina sovietică, explodează și ia foc, răspândind pulberi radioactive în toată Europa. Peste 100.000 de oameni sunt evacuați în acel an, iar în total sute de mii sunt strămutați.",
+    "clue": "Un test care trebuia să arate că un reactor e sigur îl face bucăți.",
+    "significance": "Lucrători ai centralei și pompieri au murit de boala de iradiere în câteva luni, iar apoi au apărut mii de cazuri de cancer tiroidian la copii; estimările deceselor ulterioare prin cancer diferă mult. A lăsat în urmă o zonă de excluziune, a schimbat siguranța reactoarelor în toată lumea și a slăbit încrederea în statul sovietic.",
+    "tags": [
+     "accident nuclear",
+     "radiații",
+     "Uniunea Sovietică",
+     "evacuare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ussr-dissolution",
+  "title": "The end of the Soviet Union",
+  "short": "End of the USSR",
+  "icon": "🚩",
+  "date": {
+   "year": 1991
+  },
+  "label": "December 1991",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "RU",
+   "UA",
+   "MD"
+  ],
+  "scope": "global",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Gorbachev",
+   "Cold War",
+   "independence",
+   "Yeltsin"
+  ],
+  "summary": "After Gorbachev's reforms and a failed coup by hardliners in August 1991, the Soviet republics declare independence. In December, Russia, Ukraine and Belarus agree that the union no longer exists; Gorbachev resigns on 25 December and the Soviet flag comes down over the Kremlin.",
+  "clue": "A superpower ends without a war, and its flag is lowered on a winter evening.",
+  "significance": "Fifteen states took its place, the Cold War was over and Moldova became independent. The change to market economies was painful for many, and disputes over borders and influence, from Transnistria to Crimea, remain.",
+  "connections": [
+   {
+    "id": "russian-revolution",
+    "rel": "caused_by",
+    "note": "It ended the state born of the 1917 revolution.",
+    "note_ro": "A pus capăt statului născut din revoluția din 1917."
+   },
+   {
+    "id": "berlin-wall",
+    "rel": "caused_by",
+    "note": "The fall of the Wall showed Moscow would no longer hold Eastern Europe by force.",
+    "note_ro": "Căderea Zidului a arătat că Moscova nu mai ținea Europa de Est cu forța."
+   },
+   {
+    "id": "ukraine-invasion",
+    "rel": "led_to",
+    "note": "Russia's later war against independent Ukraine grew from disputes over this break-up.",
+    "note_ro": "Războiul de mai târziu al Rusiei împotriva Ucrainei independente s-a hrănit din disputele acestei destrămări."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Dissolution of the Soviet Union",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://ebsco.com/research-starters/politics-and-government/dissolution-soviet-union"
+   },
+   {
+    "title": "Gorbachev resigns as president of the USSR",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/this-day-in-history/december-25/gorbachev-resigns-as-president-of-the-ussr"
+   }
+  ],
+  "art": "star-split",
+  "i18n": {
+   "ro": {
+    "title": "Destrămarea Uniunii Sovietice",
+    "short": "Sfârșitul URSS",
+    "label": "decembrie 1991",
+    "summary": "După reformele lui Gorbaciov și o lovitură de stat eșuată a conservatorilor, în august 1991, republicile sovietice își declară independența. În decembrie, Rusia, Ucraina și Belarus stabilesc că uniunea nu mai există; Gorbaciov demisionează la 25 decembrie, iar steagul sovietic este coborât de pe Kremlin.",
+    "clue": "O superputere dispare fără război, iar steagul ei este coborât într-o seară de iarnă.",
+    "significance": "Locul ei l-au luat cincisprezece state, Războiul Rece s-a încheiat, iar Moldova a devenit independentă. Trecerea la economia de piață a fost dureroasă pentru mulți, iar disputele privind granițele și influența, de la Transnistria la Crimeea, continuă.",
+    "tags": [
+     "Gorbaciov",
+     "Războiul Rece",
+     "independență",
+     "Elțîn"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ukraine-invasion",
+  "title": "Russia's full-scale invasion of Ukraine",
+  "short": "Invasion of Ukraine",
+  "icon": "🌻",
+  "date": {
+   "year": 2022
+  },
+  "label": "from 24 February 2022",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "UA",
+   "RU"
+  ],
+  "scope": "global",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Ukraine",
+   "Russia",
+   "war",
+   "sovereignty"
+  ],
+  "summary": "On 24 February 2022 Russia, which had seized Crimea and backed war in the Donbas since 2014, launches a full-scale invasion of Ukraine. Ukraine holds Kyiv and later retakes large areas; the war then becomes a long struggle of attrition and drones.",
+  "clue": "A neighbour's army drives toward a capital, expecting it to fall within days.",
+  "significance": "It is the largest and deadliest war in Europe since 1945: more than a million casualties on the two sides, millions of refugees, and war crimes that include the deportation of Ukrainian children, for which the International Criminal Court has issued an arrest warrant for Vladimir Putin. In December 2026 Russia still held about a fifth of Ukraine, and talks had not produced a peace settlement.",
+  "connections": [
+   {
+    "id": "ussr-dissolution",
+    "rel": "caused_by",
+    "note": "Ukraine's independence in 1991 is what the invasion set out to undo in practice.",
+    "note_ro": "Invazia a urmărit, în fapt, să anuleze independența Ucrainei din 1991."
+   },
+   {
+    "id": "romania-eu",
+    "rel": "related",
+    "note": "Romania's NATO membership put the alliance's border next to the war.",
+    "note_ro": "Apartenența României la NATO a adus granița alianței lângă război."
+   }
+  ],
+  "sources": [
+   {
+    "title": "War in Ukraine (Global Conflict Tracker)",
+    "publisher": "Council on Foreign Relations",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+   },
+   {
+    "title": "International Criminal Court issues arrest warrant for Putin",
+    "publisher": "UN News",
+    "url": "https://news.un.org/en/story/2023/03/1134732"
+   },
+   {
+    "title": "Russian invasion of Ukraine",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+   }
+  ],
+  "art": "sunflower-hedgehog",
+  "i18n": {
+   "ro": {
+    "title": "Invazia rusă pe scară largă în Ucraina",
+    "short": "Invazia Ucrainei",
+    "label": "din 24 februarie 2022",
+    "summary": "La 24 februarie 2022, Rusia, care anexase Crimeea și susținuse războiul din Donbas din 2014, lansează o invazie pe scară largă în Ucraina. Ucraina apără Kievul și apoi recucerește teritorii întinse; războiul devine apoi o lungă luptă de uzură și de drone.",
+    "clue": "Armata unui vecin înaintează spre o capitală, așteptându-se să cadă în câteva zile.",
+    "significance": "Este cel mai mare și mai sângeros război din Europa după 1945: peste un milion de morți și răniți de ambele părți, milioane de refugiați și crime de război, între care deportarea unor copii ucraineni, pentru care Curtea Penală Internațională a emis un mandat de arestare pe numele lui Vladimir Putin. În decembrie 2026, Rusia ocupa încă aproximativ o cincime din Ucraina, iar negocierile nu duseseră la un acord de pace.",
+    "tags": [
+     "Ucraina",
+     "Rusia",
+     "război",
+     "suveranitate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "september-11",
+  "title": "The attacks of 11 September",
+  "short": "11 September",
+  "icon": "🕯️",
+  "date": {
+   "year": 2001
+  },
+  "label": "11 September 2001",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "US",
+   "AF"
+  ],
+  "scope": "global",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "al-Qaeda",
+   "terrorism",
+   "New York",
+   "Afghanistan"
+  ],
+  "summary": "On 11 September 2001 members of the Islamist network al-Qaeda hijack four airliners. Two destroy the towers of the World Trade Center in New York, one hits the Pentagon and one crashes in a field in Pennsylvania. Nearly 3,000 people are killed.",
+  "clue": "On a clear morning, hijacked passenger planes are turned into weapons.",
+  "significance": "The United States declared a 'war on terror', invaded Afghanistan in 2001 and, more disputably linked to the attacks, Iraq in 2003. NATO invoked its mutual-defence clause for the first time. Security checks and state surveillance grew in many countries, with lasting arguments over civil liberties.",
+  "connections": [
+   {
+    "id": "great-game",
+    "rel": "related",
+    "note": "Afghanistan, once a buffer between empires, again became a theatre for great powers.",
+    "note_ro": "Afganistanul, odinioară zonă-tampon între imperii, a redevenit teren pentru marile puteri."
+   },
+   {
+    "id": "snowden",
+    "rel": "led_to",
+    "note": "Surveillance programmes expanded after the attacks were later exposed by Edward Snowden.",
+    "note_ro": "Programele de supraveghere extinse după atentate au fost dezvăluite mai târziu de Edward Snowden."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The international community responds",
+    "publisher": "9/11 Memorial & Museum",
+    "url": "https://911memorial.org/visit/museum/exhibitions/digital-exhibition-revealed-hunt-bin-laden/international-community-responds"
+   },
+   {
+    "title": "25 years on, 9/11 continues to cast a long shadow over the US",
+    "publisher": "Euronews",
+    "url": "https://www.euronews.com/2026/09/11/25-years-on-911-continues-to-cast-a-long-shadow-over-the-us"
+   }
+  ],
+  "art": "twin-lights",
+  "i18n": {
+   "ro": {
+    "title": "Atentatele din 11 septembrie",
+    "short": "11 septembrie",
+    "label": "11 septembrie 2001",
+    "summary": "La 11 septembrie 2001, membri ai rețelei islamiste al-Qaida deturnează patru avioane de pasageri. Două distrug turnurile World Trade Center din New York, unul lovește Pentagonul, iar altul se prăbușește pe un câmp din Pennsylvania. Sunt ucise aproape 3.000 de persoane.",
+    "clue": "Într-o dimineață senină, avioane de pasageri deturnate sunt transformate în arme.",
+    "significance": "Statele Unite au declarat „războiul împotriva terorismului”, au invadat Afganistanul în 2001 și, cu o legătură mai contestată cu atentatele, Irakul în 2003. NATO a invocat pentru prima dată clauza de apărare colectivă. Controalele de securitate și supravegherea de către stat au crescut în multe țări, cu dispute de durată despre libertățile civile.",
+    "tags": [
+     "al-Qaida",
+     "terorism",
+     "New York",
+     "Afganistan"
     ]
    }
   }
