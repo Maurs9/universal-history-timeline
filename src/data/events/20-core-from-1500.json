@@ -5228,7 +5228,7 @@
    "Pacific"
   ],
   "summary": "A Spanish fleet of five ships under the Portuguese navigator Ferdinand Magellan heads west for the Spice Islands, through the strait now named after him and across the Pacific. Magellan is killed in the Philippines; Juan Sebastián Elcano brings the Victoria home in 1522.",
-  "clue": "Of five ships that leave Spain in 1519 seeking the Spice Islands, only the Victoria returns three years later, with 18 survivors; the fleet's captain-general died at Mactan.",
+  "clue": "Of five ships that leave Spain in 1519 seeking the Spice Islands, only the Victoria sails all the way round, returning three years later with 18 survivors; the fleet's captain-general died at Mactan.",
   "significance": "Proved that the world's oceans are connected and revealed the true size of the Pacific and of the Earth. It opened a Spanish route across the Pacific that, from 1565, linked the Americas with Asia through the Manila galleons.",
   "connections": [
    {
@@ -5277,7 +5277,7 @@
      "n": 1.8
     }
    ],
-   "note": "Crew estimates range from about 240 to 270. Eighteen survivors reached Spain on the Victoria; a few others returned later."
+   "note": "Crew estimates range from about 240 to 270. Eighteen survivors reached Spain on the Victoria; the San Antonio had deserted and sailed home in 1521, and a few men returned later."
   },
   "i18n": {
    "ro": {
@@ -5285,7 +5285,7 @@
     "short": "Ocolul lumii",
     "label": "1519–1522",
     "summary": "O flotă spaniolă de cinci corăbii, condusă de navigatorul portughez Ferdinand Magellan, pornește spre vest către Insulele Mirodeniilor, trece prin strâmtoarea care îi poartă azi numele și traversează Pacificul. Magellan este ucis în Filipine; Juan Sebastián Elcano aduce corabia Victoria acasă în 1522.",
-    "clue": "Din cinci corăbii plecate din Spania în 1519 spre Insulele Mirodeniilor, doar Victoria se întoarce, după trei ani, cu 18 supraviețuitori; comandantul flotei murise la Mactan.",
+    "clue": "Din cinci corăbii plecate din Spania în 1519 spre Insulele Mirodeniilor, doar Victoria face tot înconjurul lumii și se întoarce după trei ani, cu 18 supraviețuitori; comandantul flotei murise la Mactan.",
     "significance": "A dovedit că oceanele lumii sunt legate între ele și a dezvăluit adevărata mărime a Pacificului și a Pământului. A deschis o rută spaniolă peste Pacific care, din 1565, a legat Americile de Asia prin galioanele de Manila.",
     "tags": [
      "circumnavigație",
@@ -5295,7 +5295,7 @@
     ],
     "count": {
      "unit": "Fiecare figură = 10 oameni",
-     "note": "Estimările privind echipajul variază între circa 240 și 270 de oameni. Optsprezece supraviețuitori au ajuns în Spania cu Victoria; alți câțiva s-au întors mai târziu.",
+     "note": "Estimările privind echipajul variază între circa 240 și 270 de oameni. Optsprezece supraviețuitori au ajuns în Spania cu Victoria; corabia San Antonio dezertase și se întorsese în 1521, iar câțiva oameni au revenit mai târziu.",
      "rows": [
       "Au plecat în 1519",
       "S-au întors cu Victoria, 1522"
