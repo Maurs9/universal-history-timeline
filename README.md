@@ -1,5 +1,7 @@
 # Universal History & Learning Timeline
 
+**[Deschide site-ul](https://maurs9.github.io/universal-history-timeline/)**
+
 Explorează istoria universală în română sau engleză. Urmărește evenimentele pe axa timpului, compară-le pe hartă sau parcurge un traseu tematic, precum istoria României ori istoria științei.
 
 ## Cum începi
@@ -12,9 +14,7 @@ Aplicația funcționează offline, fără instalare sau server. Browserul păstr
 
 ## Publicare pe GitHub Pages
 
-După activare, site-ul va fi disponibil la [maurs9.github.io/universal-history-timeline](https://maurs9.github.io/universal-history-timeline/).
-
-În [Settings → Pages](https://github.com/Maurs9/universal-history-timeline/settings/pages), alege **Deploy from a branch**, selectează ramura **main** și folderul **/ (root)**, apoi apasă **Save**. GitHub va publica fișierul `index.html` din rădăcina proiectului.
+GitHub Pages servește fișierul `index.html` din rădăcina ramurii [gh-pages](https://github.com/Maurs9/universal-history-timeline/tree/gh-pages). După o modificare pe `main`, publică și fișierul actualizat pe `gh-pages` pentru a actualiza site-ul.
 
 ## Dezvoltare și teste
 
