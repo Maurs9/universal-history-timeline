@@ -4195,6 +4195,11 @@
     "publisher": "Wikipedia",
     "title": "Mohenjo-daro",
     "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Indus Valley Civilisation",
+    "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
    }
   ],
   "i18n": {
@@ -4460,13 +4465,13 @@
   ],
   "summary": "On Mexico's Gulf Coast the Olmec carve giant basalt heads, up to about 3.4 m tall and probably portraits of rulers, at centres such as San Lorenzo and La Venta.",
   "clue": "Giant basalt heads, the largest far taller than a person, each wearing a helmet-like headdress, on Mexico's Gulf Coast.",
-  "significance": "Often called the 'mother culture' of Mesoamerica, the Olmec pioneered ideas later shared by the Maya and Aztecs: ceremonial centres, the ball game and calendrical ritual.",
+  "significance": "Often called the 'mother culture' of Mesoamerica, though scholars debate the label, the Olmec helped shape ideas later shared by the Maya and Aztecs: ceremonial centres, the ball game and perhaps the ritual calendar.",
   "connections": [
    {
     "id": "maya-classic",
     "rel": "led_to",
-    "note": "Olmec calendars, ballgames and glyphs shaped later Maya culture.",
-    "note_ro": "Calendarele, jocul cu mingea și glifele olmece au modelat cultura mayașă."
+    "note": "The Olmec ball game, rituals and perhaps early glyphs fed into later Maya culture.",
+    "note_ro": "Jocul cu mingea, ritualurile și poate primele glife olmece au hrănit cultura mayașă de mai târziu."
    },
    {
     "id": "teotihuacan",
@@ -4493,7 +4498,7 @@
     "short": "Capete olmece",
     "summary": "Pe coasta Golfului Mexic, olmecii sculptează capete uriașe din bazalt, înalte de până la circa 3,4 m și probabil portrete ale conducătorilor, în centre precum San Lorenzo și La Venta.",
     "clue": "Chipuri uriașe de bazalt, cele mai mari mult mai înalte decât un om, fiecare purtând o podoabă de cap asemănătoare unei căști, pe coasta mexicană a Golfului.",
-    "significance": "Adesea numiți „cultura-mamă” a Mezoamericii, olmecii au deschis drumul unor idei preluate apoi de mayași și azteci: centrele ceremoniale, jocul cu mingea și ritualurile calendaristice.",
+    "significance": "Adesea numiți „cultura-mamă” a Mezoamericii, deși specialiștii contestă eticheta, olmecii au contribuit la conturarea unor idei preluate apoi de mayași și azteci: centrele ceremoniale, jocul cu mingea și poate calendarul ritual.",
     "label": "c. 1200–400 î.Hr.",
     "tags": [
      "Mezoamerica",
