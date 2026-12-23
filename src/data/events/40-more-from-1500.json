@@ -1511,7 +1511,7 @@
   ],
   "summary": "In Moldavia (December 1855) and Wallachia (February 1856), laws free the last enslaved Roma, those owned by private landlords and boyars. Slaves of the state and of monasteries had been freed in the 1840s. The slavery had lasted about five centuries.",
   "clue": "People who had been bought, sold and given as dowry become legally free in two neighbouring principalities.",
-  "significance": "Perhaps around a quarter of a million people became legally free. Owners received compensation; the freed received no land or means, and many stayed dependent or left. Prejudice and poverty outlived the law. Romania has marked 20 February since 2011 as the day commemorating the emancipation of the Roma.",
+  "significance": "Counting both stages, perhaps around a quarter of a million people became legally free. Owners received compensation; the freed received no land or means, and many stayed dependent or left. Prejudice and poverty outlived the law. Romania has marked 20 February since 2011 as the day commemorating the emancipation of the Roma.",
   "connections": [
    {
     "id": "slavery-abolition-1833",
@@ -1563,7 +1563,7 @@
     "label": "1855–1856",
     "summary": "În Moldova (decembrie 1855) și în Țara Românească (februarie 1856), legi speciale îi eliberează pe ultimii robi romi, cei aflați în stăpânirea particularilor, mai ales a boierilor. Robii statului și ai mănăstirilor fuseseră eliberați în anii 1840. Robia durase aproximativ cinci secole.",
     "clue": "Oameni care puteau fi vânduți, cumpărați și dați ca zestre devin liberi prin lege în două principate vecine.",
-    "significance": "Poate în jur de un sfert de milion de oameni au devenit liberi în fața legii. Stăpânii au primit despăgubiri; cei eliberați nu au primit pământ sau mijloace de trai și mulți au rămas dependenți ori au plecat. Prejudecățile și sărăcia au supraviețuit legii. Din 2011, România marchează la 20 februarie Ziua dezrobirii romilor.",
+    "significance": "Socotind ambele etape, poate în jur de un sfert de milion de oameni au devenit liberi în fața legii. Stăpânii au primit despăgubiri; cei eliberați nu au primit pământ sau mijloace de trai și mulți au rămas dependenți ori au plecat. Prejudecățile și sărăcia au supraviețuit legii. Din 2011, România marchează la 20 februarie Ziua dezrobirii romilor.",
     "tags": [
      "romi",
      "robie",
@@ -1571,7 +1571,10 @@
      "Țara Românească"
     ]
    }
-  }
+  },
+  "countries": [
+   "RO"
+  ]
  },
  {
   "id": "indian-uprising-1857",
