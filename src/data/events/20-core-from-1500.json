@@ -948,6 +948,11 @@
     "publisher": "Wikipedia",
     "title": "History of the periodic table",
     "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+   },
+   {
+    "publisher": "Science News",
+    "title": "How the periodic table went from a sketch to an enduring masterpiece",
+    "url": "https://www.sciencenews.org/article/periodic-table-history-chemical-elements-150-anniversary"
    }
   ],
   "art": "table-grid",
@@ -1066,7 +1071,7 @@
      "n": 9
     }
    ],
-   "note": "Estimates run from about 8.5 to 10 million, plus millions of civilians."
+   "note": "Estimates run from about 8.5 to 11 million, plus millions of civilians."
   },
   "i18n": {
    "ro": {
@@ -1082,7 +1087,7 @@
     ],
     "count": {
      "unit": "Fiecare cască = 1 milion de soldați",
-     "note": "Estimările variază între aproximativ 8,5 și 10 milioane, plus milioane de civili.",
+     "note": "Estimările variază între aproximativ 8,5 și 11 milioane, plus milioane de civili.",
      "rows": [
       "Soldați uciși"
      ]
