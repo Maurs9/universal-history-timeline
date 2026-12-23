@@ -867,7 +867,7 @@
    {
     "publisher": "PubMed Central (Fu et al., 2015)",
     "title": "An early modern human from Romania with a recent Neanderthal ancestor",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/4537386"
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4537386/"
    }
   ],
   "art": "jaw",
@@ -881,7 +881,7 @@
     "label": "acum c. 42.000–37.000 de ani",
     "tags": [
      "evoluția umană",
-     "neandertalieni",
+     "neanderthalieni",
      "ADN antic"
     ]
    }
@@ -1454,7 +1454,7 @@
    "ro": {
     "title": "Marea Piramidă din Giza",
     "short": "Marea Piramidă",
-    "summary": "Construită pentru faraonul Keops, Marea Piramidă se înalță la aproximativ 146 m și rămâne, timp de aproape 4000 de ani, cea mai înaltă construcție ridicată de om pe Pământ.",
+    "summary": "Construită pentru faraonul Keops, Marea Piramidă se înalță la aproximativ 146 m și rămâne, timp de aproape 4.000 de ani, cea mai înaltă construcție ridicată de om pe Pământ.",
     "clue": "Mormântul unui faraon: timp de aproape patru milenii, cea mai înaltă construcție ridicată de om.",
     "significance": "O realizare remarcabilă a organizării statale, care a necesitat măsurători topografice, logistică, o forță de muncă ce trebuia hrănită și ținerea evidențelor. Arată ce putea mobiliza un stat centralizat care cunoștea scrierea.",
     "label": "c. 2600–2560 î.Hr.",
@@ -1921,7 +1921,7 @@
     "short": "Democrația",
     "summary": "Clistene îi reorganizează pe cetățenii atenieni în zece triburi noi și dă adunării cetățenilor o putere reală: începutul a ceea ce atenienii aveau să numească dēmokratia.",
     "clue": "Un reformator atenian îi regrupează pe cetățeni în zece triburi și încredințează puterea adunării.",
-    "significance": "Prima democrație bine documentată. Deși limitată la cetățenii bărbați adulți, a introdus idei precum conducerea prin vot și egalitatea în fața legii, pe care revoluțiile le-au readus la viață 2300 de ani mai târziu.",
+    "significance": "Prima democrație bine documentată. Deși limitată la cetățenii bărbați adulți, a introdus idei precum conducerea prin vot și egalitatea în fața legii, pe care revoluțiile le-au readus la viață 2.300 de ani mai târziu.",
     "label": "508/507 î.Hr.",
     "tags": [
      "politică",
@@ -2804,7 +2804,7 @@
    },
    {
     "id": "michael-the-brave",
-    "rel": "caused_by",
+    "rel": "led_to",
     "note": "Ottoman supremacy, sealed in 1453, was what Michael fought to throw off.",
     "note_ro": "Supremația otomană, pecetluită în 1453, era cea pe care Mihai a luptat să o înlăture."
    }
@@ -2981,7 +2981,7 @@
     "id": "farming-many-cradles",
     "rel": "related",
     "note": "The Columbian Exchange carried Mexican maize to every continent.",
-    "note_ro": "Schimbul columbian a dus porumbul mexican pe toate continentele."
+    "note_ro": "Schimbul Columbian a dus porumbul mexican pe toate continentele."
    }
   ],
   "sources": [
@@ -5043,7 +5043,7 @@
   "connections": [
    {
     "id": "olmec",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "The city inherited Olmec traditions of planning and ritual.",
     "note_ro": "Orașul a moștenit tradițiile olmece de urbanism și ritual."
    },
@@ -7929,8 +7929,8 @@
     "title": "Praful de pușcă este inventat în China",
     "short": "Praful de pușcă",
     "label": "c. 850 d.Hr. (cel mai vechi text)",
-    "summary": "Alchimiștii chinezi aflați în căutarea elixirelor descoperă că amestecurile de salpetru, sulf și materii bogate în carbon ard violent; un text daoist datat de obicei la mijlocul secolului al IX-lea avertizează că salpetrul, sulful și realgarul încălzite cu miere au ars fețe și chiar case. „Wujing Zongyao” (1044) consemnează primele rețete scrise de praf de pușcă pentru arme.",
-    "clue": "Alchimiști daoiști care caută elixirul nemuririi încălzesc salpetru și sulf cu miere – și dau foc casei.",
+    "summary": "Alchimiștii chinezi aflați în căutarea elixirelor descoperă că amestecurile de salpetru, sulf și materii bogate în carbon ard violent; un text taoist datat de obicei la mijlocul secolului al IX-lea avertizează că salpetrul, sulful și realgarul încălzite cu miere au ars fețe și chiar case. „Wujing Zongyao” (1044) consemnează primele rețete scrise de praf de pușcă pentru arme.",
+    "clue": "Alchimiști taoiști care caută elixirul nemuririi încălzesc salpetru și sulf cu miere – și dau foc casei.",
     "significance": "Răspândit prin Asia până în lumea islamică și în Europa până în secolul al XIII-lea, a dat naștere artificiilor, rachetelor, puștilor și tunurilor. Tunurile de asediu au făcut inutile zidurile medievale, așa cum a arătat bombardarea otomană a Constantinopolului din 1453, schimbând războiul și statele.",
     "tags": [
      "chimie",
@@ -8083,7 +8083,7 @@
    {
     "publisher": "Radio Romania International",
     "title": "Tropaeum Traiani (history feature)",
-    "url": "https://www.rri.ro/en?p=169564"
+    "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/trajans-trophy-id169564.html"
    }
   ],
   "art": "tropaeum",
@@ -8395,7 +8395,7 @@
    },
    {
     "id": "vlad-the-impaler",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Mircea's grandson Vlad III would again resist the Ottomans.",
     "note_ro": "Nepotul lui Mircea, Vlad al III-lea, avea să înfrunte din nou otomanii."
    },
@@ -8845,7 +8845,7 @@
     "id": "buddha",
     "rel": "caused_by",
     "note": "He went to the Buddha's homeland to find authentic texts and study at their source.",
-    "note_ro": "A plecat în țara Buddhei ca să găsească texte autentice și să studieze la sursă."
+    "note_ro": "A plecat în țara lui Buddha ca să găsească texte autentice și să studieze la sursă."
    },
    {
     "id": "silk-road",
@@ -9146,7 +9146,7 @@
     "id": "hijra",
     "rel": "caused_by",
     "note": "The hajj and the shared world of Islam, born with the Hijra, framed every stage of his travels.",
-    "note_ro": "Pelerinajul la Mecca și lumea comună a islamului, născută odată cu Hijra, i-au marcat fiecare etapă."
+    "note_ro": "Pelerinajul la Mecca și lumea comună a islamului, născută odată cu Hegira, i-au marcat fiecare etapă."
    },
    {
     "id": "kilwa",

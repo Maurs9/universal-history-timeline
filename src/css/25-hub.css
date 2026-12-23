@@ -65,7 +65,7 @@
 .hub-chart i.m,.hub-key i.m{background:var(--c)}
 .hub-chart i.l,.hub-key i.l{border:2.5px solid var(--c)}
 .hub-chart i.u,.hub-key i.u{width:5px;height:5px;margin:2px;background:color-mix(in oklab,var(--ink-3) 45%,var(--surface))}
-.hub-chart{display:grid;grid-template-columns:110px repeat(10,minmax(0,1fr));gap:2px}
+.hub-chart{display:grid;grid-template-columns:126px repeat(10,minmax(0,1fr));gap:2px}
 .hc-era{grid-row:1;grid-column:var(--x);align-self:end;min-height:34px;padding:4px 0;border:0;border-radius:var(--r-s);background:none;font-size:12px;font-weight:500;line-height:1.2;color:var(--ink-2);overflow-wrap:anywhere;hyphens:auto}
 .hc-dom{grid-column:1;grid-row:var(--y);display:flex;align-items:center;gap:6px;min-width:0;padding:4px;border:0;border-radius:var(--r-s);background:none;text-align:left;font-size:14px}
 .hc-dom span{flex:none;width:28px;height:28px;color:var(--c)}
@@ -110,6 +110,7 @@
   .modal.hub header{padding:12px 14px}
   .hub-tabs{padding:10px 14px 0}
   .hub-tabs .seg{display:grid;grid-template-columns:repeat(4,auto);justify-content:stretch;width:100%}
+  .hub-tabs .seg button{height:40px}
   .hub .body{padding:16px 14px 32px}
   .hub-steps>li{grid-template-columns:24px minmax(0,1fr);gap:10px;padding:12px}
   .hub-n{width:24px;height:24px}
@@ -117,6 +118,6 @@
   .hub-week li{grid-template-columns:84px minmax(0,1fr) auto;gap:8px}
   .hub-paths li{grid-template-columns:40px minmax(0,1fr);padding:12px;gap:10px}
   .hub-paths .hub-art{width:40px;height:40px}
-  .hub-paths .btn{grid-column:2;justify-self:start}
+  .hub-paths .btn{grid-column:2;justify-self:start;height:40px}
 }
 .hub-hard .lc-date{white-space:nowrap}

@@ -137,6 +137,7 @@ function showLayout() {
 }
 function setLayout(l) {
   if (state.layout === l) return;
+  if (l !== 'drawer' && typeof stopTour === 'function') stopTour();
   closePeek(); state.layout = l; showLayout();
   if (l === 'map') invalidate('map');
   if (l === 'drawer' && motionOK()) popUntil = performance.now() + 900;
@@ -155,6 +156,7 @@ function doAct(act) {
     case 'hub': openHub(); break;
     case 'wikidata': openWikidata(); break;
     case 'order-quiz': orderFiltered(); break;
+    case 'tour': if (typeof toggleTour === 'function') toggleTour(); break;
     case 'export':
       download(`history-timeline-${new Date().toISOString().slice(0, 10)}.json`, { schema: 'uhlt/1', exported: new Date().toISOString(), custom: customEvents.map(e => e.id), events: events.map(exportShape), progress, notes, activity, paths: pathAt });
       toast(t('exported')); break;

@@ -85,9 +85,19 @@ ordList.addEventListener('dragover', ev => {
   if (!ordDrag) return; ev.preventDefault();
   const li = ev.target.closest('.ord-item'); if (!li || li.dataset.id === ordDrag) return;
   const r = li.getBoundingClientRect(), after = ev.clientY > r.top + r.height / 2;
-  const ids = ord.ids.filter(x => x !== ordDrag), k = ids.indexOf(li.dataset.id) + (after ? 1 : 0);
-  ids.splice(k, 0, ordDrag);
-  if (ids.join() !== ord.ids.join()) { ord.ids = ids; renderOrder(); ordList.querySelector(`[data-id="${ordDrag}"]`)?.classList.add('dragging'); }
+  const dragEl = ordList.querySelector(`[data-id="${ordDrag}"]`); if (!dragEl) return;
+  const ref = after ? li.nextElementSibling : li;
+  if (dragEl !== ref && dragEl.nextElementSibling !== ref) {
+    ordList.insertBefore(dragEl, ref);
+    const els = [...ordList.children];
+    ord.ids = els.map(el => el.dataset.id);
+    els.forEach((el, i) => {
+      const n = el.querySelector('.ord-n'); if (n) n.textContent = i + 1;
+      const up = el.querySelector('[data-ord-move="-1"]'), dn = el.querySelector('[data-ord-move="1"]');
+      if (up) up.disabled = i === 0;
+      if (dn) dn.disabled = i === els.length - 1;
+    });
+  }
 });
 ordList.addEventListener('drop', ev => ev.preventDefault());
 ordList.addEventListener('dragend', () => { ordDrag = null; ordList.querySelectorAll('.dragging').forEach(x => x.classList.remove('dragging')); });

@@ -172,10 +172,11 @@ function exAxisHTML(q, e) {
   let truth = '';
   if (q.done) {
     const { before, after } = exAnchors(e);
+    const hi = e.y2 ?? e.y, tgt = q.v < e.y ? e.y : q.v > hi ? hi : null;
     truth = [before, after].map(x => x && x.y >= A.y(0) && x.y <= A.y(1) ? `<span class="ex-anchor" style="left:${pct(x.y)}"></span>` : '').join('') +
       (e.y2 != null ? `<span class="ex-span" style="left:${pct(e.y)};width:${((A.p(e.y2) - A.p(e.y)) * 100).toFixed(2)}%"></span>` : '') +
       `<span class="ex-mark truth" style="left:${pct(e.y)}"></span>` +
-      `<span class="ex-gap" style="left:${pct(Math.min(q.v, e.y))};width:${(Math.abs(A.p(q.v) - A.p(e.y)) * 100).toFixed(2)}%"></span>`;
+      (tgt != null ? `<span class="ex-gap" style="left:${pct(Math.min(q.v, tgt))};width:${(Math.abs(A.p(q.v) - A.p(tgt)) * 100).toFixed(2)}%"></span>` : '');
   }
   const slider = q.done ? `role="img" aria-label="${esc(`${t('exYours')}: ${exWhen(name, q.v)}. ${t('exActual')}: ${longDate(e)}`)}"`
     : `role="slider" tabindex="0" aria-label="${esc(t('exSlider'))}" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${q.v == null ? 500 : Math.round(A.p(q.v) * 1000)}" aria-valuetext="${esc(q.v == null ? t('exNotPlaced') : exWhen(name, q.v))}"`;
@@ -544,12 +545,20 @@ function exNext() {
   exLive.textContent = $('.ex-score', exStage).textContent;
   if (ex.qs.every(q => q.ok)) burst($('.ex-score', exStage), 'var(--ok)');
 }
-// only when asked: the missed events join spaced repetition as "difficult", so they return tomorrow
+// only when asked: schedule missed events for tomorrow without lapsing cards that already have review history
 function exAddToReview() {
-  const missed = exMissedList();
-  // scheduling is not an answer, so the entry that grade() logs is taken back out
-  missed.forEach(e => { grade(e.id, 'difficult'); activity.pop(); });
-  store.set('activity', activity);
+  const missed = exMissedList(), ts = Date.now(), tomorrow = ts + DAY, prev = [];
+  missed.forEach(e => {
+    const cur = progress[e.id];
+    prev.push([e.id, cur ? { ...cur } : undefined]);
+    if (!cur) progress[e.id] = { s: 'difficult', ivl: 1, due: tomorrow, fs: { S: FSRS_W[0], D: fsrsD0(1), last: ts }, n: 0, h: [] };
+    else if (cur.due > tomorrow) progress[e.id] = { ...cur, due: tomorrow };
+  });
+  if (!store.set('progress', progress)) {
+    prev.forEach(([id, old]) => { if (old) progress[id] = old; else delete progress[id]; });
+    toast(t('saveFail'));
+    return;
+  }
   ex.added = missed.length;
   invalidate('filter', 'content', 'index');
   $('[data-ex=add]', exStage).disabled = true;
@@ -618,7 +627,7 @@ exStage.addEventListener('input', ev => {
   if (ev.target.id !== 'exIn') return;
   const q = ex.qs[ex.i];
   q.typed = ev.target.value; $('.ex-hint', exStage).textContent = '';
-  if (ex.key === 'place') { const y = parseWhen(q.typed); if (Number.isFinite(y)) exPlaceSet(q, Math.min(y, NOW), true); }
+  if (ex.key === 'place') { const y = parseWhen(q.typed); if (Number.isFinite(y)) { const A = EX_AXES[exAxisOf(byId.get(q.id))]; exPlaceSet(q, clamp(y, A.a ?? A.y(0), A.b ?? NOW), true); } }
 });
 exEl.addEventListener('keydown', ev => {
   // keys used here must not reach the page's shortcuts (a sheet may be open underneath)

@@ -106,27 +106,27 @@
    }
   },
   {
-   "id": "horea-revolt",
+   "id": "transylvanian-school",
    "chapter": "Making a modern nation",
    "chapter_ro": "Nașterea României moderne",
-   "note": "National and social questions ran together. In Transylvania, Romanian serfs rose under Horea, Cloșca and Crișan against the mostly Hungarian nobility and serfdom itself. The revolt was crushed, but in 1785 Joseph II abolished personal serfdom there.",
-   "note_ro": "Problema națională și cea socială mergeau împreună. În Transilvania, iobagii români s-au răsculat sub Horea, Cloșca și Crișan împotriva nobilimii, în majoritate maghiară, și a iobăgiei. Răscoala a fost înăbușită, dar în 1785 Iosif al II-lea a desființat acolo iobăgia personală.",
-   "think": {
-    "c": "ethics",
-    "q": "The rising killed noble families, and Horea and Cloșca were broken on the wheel. How should we judge the violence of the revolt and of its punishment?",
-    "q_ro": "Răscoala a ucis și familii de nobili, iar Horea și Cloșca au fost trași pe roată. Cum ar trebui să judecăm violența revoltei și pe cea a pedepsei?"
-   }
-  },
-  {
-   "id": "transylvanian-school",
-   "chapter": null,
-   "chapter_ro": null,
-   "note": "Where the serfs had used force, Greek Catholic scholars used books. Their grammars and histories argued that Romanians, as heirs of Rome, deserved the same rights as Transylvania’s other nations. The emperor refused, but the argument crossed the mountains.",
-   "note_ro": "Unde iobagii folosiseră forța, cărturarii greco-catolici au folosit cărțile. Gramaticile și istoriile lor susțineau că românii, ca urmași ai Romei, meritau aceleași drepturi ca celelalte națiuni ale Transilvaniei. Împăratul a refuzat, dar argumentul a trecut munții.",
+   "note": "National and social questions ran together. From c. 1780, Greek Catholic scholars in Transylvania wrote grammars and histories arguing that Romanians, as heirs of Rome, deserved the same rights as the province’s other nations. After the 1784 revolt, they put the case to the emperor in the 1791 Supplex Libellus Valachorum, which was refused, yet the argument crossed the mountains.",
+   "note_ro": "Problema națională și cea socială mergeau împreună. De pe la 1780, cărturarii greco-catolici din Transilvania au scris gramatici și istorii susținând că românii, ca urmași ai Romei, meritau aceleași drepturi ca celelalte națiuni ale provinciei. După răscoala din 1784, ei i-au înaintat împăratului cererea în Supplex Libellus Valachorum (1791), care a fost respinsă, dar argumentul a trecut munții.",
    "think": {
     "c": "evidence",
     "q": "These scholars wrote history in order to win rights. How should that purpose affect the way we read their work?",
     "q_ro": "Acești cărturari au scris istorie ca să câștige drepturi. Cum ar trebui să influențeze acest scop felul în care îi citim?"
+   }
+  },
+  {
+   "id": "horea-revolt",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "While scholars turned to books, Romanian serfs in the Apuseni Mountains rose in 1784 under Horea, Cloșca and Crișan against the mostly Hungarian nobility and serfdom itself. The revolt was crushed, but in 1785 Joseph II abolished personal serfdom in Transylvania.",
+   "note_ro": "În timp ce cărturarii apelau la cărți, iobagii români din Apuseni s-au răsculat în 1784 sub Horea, Cloșca și Crișan împotriva nobilimii, în majoritate maghiară, și a iobăgiei. Răscoala a fost înăbușită, dar în 1785 Iosif al II-lea a desființat iobăgia personală în Transilvania.",
+   "think": {
+    "c": "ethics",
+    "q": "The rising killed noble families, and Horea and Cloșca were broken on the wheel. How should we judge the violence of the revolt and of its punishment?",
+    "q_ro": "Răscoala a ucis și familii de nobili, iar Horea și Cloșca au fost trași pe roată. Cum ar trebui să judecăm violența revoltei și pe cea a pedepsei?"
    }
   },
   {

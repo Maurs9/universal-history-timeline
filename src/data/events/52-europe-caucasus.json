@@ -1,0 +1,1172 @@
+[
+ {
+  "id": "khirokitia-cyprus",
+  "title": "Khirokitia Neolithic village in Cyprus",
+  "short": "Khirokitia",
+  "icon": "🛖",
+  "date": {
+   "year": -7000
+  },
+  "end": {
+   "year": -5200
+  },
+  "label": "c. 7000–5200 BCE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "CY"
+  ],
+  "scope": "regional",
+  "topics": [
+   "farming",
+   "culture"
+  ],
+  "tags": [
+   "Cyprus",
+   "Neolithic",
+   "settlement",
+   "UNESCO"
+  ],
+  "summary": "Early farmers in southern Cyprus build Khirokitia (Choirokoitia) on a hill above the Maroni River: a walled village of circular stone and mudbrick houses with flat roofs, occupied during the island's Aceramic Neolithic period before pottery was used.",
+  "clue": "Round mudbrick houses ringed by stone walls stand on a Cypriot hillside where people farm without yet making pottery.",
+  "significance": "One of the best-preserved prehistoric sites in the eastern Mediterranean, Khirokitia illustrates how farming communities spread from the Near East to Mediterranean islands and developed planned collective defences. Its inhabitants buried their dead beneath the earthen floors of their homes. It was inscribed as a UNESCO World Heritage Site in 1998.",
+  "connections": [
+   {
+    "id": "neolithic-revolution",
+    "rel": "caused_by",
+    "note": "Early farming communities carried crops and livestock from the mainland to Cyprus.",
+    "note_ro": "Primele comunități agricole au adus culturi și animale de pe continent în Cipru."
+   },
+   {
+    "id": "catalhoyuk",
+    "rel": "related",
+    "note": "Like Khirokitia, Çatalhöyük was a dense early farming settlement with burials beneath house floors.",
+    "note_ro": "Ca și Khirokitia, Çatalhöyük era o așezare agricolă densă, cu morminte sub podelele caselor."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "UNESCO",
+    "title": "Choirokoitia",
+    "url": "https://whc.unesco.org/en/list/848/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Khirokitia",
+    "url": "https://en.wikipedia.org/wiki/Khirokitia"
+   }
+  ],
+  "art": "tholos-hut",
+  "i18n": {
+   "ro": {
+    "title": "Așezarea neolitică Khirokitia din Cipru",
+    "short": "Khirokitia",
+    "label": "c. 7000–5200 î.Hr.",
+    "summary": "Primii agricultori din sudul Ciprului construiesc Khirokitia (Choirokoitia) pe un deal deasupra râului Maroni: un sat fortificat cu case circulare din piatră și chirpici, cu acoperișuri plate, locuit în neoliticul aceramic, înainte de folosirea ceramicii.",
+    "clue": "Case rotunde din chirpici, înconjurate de ziduri de piatră, se ridică pe un deal cipriot unde oamenii fac agricultură fără să cunoască încă ceramica.",
+    "significance": "Unul dintre cele mai bine păstrate situri preistorice din estul Mediteranei, Khirokitia arată cum comunitățile agricole s-au răspândit din Orientul Apropiat pe insulele mediteraneene și au construit fortificații colective planificate. Locuitorii își îngropau morții sub podelele de pământ ale caselor. Situl a fost înscris în Patrimoniul Mondial UNESCO în 1998.",
+    "tags": [
+     "Cipru",
+     "neolitic",
+     "așezare",
+     "UNESCO"
+    ]
+   }
+  }
+ },
+ {
+  "id": "armenia-christianity",
+  "title": "Armenia adopts Christianity as state religion",
+  "short": "Christian Armenia",
+  "icon": "✝️",
+  "date": {
+   "year": 301
+  },
+  "label": "c. 301 CE",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "AM"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "states"
+  ],
+  "tags": [
+   "Armenia",
+   "Christianity",
+   "Tiridates III",
+   "Gregory the Illuminator"
+  ],
+  "summary": "Following the conversion of King Tiridates III by Saint Gregory the Illuminator, the Kingdom of Greater Armenia adopts Christianity as its state religion, traditionally dated to 301 CE (many modern historians place it around 314 CE).",
+  "clue": "A Caucasian kingdom converts under King Tiridates III and Saint Gregory the Illuminator, before Rome legalises the faith.",
+  "significance": "Armenia became the first state to adopt Christianity officially, founding the independent Armenian Apostolic Church. Over the following centuries, the church helped preserve Armenian identity across periods of foreign rule and partition.",
+  "connections": [
+   {
+    "id": "jesus-crucifixion",
+    "rel": "caused_by",
+    "note": "Nearly three centuries after Jesus's death, Christianity became an official state religion.",
+    "note_ro": "La aproape trei secole după moartea lui Iisus, creștinismul a devenit religie oficială de stat."
+   },
+   {
+    "id": "edict-of-milan",
+    "rel": "related",
+    "note": "Soon afterwards, the Roman Empire tolerated Christianity through the Edict of Milan in 313.",
+    "note_ro": "Curând după aceea, Imperiul Roman a tolerat creștinismul prin Edictul de la Milan din 313."
+   },
+   {
+    "id": "armenian-alphabet",
+    "rel": "led_to",
+    "note": "Christian worship spurred the creation of a native script to translate scripture into Armenian.",
+    "note_ro": "Cultul creștin a determinat crearea unui alfabet propriu pentru traducerea Scripturii în armeană."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Britannica",
+    "title": "Armenian Apostolic Church",
+    "url": "https://www.britannica.com/topic/Armenian-Apostolic-Church"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Christianization of Armenia",
+    "url": "https://en.wikipedia.org/wiki/Christianization_of_Armenia"
+   }
+  ],
+  "art": "armenian-cross",
+  "i18n": {
+   "ro": {
+    "title": "Armenia adoptă creștinismul ca religie de stat",
+    "short": "Armenia creștină",
+    "label": "c. 301 d.Hr.",
+    "summary": "În urma convertirii regelui Tiridates al III-lea de către Sfântul Grigorie Luminătorul, Regatul Armeniei Mari adoptă creștinismul ca religie de stat; tradiția fixează momentul în 301 d.Hr., deși mulți istorici moderni îl plasează în jurul anului 314 d.Hr.",
+    "clue": "Un regat din Caucaz se convertește sub regele Tiridates al III-lea și Sfântul Grigorie Luminătorul, înainte ca Roma să legalizeze noua credință.",
+    "significance": "Armenia a devenit primul stat care a adoptat oficial creștinismul, punând bazele Bisericii Apostolice Armene. În secolele următoare, biserica a ajutat la păstrarea identității armene în perioadele de dominație străină și împărțire.",
+    "tags": [
+     "Armenia",
+     "creștinism",
+     "Tiridates al III-lea",
+     "Grigorie Luminătorul"
+    ]
+   }
+  }
+ },
+ {
+  "id": "armenian-alphabet",
+  "title": "Mesrop Mashtots creates the Armenian alphabet",
+  "short": "Armenian alphabet",
+  "icon": "🔤",
+  "date": {
+   "year": 405
+  },
+  "label": "405 CE",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "AM"
+  ],
+  "scope": "regional",
+  "topics": [
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Armenia",
+   "alphabet",
+   "Mesrop Mashtots",
+   "translation"
+  ],
+  "summary": "With the backing of King Vramshapuh and Patriarch Sahak, the monk and scholar Mesrop Mashtots invents a distinct 36-letter alphabet tailored to Armenian speech, drawing partly on Greek and Persian writing traditions.",
+  "clue": "A fifth-century scholar designs 36 letters for his homeland's language so the Bible no longer has to be read only in Greek or Syriac.",
+  "significance": "The script enabled the translation of the Bible and launched Armenia's golden age of literature, history and liturgy. Expanded later to 38 letters, it remains in everyday use more than 1,600 years after its creation.",
+  "connections": [
+   {
+    "id": "armenia-christianity",
+    "rel": "caused_by",
+    "note": "Church leaders wanted scriptures and liturgy accessible in Armenian rather than Greek or Syriac.",
+    "note_ro": "Conducătorii bisericii doreau ca Scriptura și liturghia să fie înțelese în armeană, nu doar în greacă sau siriacă."
+   },
+   {
+    "id": "phoenician-alphabet",
+    "rel": "related",
+    "note": "Like the Greek and Pahlavi models behind it, Armenian descended ultimately from the Phoenician alphabetic idea.",
+    "note_ro": "Asemenea modelelor grecești și pahlavi din spatele său, alfabetul armean continuă ideea alfabetică feniciană."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Britannica",
+    "title": "Armenian alphabet",
+    "url": "https://www.britannica.com/topic/Armenian-alphabet"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Armenian alphabet",
+    "url": "https://en.wikipedia.org/wiki/Armenian_alphabet"
+   }
+  ],
+  "art": "armenian-letters",
+  "i18n": {
+   "ro": {
+    "title": "Mesrop Mashtots creează alfabetul armean",
+    "short": "Alfabetul armean",
+    "label": "405 d.Hr.",
+    "summary": "Cu sprijinul regelui Vramshapuh și al patriarhului Sahak, călugărul și cărturarul Mesrop Mashtots inventează un alfabet distinct de 36 de litere adaptat sunetelor limbii armene, inspirându-se parțial din scrierile greacă și persană.",
+    "clue": "Un cărturar din secolul al V-lea creează 36 de litere pentru limba țării sale, ca Biblia să nu mai fie citită doar în greacă sau siriacă.",
+    "significance": "Scrierea a permis traducerea Bibliei și a deschis epoca de aur a literaturii, istoriei și liturghiei armene. Extins ulterior la 38 de litere, alfabetul este folosit zi de zi și după mai bine de 1.600 de ani.",
+    "tags": [
+     "Armenia",
+     "alfabet",
+     "Mesrop Mashtots",
+     "traducere"
+    ]
+   }
+  }
+ },
+ {
+  "id": "great-moravia-cyril-methodius",
+  "title": "Cyril and Methodius arrive in Great Moravia",
+  "short": "Cyril & Methodius",
+  "icon": "📜",
+  "date": {
+   "year": 863
+  },
+  "label": "863 CE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "SK",
+   "CZ"
+  ],
+  "scope": "continental",
+  "topics": [
+   "writing",
+   "religion"
+  ],
+  "tags": [
+   "Great Moravia",
+   "Glagolitic",
+   "Old Church Slavonic",
+   "mission"
+  ],
+  "summary": "Invited by Prince Rastislav of Great Moravia, Byzantine brothers Constantine (Cyril) and Methodius arrive in Central Europe with the newly devised Glagolitic script and translations of Christian texts into Old Church Slavonic.",
+  "clue": "Two brothers from Thessalonica bring a brand-new Slavic alphabet and vernacular liturgy to a Central European prince in 863.",
+  "significance": "Known as the Apostles of the Slavs, they established Old Church Slavonic as a literary and liturgical language alongside Latin and Greek. After their mission faced opposition from Frankish clergy, their expelled disciples carried the script and learning to the Balkans.",
+  "connections": [
+   {
+    "id": "ohrid-literary-school",
+    "rel": "led_to",
+    "note": "Disciples expelled from Great Moravia founded the Ohrid Literary School in 886.",
+    "note_ro": "Ucenicii alungați din Moravia Mare au întemeiat Școala literară de la Ohrid în 886."
+   },
+   {
+    "id": "baptism-of-rus",
+    "rel": "related",
+    "note": "Their Slavic liturgical language later reached Kievan Rus'.",
+    "note_ro": "Limba lor liturgică slavonă a ajuns mai târziu în Rusia Kieveană."
+   },
+   {
+    "id": "neacsu-letter",
+    "rel": "related",
+    "note": "Romanian was first written in the Cyrillic tradition descended from this mission.",
+    "note_ro": "Româna a fost scrisă mai întâi în tradiția chirilică derivată din această misiune."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Britannica",
+    "title": "Saints Cyril and Methodius",
+    "url": "https://www.britannica.com/biography/Saints-Cyril-and-Methodius"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Cyril and Methodius",
+    "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius"
+   }
+  ],
+  "art": "glagolitic-scroll",
+  "i18n": {
+   "ro": {
+    "title": "Chiril și Metodiu ajung în Moravia Mare",
+    "short": "Chiril și Metodiu",
+    "label": "863 d.Hr.",
+    "summary": "Invitați de principele Rastislav al Moraviei Mari, frații bizantini Constantin (Chiril) și Metodiu sosesc în Europa Centrală cu noua scriere glagolitică și cu traduceri ale textelor creștine în slavona veche.",
+    "clue": "Doi frați din Tesalonic îi aduc unui principe din Europa Centrală, în 863, un alfabet slav nou și liturghia în limba vorbită de popor.",
+    "significance": "Numiți „apostolii slavilor”, ei au impus slavona veche drept limbă literară și liturgică alături de latină și greacă. După opoziția clerului franc, ucenicii lor exilați au dus această scriere și cultură în Balcani.",
+    "tags": [
+     "Moravia Mare",
+     "glagolitică",
+     "slavonă veche",
+     "misiune"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ohrid-literary-school",
+  "title": "The Ohrid Literary School is founded",
+  "short": "Ohrid school",
+  "icon": "📖",
+  "date": {
+   "year": 886
+  },
+  "label": "886 CE",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "MK",
+   "BG"
+  ],
+  "scope": "continental",
+  "topics": [
+   "writing",
+   "religion"
+  ],
+  "tags": [
+   "Ohrid",
+   "Clement of Ohrid",
+   "Glagolitic",
+   "Old Church Slavonic"
+  ],
+  "summary": "Sent by Boris I of Bulgaria after the expulsion of Cyril and Methodius's disciples from Great Moravia, Clement of Ohrid establishes a major teaching and copying centre by Lake Ohrid, later joined by Naum.",
+  "clue": "By a deep Balkan lake, a disciple of Cyril and Methodius trains thousands of scribes and priests in Old Church Slavonic.",
+  "significance": "One of the earliest and most influential centres of Slavic literacy, the Ohrid school preserved the Glagolitic alphabet and trained around 3,500 pupils according to medieval accounts. Together with the Preslav school, it anchored medieval Slavic book culture across the Balkans and beyond.",
+  "connections": [
+   {
+    "id": "great-moravia-cyril-methodius",
+    "rel": "caused_by",
+    "note": "Clement and Naum brought Cyril and Methodius's texts and script south after 885.",
+    "note_ro": "Clement și Naum au adus spre sud textele și scrierea lui Chiril și Metodiu după 885."
+   },
+   {
+    "id": "baptism-of-rus",
+    "rel": "related",
+    "note": "Manuscripts produced in centres like Ohrid supplied the newly Christianised Rus'.",
+    "note_ro": "Manuscrisele copiate în centre precum Ohrid au aprovizionat Rusia nou-creștinată."
+   },
+   {
+    "id": "oktoih-1494",
+    "rel": "related",
+    "note": "Centuries later, South Slavic liturgical printing continued the manuscript tradition nurtured at Ohrid.",
+    "note_ro": "Secole mai târziu, tiparul liturgic sud-slav a continuat tradiția manuscriselor păstrate la Ohrid."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "UNESCO",
+    "title": "Natural and Cultural Heritage of the Ohrid region",
+    "url": "https://whc.unesco.org/en/list/99/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Ohrid Literary School",
+    "url": "https://en.wikipedia.org/wiki/Ohrid_Literary_School"
+   }
+  ],
+  "art": "ohrid-codex",
+  "i18n": {
+   "ro": {
+    "title": "Întemeierea Școlii literare de la Ohrid",
+    "short": "Școala de la Ohrid",
+    "label": "886 d.Hr.",
+    "summary": "Trimis de Boris I al Bulgariei după alungarea ucenicilor lui Chiril și Metodiu din Moravia Mare, Clement din Ohrid întemeiază pe malul lacului Ohrid un important centru de învățătură și copiere de manuscrise, căruia i se alătură ulterior și Naum.",
+    "clue": "Pe malul unui lac adânc din Balcani, un ucenic al lui Chiril și Metodiu pregătește mii de copiști și preoți în limba slavonă.",
+    "significance": "Unul dintre cele mai vechi și influente centre ale scrisului slav, școala de la Ohrid a păstrat alfabetul glagolitic și a format, potrivit izvoarelor medievale, circa 3.500 de ucenici. Alături de școala de la Preslav, a pus temelia culturii cărții slave în Balcani.",
+    "tags": [
+     "Ohrid",
+     "Clement din Ohrid",
+     "glagolitică",
+     "slavonă veche"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ragusa-quarantine",
+  "title": "Ragusa introduces the first quarantine law",
+  "short": "First quarantine",
+  "icon": "⚓",
+  "date": {
+   "year": 1377
+  },
+  "label": "27 July 1377",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "HR"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "economy"
+  ],
+  "tags": [
+   "Dubrovnik",
+   "quarantine",
+   "plague",
+   "public health"
+  ],
+  "summary": "The Great Council of the Republic of Ragusa (modern Dubrovnik) passes a decree requiring travellers and merchants arriving from plague-affected regions to spend 30 days isolated on offshore islands before entering the city. Later extended to 40 days, the practice became known as quarantine.",
+  "clue": "An Adriatic trading republic forces arriving ships and merchants to wait thirty days outside the walls before bringing goods ashore.",
+  "significance": "This decree in the Liber Viridis is the earliest documented institutional quarantine law in history, balancing plague protection against keeping maritime trade alive. Adopted by Venice and other ports, quarantine became a cornerstone of public health for centuries, down to the COVID-19 pandemic.",
+  "connections": [
+   {
+    "id": "black-death",
+    "rel": "caused_by",
+    "note": "Repeated waves of plague after the Black Death pushed Ragusa to isolate incoming travellers.",
+    "note_ro": "Valurile repetate de ciumă de după Moartea Neagră au împins Ragusa să izoleze călătorii sosiți."
+   },
+   {
+    "id": "covid-19",
+    "rel": "related",
+    "note": "Modern border closures and isolation rules trace directly back to Ragusa's 1377 decree.",
+    "note_ro": "Măsurile moderne de izolare și închidere a granițelor coboară direct din decretul Ragusei din 1377."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "CDC / NIH (PMC)",
+    "title": "The Old Port of Dubrovnik",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2730262/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Quarantine",
+    "url": "https://en.wikipedia.org/wiki/Quarantine"
+   }
+  ],
+  "art": "lazaretto-ship",
+  "i18n": {
+   "ro": {
+    "title": "Ragusa instituie prima lege de carantină",
+    "short": "Prima carantină",
+    "label": "27 iulie 1377",
+    "summary": "Marele Consiliu al Republicii Ragusa (astăzi Dubrovnik) adoptă un decret care îi obligă pe călătorii și negustorii sosiți din zone lovite de ciumă să petreacă 30 de zile izolați pe insulele din apropiere înainte de a intra în oraș. Extinsă ulterior la 40 de zile, măsura a devenit cunoscută drept carantină.",
+    "clue": "O republică comercială de la Adriatica îi obligă pe negustorii și corăbiile sosite să aștepte treizeci de zile în afara zidurilor înainte de a intra.",
+    "significance": "Acest decret păstrat în Liber Viridis este cea mai veche lege de carantină documentată din istorie, căutând un echilibru între protecția contra ciumei și păstrarea comerțului maritim. Preluată de Veneția și alte porturi, carantina a rămas un pilon al sănătății publice până la pandemia de COVID-19.",
+    "tags": [
+     "Dubrovnik",
+     "carantină",
+     "ciumă",
+     "sănătate publică"
+    ]
+   }
+  }
+ },
+ {
+  "id": "grunwald-1410",
+  "title": "The Battle of Grunwald",
+  "short": "Grunwald 1410",
+  "icon": "⚔️",
+  "date": {
+   "year": 1410
+  },
+  "label": "15 July 1410",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "LT",
+   "PL"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Lithuania",
+   "Poland",
+   "Teutonic Order",
+   "Vytautas"
+  ],
+  "summary": "Allied armies of the Kingdom of Poland and the Grand Duchy of Lithuania, led by King Władysław II Jagiełło and Grand Duke Vytautas, defeat the Teutonic Knights under Grand Master Ulrich von Jungingen near Grunwald and Tannenberg.",
+  "clue": "Before the clash, the Teutonic Grand Master taunts his Polish and Lithuanian rivals by sending them two bare swords.",
+  "significance": "The defeat halted the Teutonic Order's expansion along the Baltic and killed its Grand Master along with much of its leadership. It cemented the Polish–Lithuanian union as a dominant power in Central and Eastern Europe for centuries.",
+  "connections": [
+   {
+    "id": "first-crusade",
+    "rel": "related",
+    "note": "The Teutonic Order grew out of the Crusades before carving out a military state on the Baltic.",
+    "note_ro": "Ordinul Teutonic s-a născut din cruciade înainte de a-și întemeia un stat militar la Marea Baltică."
+   },
+   {
+    "id": "ww1",
+    "rel": "related",
+    "note": "In 1914 Germany named its victory nearby 'Tannenberg' to invoke the 1410 battle.",
+    "note_ro": "În 1914, Germania și-a numit victoria din zonă „Tannenberg”, invocând bătălia din 1410."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Britannica",
+    "title": "Battle of Grunwald",
+    "url": "https://www.britannica.com/event/Battle-of-Grunwald-1410"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Battle of Grunwald",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Grunwald"
+   }
+  ],
+  "art": "two-swords",
+  "i18n": {
+   "ro": {
+    "title": "Bătălia de la Grunwald",
+    "short": "Grunwald 1410",
+    "label": "15 iulie 1410",
+    "summary": "Armatele aliate ale Regatului Poloniei și ale Marelui Ducat al Lituaniei, conduse de regele Vladislav al II-lea Jagello și marele duce Vytautas, îi înving pe cavalerii teutoni ai marelui maestru Ulrich von Jungingen lângă Grunwald și Tannenberg.",
+    "clue": "Înainte de luptă, marele maestru teuton îi provoacă pe rivalii polonez și lituanian trimițându-le două săbii goale.",
+    "significance": "Înfrângerea a oprit expansiunea Ordinului Teutonic la Marea Baltică și i-a ucis marele maestru și mare parte din conducere. Ea a consolidat uniunea polono-lituaniană drept una dintre marile puteri ale Europei Centrale și de Est pentru secole.",
+    "tags": [
+     "Lituania",
+     "Polonia",
+     "Ordinul Teutonic",
+     "Vytautas"
+    ]
+   }
+  }
+ },
+ {
+  "id": "skanderbeg-lezhe",
+  "title": "Skanderbeg forms the League of Lezhë",
+  "short": "League of Lezhë",
+  "icon": "🛡️",
+  "date": {
+   "year": 1444
+  },
+  "label": "2 March 1444",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "AL"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Albania",
+   "Skanderbeg",
+   "Ottoman Empire",
+   "resistance"
+  ],
+  "summary": "After leaving Ottoman service and reclaiming his family fortress of Krujë in 1443, George Kastrioti (Skanderbeg) brings rival Albanian lords together in the League of Lezhë, uniting their forces under his command.",
+  "clue": "A nobleman who once served the sultan raises a horned-helmet banner and unites Albania's princes against Ottoman advance.",
+  "significance": "For nearly 25 years until his death in 1468, Skanderbeg held off repeated Ottoman campaigns in Albania's mountains, delaying Ottoman expansion toward Italy. He became Albania's enduring national hero.",
+  "connections": [
+   {
+    "id": "constantinople",
+    "rel": "related",
+    "note": "Mehmed II conquered Constantinople in 1453 yet still struggled against Skanderbeg's mountain fortresses.",
+    "note_ro": "Mahomed al II-lea a cucerit Constantinopolul în 1453, dar s-a lovit în continuare de cetățile montane ale lui Skanderbeg."
+   },
+   {
+    "id": "stephen-the-great",
+    "rel": "related",
+    "note": "Both princes led decades-long regional resistance against Ottoman campaigns in the 15th century.",
+    "note_ro": "Ambii conducători au dus o rezistență regională de decenii împotriva campaniilor otomane din secolul al XV-lea."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Britannica",
+    "title": "Skanderbeg",
+    "url": "https://www.britannica.com/biography/Skanderbeg"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Skanderbeg",
+    "url": "https://en.wikipedia.org/wiki/Skanderbeg"
+   }
+  ],
+  "art": "skanderbeg-helmet",
+  "i18n": {
+   "ro": {
+    "title": "Skanderbeg formează Liga de la Lezhë",
+    "short": "Liga de la Lezhë",
+    "label": "2 martie 1444",
+    "summary": "După ce părăsește slujba otomanilor și își recucerește cetatea familiei de la Krujë în 1443, Gheorghe Castriotul (Skanderbeg) îi adună pe seniorii albanezi rivali în Liga de la Lezhë, unindu-le oștile sub comanda sa.",
+    "clue": "Un nobil care slujise odinioară sultanul ridică un coif cu coarne de țap și unește principii albanezi împotriva înaintării otomane.",
+    "significance": "Timp de aproape 25 de ani, până la moartea sa în 1468, Skanderbeg a respins repetate campanii otomane în munții Albaniei, întârziind expansiunea spre Italia. A devenit eroul național durabil al Albaniei.",
+    "tags": [
+     "Albania",
+     "Skanderbeg",
+     "Imperiul Otoman",
+     "rezistență"
+    ]
+   }
+  }
+ },
+ {
+  "id": "oktoih-1494",
+  "title": "The Oktoih printed in Cetinje",
+  "short": "Oktoih 1494",
+  "icon": "🖨️",
+  "date": {
+   "year": 1494
+  },
+  "label": "4 January 1494",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "ME"
+  ],
+  "scope": "regional",
+  "topics": [
+   "writing",
+   "technology"
+  ],
+  "tags": [
+   "Montenegro",
+   "printing",
+   "Cyrillic",
+   "Cetinje"
+  ],
+  "summary": "Using a press brought from Venice by ruler Đurđe Crnojević, Hieromonk Macarius and seven monks finish printing the Oktoih prvoglasnik, an Orthodox liturgical book, in the first state-run printing house in Europe and the first Cyrillic press in Southeastern Europe.",
+  "clue": "Less than forty years after Gutenberg's Bible, monks working for a Montenegrin lord finish printing an Orthodox service book in Cyrillic.",
+  "significance": "The Crnojević press produced five liturgical books before closing ahead of Ottoman conquest in 1496, demonstrating how quickly movable-type printing crossed from Western Europe into the Orthodox Balkans.",
+  "connections": [
+   {
+    "id": "gutenberg",
+    "rel": "caused_by",
+    "note": "Movable-type printing spread from Mainz via Venice to Cetinje within four decades.",
+    "note_ro": "Tiparul cu litere mobile s-a răspândit de la Mainz prin Veneția până la Cetinje în patru decenii."
+   },
+   {
+    "id": "ohrid-literary-school",
+    "rel": "related",
+    "note": "Print multiplied the Slavonic liturgical texts long copied by hand in Balkan monasteries.",
+    "note_ro": "Tiparul a multiplicat textele liturgice slavone copiate vreme îndelungată de mână în mănăstirile balcanice."
+   },
+   {
+    "id": "neacsu-letter",
+    "rel": "related",
+    "note": "Cyrillic printing soon took root across Southeastern Europe, where Romanian was first written.",
+    "note_ro": "Tiparul chirilic a prins curând rădăcini în sud-estul Europei, unde limba română era scrisă atunci cu litere chirilice."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "National Library of Montenegro",
+    "title": "Đurđe Crnojević – History",
+    "url": "https://www.nb-cg.me/en/about-us/history"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Crnojević printing house",
+    "url": "https://en.wikipedia.org/wiki/Crnojevi%C4%87_printing_house"
+   }
+  ],
+  "art": "oktoih-press",
+  "i18n": {
+   "ro": {
+    "title": "Tipărirea Oktoihului la Cetinje",
+    "short": "Oktoih 1494",
+    "label": "4 ianuarie 1494",
+    "summary": "Cu o tiparniță adusă de la Veneția de domnitorul Đurđe Crnojević, ieromonahul Macarie și șapte călugări termină tipărirea cărții liturgice ortodoxe Oktoih prvoglasnik, în prima tipografie de stat din Europa și prima tipografie chirilică din sud-estul continentului.",
+    "clue": "La mai puțin de patruzeci de ani după Biblia lui Gutenberg, călugări aflați în slujba unui stăpân muntenegrean termină de tipărit o carte ortodoxă în chirilică.",
+    "significance": "Tipografia Crnojević a scos cinci cărți liturgice înainte de a se închide în fața cuceririi otomane din 1496, arătând cât de repede a trecut tiparul cu litere mobile din Europa de Vest în Balcanii ortodocși.",
+    "tags": [
+     "Muntenegru",
+     "tipar",
+     "chirilică",
+     "Cetinje"
+    ]
+   }
+  }
+ },
+ {
+  "id": "stari-most",
+  "title": "Stari Most is built in Mostar",
+  "short": "Stari Most",
+  "icon": "🌉",
+  "date": {
+   "year": 1566
+  },
+  "label": "1566",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "BA"
+  ],
+  "scope": "regional",
+  "topics": [
+   "technology",
+   "culture"
+  ],
+  "tags": [
+   "Bosnia",
+   "Mostar",
+   "Ottoman architecture",
+   "UNESCO"
+  ],
+  "summary": "Commissioned by Sultan Suleiman the Magnificent and designed by Mimar Hayruddin, a pupil of the master architect Sinan, the single-arch limestone Old Bridge (Stari Most) is completed across the Neretva River at Mostar.",
+  "clue": "A soaring white-stone single arch links two sides of a river gorge in Herzegovina, standing for 427 years before war brings it down.",
+  "significance": "A masterpiece of Ottoman engineering spanning 29 m in a single arch, the bridge stood for 427 years until its destruction during the Bosnian War in November 1993. Rebuilt with international help in 2004 and inscribed by UNESCO in 2005, it serves as a symbol of reconciliation.",
+  "connections": [
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "Ottoman master architect Sinan, Hayruddin's teacher, studied Hagia Sophia's vaulted geometry.",
+    "note_ro": "Maestrul otoman Sinan, profesorul lui Hayruddin, a studiat îndeaproape geometria bolților Sfintei Sofia."
+   },
+   {
+    "id": "trajan-bridge",
+    "rel": "related",
+    "note": "Both are celebrated feats of imperial stone-and-timber bridge building in Southeastern Europe.",
+    "note_ro": "Ambele sunt realizări celebre ale podurilor imperiale din sud-estul Europei."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "UNESCO",
+    "title": "Old Bridge Area of the Old City of Mostar",
+    "url": "https://whc.unesco.org/en/list/946/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Stari Most",
+    "url": "https://en.wikipedia.org/wiki/Stari_Most"
+   }
+  ],
+  "art": "mostar-bridge",
+  "i18n": {
+   "ro": {
+    "title": "Construirea podului Stari Most din Mostar",
+    "short": "Stari Most",
+    "label": "1566",
+    "summary": "Comandat de sultanul Soliman Magnificul și proiectat de Mimar Hayruddin, ucenicul marelui arhitect Sinan, Vechiul Pod (Stari Most) dintr-un singur arc de piatră este finalizat peste râul Neretva, la Mostar.",
+    "clue": "Un arc zvelt din piatră albă unește cele două maluri ale unui defileu din Herțegovina și rezistă 427 de ani înainte să fie dărâmat de război.",
+    "significance": "Capodoperă a ingineriei otomane, cu o deschidere de 29 m dintr-un singur arc, podul a dăinuit 427 de ani, până la distrugerea sa în timpul Războiului din Bosnia, în noiembrie 1993. Reconstruit cu sprijin internațional în 2004 și inclus în Patrimoniul UNESCO în 2005, el este un simbol al reconcilierii.",
+    "tags": [
+     "Bosnia",
+     "Mostar",
+     "arhitectură otomană",
+     "UNESCO"
+    ]
+   }
+  }
+ },
+ {
+  "id": "norway-constitution-1814",
+  "title": "Norway signs the Eidsvoll Constitution",
+  "short": "Eidsvoll 1814",
+  "icon": "🏛️",
+  "date": {
+   "year": 1814
+  },
+  "label": "17 May 1814",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "NO"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Norway",
+   "constitution",
+   "Eidsvoll",
+   "democracy"
+  ],
+  "summary": "As Denmark cedes Norway to Sweden after the Napoleonic Wars, 112 delegates gather at Eidsvoll Manor House, adopt a liberal constitution inspired by the American and French revolutions, and sign it on 17 May 1814.",
+  "clue": "At a manor house north of Oslo, 112 delegates write a constitution in six weeks so their country will not simply be handed to a new king.",
+  "significance": "Although Norway entered a personal union with Sweden later that year, it kept its constitution and parliament, gaining full independence peacefully in 1905. Amended over time, the 1814 charter is among the oldest written constitutions still in force; 17 May is Norway's national day.",
+  "connections": [
+   {
+    "id": "us-declaration",
+    "rel": "related",
+    "note": "The Eidsvoll delegates drew on American and French ideas of separation of powers and sovereignty.",
+    "note_ro": "Delegații de la Eidsvoll s-au inspirat din ideile americane și franceze despre separația puterilor și suveranitate."
+   },
+   {
+    "id": "french-revolution",
+    "rel": "caused_by",
+    "note": "The end of the Napoleonic Wars created the crisis that prompted Norway's constitutional assembly.",
+    "note_ro": "Sfârșitul războaielor napoleoniene a creat criza care a determinat adunarea constituantă din Norvegia."
+   },
+   {
+    "id": "congress-vienna",
+    "rel": "related",
+    "note": "Europe's post-Napoleonic reordering placed Norway in a union with Sweden, though its charter survived.",
+    "note_ro": "Reorganizarea Europei de după Napoleon a așezat Norvegia într-o uniune cu Suedia, însă constituția ei a supraviețuit."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Eidsvoll 1814",
+    "title": "Eidsvoll 1814 – Where Norway's Constitution Was Written",
+    "url": "https://eidsvoll1814.no/en"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Constitution of Norway",
+    "url": "https://en.wikipedia.org/wiki/Constitution_of_Norway"
+   }
+  ],
+  "art": "eidsvoll-hall",
+  "i18n": {
+   "ro": {
+    "title": "Norvegia semnează Constituția de la Eidsvoll",
+    "short": "Eidsvoll 1814",
+    "label": "17 mai 1814",
+    "summary": "În timp ce Danemarca cedează Norvegia Suediei după războaiele napoleoniene, 112 delegați se reunesc la conacul Eidsvoll, adoptă o constituție liberală inspirată de revoluțiile americană și franceză și o semnează la 17 mai 1814.",
+    "clue": "Într-un conac de la nord de Oslo, 112 delegați scriu o constituție în șase săptămâni pentru ca țara lor să nu fie pur și simplu cedată unui nou rege.",
+    "significance": "Deși Norvegia a intrat mai târziu în acel an într-o uniune personală cu Suedia, și-a păstrat constituția și parlamentul, obținând independența deplină pașnic în 1905. Modificat în timp, actul din 1814 este printre cele mai vechi constituții scrise aflate încă în vigoare; 17 mai este ziua națională a Norvegiei.",
+    "tags": [
+     "Norvegia",
+     "constituție",
+     "Eidsvoll",
+     "democrație"
+    ]
+   }
+  }
+ },
+ {
+  "id": "baku-oil-1846",
+  "title": "First mechanically drilled oil well at Baku",
+  "short": "Baku oil well",
+  "icon": "🛢️",
+  "date": {
+   "year": 1846
+  },
+  "label": "1846",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "AZ"
+  ],
+  "scope": "global",
+  "topics": [
+   "economy",
+   "technology"
+  ],
+  "tags": [
+   "Azerbaijan",
+   "Baku",
+   "oil",
+   "energy"
+  ],
+  "summary": "At Bibi-Heybat near Baku on the Caspian Sea, engineers complete what is widely cited as the world's first mechanically drilled oil well (rather than hand-dug pit), thirteen years before Edwin Drake's famous well in Pennsylvania.",
+  "clue": "On the fire-lit coast of the Caspian Sea, drillers tap petroleum mechanically thirteen years before Pennsylvania's famous well.",
+  "significance": "The well inaugurated industrial petroleum extraction in Azerbaijan. By the turn of the 20th century, Baku's oilfields supplied roughly half of the world's oil, transforming global energy, transport and great-power rivalry.",
+  "connections": [
+   {
+    "id": "steam-engine",
+    "rel": "related",
+    "note": "Industrial fuel demand soon shifted from coal alone to oil extracted at sites like Baku.",
+    "note_ro": "Cererea industrială de combustibil s-a extins curând de la cărbune la petrolul extras în locuri precum Baku."
+   },
+   {
+    "id": "persian-oil-1908",
+    "rel": "related",
+    "note": "After Baku's boom, commercial oil was struck across the Caspian border in Persia in 1908.",
+    "note_ro": "După avântul de la Baku, s-a descoperit petrol comercial și în Persia, în 1908."
+   },
+   {
+    "id": "keeling-curve",
+    "rel": "related",
+    "note": "Industrial oil production accelerated the fossil-fuel emissions tracked by the Keeling Curve.",
+    "note_ro": "Producția industrială de petrol a accelerat emisiile de combustibili fosili măsurate de Curba Keeling."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "AAPG",
+    "title": "The Bibi-Heybat Oil Field",
+    "url": "https://www.aapg.org/news-and-media/explorer/the-bibi-heybat-oil-field/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Bibiheybət",
+    "url": "https://en.wikipedia.org/wiki/Bibiheyb%C9%99t"
+   }
+  ],
+  "art": "bibi-heybat-derrick",
+  "lenses": [
+   "silk"
+  ],
+  "i18n": {
+   "ro": {
+    "title": "Prima sondă petrolieră forată mecanic la Baku",
+    "short": "Petrolul de la Baku",
+    "label": "1846",
+    "summary": "La Bibi-Heybat, lângă Baku, pe malul Mării Caspice, inginerii finalizează ceea ce este adesea considerată prima sondă petrolieră forată mecanic din lume (și nu săpată manual), cu treisprezece ani înainte de celebra sondă a lui Edwin Drake din Pennsylvania.",
+    "clue": "Pe țărmul Mării Caspice, cunoscut pentru focurile naturale, forajul mecanic scoate țiței cu treisprezece ani înainte de Pennsylvania.",
+    "significance": "Sonda a deschis era extracției industriale de petrol în Azerbaidjan. La începutul secolului al XX-lea, câmpurile petroliere din Baku furnizau aproximativ jumătate din petrolul mondial, schimbând energia, transporturile și rivalitatea dintre marile puteri.",
+    "tags": [
+     "Azerbaidjan",
+     "Baku",
+     "petrol",
+     "energie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "finland-suffrage-1906",
+  "title": "Finland grants universal suffrage and women's eligibility",
+  "short": "Finland 1906",
+  "icon": "🗳️",
+  "date": {
+   "year": 1906
+  },
+  "label": "20 July 1906",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "FI"
+  ],
+  "scope": "global",
+  "topics": [
+   "rights"
+  ],
+  "tags": [
+   "Finland",
+   "women's suffrage",
+   "parliament",
+   "democracy"
+  ],
+  "summary": "Following a general strike in 1905, the Grand Duchy of Finland replaces its medieval four-estate Diet with a unicameral parliament elected by universal, equal suffrage for all citizens over 24, giving women both the vote and the right to run for office.",
+  "clue": "The first country in Europe to let women vote also sends the world's first nineteen elected female MPs to parliament the next year.",
+  "significance": "Finland increased its electorate tenfold in a single reform, becoming the first country in Europe to enact universal women's suffrage and the first in the world to elect women to a national parliament — 19 female MPs in March 1907.",
+  "connections": [
+   {
+    "id": "nz-suffrage",
+    "rel": "related",
+    "note": "New Zealand gave women the vote in 1893; Finland extended full voting and candidacy rights in Europe in 1906.",
+    "note_ro": "Noua Zeelandă a acordat femeilor drept de vot în 1893; Finlanda a extins dreptul de vot și de a fi alese în Europa în 1906."
+   },
+   {
+    "id": "azerbaijan-republic-1918",
+    "rel": "related",
+    "note": "Twelve years later, Azerbaijan became the first Muslim-majority republic to enfranchise women.",
+    "note_ro": "Doisprezece ani mai târziu, Azerbaidjanul a devenit prima republică majoritar musulmană care a dat femeilor drept de vot."
+   },
+   {
+    "id": "udhr",
+    "rel": "related",
+    "note": "Universal and equal suffrage later became a core principle of the 1948 Universal Declaration.",
+    "note_ro": "Votul universal și egal a devenit ulterior un principiu central al Declarației Universale din 1948."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Parliament of Finland (Eduskunta)",
+    "title": "Brief history of Parliament",
+    "url": "https://www.eduskunta.fi/en/parliament-and-its-activities/brief-history-of-parliament"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Parliament of Finland",
+    "url": "https://en.wikipedia.org/wiki/Parliament_of_Finland"
+   }
+  ],
+  "art": "finland-ballot",
+  "i18n": {
+   "ro": {
+    "title": "Finlanda introduce votul universal și eligibilitatea femeilor",
+    "short": "Finlanda 1906",
+    "label": "20 iulie 1906",
+    "summary": "După greva generală din 1905, Marele Ducat al Finlandei înlocuiește vechea Dietă a celor patru stări cu un parlament unicameral ales prin vot universal și egal pentru toți cetățenii de peste 24 de ani, oferindu-le femeilor atât dreptul de a vota, cât și pe cel de a candida.",
+    "clue": "Prima țară din Europa care le dă femeilor drept de vot trimite în anul următor și primele nouăsprezece deputate alese din lume.",
+    "significance": "Printr-o singură reformă, Finlanda și-a mărit de zece ori electoratul, devenind prima țară din Europa cu vot universal pentru femei și prima din lume care a ales femei într-un parlament național — 19 deputate în martie 1907.",
+    "tags": [
+     "Finlanda",
+     "votul femeilor",
+     "parlament",
+     "democrație"
+    ]
+   }
+  }
+ },
+ {
+  "id": "azerbaijan-republic-1918",
+  "title": "Azerbaijan Democratic Republic proclaimed",
+  "short": "Azerbaijan 1918",
+  "icon": "☪️",
+  "date": {
+   "year": 1918
+  },
+  "end": {
+   "year": 1920
+  },
+  "label": "1918–1920",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "AZ"
+  ],
+  "scope": "regional",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Azerbaijan",
+   "republic",
+   "women's suffrage",
+   "secularism"
+  ],
+  "summary": "Following the collapse of the Russian Empire, the Azerbaijani National Council proclaims the independent Azerbaijan Democratic Republic on 28 May 1918. Its charter promises equal political rights regardless of religion, ethnicity or sex, confirmed in a 1919 suffrage law, before Soviet forces end it in April 1920.",
+  "clue": "A short-lived Caucasian republic born in 1918 creates the first secular parliamentary democracy in the Muslim-majority world and grants women the vote.",
+  "significance": "Widely recognised as the first secular, democratic parliamentary republic in the Muslim-majority world, it also enfranchised women ahead of the United States and several European states. It founded Baku State University in 1919, and independent Azerbaijan reclaimed its flag and legacy in 1991.",
+  "connections": [
+   {
+    "id": "russian-revolution",
+    "rel": "caused_by",
+    "note": "The collapse of the Russian Empire enabled the short-lived Caucasian republics of 1918.",
+    "note_ro": "Prăbușirea Imperiului Rus a făcut posibilă apariția efemerelor republici caucaziene din 1918."
+   },
+   {
+    "id": "baku-oil-1846",
+    "rel": "related",
+    "note": "Baku's oil wealth shaped both the republic's rise and outside powers' drive to control it.",
+    "note_ro": "Bogăția petrolieră a orașului Baku a influențat atât ascensiunea republicii, cât și dorința marilor puteri de a o controla."
+   },
+   {
+    "id": "finland-suffrage-1906",
+    "rel": "related",
+    "note": "Both expanded parliamentary voting rights to all women in the early 20th century.",
+    "note_ro": "Ambele au extins dreptul de vot parlamentar asupra tuturor femeilor la începutul secolului al XX-lea."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Inter-Parliamentary Union (IPU Parline)",
+    "title": "Azerbaijan – Historical data on women",
+    "url": "https://data.ipu.org/parliament/AZ/AZ-LC01/elections/historical-data-on-women/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Azerbaijan Democratic Republic",
+    "url": "https://en.wikipedia.org/wiki/Azerbaijan_Democratic_Republic"
+   }
+  ],
+  "art": "adr-crescent",
+  "i18n": {
+   "ro": {
+    "title": "Proclamarea Republicii Democrate Azerbaidjan",
+    "short": "Azerbaidjan 1918",
+    "label": "1918–1920",
+    "summary": "După prăbușirea Imperiului Rus, Consiliul Național Azer proclamă la 28 mai 1918 Republica Democrată Azerbaidjan. Carta sa promite drepturi politice egale indiferent de religie, etnie sau sex, confirmate printr-o lege electorală din 1919, înainte ca forțele sovietice să îi pună capăt în aprilie 1920.",
+    "clue": "O republică caucaziană de scurtă durată, născută în 1918, întemeiază prima democrație parlamentară laică din lumea majoritar musulmană și le dă femeilor drept de vot.",
+    "significance": "Recunoscută drept prima republică parlamentară laică și democratică din lumea majoritar musulmană, a acordat femeilor drept de vot înaintea Statelor Unite și a multor țări europene. A fondat Universitatea de Stat din Baku în 1919, iar Azerbaidjanul independent i-a revendicat steagul și moștenirea în 1991.",
+    "tags": [
+     "Azerbaidjan",
+     "republică",
+     "votul femeilor",
+     "laicitate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "baltic-way-1989",
+  "title": "The Baltic Way human chain",
+  "short": "Baltic Way",
+  "icon": "🤝",
+  "date": {
+   "year": 1989
+  },
+  "label": "23 August 1989",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "EE",
+   "LV",
+   "LT"
+  ],
+  "scope": "regional",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Estonia",
+   "Latvia",
+   "Lithuania",
+   "non-violence"
+  ],
+  "summary": "On the 50th anniversary of the 1939 Molotov–Ribbentrop Pact, roughly two million people across Estonia, Latvia and Lithuania join hands in a peaceful human chain stretching over 600 km (about 675 km) through Tallinn, Riga and Vilnius.",
+  "clue": "Two million people link hands across three republics on the fiftieth anniversary of a secret pact that divided Eastern Europe.",
+  "significance": "One of the largest peaceful demonstrations in history, the Baltic Way helped force Soviet authorities to acknowledge the secret protocols of 1939 and accelerated the independence of all three Baltic states by 1991. Its archives joined UNESCO's Memory of the World Register in 2009.",
+  "connections": [
+   {
+    "id": "berlin-wall",
+    "rel": "related",
+    "note": "Weeks after the Baltic Way, the fall of the Berlin Wall signalled the collapse of Soviet control across Eastern Europe.",
+    "note_ro": "La câteva săptămâni după Calea Baltică, căderea Zidului Berlinului a arătat prăbușirea controlului sovietic în Europa de Est."
+   },
+   {
+    "id": "ussr-dissolution",
+    "rel": "led_to",
+    "note": "The Baltic independence drive pioneered the break-up of the Soviet Union completed in December 1991.",
+    "note_ro": "Mișcarea baltică pentru independență a deschis drumul destrămării Uniunii Sovietice, încheiată în decembrie 1991."
+   },
+   {
+    "id": "romanian-revolution",
+    "rel": "related",
+    "note": "Both were part of the 1989 wave that ended communist rule in Eastern Europe.",
+    "note_ro": "Ambele au făcut parte din valul anului 1989 care a pus capăt regimurilor comuniste din Europa de Est."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "UNESCO",
+    "title": "The Baltic Way – Human Chain Linking Three States in Their Drive for Freedom",
+    "url": "https://www.unesco.org/en/memory-world/baltic-way-human-chain-linking-three-states-their-drive-freedom"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Baltic Way",
+    "url": "https://en.wikipedia.org/wiki/Baltic_Way"
+   }
+  ],
+  "art": "baltic-chain",
+  "i18n": {
+   "ro": {
+    "title": "Lanțul uman al Căii Baltice",
+    "short": "Calea Baltică",
+    "label": "23 august 1989",
+    "summary": "La a 50-a aniversare a Pactului Molotov–Ribbentrop din 1939, aproximativ două milioane de oameni din Estonia, Letonia și Lituania se prind de mâini într-un lanț uman pașnic de peste 600 km (circa 675 km), care leagă Tallinn, Riga și Vilnius.",
+    "clue": "Două milioane de oameni se țin de mână prin trei republici, la jumătate de secol de la pactul secret care a împărțit Europa de Est.",
+    "significance": "Una dintre cele mai mari demonstrații pașnice din istorie, Calea Baltică a forțat autoritățile sovietice să recunoască protocoalele secrete din 1939 și a grăbit independența celor trei state baltice până în 1991. Arhivele ei au intrat în registrul Memoria Lumii al UNESCO în 2009.",
+    "tags": [
+     "Estonia",
+     "Letonia",
+     "Lituania",
+     "nonviolență"
+    ]
+   }
+  }
+ }
+]

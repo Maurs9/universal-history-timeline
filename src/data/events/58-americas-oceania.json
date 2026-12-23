@@ -1,0 +1,1149 @@
+[
+ {
+  "id": "kuk-swamp",
+  "title": "Kuk Swamp wetland agriculture",
+  "short": "Kuk Swamp",
+  "icon": "🌱",
+  "date": {
+   "year": -5000
+  },
+  "label": "c. 5000 BCE",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "PG"
+  ],
+  "scope": "continental",
+  "topics": [
+   "farming",
+   "earth"
+  ],
+  "tags": [
+   "Papua New Guinea",
+   "wetland drainage",
+   "taro",
+   "bananas"
+  ],
+  "summary": "In the Wahgi Valley of highland Papua New Guinea, at 1,500 metres elevation, farmers transform a 116-hectare swamp into cultivated ground. Starting with planting mounds around 5000–4400 BCE and later digging networks of drainage ditches with wooden tools, they cultivate taro, yams, bananas and sugarcane independently of Eurasia.",
+  "clue": "Highland swamp mounds and wooden-dug drainage ditches in New Guinea prove farming arose independently in Oceania.",
+  "significance": "Excavations led by Jack Golson and Tim Denham revealed one of the longest continuous records of human wetland management on Earth, spanning 7,000 and possibly 10,000 years. Kuk overturned the old assumption that Pacific agriculture arrived solely from Southeast Asia, showing New Guinea to be an independent cradle of banana and taro domestication.",
+  "connections": [
+   {
+    "id": "farming-many-cradles",
+    "rel": "caused_by",
+    "note": "Early highland plant tending in New Guinea grew into sustained mounded cultivation and drained wetland fields at Kuk.",
+    "note_ro": "Îngrijirea timpurie a plantelor din munții Noii Guinei a evoluat la Kuk în cultivare pe movile și câmpuri drenate."
+   },
+   {
+    "id": "budj-bim-eels",
+    "rel": "related",
+    "note": "Both Kuk Swamp and Budj Bim show Indigenous societies engineering water systems across Sahul millennia before metal tools.",
+    "note_ro": "Atât mlaștina Kuk, cât și Budj Bim arată societăți indigene care au amenajat sisteme hidraulice în Sahul cu milenii înaintea uneltelor de metal."
+   },
+   {
+    "id": "lapita",
+    "rel": "related",
+    "note": "Crops domesticated in New Guinea, including bananas and taro, later spread across the Pacific with Austronesian seafarers.",
+    "note_ro": "Plantele domesticite în Noua Guinee, precum bananele și taro, s-au răspândit mai târziu în Pacific odată cu navigatorii austronezieni."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Kuk Early Agricultural Site",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/887/"
+   },
+   {
+    "title": "Kuk Swamp",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kuk_Early_Agricultural_Site"
+   }
+  ],
+  "art": "kuk-ditches",
+  "i18n": {
+   "ro": {
+    "title": "Agricultura de mlaștină de la Kuk",
+    "short": "Mlaștina Kuk",
+    "label": "c. 5000 î.Hr.",
+    "summary": "În valea Wahgi din munții Papua Noua Guinee, la 1.500 m altitudine, agricultorii transformă o mlaștină de 116 hectare în teren cultivat. Începând cu movile de plantare în jurul anilor 5000–4400 î.Hr. și săpând apoi rețele de șanțuri de drenaj cu unelte de lemn, ei cultivă taro, igname, banane și trestie de zahăr independent de Eurasia.",
+    "clue": "Movile de cultivare și șanțuri de drenaj săpate cu unelte de lemn în Noua Guinee dovedesc apariția independentă a agriculturii în Oceania.",
+    "significance": "Săpăturile conduse de Jack Golson și Tim Denham au scos la lumină una dintre cele mai lungi mărturii continue ale gospodăririi zonelor umede de pe Pământ, întinsă pe 7.000 și posibil 10.000 de ani. Situl de la Kuk a răsturnat ipoteza veche că agricultura din Pacific ar fi venit doar din Asia de Sud-Est, arătând că Noua Guinee este un leagăn independent al domesticirii bananului și a plantei taro.",
+    "tags": [
+     "Papua Noua Guinee",
+     "drenaj agricol",
+     "taro",
+     "banane"
+    ]
+   }
+  }
+ },
+ {
+  "id": "chinchorro-mummies",
+  "title": "Chinchorro mummies of the Atacama",
+  "short": "Chinchorro mummies",
+  "icon": "🏺",
+  "date": {
+   "year": -5000
+  },
+  "end": {
+   "year": -1800
+  },
+  "label": "c. 5000–1800 BCE",
+  "domains": [
+   "art",
+   "philosophy"
+  ],
+  "places": [
+   "CL"
+  ],
+  "scope": "regional",
+  "topics": [
+   "culture",
+   "religion"
+  ],
+  "tags": [
+   "Atacama",
+   "mummification",
+   "ritual",
+   "hunter-gatherers"
+  ],
+  "summary": "Along the hyper-arid Atacama coast of northern Chile, marine hunter-gatherers of the Chinchorro culture begin artificially mummifying their dead around 5050 BCE. They disassemble and rebuild bodies with wooden supports, clay, wigs and black manganese or red ochre pigments—preserving infants, women and men alike.",
+  "clue": "Atacama coastal fishers create the world's oldest artificial mummies—two thousand years before Egypt's pyramids.",
+  "significance": "Predating Egyptian Old Kingdom mummification by roughly two millennia, Chinchorro mortuary art challenges the idea that complex ritual craft required farming or social hierarchy. Unlike Egypt's royal tombs, Chinchorro mummification was egalitarian, extending to babies and adults across the community, and the sites around Arica entered UNESCO's World Heritage List in 2021.",
+  "connections": [
+   {
+    "id": "peopling-americas",
+    "rel": "caused_by",
+    "note": "Early coastal migrations down the Pacific seaboard brought hunter-gatherers to the rich fisheries of the Atacama coast.",
+    "note_ro": "Migrațiile timpurii de-a lungul coastei Pacificului au adus vânători-culegători în zonele bogate în pește ale litoralului Atacama."
+   },
+   {
+    "id": "caral",
+    "rel": "related",
+    "note": "Both Chinchorro and Caral flourished on the arid Pacific coast of South America by harvesting rich ocean fisheries.",
+    "note_ro": "Atât cultura Chinchorro, cât și Caral au înflorit pe coasta aridă a Pacificului din America de Sud datorită resurselor marine bogate."
+   },
+   {
+    "id": "giza",
+    "rel": "related",
+    "note": "The Chinchorro perfected artificial mummification around two thousand years before Egypt's Old Kingdom pyramids.",
+    "note_ro": "Cultura Chinchorro a perfecționat mumificarea artificială cu aproximativ două milenii înaintea piramidelor din Regatul Vechi al Egiptului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Settlement and Artificial Mummification of the Chinchorro Culture in the Arica and Parinacota Region",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1634/"
+   },
+   {
+    "title": "Chinchorro mummies",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chinchorro_mummies"
+   }
+  ],
+  "art": "chinchorro-mask",
+  "i18n": {
+   "ro": {
+    "title": "Mumiile Chinchorro din Atacama",
+    "short": "Mumiile Chinchorro",
+    "label": "c. 5000–1800 î.Hr.",
+    "summary": "Pe coasta hiperaridă a deșertului Atacama din nordul statului Chile, vânătorii-culegători marini ai culturii Chinchorro încep să își mumifice artificial morții în jurul anului 5050 î.Hr. Ei dezasamblează și reconstruiesc corpurile cu tije de lemn, lut, peruci și pigmenți de mangan negru sau ocru roșu, păstrând deopotrivă sugari, femei și bărbați.",
+    "clue": "Pescarii de pe coasta Atacama creează cele mai vechi mumii artificiale din lume, cu două milenii înaintea piramidelor din Egipt.",
+    "significance": "Anterioară cu circa două milenii mumificării din Regatul Vechi egiptean, arta funerară Chinchorro contrazice ideea că meșteșugurile rituale complexe cereau agricultură sau ierarhie strictă. Spre deosebire de mormintele regale egiptene, mumificarea Chinchorro era egalitară, incluzând copii și adulți din întreaga comunitate; siturile din zona Arica au fost înscrise în Patrimoniul Mondial UNESCO în 2021.",
+    "tags": [
+     "Atacama",
+     "mumificare",
+     "ritual",
+     "vânători-culegători"
+    ]
+   }
+  }
+ },
+ {
+  "id": "tiwanaku",
+  "title": "Tiwanaku, highland capital of the Andes",
+  "short": "Tiwanaku",
+  "icon": "🏛️",
+  "date": {
+   "year": 500
+  },
+  "end": {
+   "year": 900
+  },
+  "label": "c. 500–900 CE",
+  "domains": [
+   "art",
+   "geography"
+  ],
+  "places": [
+   "BO"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "farming",
+   "culture"
+  ],
+  "tags": [
+   "Andes",
+   "Lake Titicaca",
+   "Gateway of the Sun",
+   "raised fields"
+  ],
+  "summary": "Near the southern shore of Lake Titicaca at 3,850 metres altitude, Tiwanaku rises as the ceremonial and political capital of a pre-Inca Andean state. Its builders raise the stepped Akapana pyramid, the Kalasasaya temple and the monolithic Gate of the Sun, sustained by tens of thousands of raised irrigated fields (suka kollus).",
+  "clue": "At nearly four thousand metres near Lake Titicaca, stone gateways and water-ringed fields anchor a pre-Inca state.",
+  "significance": "Tiwanaku pioneered highland urbanism and frost-buffering raised-field agriculture across the Bolivian Altiplano, spreading its art and religious iconography across the southern Andes without alphabetic writing. Though the state fractured after about 1000 CE amid prolonged drought, the later Inca revered Tiwanaku as a sacred ancestral origin.",
+  "connections": [
+   {
+    "id": "caral",
+    "rel": "related",
+    "note": "Both Caral on the coast and Tiwanaku on the high Altiplano show independent Andean urban traditions.",
+    "note_ro": "Atât Caral pe coastă, cât și Tiwanaku pe înaltul Altiplano arată tradiții urbane andine independente."
+   },
+   {
+    "id": "nazca-lines",
+    "rel": "related",
+    "note": "Tiwanaku's rise in the southern highlands overlapped with the late Nazca culture on the Peruvian coast.",
+    "note_ro": "Ascensiunea orașului Tiwanaku pe podișul sudic s-a suprapus cu faza târzie a culturii Nazca pe coasta peruană."
+   },
+   {
+    "id": "inca",
+    "rel": "led_to",
+    "note": "Tiwanaku's finely fitted stone architecture, agricultural engineering and Lake Titicaca cosmology deeply shaped the later Inca Empire.",
+    "note_ro": "Arhitectura de piatră precis șlefuită, ingineria agricolă și cosmologia lacului Titicaca de la Tiwanaku au influențat profund ulteriorul Imperiu Incaș."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/567/"
+   },
+   {
+    "title": "Tiwanaku",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+   }
+  ],
+  "art": "tiwanaku-gate",
+  "i18n": {
+   "ro": {
+    "title": "Tiwanaku, capitala înaltă a Anzilor",
+    "short": "Tiwanaku",
+    "label": "c. 500–900 d.Hr.",
+    "summary": "Lângă țărmul sudic al lacului Titicaca, la 3.850 m altitudine, Tiwanaku se ridică drept capitală ceremonială și politică a unui stat andin preincaș. Constructorii săi înalță piramida în trepte Akapana, templul Kalasasaya și monolitica Poartă a Soarelui, susținute de zeci de mii de parcele agricole înălțate și irigate (suka kollus).",
+    "clue": "La aproape patru mii de metri lângă lacul Titicaca, porți de piatră și parcele înconjurate de apă susțin un stat preincaș.",
+    "significance": "Tiwanaku a deschis drumul urbanismului de mare altitudine și al agriculturii pe parcele înălțate care atenuează înghețul pe platoul Altiplano din Bolivia, răspândindu-și arta și iconografia religioasă în Anzii de sud fără scriere alfabetică. Deși statul s-a destrămat după anul 1000 d.Hr., pe fondul unor secete prelungite, incașii de mai târziu au venerat Tiwanaku drept loc sacru al originilor.",
+    "tags": [
+     "Anzi",
+     "lacul Titicaca",
+     "Poarta Soarelui",
+     "parcele înălțate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "potosi-silver",
+  "title": "The silver mines of Potosí",
+  "short": "Potosí silver",
+  "icon": "⛏️",
+  "date": {
+   "year": 1545
+  },
+  "label": "1545",
+  "domains": [
+   "geography",
+   "wars"
+  ],
+  "places": [
+   "BO",
+   "ES"
+  ],
+  "scope": "global",
+  "topics": [
+   "economy",
+   "states"
+  ],
+  "lenses": [
+   "silk"
+  ],
+  "tags": [
+   "silver",
+   "Cerro Rico",
+   "mita",
+   "global trade"
+  ],
+  "summary": "After Indigenous prospector Diego Huallpa reveals rich silver veins in Bolivia's Cerro Rico in 1545, Spain builds Potosí at 4,000 metres into one of the largest industrial cities of the early modern world. Powered by water mills, mercury amalgamation and forced Indigenous mita labour, the mountain yields an estimated 60% of the world's silver in the late 16th century.",
+  "clue": "A 4,800-metre Andean peak becomes Spain's silver engine—minting coins that circle the globe from Seville to China.",
+  "significance": "Potosí's silver financed Habsburg armies, fuelled European inflation and crossed the Pacific on the Manila galleons to buy Chinese silk and porcelain, knitting the first truly global monetary network. That wealth rested on brutal human cost: thousands of conscripted Andean workers suffered cave-ins, pneumonia and mercury poisoning inside the mountain.",
+  "connections": [
+   {
+    "id": "inca",
+    "rel": "caused_by",
+    "note": "Spain repurposed the Inca public-labour duty (mit'a) into a harsh colonial draft supplying thousands of miners to Potosí each year.",
+    "note_ro": "Spania a transformat obligația incașă de muncă publică (mit'a) într-o recrutare colonială brutală care trimitea anual mii de mineri la Potosí."
+   },
+   {
+    "id": "columbian-exchange",
+    "rel": "related",
+    "note": "Alongside crops and pathogens, American silver reshaped economies across Europe, Africa and Asia.",
+    "note_ro": "Alături de plante și boli, argintul american a remodelat economiile din Europa, Africa și Asia."
+   },
+   {
+    "id": "manila-galleon",
+    "rel": "led_to",
+    "note": "Silver minted at Potosí travelled via Acapulco and Manila to Ming China, closing a permanent trans-Pacific trade loop.",
+    "note_ro": "Argintul bătut la Potosí a ajuns prin Acapulco și Manila în China dinastiei Ming, închizând un circuit comercial transpacific permanent."
+   },
+   {
+    "id": "voc",
+    "rel": "related",
+    "note": "European trading companies like the Dutch VOC depended heavily on Spanish-American silver coins to buy Asian goods.",
+    "note_ro": "Companiile comerciale europene precum VOC olandeză depindeau masiv de monedele de argint hispano-americane pentru a cumpăra mărfuri asiatice."
+   }
+  ],
+  "sources": [
+   {
+    "title": "City of Potosí",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/420/"
+   },
+   {
+    "title": "Potosí",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+   }
+  ],
+  "art": "cerro-rico",
+  "i18n": {
+   "ro": {
+    "title": "Minele de argint de la Potosí",
+    "short": "Argintul din Potosí",
+    "label": "1545",
+    "summary": "După ce căutătorul indigen Diego Huallpa dezvăluie în 1545 filoanele bogate de argint din Cerro Rico, în Bolivia, Spania transformă Potosí, aflat la 4.000 m altitudine, într-unul dintre cele mai mari orașe industriale ale lumii moderne timpurii. Cu mori hidraulice, amalgamare cu mercur și muncă indigenă forțată prin sistemul mita, muntele dă circa 60% din argintul mondial în a doua jumătate a secolului al XVI-lea.",
+    "clue": "Un vârf andin de 4.800 m devine motorul de argint al Spaniei, bătând monede care fac ocolul lumii din Sevilla până în China.",
+    "significance": "Argintul din Potosí a finanțat armatele Habsburgilor, a alimentat inflația europeană și a traversat Pacificul pe galioanele de Manila pentru a cumpăra mătase și porțelan chinezesc, țesând prima rețea monetară cu adevărat globală. Această bogăție a avut un preț uman crunt: mii de lucrători andini recrutați forțat au suferit surpări, pneumonii și otrăvire cu mercur în adâncul muntelui.",
+    "tags": [
+     "argint",
+     "Cerro Rico",
+     "mita",
+     "comerț global"
+    ]
+   }
+  }
+ },
+ {
+  "id": "chief-roi-mata",
+  "title": "Chief Roi Mata's Domain in Vanuatu",
+  "short": "Chief Roi Mata",
+  "icon": "🗿",
+  "date": {
+   "year": 1600
+  },
+  "label": "c. 1600",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "VU"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "culture"
+  ],
+  "tags": [
+   "Vanuatu",
+   "oral tradition",
+   "peacemaking",
+   "tabu"
+  ],
+  "summary": "Around 1600, the last paramount chief to bear the title Roi Mata unites warring communities across central Vanuatu through social reforms and conflict-resolution customs. His residence on Efate, his death place in Fels Cave on Lelepa and his collective burial on Artok Island remain protected by customary tabu prohibitions for more than four centuries.",
+  "clue": "Four hundred years of Melanesian oral history guide archaeologists straight to a peacemaking chief's taboo island grave.",
+  "significance": "In 1967, French archaeologist José Garanger used local oral histories to locate Roi Mata's grave on Artok, uncovering over 25 retainers buried alongside the chief—a landmark convergence of Pacific oral tradition and archaeology. Inscribed in 2008 as Vanuatu's first World Heritage Site, his domain shows how customary law and peacemaking still govern living cultural landscapes.",
+  "connections": [
+   {
+    "id": "lapita",
+    "rel": "caused_by",
+    "note": "Vanuatu's island societies descend from Lapita voyagers who settled the archipelago more than two millennia earlier.",
+    "note_ro": "Societățile insulare din Vanuatu descind din navigatorii Lapita care au populat arhipelagul cu peste două milenii mai devreme."
+   },
+   {
+    "id": "maori-aotearoa",
+    "rel": "related",
+    "note": "Across Melanesia and Polynesia, chiefly authority, oral genealogy and sacred tabu/tapu rules organised land and peace.",
+    "note_ro": "În Melanezia și Polinezia, autoritatea căpeteniilor, genealogia orală și regulile sacre tabu/tapu organizau teritoriul și pacea."
+   },
+   {
+    "id": "cook-endeavour",
+    "rel": "related",
+    "note": "Long before European voyages charted the New Hebrides in the 18th century, Vanuatu had deep-rooted chiefly diplomacy.",
+    "note_ro": "Cu mult înainte ca expedițiile europene să cartografieze Noile Hebride în secolul al XVIII-lea, Vanuatu avea o diplomație de căpetenie înrădăcinată."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Chief Roi Mata's Domain",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1280/"
+   },
+   {
+    "title": "Roi Mata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chief_Roi_Mata%27s_Domain"
+   }
+  ],
+  "art": "roi-mata-stones",
+  "i18n": {
+   "ro": {
+    "title": "Domeniul căpeteniei Roi Mata din Vanuatu",
+    "short": "Căpetenia Roi Mata",
+    "label": "c. 1600",
+    "summary": "În jurul anului 1600, ultima mare căpetenie care a purtat titlul Roi Mata unește comunitățile aflate în război din centrul arhipelagului Vanuatu prin reforme sociale și reguli de aplanare a conflictelor. Reședința sa de pe Efate, locul morții din peștera Fels de pe Lelepa și mormântul colectiv de pe insula Artok rămân ocrotite prin interdicții tabu cutumiare timp de peste patru secole.",
+    "clue": "Patru sute de ani de istorie orală melaneziană îi conduc pe arheologi direct la mormântul tabu de pe insulă al unei căpetenii pacificatoare.",
+    "significance": "În 1967, arheologul francez José Garanger a folosit tradițiile orale locale pentru a găsi mormântul lui Roi Mata pe Artok, descoperind peste 25 de însoțitori înhumați alături de căpetenie — o convergență emblematică între memoria orală din Pacific și arheologie. Înscris în 2008 drept primul sit din Patrimoniul Mondial al statului Vanuatu, domeniul arată cum dreptul cutumiar modelează încă peisaje culturale vii.",
+    "tags": [
+     "Vanuatu",
+     "tradiție orală",
+     "pace",
+     "tabu"
+    ]
+   }
+  }
+ },
+ {
+  "id": "french-geodesic-mission",
+  "title": "The French Geodesic Mission to Quito",
+  "short": "Geodesic Mission",
+  "icon": "📐",
+  "date": {
+   "year": 1736
+  },
+  "end": {
+   "year": 1744
+  },
+  "label": "1736–1744",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "EC",
+   "FR",
+   "ES"
+  ],
+  "scope": "global",
+  "topics": [
+   "earth",
+   "discovery",
+   "mathematics"
+  ],
+  "tags": [
+   "geodesy",
+   "Equator",
+   "La Condamine",
+   "metre"
+  ],
+  "summary": "Sent by France's Academy of Sciences alongside Spanish naval officers Jorge Juan and Antonio de Ulloa, Charles-Marie de La Condamine, Pierre Bouguer and Louis Godin triangulate a three-degree meridian arc across the Andes of Quito. Paired with a sister survey in Lapland, their data prove Earth bulges at the Equator and flattens at the poles.",
+  "clue": "Surveyors haul brass quadrants up Andean volcanoes near Quito to settle whether Earth is flattened like a tangerine or stretched like a lemon.",
+  "significance": "The first major international scientific field expedition confirmed Isaac Newton's gravitational prediction over Cartesian theory, introduced European science to rubber and cinchona quinine, and inspired the name of independent Ecuador in 1830. Its equatorial arc measurements were later combined with the Paris meridian survey to define the standard metre in 1799.",
+  "connections": [
+   {
+    "id": "principia",
+    "rel": "caused_by",
+    "note": "Newton's Principia predicted that rotation flattens Earth at the poles—a claim the Quito and Lapland expeditions set out to test.",
+    "note_ro": "Lucrarea Principia a lui Newton prezicea că rotația aplatizează Pământul la poli, ipoteză pe care expedițiile din Quito și Laponia au plecat să o verifice."
+   },
+   {
+    "id": "cook-endeavour",
+    "rel": "related",
+    "note": "Like the Quito geodesic mission, Cook's Endeavour voyage turned Enlightenment astronomy and botany into global state expeditions.",
+    "note_ro": "Ca și misiunea geodezică de la Quito, călătoria navei Endeavour a lui Cook a transformat astronomia și botanica iluministă în expediții științifice globale."
+   },
+   {
+    "id": "french-revolution",
+    "rel": "led_to",
+    "note": "Revolutionary France combined the Quito equatorial measurements with a new Paris meridian survey to adopt the standard metre in 1799.",
+    "note_ro": "Franța revoluționară a combinat măsurătorile ecuatoriale de la Quito cu o nouă triangulație a meridianului Parisului pentru a adopta metrul etalon în 1799."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Charles-Marie de La Condamine",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Charles-Marie-de-La-Condamine"
+   },
+   {
+    "title": "French Geodesic Mission to the Equator",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/French_Geodesic_Mission_to_the_Equator"
+   }
+  ],
+  "art": "equator-arc",
+  "i18n": {
+   "ro": {
+    "title": "Misiunea geodezică franceză la Quito",
+    "short": "Misiunea de la Quito",
+    "label": "1736–1744",
+    "summary": "Trimiși de Academia Franceză de Științe împreună cu ofițerii navali spanioli Jorge Juan și Antonio de Ulloa, Charles-Marie de La Condamine, Pierre Bouguer și Louis Godin triangulează un arc de meridian de trei grade prin Anzii din zona Quito. Comparate cu expediția soră din Laponia, datele lor dovedesc că Pământul este bombat la Ecuator și aplatizat la poli.",
+    "clue": "Topografi urcă cadrane de alamă pe vulcanii andini de lângă Quito pentru a tranșa dacă Pământul este turtit sau alungit la poli.",
+    "significance": "Prima mare expediție științifică internațională de teren a confirmat predicția gravitațională a lui Isaac Newton în fața teoriei carteziene, a făcut cunoscute științei europene cauciucul și arborele de chinină și a inspirat numele Ecuadorului independent în 1830. Măsurătorile sale ecuatoriale au fost combinate ulterior cu cele ale meridianului Parisului pentru a defini metrul etalon în 1799.",
+    "tags": [
+     "geodezie",
+     "Ecuator",
+     "La Condamine",
+     "metru"
+    ]
+   }
+  }
+ },
+ {
+  "id": "gran-colombia",
+  "title": "Congress of Angostura and Gran Colombia",
+  "short": "Gran Colombia",
+  "icon": "🏛️",
+  "date": {
+   "year": 1819
+  },
+  "end": {
+   "year": 1831
+  },
+  "label": "1819–1831",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "VE",
+   "CO",
+   "EC",
+   "PA"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Simón Bolívar",
+   "Angostura",
+   "republic",
+   "Andes"
+  ],
+  "summary": "At the Congress of Angostura on 17 December 1819, Simón Bolívar proclaims the Republic of Colombia—known to historians as Gran Colombia—to unite newly liberated Venezuela, New Granada (Colombia and Panama) and Quito (Ecuador) into a single republic. Formalised at Cúcuta in 1821 with Bolívar as president and Francisco de Paula Santander as vice president, the union dissolves in 1830–1831.",
+  "clue": "Bolívar proclaims a vast northern South American republic along the Orinoco, uniting four modern nations for a turbulent decade.",
+  "significance": "Gran Colombia embodied the boldest constitutional experiment in post-colonial Spanish America: creating a strong continental republic capable of resisting European reconquest. Its rapid breakup under tensions between centralists and federalists, regional elites and distant capitals left Colombia, Venezuela and Ecuador sharing tricolour flags—and set the modern map of northern South America.",
+  "connections": [
+   {
+    "id": "haitian-revolution",
+    "rel": "caused_by",
+    "note": "Independent Haiti sheltered Bolívar in 1816 and supplied arms and ships on his promise to advance the abolition of slavery.",
+    "note_ro": "Haiti independent i-a oferit adăpost lui Bolívar în 1816 și i-a furnizat arme și nave cu condiția de a promova abolirea sclaviei."
+   },
+   {
+    "id": "latin-independence",
+    "rel": "caused_by",
+    "note": "Military victories across Venezuela, New Granada and Quito made the political union proclaimed at Angostura possible.",
+    "note_ro": "Victoriile militare din Venezuela, Noua Granadă și Quito au făcut posibilă uniunea politică proclamată la Angostura."
+   },
+   {
+    "id": "panama-canal",
+    "rel": "led_to",
+    "note": "Panama joined Gran Colombia in 1821 and stayed part of Colombia until its US-backed secession in 1903 opened the way for the canal.",
+    "note_ro": "Panama s-a alăturat Marii Columbii în 1821 și a rămas parte a Columbiei până la secesiunea din 1903, sprijinită de SUA, care a deschis calea canalului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Gran Colombia",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/place/Gran-Colombia"
+   },
+   {
+    "title": "Gran Colombia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+   }
+  ],
+  "art": "gran-colombia-seal",
+  "i18n": {
+   "ro": {
+    "title": "Congresul de la Angostura și Marea Columbie",
+    "short": "Marea Columbie",
+    "label": "1819–1831",
+    "summary": "La Congresul de la Angostura din 17 decembrie 1819, Simón Bolívar proclamă Republica Columbia — cunoscută de istorici drept Marea Columbie — pentru a uni Venezuela, Noua Granadă (Columbia și Panama) și Quito (Ecuador) într-o singură republică. Consfințită la Cúcuta în 1821, cu Bolívar președinte și Francisco de Paula Santander vicepreședinte, uniunea se destramă în 1830–1831.",
+    "clue": "Bolívar proclamă pe malul Orinoco o vastă republică sud-americană, unind patru națiuni moderne pentru un deceniu zbuciumat.",
+    "significance": "Marea Columbie a întruchipat cel mai îndrăzneț experiment constituțional al Americii Hispanice postcoloniale: o republică continentală capabilă să reziste recuceririi europene. Destrămarea ei rapidă, sub tensiunile dintre centraliști și federaliști și dintre elitele regionale, a lăsat Columbia, Venezuela și Ecuador cu drapele tricolore înrudite și a trasat harta modernă a nordului Americii de Sud.",
+    "tags": [
+     "Simón Bolívar",
+     "Angostura",
+     "republică",
+     "Anzi"
+    ]
+   }
+  }
+ },
+ {
+  "id": "seneca-falls",
+  "title": "The Seneca Falls Convention",
+  "short": "Seneca Falls",
+  "icon": "📜",
+  "date": {
+   "year": 1848
+  },
+  "label": "1848",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights"
+  ],
+  "tags": [
+   "women's rights",
+   "suffrage",
+   "Declaration of Sentiments",
+   "Stanton"
+  ],
+  "summary": "On 19–20 July 1848, about 300 people gather in the Wesleyan Chapel in Seneca Falls, New York, for the first women's rights convention in the United States, organised by Elizabeth Cady Stanton, Lucretia Mott and local Quakers. One hundred signers endorse the Declaration of Sentiments, demanding equal legal, educational and voting rights for women.",
+  "clue": "A 1848 chapel meeting in upstate New York rewrites the Declaration of Independence to read 'all men and women are created equal'.",
+  "significance": "Modelled directly on the 1776 Declaration of Independence, the Declaration of Sentiments turned scattered reform protests into an organised American women's rights movement. Women's suffrage was the most contested resolution at the meeting, passing only after Frederick Douglass argued forcefully for it; US women finally won the federal vote 72 years later.",
+  "connections": [
+   {
+    "id": "us-declaration",
+    "rel": "caused_by",
+    "note": "Stanton and her colleagues deliberately echoed the 1776 Declaration of Independence to expose women's exclusion from its promise of equality.",
+    "note_ro": "Stanton și colegele ei au reluat deliberat textul Declarației de Independență din 1776 pentru a arăta excluderea femeilor din promisiunea egalității."
+   },
+   {
+    "id": "wollstonecraft",
+    "rel": "caused_by",
+    "note": "Mary Wollstonecraft's Enlightenment case for women's rights helped shape 19th-century transatlantic feminism.",
+    "note_ro": "Pledoaria iluministă a lui Mary Wollstonecraft pentru drepturile femeilor a modelat feminismul transatlantic din secolul al XIX-lea."
+   },
+   {
+    "id": "revolutions-1848",
+    "rel": "related",
+    "note": "Seneca Falls met during the same summer of 1848 in which constitutional and democratic uprisings swept across Europe.",
+    "note_ro": "Convenția de la Seneca Falls a avut loc în aceeași vară a anului 1848 în care revoluțiile constituționale și democratice au cuprins Europa."
+   },
+   {
+    "id": "nz-suffrage",
+    "rel": "related",
+    "note": "The voting right demanded at Seneca Falls was first enacted nationwide in New Zealand in 1893 before spreading globally.",
+    "note_ro": "Dreptul de vot cerut la Seneca Falls a fost adoptat întâi la nivel național în Noua Zeelandă în 1893, înainte de a se extinde global."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Declaration of Sentiments: The First Women's Rights Convention",
+    "publisher": "U.S. National Park Service",
+    "url": "https://www.nps.gov/articles/declaration-of-sentiments-the-first-women-s-rights-convention.htm"
+   },
+   {
+    "title": "Seneca Falls Convention",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Seneca_Falls_Convention"
+   }
+  ],
+  "art": "seneca-scroll",
+  "i18n": {
+   "ro": {
+    "title": "Convenția de la Seneca Falls",
+    "short": "Seneca Falls",
+    "label": "1848",
+    "summary": "În zilele de 19–20 iulie 1848, circa 300 de participanți se adună la capela wesleyană din Seneca Falls, statul New York, pentru prima convenție pentru drepturile femeilor din Statele Unite, organizată de Elizabeth Cady Stanton, Lucretia Mott și quakeri locali. O sută de semnatari adoptă Declarația de Sentimente, cerând egalitate juridică, educațională și drept de vot pentru femei.",
+    "clue": "O adunare din 1848 dintr-o capelă din New York rescrie Declarația de Independență: „toți bărbații și toate femeile sunt creați egali”.",
+    "significance": "Construită direct după modelul Declarației de Independență din 1776, Declarația de Sentimente a transformat protestele disparate într-o mișcare organizată pentru drepturile femeilor în SUA. Dreptul de vot al femeilor a fost rezoluția cea mai disputată, trecând abia după intervenția convingătoare a lui Frederick Douglass; femeile americane au obținut votul federal 72 de ani mai târziu.",
+    "tags": [
+     "drepturile femeilor",
+     "sufragiu",
+     "Declarația de Sentimente",
+     "Stanton"
+    ]
+   }
+  }
+ },
+ {
+  "id": "canadian-confederation",
+  "title": "Canadian Confederation",
+  "short": "Confederation",
+  "icon": "🍁",
+  "date": {
+   "year": 1867
+  },
+  "label": "1867",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "CA",
+   "GB"
+  ],
+  "scope": "national",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Canada",
+   "Dominion",
+   "federalism",
+   "constitution"
+  ],
+  "summary": "On 1 July 1867, the British North America Act takes effect, uniting the Province of Canada (split into Ontario and Quebec), Nova Scotia and New Brunswick into the self-governing Dominion of Canada. Negotiated at Charlottetown, Quebec and London by leaders including John A. Macdonald and George-Étienne Cartier, the federal union grows coast to coast by 1949.",
+  "clue": "Four British North American provinces unite in 1867 under a federal parliamentary charter dedicated to 'peace, order, and good government'.",
+  "significance": "Confederation created the first self-governing Dominion in the British Empire, forging a bilingual federal framework without revolutionary war and inspiring later Commonwealth models. Yet Indigenous nations were excluded from the founding pact, setting up enduring conflicts over land, treaties and sovereignty as Canada expanded westward.",
+  "connections": [
+   {
+    "id": "us-civil-war",
+    "rel": "caused_by",
+    "note": "Fears of US expansion after the Civil War and the end of US–Canadian free trade pushed the British North American colonies to federate.",
+    "note_ro": "Temerile privind expansiunea americană după Războiul Civil și încetarea liberului schimb cu SUA au grăbit federarea coloniilor britanice nord-americane."
+   },
+   {
+    "id": "transatlantic-cable",
+    "rel": "related",
+    "note": "Completed in 1866 via Newfoundland, the transatlantic telegraph linked Britain and British North America on the eve of Confederation.",
+    "note_ro": "Finalizat în 1866 prin Newfoundland, cablul telegrafic transatlantic a legat Marea Britanie de America de Nord britanică chiar în ajunul Confederației."
+   },
+   {
+    "id": "waitangi",
+    "rel": "related",
+    "note": "Both Canada and New Zealand built self-governing British settler polities while sidelining Indigenous political authority.",
+    "note_ro": "Atât Canada, cât și Noua Zeelandă au clădit sisteme parlamentare autonome în Imperiul Britanic marginalizând autoritatea politică indigenă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "British North America Act",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/event/British-North-America-Act"
+   },
+   {
+    "title": "Canadian Confederation",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Canadian_Confederation"
+   }
+  ],
+  "art": "maple-charter",
+  "i18n": {
+   "ro": {
+    "title": "Confederația canadiană",
+    "short": "Confederația Canadei",
+    "label": "1867",
+    "summary": "La 1 iulie 1867 intră în vigoare Actul Americii de Nord Britanice, care unește Provincia Canada (împărțită în Ontario și Quebec), Nova Scotia și New Brunswick în Dominionul autonom al Canadei. Negociată la Charlottetown, Quebec și Londra de lideri precum John A. Macdonald și George-Étienne Cartier, federația se extinde până în 1949 de la un ocean la altul.",
+    "clue": "Patru provincii nord-americane se unesc în 1867 sub o cartă federală parlamentară dedicată „păcii, ordinii și bunei guvernări”.",
+    "significance": "Confederația a creat primul dominion cu autoguvernare din Imperiul Britanic, construind un cadru federal bilingv fără război revoluționar și oferind un model pentru viitorul Commonwealth. Totuși, națiunile indigene au fost excluse din pactul fondator, generând conflicte durabile privind pământul, tratatele și suveranitatea pe măsură ce Canada s-a extins spre vest.",
+    "tags": [
+     "Canada",
+     "dominion",
+     "federalism",
+     "constituție"
+    ]
+   }
+  }
+ },
+ {
+  "id": "yellow-fever-finlay",
+  "title": "Carlos Finlay identifies the mosquito vector of yellow fever",
+  "short": "Yellow fever vector",
+  "icon": "🦟",
+  "date": {
+   "year": 1881
+  },
+  "label": "1881",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "CU",
+   "US"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "discovery",
+   "biology"
+  ],
+  "tags": [
+   "yellow fever",
+   "mosquito",
+   "epidemiology",
+   "Havana"
+  ],
+  "summary": "In Havana in 1881, Cuban physician Carlos Juan Finlay proposes that yellow fever is not spread by dirty bedding or bad air, but transmitted from person to person by the bite of a mosquito, Aedes aegypti. Dismissed for nearly two decades, his hypothesis is experimentally confirmed in Cuba in 1900 by Walter Reed's U.S. Army Yellow Fever Board.",
+  "clue": "A Cuban doctor blames a striped mosquito for 'Yellow Jack'—a mocked idea that twenty years later saves Havana and makes the Panama Canal possible.",
+  "significance": "Finlay's insight established insect-vector epidemiology in tropical medicine. Once Reed's team proved transmission by Aedes aegypti, sanitation officer William Gorgas wiped out yellow fever in Havana and cut mortality in Panama, unlocking construction of the Panama Canal and paving the way for Max Theiler's 1930s vaccine.",
+  "connections": [
+   {
+    "id": "pasteur",
+    "rel": "caused_by",
+    "note": "Pasteur's germ theory shifted medical science away from miasma beliefs toward tracing concrete pathways of infection.",
+    "note_ro": "Teoria microbiană a lui Pasteur a orientat medicina dinspre credința în miasme spre identificarea căilor concrete de transmitere a infecțiilor."
+   },
+   {
+    "id": "panama-canal",
+    "rel": "led_to",
+    "note": "Mosquito-control campaigns built on Finlay's and Reed's proof ended deadly yellow fever outbreaks in Panama and enabled completion of the canal.",
+    "note_ro": "Campaniile de combatere a țânțarilor bazate pe demonstrația lui Finlay și Reed au oprit epidemiile mortale de febră galbenă din Panama și au făcut posibilă construirea canalului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Carlos J. Finlay",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Carlos-J-Finlay"
+   },
+   {
+    "title": "Carlos Finlay",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carlos_Finlay"
+   }
+  ],
+  "art": "aedes-mosquito",
+  "i18n": {
+   "ro": {
+    "title": "Carlos Finlay identifică țânțarul vector al febrei galbene",
+    "short": "Vectorul febrei galbene",
+    "label": "1881",
+    "summary": "La Havana, în 1881, medicul cubanez Carlos Juan Finlay susține că febra galbenă nu se răspândește prin așternuturi contaminate ori aer viciat, ci este transmisă de la om la om prin înțepătura unui țânțar, Aedes aegypti. Ignorată aproape două decenii, ipoteza sa este confirmată experimental în Cuba, în 1900, de comisia condusă de Walter Reed.",
+    "clue": "Un medic cubanez acuză un țânțar vărgat de transmiterea febrei galbene — o idee ironizată care, douăzeci de ani mai târziu, salvează Havana și face posibil Canalul Panama.",
+    "significance": "Descoperirea lui Finlay a întemeiat epidemiologia vectorilor insecte în medicina tropicală. După ce echipa lui Reed a demonstrat transmiterea prin Aedes aegypti, campaniile de asanare conduse de William Gorgas au eradicat febra galbenă din Havana și au prăbușit mortalitatea în Panama, deschizând drumul construcției canalului și, ulterior, vaccinului realizat de Max Theiler în anii 1930.",
+    "tags": [
+     "febră galbenă",
+     "țânțar",
+     "epidemiologie",
+     "Havana"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lei-aurea",
+  "title": "Brazil abolishes slavery: the Lei Áurea",
+  "short": "Lei Áurea",
+  "icon": "⛓️",
+  "date": {
+   "year": 1888
+  },
+  "label": "1888",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "BR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "rights"
+  ],
+  "tags": [
+   "abolition",
+   "slavery",
+   "Brazil",
+   "Princess Isabel"
+  ],
+  "summary": "On 13 May 1888, Princess Regent Isabel signs the two-article Lei Áurea ('Golden Law'), declaring slavery immediately and unconditionally extinct in Brazil. Passed after decades of enslaved resistance, mass flight from plantations and urban abolitionist campaigns, it makes Brazil the last country in the Americas to abolish slavery.",
+  "clue": "A two-sentence 'Golden Law' signed in Rio de Janeiro ends legal slavery in the last country in the Americas still holding it.",
+  "significance": "Over three centuries Brazil had received roughly 40% of all enslaved Africans brought to the Americas. Abolition granted neither compensation to slaveholders nor land, schooling or support to the freed people; furious planters withdrew support from the Crown, helping trigger the 1889 military coup that replaced the Brazilian Empire with a republic.",
+  "connections": [
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "caused_by",
+    "note": "Brazil absorbed about two-fifths of the transatlantic slave trade, leaving slavery deeply embedded in its sugar and coffee economies.",
+    "note_ro": "Brazilia a absorbit circa două cincimi din comerțul transatlantic cu sclavi, înrădăcinând adânc sclavia în economiile sale de zahăr și cafea."
+   },
+   {
+    "id": "slavery-abolition-1833",
+    "rel": "related",
+    "note": "British abolition and naval patrols pressed Brazil to ban slave imports in 1850, beginning the slow retreat of Brazilian slavery.",
+    "note_ro": "Abolirea britanică și patrulele navale au forțat Brazilia să interzică importul de sclavi în 1850, marcând începutul declinului sclaviei braziliene."
+   },
+   {
+    "id": "us-civil-war",
+    "rel": "related",
+    "note": "After emancipation in the United States (1865) and Cuba (1886), Brazil stood alone as the last slaveholding state in the Western Hemisphere.",
+    "note_ro": "După emanciparea din Statele Unite (1865) și Cuba (1886), Brazilia rămăsese singurul stat din emisfera vestică în care sclavia era încă legală."
+   },
+   {
+    "id": "brasilia",
+    "rel": "related",
+    "note": "The republic born in 1889 in the political backlash after the Lei Áurea wrote the inland capital later realised as Brasília into its 1891 constitution.",
+    "note_ro": "Republica născută în 1889 în urma crizei politice declanșate de Lei Áurea a înscris în constituția din 1891 mutarea capitalei în interior, împlinită prin Brasília."
+   }
+  ],
+  "sources": [
+   {
+    "title": "4.3 Abolition — Brazil: Five Centuries of Change",
+    "publisher": "Brown University Library",
+    "url": "https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-4/abolition/"
+   },
+   {
+    "title": "Lei Áurea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lei_%C3%81urea"
+   }
+  ],
+  "art": "golden-quill",
+  "i18n": {
+   "ro": {
+    "title": "Brazilia abolește sclavia: Lei Áurea",
+    "short": "Lei Áurea",
+    "label": "1888",
+    "summary": "La 13 mai 1888, principesa regentă Isabel semnează Lei Áurea („Legea de Aur”), un text din doar două articole care declară sclavia imediat și necondiționat abolită în Brazilia. Adoptată după decenii de rezistență a celor înrobiți, evadări în masă de pe plantații și campanii aboliționiste urbane, legea face din Brazilia ultima țară din Americi care pune capăt sclaviei.",
+    "clue": "O „Lege de Aur” de două fraze semnată la Rio de Janeiro încheie sclavia legală în ultima țară din Americi care o mai păstra.",
+    "significance": "De-a lungul a trei secole, Brazilia primise aproximativ 40% dintre toți africanii înrobiți aduși în Americi. Abolirea nu a oferit despăgubiri proprietarilor, dar nici pământ, școală ori sprijin celor eliberați; marii plantatori nemulțumiți au retras sprijinul Coroanei, grăbind lovitura militară din 1889 care a înlocuit Imperiul Braziliei cu o republică.",
+    "tags": [
+     "abolire",
+     "sclavie",
+     "Brazilia",
+     "principesa Isabel"
+    ]
+   }
+  }
+ },
+ {
+  "id": "guadalcanal",
+  "title": "The Battle of Guadalcanal",
+  "short": "Guadalcanal",
+  "icon": "⚓",
+  "date": {
+   "year": 1942
+  },
+  "end": {
+   "year": 1943
+  },
+  "label": "1942–1943",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "SB",
+   "US",
+   "JP",
+   "AU"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Pacific War",
+   "Solomon Islands",
+   "World War II",
+   "Henderson Field"
+  ],
+  "summary": "On 7 August 1942, Allied forces led by US Marines land on Guadalcanal in the Solomon Islands to seize a Japanese airfield threatening supply routes to Australia. Six months of ferocious jungle combat, air battles over Henderson Field and night naval clashes in 'Ironbottom Sound' end with Japan's evacuation in February 1943.",
+  "clue": "Six months of jungle fighting and night sea battles over one Solomon Islands airstrip turn the tide of the Pacific War.",
+  "significance": "Guadalcanal was the first major Allied land offensive against Imperial Japan. Alongside Midway, holding the island cost Japan irreplaceable veteran pilots, warships and troops—assisted by Solomon Islands scouts such as Jacob Vouza and Australian coastwatchers—permanently shifting the strategic initiative in the Pacific to the Allies.",
+  "connections": [
+   {
+    "id": "ww2",
+    "rel": "caused_by",
+    "note": "Part of the global Second World War, Guadalcanal stopped Japan's southward advance across the southwest Pacific.",
+    "note_ro": "Parte a celui de-al Doilea Război Mondial, campania de la Guadalcanal a oprit înaintarea Japoniei spre sud în Pacificul de Sud-Vest."
+   },
+   {
+    "id": "hiroshima-nagasaki",
+    "rel": "led_to",
+    "note": "Winning Guadalcanal opened the Allied island-hopping offensive across the Pacific that culminated in Japan's surrender in August 1945.",
+    "note_ro": "Victoria de la Guadalcanal a deschis ofensiva aliată din insulă în insulă prin Pacific, încheiată cu capitularea Japoniei în august 1945."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Battle of Guadalcanal",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/event/Battle-of-Guadalcanal"
+   },
+   {
+    "title": "Guadalcanal campaign",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+   }
+  ],
+  "art": "guadalcanal-strip",
+  "i18n": {
+   "ro": {
+    "title": "Bătălia de la Guadalcanal",
+    "short": "Guadalcanal",
+    "label": "1942–1943",
+    "summary": "La 7 august 1942, forțele aliate conduse de pușcașii marini americani debarcă pe Guadalcanal, în Insulele Solomon, pentru a captura un aerodrom japonez care amenința rutele de aprovizionare spre Australia. Șase luni de lupte crâncene în junglă, bătălii aeriene deasupra aerodromului Henderson și ciocniri navale nocturne în „Strâmtoarea cu Fund de Fier” se încheie cu evacuarea japoneză în februarie 1943.",
+    "clue": "Șase luni de lupte în junglă și bătălii navale de noapte pentru o pistă din Insulele Solomon schimbă cursul Războiului din Pacific.",
+    "significance": "Guadalcanal a fost prima mare ofensivă terestră aliată împotriva Japoniei imperiale. Alături de Midway, apărarea insulei — sprijinită de cercetași din Insulele Solomon precum Jacob Vouza și de observatorii de coastă australieni — a costat Japonia piloți veterani, nave și trupe de neînlocuit, trecând definitiv inițiativa strategică din Pacific de partea Aliaților.",
+    "tags": [
+     "Războiul din Pacific",
+     "Insulele Solomon",
+     "al Doilea Război Mondial",
+     "Henderson Field"
+    ]
+   }
+  }
+ },
+ {
+  "id": "one-hundred-years-of-solitude",
+  "title": "One Hundred Years of Solitude",
+  "short": "Macondo & Boom",
+  "icon": "🦋",
+  "date": {
+   "year": 1967
+  },
+  "label": "1967",
+  "domains": [
+   "languages",
+   "art"
+  ],
+  "places": [
+   "CO",
+   "AR",
+   "MX"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "magical realism",
+   "Latin American Boom",
+   "García Márquez",
+   "novel"
+  ],
+  "summary": "Published in Buenos Aires in May 1967 after Colombian author Gabriel García Márquez wrote it in Mexico City, One Hundred Years of Solitude chronicles seven generations of the Buendía family in the fictional town of Macondo. Blending everyday Latin American history with marvels treated as ordinary fact, it becomes the emblem of the Latin American literary Boom.",
+  "clue": "Yellow butterflies, civil wars and a hundred-year family saga turn an imaginary Caribbean town into a global mirror of Latin America.",
+  "significance": "Translated into over 45 languages with more than 50 million copies sold, the novel helped win García Márquez the 1982 Nobel Prize in Literature and carried magical realism into global fiction, inspiring writers from India to Africa and Europe. Behind its mythic surface lie real Colombian traumas, from the Thousand Days' War to the 1928 Banana Massacre.",
+  "connections": [
+   {
+    "id": "don-quixote",
+    "rel": "related",
+    "note": "Published 362 years after Don Quixote, García Márquez's saga stands beside Cervantes as a pillar of Spanish-language fiction.",
+    "note_ro": "Publicată la 362 de ani după Don Quijote, saga lui García Márquez stă alături de Cervantes ca reper major al prozei de limbă spaniolă."
+   },
+   {
+    "id": "gran-colombia",
+    "rel": "related",
+    "note": "Macondo's endless Liberal–Conservative wars reflect Colombia's turbulent century after the breakup of Gran Colombia.",
+    "note_ro": "Nesfârșitele războaie dintre liberali și conservatori din Macondo oglindesc secolul frământat al Columbiei de după destrămarea Marii Columbii."
+   },
+   {
+    "id": "things-fall-apart",
+    "rel": "related",
+    "note": "Together with African novels like Chinua Achebe's Things Fall Apart, the Latin American Boom decentralised the canon of world literature.",
+    "note_ro": "Alături de romane africane precum O lume se destramă de Chinua Achebe, Boom-ul latino-american a descentralizat canonul literaturii universale."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Gabriel García Márquez – Facts",
+    "publisher": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/prizes/literature/1982/marquez/facts/"
+   },
+   {
+    "title": "One Hundred Years of Solitude",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude"
+   }
+  ],
+  "art": "macondo-butterflies",
+  "i18n": {
+   "ro": {
+    "title": "Un veac de singurătate",
+    "short": "Un veac de singurătate",
+    "label": "1967",
+    "summary": "Publicat la Buenos Aires în mai 1967, după ce scriitorul columbian Gabriel García Márquez l-a scris în Ciudad de México, romanul Un veac de singurătate urmărește șapte generații ale familiei Buendía în orașul imaginar Macondo. Îmbinând istoria cotidiană a Americii Latine cu miraculosul tratat ca fapt obișnuit, cartea devine emblema Boom-ului literar latino-american.",
+    "clue": "Fluturi galbeni, războaie civile și saga unei familii pe parcursul unui secol transformă un târg caraibian imaginar într-o oglindă a Americii Latine.",
+    "significance": "Tradus în peste 45 de limbi și vândut în peste 50 de milioane de exemplare, romanul i-a adus lui García Márquez Premiul Nobel pentru Literatură în 1982 și a purtat realismul magic în întreaga literatură mondială, inspirând scriitori din India, Africa și Europa. Sub suprafața mitică se ascund traume reale ale Columbiei, de la Războiul de o Mie de Zile la Masacrul bananierilor din 1928.",
+    "tags": [
+     "realism magic",
+     "Boom latino-american",
+     "García Márquez",
+     "roman"
+    ]
+   }
+  }
+ },
+ {
+  "id": "madres-plaza-de-mayo",
+  "title": "Mothers of the Plaza de Mayo",
+  "short": "Plaza de Mayo",
+  "icon": "🕊️",
+  "date": {
+   "year": 1977
+  },
+  "label": "1977",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "AR"
+  ],
+  "scope": "regional",
+  "topics": [
+   "rights"
+  ],
+  "tags": [
+   "human rights",
+   "Argentina",
+   "desaparecidos",
+   "nonviolence"
+  ],
+  "summary": "On 30 April 1977, fourteen mothers gather in Buenos Aires's Plaza de Mayo facing the presidential Casa Rosada to demand news of their children abducted during Argentina's military dictatorship (1976–1983). Ordered by police to 'keep moving', they begin walking in slow circles every Thursday wearing white headscarves embroidered with their children's names.",
+  "clue": "Every Thursday in white headscarves, mothers circle a Buenos Aires square demanding the truth about their 'disappeared' children.",
+  "significance": "Even after the junta abducted and murdered three founders—including Azucena Villaflor—in December 1977, the Mothers kept marching and broke the dictatorship's wall of silence abroad. Their persistence helped drive Argentina's landmark post-1983 human-rights trials, inspired the Grandmothers' genetic search for stolen babies, and earned the European Parliament's Sakharov Prize in 1992.",
+  "connections": [
+   {
+    "id": "udhr",
+    "rel": "caused_by",
+    "note": "The Mothers invoked universal human rights standards to expose clandestine detention, torture and forced disappearances to the world.",
+    "note_ro": "Mamele au invocat normele universale ale drepturilor omului pentru a demasca în fața lumii detențiile clandestine, tortura și disparițiile forțate."
+   },
+   {
+    "id": "march-on-washington",
+    "rel": "related",
+    "note": "Like the US civil rights marches, the Mothers turned disciplined, peaceful public presence into enduring moral pressure against state abuse.",
+    "note_ro": "Asemenea marșurilor americane pentru drepturi civile, Mamele au transformat prezența publică pașnică și tenace într-o presiune morală durabilă împotriva abuzului de stat."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Las Madres de Plaza de Mayo – 1992, Argentina",
+    "publisher": "European Parliament (Sakharov Prize)",
+    "url": "https://www.europarl.europa.eu/sakharovprize/en/las-madres-de-plaza-de-mayo-1992-argenti/products-details/20200330CAN54167"
+   },
+   {
+    "title": "Mothers of Plaza de Mayo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mothers_of_Plaza_de_Mayo"
+   }
+  ],
+  "art": "plaza-headscarf",
+  "i18n": {
+   "ro": {
+    "title": "Mamele din Plaza de Mayo",
+    "short": "Plaza de Mayo",
+    "label": "1977",
+    "summary": "La 30 aprilie 1977, paisprezece mame se adună în Plaza de Mayo din Buenos Aires, în fața palatului prezidențial Casa Rosada, pentru a cere vești despre copiii lor răpiți în timpul dictaturii militare din Argentina (1976–1983). Somate de poliție să „circule”, ele încep să meargă lent în cerc în fiecare joi, purtând basmale albe brodate cu numele copiilor dispăruți.",
+    "clue": "În fiecare joi, cu basmale albe pe cap, mamele înconjoară o piață din Buenos Aires cerând adevărul despre copiii lor „dispăruți”.",
+    "significance": "Chiar și după ce junta a răpit și ucis trei fondatoare — inclusiv pe Azucena Villaflor — în decembrie 1977, Mamele au continuat marșurile și au spart zidul de tăcere al dictaturii pe plan internațional. Perseverența lor a susținut procesele istorice pentru drepturile omului de după 1983, a inspirat căutarea genetică a copiilor furați dusă de Bunici și le-a adus Premiul Saharov al Parlamentului European în 1992.",
+    "tags": [
+     "drepturile omului",
+     "Argentina",
+     "desaparecidos",
+     "nonviolență"
+    ]
+   }
+  }
+ }
+]

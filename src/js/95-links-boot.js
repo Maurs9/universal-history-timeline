@@ -18,6 +18,7 @@ function stateToHash() {
   if (f.q.trim()) h.set('q', f.q.trim());
   if (state.layout === 'map' && state.region !== 'world') h.set('m', state.region);
   if (state.layout === 'map' && state.mapAll) h.set('all', '1');
+  if (state.cal === 'he') h.set('cal', 'he');
   h.set('lang', LANG);
   return '#' + h.toString();
 }
@@ -32,6 +33,7 @@ function applyHash(hash) {
   const raw = String(hash || '').replace(/^#/, ''); if (!raw) return null;
   const h = new URLSearchParams(raw), f = state.f, list = k => (h.get(k) || '').split('.').filter(Boolean);
   if (h.has('lang') && LANGS.includes(h.get('lang'))) state.lang = h.get('lang');
+  if (h.has('cal')) state.cal = h.get('cal') === 'he' ? 'he' : 'ce';
   if (LAYOUT_KEY[h.get('view')]) state.layout = LAYOUT_KEY[h.get('view')];
   const t = (h.get('t') || '').split('_');
   if (SCALES[t[0]] && t.length === 3 && t.slice(1).every(x => x !== '' && isFinite(x))) state.view = clampView({ mode: t[0], u0: +t[1], u1: +t[2] });
@@ -44,7 +46,7 @@ function applyHash(hash) {
   if (h.has('t') && !h.has('d')) f.domains = new Set(DOMAINS.map(d => d.key));
   f.status = ['all', 'due', 'new', 'difficult', 'review', 'mastered'].includes(h.get('st')) ? h.get('st') : h.has('t') ? 'all' : f.status;
   if (h.has('q')) f.q = h.get('q').slice(0, 200);
-  if (h.has('m')) state.region = h.get('m'); else if (h.get('view') === 'map') state.region = 'world';
+  if (h.has('m')) state.region = REGIONS.includes(h.get('m')) ? h.get('m') : 'world'; else if (h.get('view') === 'map') state.region = 'world';
   if (h.get('view') === 'map') state.mapAll = h.get('all') === '1';
   linkedPath = PATH[h.get('path')] ? { id: h.get('path'), i: Math.max(0, (+h.get('step') || 1) - 1) } : null;
   return h.get('event') || h.get('card');
@@ -87,9 +89,11 @@ function init() {
   // a link pasted into this same tab only changes the hash
   addEventListener('hashchange', () => {
     if (location.hash === stateToHash()) return;
-    const prevLang = LANG, id = applyHash(location.hash);
+    const prevLang = LANG, prevCal = state.cal, id = applyHash(location.hash);
     qEl.value = state.f.q;
-    if (state.lang !== prevLang) setLang(state.lang); else { buildCatalog(); invalidate('filter', 'measure', 'chrome', 'index', 'rail'); }
+    if (state.lang && state.lang !== prevLang) setLang(state.lang);
+    else if (state.cal !== prevCal) setCal(state.cal, false, true);
+    else invalidate('filter', 'measure', 'chrome', 'index', 'rail');
     showLayout(); invalidate('map');
     if (linkedPath) startPath(linkedPath.id, linkedPath.i); else if (id && byId.has(id)) openCard(id); else if (pullEl.open && !pull.session) closePull();
   });

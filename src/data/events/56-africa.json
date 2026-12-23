@@ -1,0 +1,1153 @@
+[
+ {
+  "id": "adulis-trade",
+  "title": "Port of Adulis and Red Sea trade",
+  "short": "Port of Adulis",
+  "icon": "⛵",
+  "date": {
+   "year": 100
+  },
+  "end": {
+   "year": 650
+  },
+  "label": "c. 100–650 CE",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "ER",
+   "ET"
+  ],
+  "scope": "regional",
+  "topics": [
+   "economy",
+   "exploration"
+  ],
+  "lenses": [
+   "silk"
+  ],
+  "tags": [
+   "Red Sea",
+   "Aksum",
+   "ivory",
+   "Indian Ocean"
+  ],
+  "summary": "On the Gulf of Zula in today's Eritrea, the port of Adulis links the highland Kingdom of Aksum to the Red Sea and Indian Ocean. First-century Greek and Roman sailing guides describe ships calling there for ivory, tortoiseshell, obsidian and frankincense in exchange for Egyptian cloth, wine amphorae, glass and Indian iron.",
+  "clue": "An ancient Eritrean Red Sea port where highland ivory met Roman amphorae and Indian Ocean trade.",
+  "significance": "Controlling Adulis turned Aksum into one of late antiquity's great trading powers, connecting northeastern Africa with the Mediterranean, Arabia and India. Excavations have uncovered Ayla–Aksum wine jars, Byzantine basilicas and royal inscriptions copied in the sixth century by Cosmas Indicopleustes; when maritime routes shifted in the seventh and eighth centuries, Adulis faded and Aksum's reach shrank inland.",
+  "connections": [
+   {
+    "id": "meroe",
+    "rel": "related",
+    "note": "Kushite Meroë traded along the Nile corridor to the west while Aksum rose through its Red Sea outlet at Adulis.",
+    "note_ro": "Meroë din regatul Kuș făcea comerț pe culoarul Nilului la vest, în timp ce Aksumul se ridica prin portul său de la Marea Roșie, Adulis."
+   },
+   {
+    "id": "silk-road",
+    "rel": "related",
+    "note": "Adulis anchored the African branch of the maritime Silk Roads linking Roman Egypt to India.",
+    "note_ro": "Adulis ancora ramura africană a drumurilor maritime ale mătăsii, care legau Egiptul roman de India."
+   },
+   {
+    "id": "aksum",
+    "rel": "led_to",
+    "note": "Customs wealth and Mediterranean contacts passing through Adulis helped fuel Aksum's rise and its fourth-century turn to Christianity.",
+    "note_ro": "Bogăția vamală și legăturile mediteraneene care treceau prin Adulis au alimentat ascensiunea Aksumului și trecerea sa la creștinism în secolul al IV-lea."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Foundations of Aksumite Civilization and Its Christian Legacy (1st–8th Century)",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century"
+   },
+   {
+    "title": "Adulis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adulis"
+   }
+  ],
+  "art": "adulis-ship",
+  "i18n": {
+   "ro": {
+    "title": "Portul Adulis și comerțul de la Marea Roșie",
+    "short": "Portul Adulis",
+    "label": "c. 100–650 d.Hr.",
+    "summary": "În golful Zula din Eritreea de azi, portul Adulis leagă regatul înalt al Aksumului de Marea Roșie și de Oceanul Indian. Ghidurile maritime grecești și romane din secolul I descriu corăbii venite aici după fildeș, carapace de țestoasă, obsidian și tămâie, la schimb cu țesături egiptene, amfore cu vin, sticlă și fier indian.",
+    "clue": "Un port antic eritreean la Marea Roșie unde fildeșul din podiș se întâlnea cu amforele romane și comerțul din Oceanul Indian.",
+    "significance": "Controlul asupra portului Adulis a făcut din Aksum una dintre marile puteri comerciale ale antichității târzii, legând nord-estul Africii de Mediterana, Arabia și India. Săpăturile au scos la iveală amfore de vin, bazilici bizantine și inscripții regale copiate în secolul al VI-lea de Cosmas Indicopleustes; când rutele maritime s-au schimbat în secolele al VII-lea și al VIII-lea, Adulis a decăzut, iar puterea Aksumului s-a retras spre interior.",
+    "tags": [
+     "Marea Roșie",
+     "Aksum",
+     "fildeș",
+     "Oceanul Indian"
+    ]
+   }
+  }
+ },
+ {
+  "id": "al-qarawiyyin",
+  "title": "The founding of al-Qarawiyyin in Fez",
+  "short": "Al-Qarawiyyin",
+  "icon": "🕌",
+  "date": {
+   "year": 859
+  },
+  "label": "859 CE",
+  "domains": [
+   "philosophy",
+   "science"
+  ],
+  "places": [
+   "MA"
+  ],
+  "scope": "regional",
+  "topics": [
+   "writing",
+   "religion"
+  ],
+  "tags": [
+   "Fez",
+   "Fatima al-Fihri",
+   "madrasa",
+   "manuscripts"
+  ],
+  "summary": "In Fez, capital of Morocco's Idrisid dynasty, tradition credits Fatima al-Fihri—daughter of a wealthy merchant family from Kairouan—with using her inheritance to found the mosque of al-Qarawiyyin. Over the following centuries it grows into one of the leading centres of scholarship and manuscript collecting in North Africa and the Islamic world.",
+  "clue": "A ninth-century mosque in Fez whose study circles and library grew into one of the world's oldest continuous centres of higher learning.",
+  "significance": "At its medieval height under the Marinids, scholars at al-Qarawiyyin taught Islamic law, Arabic grammar, logic, medicine, mathematics and astronomy, and its library preserved rare works including a 1207 medical certification and a copy of Ibn Khaldun's history gifted by the author. Historians debate both the exact early date of formal instruction and the historical details of Fatima al-Fihri's biography, while UNESCO highlights the institution's enduring role in Fez's intellectual life.",
+  "connections": [
+   {
+    "id": "house-of-wisdom",
+    "rel": "related",
+    "note": "Part of the same ninth-century wave of Islamic scholarship that linked Baghdad, Kairouan, Córdoba and Fez.",
+    "note_ro": "Parte din același val de erudiție islamică al secolului al IX-lea care lega Bagdadul, Kairouanul, Córdoba și Fezul."
+   },
+   {
+    "id": "university-of-bologna",
+    "rel": "related",
+    "note": "Two centuries later, Bologna shaped Europe's corporate university model while al-Qarawiyyin anchored North Africa's madrasa tradition.",
+    "note_ro": "Două secole mai târziu, Bologna a conturat modelul universitar european, în timp ce al-Qarawiyyin ancora tradiția medreselor din Africa de Nord."
+   },
+   {
+    "id": "ibn-khaldun",
+    "rel": "led_to",
+    "note": "Ibn Khaldun studied and worked in Fez and later presented a copy of his universal history to al-Qarawiyyin's library.",
+    "note_ro": "Ibn Khaldun a studiat și a lucrat la Fez, iar mai târziu a dăruit bibliotecii de la al-Qarawiyyin un exemplar al istoriei sale universale."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Medina of Fez",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/170/"
+   },
+   {
+    "title": "University of al-Qarawiyyin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+   }
+  ],
+  "art": "fez-arch",
+  "i18n": {
+   "ro": {
+    "title": "Întemeierea al-Qarawiyyin la Fez",
+    "short": "Al-Qarawiyyin",
+    "label": "859 d.Hr.",
+    "summary": "La Fez, capitala dinastiei idriside din Maroc, tradiția îi atribuie Fatimei al-Fihri — fiica unei familii înstărite de negustori din Kairouan — folosirea moștenirii sale pentru a întemeia moscheea al-Qarawiyyin. În secolele următoare, aceasta devine unul dintre principalele centre de erudiție și de manuscrise din Africa de Nord și din lumea islamică.",
+    "clue": "O moschee din secolul al IX-lea din Fez, ale cărei cercuri de studiu și bibliotecă au devenit unul dintre cele mai vechi centre neîntrerupte de învățământ superior din lume.",
+    "significance": "În perioada sa de apogeu medieval, sub merinizi, învățații de la al-Qarawiyyin predau drept islamic, gramatică arabă, logică, medicină, matematică și astronomie, iar biblioteca sa a păstrat lucrări rare, între care o atestare medicală din 1207 și un exemplar din istoria lui Ibn Khaldun dăruit de autor. Istoricii dezbat atât data exactă a începutului predării formale, cât și detaliile biografiei Fatimei al-Fihri, în timp ce UNESCO subliniază rolul durabil al instituției în viața intelectuală a Fezului.",
+    "tags": [
+     "Fez",
+     "Fatima al-Fihri",
+     "medresă",
+     "manuscrise"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ibn-khaldun",
+  "title": "Ibn Khaldun writes the Muqaddimah",
+  "short": "Ibn Khaldun's Muqaddimah",
+  "icon": "📖",
+  "date": {
+   "year": 1377
+  },
+  "label": "1377",
+  "domains": [
+   "philosophy",
+   "languages"
+  ],
+  "places": [
+   "DZ",
+   "TN"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "states",
+   "economy"
+  ],
+  "tags": [
+   "historiography",
+   "sociology",
+   "asabiyyah",
+   "Maghreb"
+  ],
+  "summary": "Retreating from court politics to the fortress of Qal'at ibn Salama in present-day Algeria, the Tunis-born scholar Ibn Khaldun completes the first draft of the Muqaddimah ('Introduction'). Intended as the opening volume of a universal history, it lays out a new 'science of culture' to test historical reports against social, economic and political reality.",
+  "clue": "A 14th-century North African statesman retreats to an Algerian castle and invents a systematic science of how societies rise and decay.",
+  "significance": "Rather than merely listing kings and battles, Ibn Khaldun explained how dynasties rise on strong group solidarity (asabiyyah) and weaken over generations as urban luxury erodes cohesion and rising taxes choke production. Widely read today as a pioneer of historiography, sociology and economics, his ideas anticipated debates on division of labour, supply and demand, and historical bias centuries before modern social science.",
+  "connections": [
+   {
+    "id": "black-death",
+    "rel": "caused_by",
+    "note": "The Black Death killed Ibn Khaldun's parents in Tunis in 1349 and convinced him he was witnessing a world-remaking historical rupture.",
+    "note_ro": "Moartea Neagră i-a ucis părinții lui Ibn Khaldun la Tunis în 1349 și l-a convins că trăiește o ruptură istorică ce preface lumea din temelii."
+   },
+   {
+    "id": "ibn-battuta",
+    "rel": "related",
+    "note": "Ibn Khaldun met the older Maghrebi traveller Ibn Battuta in Fez and weighed travellers' tales against his strict rules of evidence.",
+    "note_ro": "Ibn Khaldun l-a întâlnit la Fez pe călătorul magrebian Ibn Battuta și a cântărit relatările de călătorie după regulile sale stricte de veridicitate."
+   },
+   {
+    "id": "wealth-of-nations",
+    "rel": "related",
+    "note": "Four centuries before Adam Smith, the Muqaddimah linked division of labour, population growth and moderate taxation to prosperity.",
+    "note_ro": "Cu patru secole înaintea lui Adam Smith, Muqaddimah lega diviziunea muncii, creșterea populației și impozitarea moderată de prosperitate."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ibn Khaldūn",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Ibn-Khaldun"
+   },
+   {
+    "title": "Muqaddimah",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Muqaddimah"
+   }
+  ],
+  "art": "khaldun-scroll",
+  "i18n": {
+   "ro": {
+    "title": "Ibn Khaldun scrie Muqaddimah",
+    "short": "Muqaddimah",
+    "label": "1377",
+    "summary": "Retrăgându-se din politica de curte în cetatea Qal'at ibn Salama din Algeria de azi, cărturarul născut la Tunis Ibn Khaldun termină prima versiune a lucrării Muqaddimah („Introducere”). Gândită ca primul volum al unei istorii universale, cartea propune o nouă „știință a civilizației”, care verifică izvoarele după legile vieții sociale, economice și politice.",
+    "clue": "Un om de stat nord-african din secolul al XIV-lea se retrage într-o cetate algeriană și pune bazele unei științe sistematice a ascensiunii și decăderii societăților.",
+    "significance": "Depășind simpla înșiruire de regi și bătălii, Ibn Khaldun explică felul în care dinastiile se ridică prin coeziunea de grup (asabiyyah) și slăbesc după câteva generații, pe măsură ce luxul urban erodează solidaritatea, iar taxele crescânde sufocă producția. Privit azi ca precursor al istoriografiei critice, al sociologiei și al economiei, el a anticipat cu secole dezbaterile moderne despre diviziunea muncii, cerere și ofertă și părtinirea izvoarelor.",
+    "tags": [
+     "istoriografie",
+     "sociologie",
+     "asabiyyah",
+     "Magreb"
+    ]
+   }
+  }
+ },
+ {
+  "id": "sultanate-of-air",
+  "title": "Agadez and the Sultanate of Aïr",
+  "short": "Sultanate of Aïr",
+  "icon": "🐪",
+  "date": {
+   "year": 1405
+  },
+  "label": "c. 1405",
+  "domains": [
+   "geography",
+   "art"
+  ],
+  "places": [
+   "NE"
+  ],
+  "scope": "regional",
+  "topics": [
+   "economy",
+   "states",
+   "culture"
+  ],
+  "lenses": [
+   "silk"
+  ],
+  "tags": [
+   "Agadez",
+   "Tuareg",
+   "caravans",
+   "earthen architecture"
+  ],
+  "summary": "Tuareg confederations of the Aïr Mountains in modern Niger establish the Sultanate of Aïr around 1405 to mediate between nomadic clans and regulate desert trade. Its capital settles at Agadez, 'the gateway to the desert', where caravans carrying Saharan salt, gold, textiles and leather cross between Hausaland, the Niger bend and Tripoli.",
+  "clue": "A Tuareg sultanate on the Sahara's southern rim whose mudbrick minaret still towers 27 metres over a caravan crossroads.",
+  "significance": "Agadez fused nomadic Tuareg camp layouts with sophisticated Sahelian mudbrick building, crowned by its 27-metre adobe Grand Mosque minaret—the tallest mudbrick minaret in the world. Although Songhai armies briefly made Agadez a tributary in the 16th century and French colonial forces subdued it in the early 20th, the sultanate's historic centre and living artisanal traditions survive as a UNESCO World Heritage site.",
+  "connections": [
+   {
+    "id": "mansa-musa",
+    "rel": "related",
+    "note": "Both Mali and the Sultanate of Aïr drew their wealth from the trans-Saharan salt-and-gold caravan network.",
+    "note_ro": "Atât Mali, cât și Sultanatul din Aïr și-au clădit bogăția pe rețeaua de caravane transsahariene de sare și aur."
+   },
+   {
+    "id": "timbuktu",
+    "rel": "related",
+    "note": "Like Timbuktu to the west, Agadez stood where Sahara camel routes met the settled societies of the Sahel.",
+    "note_ro": "La fel ca Timbuktu spre vest, Agadez se afla la întâlnirea dintre rutele caravanelor sahariene și societățile sedentare ale Sahelului."
+   },
+   {
+    "id": "songhai-askia",
+    "rel": "related",
+    "note": "Agadez's strategic hold over eastern caravan roads drew Songhai campaigns under Askia Muhammad in 1500 and 1515.",
+    "note_ro": "Controlul strategic al Agadezului asupra drumurilor estice de caravane a atras campaniile Songhai conduse de Askia Muhammad în 1500 și 1515."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Historic Centre of Agadez",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1268/"
+   },
+   {
+    "title": "Sultanate of Agadez",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Agadez"
+   }
+  ],
+  "art": "agadez-tower",
+  "i18n": {
+   "ro": {
+    "title": "Agadez și Sultanatul din Aïr",
+    "short": "Sultanatul din Aïr",
+    "label": "c. 1405",
+    "summary": "Confederațiile tuarege din munții Aïr, în Nigerul de azi, întemeiază în jurul anului 1405 Sultanatul din Aïr pentru a media între clanurile nomade și a reglementa comerțul deșertic. Capitala se stabilește la Agadez, „poarta deșertului”, unde caravanele cu sare sahariană, aur, țesături și piei leagă ținuturile Hausa, cotul Nigerului și Tripoli.",
+    "clue": "Un sultanat tuareg de la marginea sudică a Saharei, al cărui minaret de chirpici se ridică și azi la 27 de metri deasupra unei răscruci de caravane.",
+    "significance": "Agadez a îmbinat planul vechilor tabere tuarege cu o arhitectură saheliană rafinată din pământ ars la soare, dominată de minaretul Marii Moschei de 27 de metri — cel mai înalt minaret din chirpici din lume. Deși armatele Songhai au impus tribut orașului în secolul al XVI-lea, iar forțele coloniale franceze l-au supus la începutul secolului al XX-lea, centrul istoric și tradițiile meșteșugărești din Agadez dăinuie ca sit al Patrimoniului Mondial UNESCO.",
+    "tags": [
+     "Agadez",
+     "tuaregi",
+     "caravane",
+     "arhitectură din lut"
+    ]
+   }
+  }
+ },
+ {
+  "id": "songhai-askia",
+  "title": "Askia Muhammad and the Songhai Empire",
+  "short": "Songhai Empire",
+  "icon": "🏛️",
+  "date": {
+   "year": 1493
+  },
+  "end": {
+   "year": 1528
+  },
+  "label": "1493–1528",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "ML",
+   "NE"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "writing",
+   "economy"
+  ],
+  "tags": [
+   "Gao",
+   "Askia Muhammad",
+   "Sahel",
+   "Timbuktu"
+  ],
+  "summary": "After defeating the successor of Sonni Ali near Gao in 1493, general Muhammad Ture takes the title Askia and builds the Songhai Empire into the largest state in West African history. Stretching from the salt mines of Taghaza across the Niger River valley into Hausaland and Aïr, his realm pairs provincial ministries and standardised weights with renewed patronage of Timbuktu's scholars.",
+  "clue": "A West African emperor from Gao builds a 17-metre mudbrick pyramid tomb and turns the Niger valley into a centralised empire of trade and learning.",
+  "significance": "Askia Muhammad replaced ad-hoc levies with a standing professional army, appointed salaried governors and specialised officials for finance, justice and agriculture, and made Islam a pillar of imperial law after his 1496–1498 pilgrimage to Mecca. His era produced the great Timbuktu chronicles (Tarikh al-Sudan and Tarikh al-Fattash) and the monumental Tomb of Askia in Gao, though succession rivalries later left Songhai vulnerable to the Moroccan invasion of 1591.",
+  "connections": [
+   {
+    "id": "sundiata-mali",
+    "rel": "related",
+    "note": "Songhai succeeded Mali as the dominant empire of the western Sahel, absorbing Mali's trading cities along the Niger.",
+    "note_ro": "Songhai a preluat locul Imperiului Mali ca putere dominantă a Sahelului vestic, înglobând orașele comerciale de pe fluviul Niger."
+   },
+   {
+    "id": "timbuktu",
+    "rel": "related",
+    "note": "Askia Muhammad allied with Timbuktu's jurists and scholars, inaugurating the city's greatest age of manuscript production.",
+    "note_ro": "Askia Muhammad s-a aliat cu juriștii și cărturarii din Timbuktu, deschizând cea mai rodnică epocă de manuscrise a orașului."
+   },
+   {
+    "id": "sultanate-of-air",
+    "rel": "related",
+    "note": "Songhai expeditions extended imperial authority eastward across Niger to Agadez and the borders of Hausaland.",
+    "note_ro": "Expedițiile Songhai au extins autoritatea imperială spre est, prin Niger, până la Agadez și la granițele ținuturilor Hausa."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tomb of Askia",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1139/"
+   },
+   {
+    "title": "Askia Muhammad I",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Askia_Muhammad_I"
+   }
+  ],
+  "art": "askia-pyramid",
+  "i18n": {
+   "ro": {
+    "title": "Askia Muhammad și Imperiul Songhai",
+    "short": "Imperiul Songhai",
+    "label": "1493–1528",
+    "summary": "După ce îl înfrânge pe succesorul lui Sonni Ali lângă Gao în 1493, generalul Muhammad Ture ia titlul de Askia și transformă Imperiul Songhai în cel mai întins stat din istoria Africii de Vest. Întinzându-se de la minele de sare de la Taghaza de-a lungul văii Nigerului până în ținuturile Hausa și Aïr, domnia sa îmbină administrația centralizată și măsurile standardizate cu sprijinirea cărturarilor din Timbuktu.",
+    "clue": "Un împărat vest-african din Gao ridică un mormânt piramidal din chirpici de 17 metri și face din valea Nigerului un imperiu centralizat al comerțului și al cărții.",
+    "significance": "Askia Muhammad a înlocuit oștile ocazionale cu o armată profesionistă, a numit guvernatori și dregători specializați pentru finanțe, justiție și agricultură și a făcut din islam un pilon al legii imperiale după pelerinajul său la Mecca (1496–1498). Epoca sa a dat marile cronici din Timbuktu (Tarikh al-Sudan și Tarikh al-Fattash) și monumentalul Mormânt al lui Askia din Gao, deși luptele de succesiune aveau să slăbească ulterior imperiul în fața invaziei marocane din 1591.",
+    "tags": [
+     "Gao",
+     "Askia Muhammad",
+     "Sahel",
+     "Timbuktu"
+    ]
+   }
+  }
+ },
+ {
+  "id": "kingdom-of-kongo",
+  "title": "Afonso I and the Kingdom of Kongo",
+  "short": "Kingdom of Kongo",
+  "icon": "✉️",
+  "date": {
+   "year": 1506
+  },
+  "end": {
+   "year": 1543
+  },
+  "label": "c. 1506–1543",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "CD",
+   "AO",
+   "PT"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "writing",
+   "rights"
+  ],
+  "tags": [
+   "Mbanza Kongo",
+   "Afonso I",
+   "diplomacy",
+   "Central Africa"
+  ],
+  "summary": "Ruling a centralised kingdom straddling today's northern Angola and western DR Congo, King Afonso I (Mvemba a Nzinga) builds stone churches at Mbanza Kongo, sends embassies to Lisbon and Rome, and establishes Kongo Catholicism. In a remarkable 1526 series of letters in Portuguese to King João III, he protests that unscrupulous Portuguese traders are illegally kidnapping free Kongolese subjects and depopulating his realm.",
+  "clue": "A Central African king writes directly to Lisbon in 1526 to protest that Portuguese merchants are illegally enslaving his own citizens.",
+  "significance": "Afonso I's surviving correspondence (1509–1541) is one of the earliest first-hand African records of the Atlantic world's collision with sub-Saharan states. He forged an indigenous Kongo Christianity—his son Henrique was consecrated a bishop around 1520—and set up royal inspectors to curb unlawful enslavement, yet Atlantic demand for captives eventually overwhelmed Kongo's sovereignty and fuelled the civil wars of the 17th century.",
+  "connections": [
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "caused_by",
+    "note": "Surging Portuguese demand for enslaved labour on São Tomé and Atlantic plantations triggered the abuses Afonso I protested in 1526.",
+    "note_ro": "Cererea tot mai mare a portughezilor de oameni înrobiți pentru plantațiile din São Tomé și din Atlantic a declanșat abuzurile împotriva cărora a protestat Afonso I în 1526."
+   },
+   {
+    "id": "queen-nzinga",
+    "rel": "related",
+    "note": "Portugal's subsequent move south to found Luanda (1575) shifted colonial warfare onto Kongo's southern neighbours, Ndongo and Matamba.",
+    "note_ro": "Extinderea ulterioară a portughezilor spre sud, prin întemeierea Luandei (1575), a mutat războaiele coloniale asupra vecinilor sudici ai Kongoului, Ndongo și Matamba."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Afonso I",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Afonso-I-king-of-Kongo-kingdom"
+   },
+   {
+    "title": "Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1511/"
+   }
+  ],
+  "art": "kongo-letter",
+  "i18n": {
+   "ro": {
+    "title": "Afonso I și Regatul Kongo",
+    "short": "Regatul Kongo",
+    "label": "c. 1506–1543",
+    "summary": "Conducând un regat centralizat întins peste nordul Angolei și vestul R.D. Congo de azi, regele Afonso I (Mvemba a Nzinga) ridică biserici de piatră la Mbanza Kongo, trimite solii la Lisabona și Roma și întemeiază creștinismul kongolez. Într-o serie remarcabilă de scrisori din 1526 adresate în portugheză regelui João al III-lea, el protestează că negustorii portughezi răpesc ilegal supuși liberi ai Kongoului și îi depopulează țara.",
+    "clue": "Un rege din Africa Centrală îi scrie direct regelui Portugaliei în 1526, protestând împotriva negustorilor care îi înrobesc ilegal propriii supuși.",
+    "significance": "Corespondența păstrată a lui Afonso I (1509–1541) este una dintre cele mai timpurii mărturii africane directe ale ciocnirii lumii atlantice cu statele subsahariene. El a modelat o formă proprie de creștinism kongolez — fiul său Henrique fiind hirotonit episcop în jurul anului 1520 — și a instituit comisii regale pentru a opri înrobirile ilegale, însă cererea atlantică de captivi a sfârșit prin a submina suveranitatea Kongoului și a alimenta războaiele civile din secolul al XVII-lea.",
+    "tags": [
+     "Mbanza Kongo",
+     "Afonso I",
+     "diplomație",
+     "Africa Centrală"
+    ]
+   }
+  }
+ },
+ {
+  "id": "queen-nzinga",
+  "title": "Queen Nzinga resists Portuguese rule in Ndongo and Matamba",
+  "short": "Queen Nzinga",
+  "icon": "🪓",
+  "date": {
+   "year": 1624
+  },
+  "end": {
+   "year": 1663
+  },
+  "label": "1624–1663",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "AO",
+   "PT"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Angola",
+   "Ndongo",
+   "Matamba",
+   "resistance"
+  ],
+  "summary": "Taking power in the Mbundu kingdom of Ndongo in 1624, Queen Nzinga (Njinga Mbande) refuses to pay tribute to Portugal's colony at Luanda. Driven east by Portuguese forces, she conquers neighbouring Matamba, allies at different times with Imbangala warriors and the Dutch, and wages nearly thirty years of guerrilla warfare until Portugal signs a 1656 peace treaty recognising her sovereignty.",
+  "clue": "A 17th-century ruler of Ndongo and Matamba leads decades of diplomacy and guerrilla war to force Portugal into a treaty of equals.",
+  "significance": "Fluent in Portuguese and steeped in Mbundu statecraft, Nzinga broke gender norms to command armies in person and sheltered people fleeing Portuguese plantations, even as wartime survival entangled her realm in regional slave-trading politics. Her dynasty secured Matamba's independence until 1909, and Angolan nationalists later honoured her as a symbol of anti-colonial resistance.",
+  "connections": [
+   {
+    "id": "kingdom-of-kongo",
+    "rel": "related",
+    "note": "Both Kongo and Ndongo–Matamba navigated Portuguese Catholicism, diplomacy and military encroachment across west-central Africa.",
+    "note_ro": "Atât Kongo, cât și Ndongo–Matamba au încercat să gestioneze catolicismul portughez, diplomația și presiunea militară colonială din Africa central-vestică."
+   },
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "caused_by",
+    "note": "Portugal's drive to expand slaving ports around Luanda ignited the decades-long wars that Nzinga fought to contain.",
+    "note_ro": "Dorința Portugaliei de a-și extinde porturile de comerț cu sclavi din jurul Luandei a aprins războaiele de decenii pe care Nzinga a luptat să le stăvilească."
+   },
+   {
+    "id": "adwa",
+    "rel": "related",
+    "note": "Like Ethiopia's victory at Adwa two centuries later, Nzinga's long campaign became an enduring emblem of African resistance to European conquest.",
+    "note_ro": "Asemenea victoriei Etiopiei de la Adwa două secole mai târziu, lunga campanie a reginei Nzinga a devenit un simbol durabil al rezistenței africane față de cucerirea europeană."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Nzinga",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Nzinga"
+   },
+   {
+    "title": "Nzinga of Ndongo and Matamba",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+   }
+  ],
+  "art": "nzinga-axe",
+  "i18n": {
+   "ro": {
+    "title": "Regina Nzinga rezistă stăpânirii portugheze în Ndongo și Matamba",
+    "short": "Regina Nzinga",
+    "label": "1624–1663",
+    "summary": "Preluând puterea în regatul mbundu Ndongo în 1624, regina Nzinga (Njinga Mbande) refuză să plătească tribut coloniei portugheze de la Luanda. Împinsă spre est de forțele portugheze, ea cucerește regatul vecin Matamba, se aliază pe rând cu războinicii imbangala și cu olandezii și poartă aproape treizeci de ani de război de gherilă, până când Portugalia îi recunoaște suveranitatea prin tratatul de pace din 1656.",
+    "clue": "O suverană din secolul al XVII-lea din Ndongo și Matamba poartă decenii de diplomație și război de gherilă pentru a sili Portugalia la un tratat de pe poziții egale.",
+    "significance": "Vorbitoare fluentă de portugheză și cunoscătoare a artei guvernării mbundu, Nzinga a sfidat normele de gen conducând personal armate și oferind adăpost celor fugiți de pe plantațiile portugheze, deși supraviețuirea în vreme de război a implicat regatul și în politicile regionale ale comerțului cu sclavi. Dinastia ei a păstrat independența regatului Matamba până în 1909, iar mișcarea de eliberare din Angola a transformat-o într-un simbol al rezistenței anticoloniale.",
+    "tags": [
+     "Angola",
+     "Ndongo",
+     "Matamba",
+     "rezistență"
+    ]
+   }
+  }
+ },
+ {
+  "id": "asante-empire",
+  "title": "Osei Tutu and the Asante Empire",
+  "short": "Asante Empire",
+  "icon": "👑",
+  "date": {
+   "year": 1701
+  },
+  "label": "1701",
+  "domains": [
+   "wars",
+   "art"
+  ],
+  "places": [
+   "GH"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "economy",
+   "culture"
+  ],
+  "tags": [
+   "Golden Stool",
+   "Kumasi",
+   "Akan",
+   "gold"
+  ],
+  "summary": "With the priest Okomfo Anokye, chief Osei Tutu of Kumasi unites the neighbouring Akan states under a shared sacred symbol—the Golden Stool—and defeats the overlord kingdom of Denkyera in 1701. Over the 18th century, the Asante Empire grows across most of modern Ghana, linking inland goldfields, forest roads and courtly arts.",
+  "clue": "A federation of Akan states in Ghana unites beneath a sacred Golden Stool and builds a wealthy forest empire centred on Kumasi.",
+  "significance": "Asante kings built a centralised, merit-based bureaucracy, a royal road network and celebrated artistic traditions in goldweights, regalia and woven kente cloth, while also trading gold and enslaved captives for European firearms at the coast. The empire fought a series of fierce wars against British encroachment before Britain formally annexed Asante in 1902, yet the Golden Stool and the Asantehene remain central to Ghanaian cultural identity.",
+  "connections": [
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "related",
+    "note": "Asante exchanged gold and war captives with Dutch and British forts along the Gold Coast for firearms that fuelled its expansion.",
+    "note_ro": "Asante făcea schimb de aur și prizonieri de război cu forturile olandeze și britanice de pe Coasta de Aur pentru arme de foc care i-au susținut expansiunea."
+   },
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "Britain's intensified colonial push in the late 19th century led to the occupation of Kumasi and the end of Asante sovereignty in 1902.",
+    "note_ro": "Întețirea ofensivei coloniale britanice la sfârșitul secolului al XIX-lea a dus la ocuparea orașului Kumasi și la sfârșitul suveranității Asante în 1902."
+   },
+   {
+    "id": "ghana-independence",
+    "rel": "related",
+    "note": "Modern Ghana inherited the territorial core of the Asante Empire and became the first sub-Saharan colony to win independence in 1957.",
+    "note_ro": "Ghana modernă a moștenit nucleul teritorial al Imperiului Asante și a devenit prima colonie subsahariană care și-a câștigat independența în 1957."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Osei Tutu",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Osei-Tutu"
+   },
+   {
+    "title": "Art of the Asante Kingdom",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/art-of-the-asante-kingdom"
+   }
+  ],
+  "art": "golden-stool",
+  "i18n": {
+   "ro": {
+    "title": "Osei Tutu și Imperiul Asante",
+    "short": "Imperiul Asante",
+    "label": "1701",
+    "summary": "Împreună cu preotul Okomfo Anokye, căpetenia Osei Tutu din Kumasi unește statele akan vecine sub un simbol sacru comun — Scaunul de Aur — și înfrânge în 1701 regatul suzeran Denkyera. Pe parcursul secolului al XVIII-lea, Imperiul Asante se extinde peste cea mai mare parte a Ghanei de azi, legând câmpurile aurifere din interior, drumurile de pădure și artele de curte.",
+    "clue": "O federație de state akan din Ghana se unește sub un Scaun de Aur sacru și clădește un imperiu bogat în jurul orașului Kumasi.",
+    "significance": "Regii Asante au construit o birocrație centralizată pe bază de merit, o rețea de drumuri regale și tradiții artistice renumite în greutăți de aur, însemne de curte și țesături kente, făcând totodată comerț cu aur și captivi înrobiți pentru arme de foc europene de pe coastă. Imperiul a purtat mai multe războaie grele împotriva expansiunii britanice înainte de anexarea formală din 1902, dar Scaunul de Aur și titlul de Asantehene rămân repere vii ale identității culturale ghaneze.",
+    "tags": [
+     "Scaunul de Aur",
+     "Kumasi",
+     "akan",
+     "aur"
+    ]
+   }
+  }
+ },
+ {
+  "id": "merina-kingdom",
+  "title": "Andrianampoinimerina unites the Merina Kingdom",
+  "short": "Merina Kingdom",
+  "icon": "🌾",
+  "date": {
+   "year": 1787
+  },
+  "end": {
+   "year": 1810
+  },
+  "label": "1787–1810",
+  "domains": [
+   "wars",
+   "geography"
+  ],
+  "places": [
+   "MG"
+  ],
+  "scope": "national",
+  "topics": [
+   "states",
+   "farming",
+   "culture"
+  ],
+  "tags": [
+   "Madagascar",
+   "Ambohimanga",
+   "rice terraces",
+   "Indian Ocean"
+  ],
+  "summary": "From the fortified sacred hill of Ambohimanga in Madagascar's central highlands, King Andrianampoinimerina reunites the four warring Merina principalities into a single state with uniform laws, regulated markets and expanded irrigated rice fields. Declaring that 'the sea is the boundary of my rice field', he launches the consolidation that his son Radama I extends across most of the island.",
+  "clue": "A highland king unites Madagascar's central plateau from a stone-gated royal hill and vows that the sea will bound his rice fields.",
+  "significance": "Madagascar's Merina state fused Austronesian heritage—visible in stepped rice paddies and ancestor veneration—with African traditions of sacred kingship, winning international recognition as the Kingdom of Madagascar in 1817. Though financed partly through coastal trade in captives for firearms and later dismantled by French conquest in 1896–1897, the dynasty forged the institutions and national identity of modern Madagascar.",
+  "connections": [
+   {
+    "id": "kilwa",
+    "rel": "related",
+    "note": "Madagascar stood within the wider western Indian Ocean world alongside Swahili coastal towns like Kilwa.",
+    "note_ro": "Madagascarul făcea parte din lumea mai largă a Oceanului Indian vestic, alături de orașele de coastă swahili precum Kilwa."
+   },
+   {
+    "id": "zanzibar-sultanate",
+    "rel": "related",
+    "note": "Both the Merina Kingdom and Omani Zanzibar grew into major 19th-century Indian Ocean island states.",
+    "note_ro": "Atât Regatul Merina, cât și Zanzibarul omanez au devenit în secolul al XIX-lea mari state insulare ale Oceanului Indian."
+   },
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "The European partition of Africa after 1884 accelerated France's invasion and annexation of the Merina Kingdom in 1896.",
+    "note_ro": "Împărțirea europeană a Africii după 1884 a grăbit invazia și anexarea Regatului Merina de către Franța în 1896."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Royal Hill of Ambohimanga",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/950/"
+   },
+   {
+    "title": "Andrianampoinimerina",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Andrianampoinimerina"
+   }
+  ],
+  "art": "ambohimanga-gate",
+  "i18n": {
+   "ro": {
+    "title": "Andrianampoinimerina unește Regatul Merina",
+    "short": "Regatul Merina",
+    "label": "1787–1810",
+    "summary": "De pe colina sacră fortificată Ambohimanga din podișul central al Madagascarului, regele Andrianampoinimerina reunește cele patru principate merina rivale într-un singur stat, cu legi unitare, piețe reglementate și orezării irigate extinse. Declarând că „marea este hotarul orezăriei mele”, el pornește unificarea pe care fiul său Radama I o va întinde asupra celei mai mari părți a insulei.",
+    "clue": "Un rege din podișul Madagascarului unește regatele centrale dintr-o cetate sacră cu porți de piatră și jură că marea va fi hotarul orezăriilor sale.",
+    "significance": "Statul merina din Madagascar a îmbinat moștenirea austroneziană — vizibilă în orezăriile în terase și cultul strămoșilor — cu tradiții africane ale regalității sacre, obținând recunoaștere internațională ca Regat al Madagascarului în 1817. Deși consolidarea sa a folosit și comerțul de coastă cu captivi în schimbul armelor de foc, iar Franța a desființat monarhia prin cucerirea din 1896–1897, dinastia a pus bazele instituțiilor și identității naționale a Madagascarului modern.",
+    "tags": [
+     "Madagascar",
+     "Ambohimanga",
+     "orezării în terase",
+     "Oceanul Indian"
+    ]
+   }
+  }
+ },
+ {
+  "id": "shaka-zulu",
+  "title": "Shaka builds the Zulu Kingdom",
+  "short": "Zulu Kingdom",
+  "icon": "🛡️",
+  "date": {
+   "year": 1818
+  },
+  "end": {
+   "year": 1828
+  },
+  "label": "c. 1818–1828",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "ZA"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Shaka",
+   "Zulu",
+   "Mfecane",
+   "Southern Africa"
+  ],
+  "summary": "Assuming leadership of a small Nguni clan in KwaZulu-Natal, Shaka reorganises warriors into disciplined age-set regiments (amabutho), equips them with large cowhide shields and short stabbing spears (iklwa), and deploys the encircling 'buffalo horns' tactic. After defeating the rival Ndwandwe confederation in 1818–1820, he forges a centralised Zulu Kingdom dominating southeastern Africa.",
+  "clue": "Age-set regiments with cowhide shields and short stabbing spears turn a small clan into the dominant kingdom of southeastern Africa.",
+  "significance": "Zulu expansion unfolded amid the Mfecane—a wider upheaval of state-building, migration and warfare driven by regional competition, drought and coastal trade—that reshaped southern Africa from the Cape to Zimbabwe and Tanzania. Although Shaka was assassinated in 1828 and Britain conquered Zululand in 1879 after the shock defeat at Isandlwana, the Zulu monarchy and political identity endure in South Africa today.",
+  "connections": [
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "Britain's 1879 invasion of the Zulu Kingdom was a prelude to the broader European partition formalised in Berlin in 1884.",
+    "note_ro": "Invazia britanică a Regatului Zulu din 1879 a prefațat împărțirea colonială a Africii consacrată la Berlin în 1884."
+   },
+   {
+    "id": "soweto-uprising",
+    "rel": "related",
+    "note": "A century after Zululand's conquest, South Africa's apartheid state divided Black citizens into ethnic 'homelands' like KwaZulu while imposing Afrikaans in schools.",
+    "note_ro": "La un secol după cucerirea Țării Zulu, regimul de apartheid i-a împărțit pe sud-africanii de culoare în „bantustane” etnice precum KwaZulu și a impus limba afrikaans în școli."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shaka",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Shaka-Zulu-chief"
+   },
+   {
+    "title": "Zulu Kingdom",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zulu_Kingdom"
+   }
+  ],
+  "art": "zulu-shield",
+  "i18n": {
+   "ro": {
+    "title": "Shaka clădește Regatul Zulu",
+    "short": "Regatul Zulu",
+    "label": "c. 1818–1828",
+    "summary": "Preluând conducerea unui mic clan nguni din KwaZulu-Natal, Shaka reorganizează războinicii în regimente disciplinate pe grupe de vârstă (amabutho), îi înarmează cu scuturi mari din piele de vită și sulițe scurte de împungere (iklwa) și folosește tactica de încercuire a „coarnelor de bivol”. După înfrângerea confederației rivale Ndwandwe în 1818–1820, el clădește un Regat Zulu centralizat care domină sud-estul Africii.",
+    "clue": "Regimente pe grupe de vârstă, cu scuturi din piele de vită și sulițe scurte, transformă un mic clan în cel mai puternic regat din sud-estul Africii.",
+    "significance": "Expansiunea zulu s-a desfășurat în contextul Mfecane — o amplă perioadă de formare statală, migrații și războaie alimentate de rivalități locale, secetă și comerțul de coastă — care a remodelat sudul Africii din Cap până în Zimbabwe și Tanzania. Deși Shaka a fost asasinat în 1828, iar Marea Britanie a cucerit Țara Zulu în 1879 după șocanta înfrângere de la Isandlwana, monarhia și identitatea politică zulu dăinuie și astăzi în Africa de Sud.",
+    "tags": [
+     "Shaka",
+     "zulu",
+     "Mfecane",
+     "Africa Australă"
+    ]
+   }
+  }
+ },
+ {
+  "id": "zanzibar-sultanate",
+  "title": "Sayyid Said makes Zanzibar an Indian Ocean capital",
+  "short": "Zanzibar Sultanate",
+  "icon": "⚓",
+  "date": {
+   "year": 1840
+  },
+  "label": "1840",
+  "domains": [
+   "geography"
+  ],
+  "places": [
+   "TZ",
+   "OM"
+  ],
+  "scope": "regional",
+  "topics": [
+   "economy",
+   "states"
+  ],
+  "lenses": [
+   "silk"
+  ],
+  "tags": [
+   "Stone Town",
+   "cloves",
+   "Swahili",
+   "Oman"
+  ],
+  "summary": "Sultan Sayyid Said bin Sultan moves the capital of his Omani maritime empire from Muscat to Stone Town on Zanzibar. Backed by Indian financiers and Swahili merchants, the island becomes the Indian Ocean's leading hub for clove plantations, inland ivory caravans and—darkly—the East African slave trade, while signing commercial treaties with the United States and European powers.",
+  "clue": "An Omani sultan moves his capital to a Swahili island in 1840, turning Stone Town into a crossroads of cloves, dhows and Indian Ocean diplomacy.",
+  "significance": "Stone Town's coral-stone mansions and carved wooden doors embody a thousand years of African, Arab, Indian and European fusion, recognised today by UNESCO. The boom in Zanzibar's clove estates sharply expanded plantation slavery on the island even as British treaties (1822, 1845 and 1873) pressed to end East Africa's maritime slave trade, leaving Christ Church Cathedral built over the former slave market.",
+  "connections": [
+   {
+    "id": "kilwa",
+    "rel": "related",
+    "note": "Zanzibar revived and scaled up the Swahili coast's centuries-old monsoon dhow network once led by Kilwa.",
+    "note_ro": "Zanzibarul a relansat la scară mai mare vechea rețea de corăbii dhow a coastei swahili, condusă odinioară de Kilwa."
+   },
+   {
+    "id": "slavery-abolition-1833",
+    "rel": "related",
+    "note": "British antislavery campaigns after 1833 pressed Zanzibar's sultans into treaties restricting and finally closing the island's slave market in 1873.",
+    "note_ro": "Campaniile britanice împotriva sclaviei de după 1833 i-au silit pe sultanii din Zanzibar să semneze tratate care au limitat și, în 1873, au închis piața de sclavi a insulei."
+   },
+   {
+    "id": "buganda-kingdom",
+    "rel": "related",
+    "note": "Caravans financed in Zanzibar pushed deep into East Africa's interior, connecting the Kingdom of Buganda to Indian Ocean commerce.",
+    "note_ro": "Caravanele finanțate din Zanzibar au pătruns adânc în interiorul Africii de Est, legând Regatul Buganda de comerțul Oceanului Indian."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Stone Town of Zanzibar",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/173/"
+   },
+   {
+    "title": "Said bin Sultan",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Said_bin_Sultan"
+   }
+  ],
+  "art": "zanzibar-clove",
+  "i18n": {
+   "ro": {
+    "title": "Sayyid Said face din Zanzibar o capitală a Oceanului Indian",
+    "short": "Sultanatul Zanzibar",
+    "label": "1840",
+    "summary": "Sultanul Sayyid Said bin Sultan mută capitala imperiului său maritim omanez de la Muscat în Orașul de Piatră (Stone Town) din Zanzibar. Sprijinită de finanțatori indieni și negustori swahili, insula devine principalul centru al Oceanului Indian pentru plantațiile de cuișoare, caravanele de fildeș din interior și — pe partea ei întunecată — comerțul est-african cu sclavi, semnând tratate comerciale cu Statele Unite și puterile europene.",
+    "clue": "Un sultan omanez își mută capitala pe o insulă swahili în 1840, transformând Stone Town într-o răscruce a cuișoarelor, corăbiilor dhow și diplomației din Oceanul Indian.",
+    "significance": "Conacele din piatră de coral și porțile sculptate din lemn ale orașului Stone Town întruchipează un mileniu de îmbinare africană, arabă, indiană și europeană, recunoscută azi de UNESCO. Avântul plantațiilor de cuișoare a extins brusc sclavia pe insulă chiar în timp ce tratatele impuse de Marea Britanie (1822, 1845 și 1873) urmăreau oprirea comerțului maritim cu sclavi din Africa de Est, pe locul fostei piețe de sclavi fiind ridicată apoi Catedrala Christ Church.",
+    "tags": [
+     "Stone Town",
+     "cuișoare",
+     "swahili",
+     "Oman"
+    ]
+   }
+  }
+ },
+ {
+  "id": "buganda-kingdom",
+  "title": "Kabaka Muteesa I and the Kingdom of Buganda",
+  "short": "Kingdom of Buganda",
+  "icon": "🛖",
+  "date": {
+   "year": 1856
+  },
+  "end": {
+   "year": 1884
+  },
+  "label": "1856–1884",
+  "domains": [
+   "wars",
+   "art"
+  ],
+  "places": [
+   "UG"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "culture"
+  ],
+  "tags": [
+   "Uganda",
+   "Buganda",
+   "Kasubi Tombs",
+   "Lake Victoria"
+  ],
+  "summary": "Founded in the late 14th century along the northern shore of Lake Victoria, the Kingdom of Buganda reaches its 19th-century peak under Kabaka Muteesa I. Commanding appointed provincial chiefs, well-kept roads and war-canoe fleets, he welcomes Zanzibari merchants and European envoys to his court and raises the monumental thatched dome palace at Kasubi in 1882.",
+  "clue": "A centralised Great Lakes kingdom on Lake Victoria welcomes coastal and European envoys and builds a 31-metre circular thatched royal dome.",
+  "significance": "Buganda's centralised administration and diplomacy made it the pivot of East Africa's Great Lakes region; its Swahili name gave modern Uganda its name when Britain established a protectorate in 1894. Converted into the royal burial sanctuary in 1884, the Kasubi Tombs showcase centuries of Ganda architecture in wood, reeds, spear grass and barkcloth—rebuilt by traditional artisans and restored from the UNESCO Danger List in 2023 after devastating fires.",
+  "connections": [
+   {
+    "id": "zanzibar-sultanate",
+    "rel": "related",
+    "note": "Zanzibari trade caravans brought textiles, firearms, Swahili and Islam to Muteesa I's court on Lake Victoria.",
+    "note_ro": "Caravanele comerciale din Zanzibar au adus țesături, arme de foc, limba swahili și islamul la curtea lui Muteesa I de pe Lacul Victoria."
+   },
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "Rivalries after Muteesa's death in 1884 coincided with the Berlin Conference and opened the door to the British Uganda Protectorate.",
+    "note_ro": "Rivalitățile de după moartea lui Muteesa în 1884 au coincis cu Conferința de la Berlin și au deschis calea protectoratului britanic al Ugandei."
+   },
+   {
+    "id": "year-of-africa",
+    "rel": "related",
+    "note": "Uganda achieved independence in 1962—two years after the Year of Africa—with Buganda initially holding federal autonomy before the kingdom was abolished in 1967 and restored in 1993.",
+    "note_ro": "Uganda și-a câștigat independența în 1962 — la doi ani după Anul Africii —, Buganda având inițial autonomie federală înainte ca regatul să fie desființat în 1967 și restaurat în 1993."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tombs of Buganda Kings at Kasubi",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1022/"
+   },
+   {
+    "title": "Tombs of Buganda Kings at Kasubi",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/topic/Tombs-of-Buganda-Kings-at-Kasubi"
+   },
+   {
+    "title": "Buganda",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buganda"
+   }
+  ],
+  "art": "kasubi-dome",
+  "i18n": {
+   "ro": {
+    "title": "Kabaka Muteesa I și Regatul Buganda",
+    "short": "Regatul Buganda",
+    "label": "1856–1884",
+    "summary": "Întemeiat la sfârșitul secolului al XIV-lea pe țărmul nordic al Lacului Victoria, Regatul Buganda atinge apogeul din secolul al XIX-lea sub kabaka Muteesa I. Conducând prin căpetenii provinciale numite, drumuri întreținute și flote de canoe de război, el primește la curte negustori din Zanzibar și emisari europeni și ridică în 1882 monumentalul palat circular cu cupolă de stuf de la Kasubi.",
+    "clue": "Un regat centralizat de pe Lacul Victoria primește emisari de pe coastă și din Europa și construiește o cupolă regală din stuf cu diametrul de 31 de metri.",
+    "significance": "Administrația centralizată și diplomația Bugandei au făcut din ea pivotul regiunii Marilor Lacuri din Africa de Est; numele său în swahili a dat numele Ugandei moderne când Marea Britanie a instituit protectoratul în 1894. Transformat în 1884 în necropola regilor, ansamblul de la Kasubi ilustrează secole de arhitectură ganda din lemn, trestie, iarbă și pânză de scoarță — reconstruit de meșteri tradiționali și scos în 2023 de pe lista UNESCO a patrimoniului în pericol după incendii devastatoare.",
+    "tags": [
+     "Uganda",
+     "Buganda",
+     "Mormintele Kasubi",
+     "Lacul Victoria"
+    ]
+   }
+  }
+ },
+ {
+  "id": "soweto-uprising",
+  "title": "The Soweto Uprising",
+  "short": "Soweto Uprising",
+  "icon": "✊",
+  "date": {
+   "year": 1976
+  },
+  "label": "1976",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "ZA"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights"
+  ],
+  "tags": [
+   "apartheid",
+   "students",
+   "Afrikaans",
+   "Youth Day"
+  ],
+  "summary": "On 16 June 1976, between 10,000 and 20,000 Black schoolchildren march peacefully through the Soweto township near Johannesburg to protest an apartheid decree forcing them to learn mathematics and social studies in Afrikaans. Police respond with tear gas and live ammunition, killing 12-year-old Hector Pieterson, 15-year-old Hastings Ndlovu and hundreds more as protests erupt across South Africa.",
+  "clue": "Thousands of South African schoolchildren march against a forced school language in 1976, and police gunfire turns the day into a watershed against apartheid.",
+  "significance": "Sam Nzima's photograph of a dying Hector Pieterson carried through the street shocked audiences worldwide and plunged the apartheid regime into a lasting crisis of legitimacy. Hundreds were killed in the months of unrest that followed (an official inquiry counted 575 deaths, while many observers estimated higher), thousands of youths joined the anti-apartheid struggle, and 16 June is now honoured as Youth Day in South Africa and the Day of the African Child.",
+  "connections": [
+   {
+    "id": "udhr",
+    "rel": "related",
+    "note": "Apartheid's Bantu Education system directly violated the equal rights to education and dignity proclaimed in 1948.",
+    "note_ro": "Sistemul „Educației Bantu” din regimul de apartheid încălca direct dreptul egal la educație și demnitate proclamat în 1948."
+   },
+   {
+    "id": "march-on-washington",
+    "rel": "related",
+    "note": "Like the US civil rights marches a decade earlier, Soweto's youth protests exposed racial segregation to intense global scrutiny.",
+    "note_ro": "La fel ca marșurile americane pentru drepturi civile cu un deceniu mai devreme, protestele elevilor din Soweto au expus segregarea rasială condamnării internaționale."
+   },
+   {
+    "id": "mandela",
+    "rel": "led_to",
+    "note": "The uprising revived internal resistance and international pressure that ultimately forced the release of Nelson Mandela and the dismantling of apartheid.",
+    "note_ro": "Revolta a reaprins rezistența internă și presiunea internațională care aveau să ducă la eliberarea lui Nelson Mandela și la desființarea apartheidului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Soweto Uprising",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/event/Soweto-uprising"
+   },
+   {
+    "title": "Soweto uprising",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Soweto_uprising"
+   }
+  ],
+  "art": "soweto-placard",
+  "i18n": {
+   "ro": {
+    "title": "Revolta din Soweto",
+    "short": "Revolta din Soweto",
+    "label": "1976",
+    "summary": "La 16 iunie 1976, între 10.000 și 20.000 de elevi de culoare mărșăluiesc pașnic prin cartierul Soweto de lângă Johannesburg, protestând împotriva unui decret al regimului de apartheid care îi obliga să învețe matematica și științele sociale în limba afrikaans. Poliția răspunde cu gaze lacrimogene și muniție de război, ucigându-i pe Hector Pieterson (12 ani), pe Hastings Ndlovu (15 ani) și alte sute de oameni, pe măsură ce protestele cuprind întreaga Africă de Sud.",
+    "clue": "Mii de elevi sud-africani mărșăluiesc în 1976 împotriva limbii impuse în școli, iar focurile de armă ale poliției transformă ziua într-un moment de cotitură împotriva apartheidului.",
+    "significance": "Fotografia lui Sam Nzima cu Hector Pieterson pe moarte, purtat pe brațe pe stradă, a șocat opinia publică mondială și a aruncat regimul de apartheid într-o criză ireversibilă de legitimitate. Sute de oameni au murit în lunile de tulburări care au urmat (o comisie oficială a consemnat 575 de morți, dar multe estimări sunt mai mari), mii de tineri s-au alăturat luptei anti-apartheid, iar 16 iunie este celebrată azi ca Ziua Tineretului în Africa de Sud și Ziua Copilului African.",
+    "tags": [
+     "apartheid",
+     "elevi",
+     "afrikaans",
+     "Ziua Tineretului"
+    ]
+   }
+  }
+ },
+ {
+  "id": "green-belt-movement",
+  "title": "Wangari Maathai founds the Green Belt Movement",
+  "short": "Green Belt Movement",
+  "icon": "🌱",
+  "date": {
+   "year": 1977
+  },
+  "label": "1977",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "KE"
+  ],
+  "scope": "continental",
+  "topics": [
+   "earth",
+   "rights",
+   "biology"
+  ],
+  "tags": [
+   "reforestation",
+   "Wangari Maathai",
+   "women",
+   "Nobel Peace Prize"
+  ],
+  "summary": "Kenyan biologist Wangari Maathai—the first woman in East and Central Africa to earn a doctorate—founds the Green Belt Movement with the National Council of Women of Kenya. Responding to rural women's reports of drying streams and vanishing firewood, the organisation pays village groups to grow native seedlings and plant belts of trees across degraded land.",
+  "clue": "A Kenyan biologist mobilises rural women to plant tens of millions of trees, linking ecological restoration to democracy and human rights.",
+  "significance": "By the early 21st century the Green Belt Movement had planted tens of millions of trees across Kenya and inspired a Pan-African network reaching Tanzania, Ethiopia, Uganda and Zimbabwe. Maathai also confronted land grabbing and authoritarian rule, becoming in 2004 the first African woman to receive the Nobel Peace Prize for showing that environmental conservation, women's empowerment and democracy belong together.",
+  "connections": [
+   {
+    "id": "year-of-africa",
+    "rel": "related",
+    "note": "Born in post-independence Kenya, the movement demonstrated grassroots African civic leadership in addressing environmental and political challenges.",
+    "note_ro": "Născută în Kenya post-independență, mișcarea a demonstrat forța inițiativei civice africane în fața provocărilor de mediu și politice."
+   },
+   {
+    "id": "montreal-protocol",
+    "rel": "related",
+    "note": "Alongside landmark global environmental treaties, the Green Belt Movement proved how local community stewardship can repair ecosystems.",
+    "note_ro": "Alături de marile tratate globale de mediu, Mișcarea Centura Verde a arătat cum grija comunităților locale poate reface ecosistemele."
+   },
+   {
+    "id": "paris-agreement",
+    "rel": "related",
+    "note": "Community-led reforestation pioneered in Kenya became a recognised pillar of global climate and sustainable-development action.",
+    "note_ro": "Reîmpădurirea condusă de comunități, inițiată în Kenya, a devenit un pilon recunoscut al acțiunii globale pentru climă și dezvoltare durabilă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wangari Maathai – Biographical",
+    "publisher": "NobelPrize.org",
+    "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/"
+   },
+   {
+    "title": "Green Belt Movement",
+    "publisher": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/topic/Green-Belt-Movement"
+   }
+  ],
+  "art": "green-sapling",
+  "i18n": {
+   "ro": {
+    "title": "Wangari Maathai întemeiază Mișcarea Centura Verde",
+    "short": "Centura Verde",
+    "label": "1977",
+    "summary": "Bioloaga kenyană Wangari Maathai — prima femeie din Africa de Est și Centrală care a obținut un doctorat — întemeiază Mișcarea Centura Verde (Green Belt Movement) împreună cu Consiliul Național al Femeilor din Kenya. Răspunzând plângerilor femeilor din sate despre izvoarele secate și dispariția lemnului de foc, organizația sprijină grupuri rurale să crească puieți locali și să planteze perdele forestiere pe terenurile degradate.",
+    "clue": "O bioloagă kenyană mobilizează femeile din sate să planteze zeci de milioane de arbori, legând refacerea mediului de democrație și drepturile omului.",
+    "significance": "Până la începutul secolului XXI, Mișcarea Centura Verde a plantat zeci de milioane de arbori în Kenya și a inspirat o rețea panafricană extinsă în Tanzania, Etiopia, Uganda și Zimbabwe. Maathai a înfruntat totodată acapararea terenurilor și autoritarismul, devenind în 2004 prima femeie africană laureată a Premiului Nobel pentru Pace, pentru că a demonstrat că protecția mediului, emanciparea femeilor și democrația sunt nedespărțite.",
+    "tags": [
+     "reîmpădurire",
+     "Wangari Maathai",
+     "femei",
+     "Premiul Nobel pentru Pace"
+    ]
+   }
+  }
+ }
+]

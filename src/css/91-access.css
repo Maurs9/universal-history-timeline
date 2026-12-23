@@ -11,6 +11,12 @@
 .modal pre{white-space:pre-wrap;overflow-wrap:anywhere}
 /* white on the "10" token needs a deeper ink than the ochre and green marks around it */
 :root[data-theme=light] .stack i.t{background:color-mix(in oklab,var(--c) 80%,#000)}
+/* lens dots and check marks carry text/symbols on saturated inks; meet WCAG AA in both themes */
+:root[data-theme=light] .tag.big .sap-dot{background:color-mix(in oklab,var(--geography) 76%,#000)}
+:root[data-theme=light] .tag.silk .sap-dot{background:color-mix(in oklab,var(--art) 84%,#000)}
+:root[data-theme=dark] .sap-dot{color:var(--surface)}
+:root[data-theme=light] .ord-item.ok .ord-mark,:root[data-theme=light] .ex-opt.ok .ex-tick-mark{color:color-mix(in oklab,var(--ok) 75%,#000)}
+:root[data-theme=light] .ord-item.bad .ord-mark,:root[data-theme=light] .ex-opt.bad .ex-tick-mark{color:color-mix(in oklab,var(--bad) 80%,#000)}
 
 /* ================= forced colours: backgrounds are repainted, so selection and data marks need saying again ================= */
 @media (forced-colors:active){

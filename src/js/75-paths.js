@@ -45,7 +45,7 @@ function renderSummary() {
   pullBar.innerHTML = `<span class="session">${t('rvComplete')}</span><button class="btn sm close" data-act="close">${t('close')} <kbd>Esc</kbd></button>`;
   pullBody.innerHTML = `<div class="summary-card"><div class="live">${picto('ring-people')}</div><h2>${t('rvRound')}</h2><p>${t('rvRated', { n })}</p>` +
     `<div class="tally">${GRADES.map(([k]) => `<span class="hdot" style="--gc:var(--${k === 'mastered' ? 'ok' : k === 'review' ? 'warn' : 'bad'})">${s.tally[k]} · ${gName(k)}</span>`).join('')}</div>` +
-    `<div class="sum-acts">${hubEl.open ? `<button class="btn primary" data-act="close">${t('hbBack')}</button>` : `<button class="btn primary" data-act="review-again">${t('rvAgain')}</button>`}${s.queue.length >= 3 ? `<button class="btn" data-act="order-session">${t('rvOrder')}</button>` : ''}</div></div>`;
+    `<div class="sum-acts">${hubEl.open ? `<button class="btn primary" data-act="close">${t(hub.tab === 'today' ? 'hbBack' : 'back')}</button>` : `<button class="btn primary" data-act="review-again">${t('rvAgain')}</button>`}${s.queue.length >= 3 ? `<button class="btn" data-act="order-session">${t('rvOrder')}</button>` : ''}</div></div>`;
   pull.lastQueue = s.queue.slice();
   burst(pullBody.querySelector('.summary-card .pg'), 'var(--ok)');
   pull.session = null; pull.id = null; state.active = null; invalidate('cards', 'canvas');

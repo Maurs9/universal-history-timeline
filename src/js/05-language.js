@@ -4,7 +4,7 @@ let LANG = 'en';
 const LANGS = ['en', 'ro'];
 const LOC = () => LANG === 'ro' ? 'ro-RO' : 'en-GB';
 // plural forms; Romanian takes "de" from 20 upward (20 de ani, 101 ani, 120 de ani)
-const PL = (n, one, few, many = few) => n === 1 ? one : LANG === 'ro' && n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? many : few;
+const PL = (n, one, few, many = few) => n === 1 ? one : LANG === 'ro' && Number.isInteger(n) && n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? many : few;
 const deRo = n => LANG === 'ro' && Number.isInteger(n) && n >= 20 && (n % 100 === 0 || n % 100 >= 20) ? 'de ' : '';
 const dec = s => LANG === 'ro' ? String(s).replace('.', ',') : String(s);
 const nfmt = n => Math.round(n).toLocaleString(LOC());

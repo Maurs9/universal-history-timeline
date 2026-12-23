@@ -161,7 +161,7 @@ function renderCards() {
   const xn = px(NOW); todayEl.style.transform = `translateX(${xn.toFixed(1)}px)`; todayEl.hidden = xn > GEO.w - 4 || xn < GEO.padL;
   updateNote();
 }
-const tallyW = n => n >= 100 ? 20 + String(n).length * 7 : 14 + Math.floor(n / 10) * 22 + (n % 10) * 9;
+const tallyW = n => n >= 100 ? 20 + String(n).length * 7 : 14 + Math.floor(n / 10) * 27 + (n % 10) * 9;
 function tallyHTML(n) {
   if (n >= 100) return `<i class="t" style="--j:0">${n}</i>`;
   let h = '', j = 0;
@@ -197,7 +197,8 @@ function renderStacks() {
     const key = g.row.key + ':' + g.items[0].e.id, n = g.items.length; keep.add(key);
     let b = stackPool.get(key);
     if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'stack' + (counting ? ' counting' : ''); stacksEl.appendChild(b); stackPool.set(key, b); }
-    b.classList.toggle('compact', !!g.row.compact);
+    const availW = GEO.w - GEO.keyX - 14, estW = tallyW(n), forceCompact = estW > availW;
+    b.classList.toggle('compact', !!g.row.compact || forceCompact);
     b._ids = g.items.map(i => i.e.id);
     b.style.setProperty('--c', `var(--${DOMAIN[g.row.key].cv})`);
     // the dots pop in only when the tally itself arrives, not again each time its count changes under a zoom
@@ -206,8 +207,10 @@ function renderStacks() {
     b.setAttribute('aria-label', n === 1 ? (hidesTitle() ? t('openHidden') : t('openX', { x: g.items[0].e.title })) : t('tallyAria', { n, d: DOMAIN[g.row.key].short, y: hidesDate() ? '' : fmtYear(mid.y) }));
     b.title = n === 1 ? (hidesTitle() ? t('hiddenCard') : g.items[0].e.title) : t('tallyTitle', { n });
     if (n > 1) { b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', String(peekFrom === b)); } else { b.removeAttribute('aria-haspopup'); b.removeAttribute('aria-expanded'); }
-    // near today a long tally would run off the chart, so it slides left to stay whole
-    const mid0 = (g.x0 + g.x1) / 2, cx = g.x1 <= GEO.w ? Math.min(mid0, GEO.w - tallyW(n) / 2 - 10) : mid0, y = g.row.top + g.row.tallyCy - 13;
+    // near the chart edges a long tally slides inward to stay whole inside the plate
+    const w = forceCompact ? Math.min(availW, estW * 0.85) : estW, mid0 = (g.x0 + g.x1) / 2;
+    const cx = g.x1 <= GEO.w + 4 && g.x0 >= GEO.keyX ? clamp(mid0, GEO.keyX + w / 2 + 4, GEO.w - w / 2 - 10) : mid0;
+    const y = g.row.top + g.row.tallyCy - 13;
     b.style.transform = `translate(calc(${cx.toFixed(1)}px - 50%),${y.toFixed(1)}px)`;
   }
   for (const [k, b] of stackPool) if (!keep.has(k)) { b.remove(); stackPool.delete(k); }
@@ -224,7 +227,7 @@ function updateNote() {
       `<button class="btn primary sm" data-act="clear-filters">${t('resetFilters')}</button>${state.f.q ? `<button class="btn sm" data-act="clear-search">${t('clearSearch')}</button>` : ''}`;
     note.hidden = false; return;
   }
-  if (!inView) {
+  if (!inView && !(typeof tourState !== 'undefined' && tourState.playing)) {
     const n = nearestCard(), name = n && (hidesTitle() ? t('aHiddenCard') : n.title);
     const dir = n && n._u[state.view.mode] < (state.view.u0 + state.view.u1) / 2 ? t('earlier') : t('later');
     note.innerHTML = `${picto('footprint')}<h2>${t('quietH')}</h2><p>${t('quietP', { n: filtered.length })}${n ? ' ' + t('nearest', { x: `<b>${esc(name)}</b>`, dir }) : ''}</p>` +
@@ -249,7 +252,7 @@ function tickCandidates(ya, yb) {
   const a = Math.max(ya, -10000), b = Math.min(yb, NOW);
   if (b > a) for (const s of [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000]) {
     if ((b - a) / s > 400) continue;
-    for (let y = Math.ceil(a / s) * s; y <= b; y += s) out.push({ y, label: y === 0 ? BCE() + ' | ' + CE() : fmtCal(y), w: Math.log10(s) + (y % (s * 10) === 0 ? .2 : 0) });
+    for (let y = Math.ceil(a / s) * s; y <= b; y += s) out.push({ y, label: y === 0 && !isHE() ? BCE() + ' | ' + CE() : fmtCal(y), w: Math.log10(s) + (y % (s * 10) === 0 ? .2 : 0) });
   }
   return out;
 }
@@ -333,7 +336,7 @@ let miniKey = '';
 function drawMini() {
   if (!MINI.w) return; const c = mx, w = MINI.w, h = MINI.h;
   const band = h - 28, rows = GEO.rows.length ? GEO.rows.map(r => r.key) : DOMAINS.map(d => d.key), rh = band / rows.length, idx = new Map(rows.map((k, i) => [k, i]));
-  const key = [w, h, rows.join(), filterGen, COL.ink, LANG, mini.width].join('|');
+  const key = [w, h, rows.join(), filterGen, COL.ink, LANG, state.cal, mini.width].join('|');
   if (key !== miniKey || miniLayer.width !== mini.width) {
     miniKey = key; miniLayer.width = mini.width; miniLayer.height = mini.height;
     const L = mlx; L.setTransform(mini.width / w, 0, 0, mini.height / h, 0, 0); L.clearRect(0, 0, w, h);
@@ -346,7 +349,7 @@ function drawMini() {
     L.fillStyle = COL['ink-3']; L.font = `500 12px ${FONT}`; L.textBaseline = 'alphabetic';
     let last = -99;
   [[NOW - 13.8e9, dec('13.8') + ' Ga'], [NOW - 1e9, '1 Ga'], [NOW - 1e8, '100 Ma'], [NOW - 1e7, '10 Ma'], [NOW - 1e6, '1 Ma'], [NOW - 1e5, '100 ka'],
-   [NOW - 1e4, '10 ka'], [1000, '1000 ' + CE()], [1900, '1900 ' + CE()], [NOW, t('today')]].forEach(([y, t], i, all) => {
+   [NOW - 1e4, '10 ka'], [1000, fmtCal(1000)], [1900, fmtCal(1900)], [NOW, t('today')]].forEach(([y, t], i, all) => {
     const x = mxOf(y), tw = L.measureText(t).width, lx = i === 0 ? x : i === all.length - 1 ? x - tw : x - tw / 2;
     if (lx < last + 10) return; last = lx + tw; L.fillText(t, lx, h - 6);
   });

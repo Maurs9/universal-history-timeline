@@ -2749,7 +2749,7 @@
    },
    {
     "id": "covid-19",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Jenner's principle of vaccination underlies the rapid COVID-19 vaccines.",
     "note_ro": "Principiul vaccinării, descoperit de Jenner, stă la baza vaccinurilor rapide anti-COVID-19."
    },
@@ -3153,7 +3153,7 @@
     "short": "Revoluția Rusă",
     "summary": "Războiul, foametea și grevele îl răstoarnă pe țarul Nicolae al II-lea în februarie 1917. În octombrie, bolșevicii conduși de Lenin preiau puterea la Petrograd, iar apoi izbucnește un război civil.",
     "clue": "Două schimbări de regim într-un singur an la Petrograd: mai întâi cade țarul, apoi bolșevicii preiau puterea.",
-    "significance": "A creat Uniunea Sovietică, primul stat comunist, care a modelat secolul XX, de la al Doilea Război Mondial la Războiul Rece și la revoluțiile din 1989.",
+    "significance": "A creat Uniunea Sovietică, primul stat comunist, care a modelat secolul al XX-lea, de la al Doilea Război Mondial la Războiul Rece și la revoluțiile din 1989.",
     "label": "1917",
     "tags": [
      "revoluție",
@@ -3547,7 +3547,7 @@
     "short": "Opera din Sydney",
     "summary": "Clădirea proiectată de Jørn Utzon pe Bennelong Point, în portul Sydney, cu „vele” în formă de scoici întrepătrunse, este inaugurată după 14 ani de construcție și numeroase probleme inginerești.",
     "clue": "Construcția „velelor” de beton ale unui arhitect danez, pe un promontoriu din port, durează 14 ani.",
-    "significance": "Una dintre cele mai recognoscibile clădiri ale secolului XX, arată cum o singură clădire poate deveni simbolul unui oraș și al unei țări.",
+    "significance": "Una dintre cele mai recognoscibile clădiri ale secolului al XX-lea, arată cum o singură clădire poate deveni simbolul unui oraș și al unei țări.",
     "label": "1973",
     "tags": [
      "arhitectură",
@@ -4504,7 +4504,7 @@
     "label": "1910–1920",
     "summary": "O revoltă împotriva îndelungatei guvernări a lui Porfirio Díaz se transformă într-un deceniu de război civil. Armate țărănești conduse de lideri precum Emiliano Zapata și Pancho Villa luptă pentru pământ, iar Constituția din 1917 promite reformă agrară, drepturi pentru muncitori și școală laică.",
     "clue": "Strigătul „pământ și libertate” al lui Zapata și călăreții din nord ai lui Villa ajută la răsturnarea unui dictator îmbătrânit și duc la o constituție în 1917.",
-    "significance": "Numită adesea prima mare revoluție socială a secolului XX, a costat în jur de un milion de vieți, majoritatea civili. Constituția din 1917 este și azi în vigoare, iar partidul născut din revoluție a guvernat Mexicul până în 2000.",
+    "significance": "Numită adesea prima mare revoluție socială a secolului al XX-lea, a costat în jur de un milion de vieți, majoritatea civili. Constituția din 1917 este și azi în vigoare, iar partidul născut din revoluție a guvernat Mexicul până în 2000.",
     "tags": [
      "revoluție",
      "reformă agrară",
@@ -5760,7 +5760,7 @@
     "title": "Adam Smith – „Avuția națiunilor”",
     "short": "Avuția națiunilor",
     "label": "9 martie 1776",
-    "summary": "Filosoful scoțian Adam Smith susține că bogăția unei națiuni stă în munca și productivitatea ei, nu în aurul tezaurizat, și că diviziunea muncii și schimbul liber, călăuzite de interesul propriu, sporesc prosperitatea. El critică mercantilismul și monopolurile privilegiate.",
+    "summary": "Filozoful scoțian Adam Smith susține că bogăția unei națiuni stă în munca și productivitatea ei, nu în aurul tezaurizat, și că diviziunea muncii și schimbul liber, călăuzite de interesul propriu, sporesc prosperitatea. El critică mercantilismul și monopolurile privilegiate.",
     "clue": "Un profesor scoțian descrie zece muncitori care, împărțind munca în circa 18 operații, pot face aproximativ 48.000 de ace cu gămălie pe zi.",
     "significance": "A întemeiat economia politică clasică și a devenit un text-cheie pentru liberul schimb și capitalismul de piață; imaginea sa a „mâinii invizibile” este încă dezbătută. Smith a avertizat și împotriva înțelegerilor dintre negustori și a efectului amorțitor al muncii repetitive fără sfârșit.",
     "tags": [
@@ -5802,7 +5802,7 @@
    "J. Robert Oppenheimer",
    "New Mexico"
   ],
-  "summary": "At 5:29 a.m. in the New Mexico desert, Manhattan Project scientists led by J. Robert Oppenheimer detonate a plutonium implosion device, the 'Gadget'. Its blast, equal to about 25,000 tonnes of TNT by a recent reanalysis, proves the design dropped on Nagasaki on 9 August.",
+  "summary": "At 5:29 a.m. in the New Mexico desert, Manhattan Project scientists led by J. Robert Oppenheimer detonate a plutonium implosion device, the 'Gadget'. Its blast, equal to about 25,000 tonnes of TNT by a Los Alamos reanalysis, proves the design dropped on Nagasaki on 9 August.",
   "clue": "Before dawn in the Jornada del Muerto desert, a plutonium device nicknamed 'the Gadget' turns the sand to green glass.",
   "significance": "It opened the nuclear age: within weeks atomic bombs destroyed Hiroshima and Nagasaki, and a nuclear arms race followed. Fallout drifted over nearby communities, who were neither warned nor evacuated.",
   "connections": [
@@ -5848,7 +5848,7 @@
     "title": "Trinity, primul test al bombei atomice",
     "short": "Testul Trinity",
     "label": "16 iulie 1945",
-    "summary": "La 5:29 dimineața, în deșertul din New Mexico, oamenii de știință ai Proiectului Manhattan conduși de J. Robert Oppenheimer detonează un dispozitiv cu plutoniu prin implozie, „Gadget”. Explozia, echivalentă, potrivit unei reanalize recente, cu circa 25.000 de tone de TNT, confirmă proiectul bombei lansate asupra orașului Nagasaki pe 9 august.",
+    "summary": "La 5:29 dimineața, în deșertul din New Mexico, oamenii de știință ai Proiectului Manhattan conduși de J. Robert Oppenheimer detonează un dispozitiv cu plutoniu prin implozie, „Gadget”. Explozia, echivalentă, potrivit unei reanalize Los Alamos, cu circa 25.000 de tone de TNT, confirmă proiectul bombei lansate asupra orașului Nagasaki pe 9 august.",
     "clue": "Înainte de zori, în deșertul Jornada del Muerto, un dispozitiv cu plutoniu poreclit „Gadget” transformă nisipul în sticlă verde.",
     "significance": "A deschis era nucleară: în câteva săptămâni, bombele atomice au distrus Hiroshima și Nagasaki, iar apoi a urmat cursa înarmărilor nucleare. Precipitațiile radioactive s-au abătut asupra comunităților din apropiere, care nu au fost nici avertizate, nici evacuate.",
     "tags": [
@@ -7013,7 +7013,7 @@
    },
    {
     "id": "transistor",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Bulb experiments led to vacuum tubes, the electronics transistors later replaced",
     "note_ro": "Experimentele cu becuri au dus la tuburile electronice, înlocuite apoi de tranzistori"
    }
@@ -9960,13 +9960,13 @@
    },
    {
     "id": "alexnet",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Later AI learned from data instead of following hand-written rules.",
     "note_ro": "IA de mai târziu a învățat din date, nu din reguli scrise de oameni."
    },
    {
     "id": "alphago",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Go, far too vast for brute force, became the next challenge.",
     "note_ro": "Go-ul, mult prea vast pentru forța brută, a devenit următoarea provocare."
    }
@@ -10662,7 +10662,7 @@
   "connections": [
    {
     "id": "great-game",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "Anglo-Russian rivalry had turned Persia into a sphere of British and Russian interests.",
     "note_ro": "Rivalitatea anglo-rusă transformase Persia într-o zonă de interese britanice și rusești."
    },
@@ -10796,7 +10796,7 @@
     "title": "China lansează Inițiativa Centura și Drumul",
     "short": "Centura și Drumul",
     "label": "2013",
-    "summary": "În septembrie 2013, la Astana, în Kazahstan, Xi Jinping propune o „Centură economică a Drumului Mătăsii” pe uscat, iar în octombrie, la Jakarta, un „Drum al Mătăsii maritim al secolului XXI”. În deceniul următor, China finanțează căi ferate, porturi, conducte și centrale în Asia, Africa și Europa; circa 150 de țări semnează acorduri de cooperare, iar cheltuielile sunt estimate la aproximativ o mie de miliarde de dolari.",
+    "summary": "În septembrie 2013, la Astana, în Kazahstan, Xi Jinping propune o „Centură economică a Drumului Mătăsii” pe uscat, iar în octombrie, la Jakarta, un „Drum al Mătăsii maritim al secolului al XXI-lea”. În deceniul următor, China finanțează căi ferate, porturi, conducte și centrale în Asia, Africa și Europa; circa 150 de țări semnează acorduri de cooperare, iar cheltuielile sunt estimate la aproximativ o mie de miliarde de dolari.",
     "clue": "Un lider chinez, vorbind în Kazahstan, reînvie un nume comercial străvechi pentru o rețea modernă de trenuri, porturi și împrumuturi.",
     "significance": "Este cel mai mare program de infrastructură peste hotare al secolului și leagă multe economii mai strâns de China. Criticii invocă datoriile și termocentralele pe cărbune, ca în cazul portului Hambantota din Sri Lanka, concesionat unei firme chineze în 2017, iar susținătorii, drumurile, căile ferate și energia de care era mare nevoie.",
     "tags": [
