@@ -1,0 +1,11 @@
+{
+  "name": "universal-history-timeline",
+  "private": true,
+  "description": "Only the browser tests need this: the app itself has no dependencies.",
+  "scripts": {
+    "test": "node build.mjs --check && for f in test/*.mjs; do echo \"== $f\"; node \"$f\" || exit 1; done"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
