@@ -5711,8 +5711,8 @@
    {
     "id": "giza",
     "rel": "related",
-    "note": "Kushite kings revived Egyptian-style pyramid building at Meroë.",
-    "note_ro": "Regii kușiți au reluat construirea piramidelor în stil egiptean la Meroe."
+    "note": "Kushite kings revived Egyptian-style pyramid building, and Meroë carried it on.",
+    "note_ro": "Regii kușiți au reluat construirea piramidelor în stil egiptean, continuată apoi la Meroë."
    },
    {
     "id": "aksum",
@@ -5731,6 +5731,11 @@
     "title": "Meroë",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Nubian pyramids",
+    "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
    }
   ],
   "art": "meroe",
@@ -6023,8 +6028,8 @@
    {
     "id": "tenochtitlan",
     "rel": "related",
-    "note": "Contemporary North American cities built around great ceremonial platforms and plazas.",
-    "note_ro": "Orașe nord-americane contemporane, construite în jurul unor mari platforme ceremoniale."
+    "note": "North American cities built around great platforms and plazas; Tenochtitlan was founded as Cahokia declined.",
+    "note_ro": "Orașe nord-americane cu mari platforme și piețe; Tenochtitlan a fost întemeiat când Cahokia era în declin."
    }
   ],
   "sources": [
@@ -6400,7 +6405,7 @@
   ],
   "summary": "Voyagers from East Polynesia, remembered in tradition as coming from Hawaiki in canoes (waka), reach Aotearoa New Zealand, one of the last large lands on Earth to be settled by humans. Radiocarbon dating points to about 1250–1300.",
   "clue": "Polynesian navigators sail double-hulled canoes far to the south-west and find a cool land of giant flightless birds that no human had ever seen.",
-  "significance": "Living in isolation, the settlers developed a distinct Māori culture, language and art, adapted tropical ways of life to a cooler land, and hunted the giant moa to extinction within about two centuries.",
+  "significance": "Living in isolation, the settlers developed a distinct Māori culture, language and art, adapted tropical ways of life to a cooler land, and hunted the giant moa to extinction within about 150 years.",
   "connections": [
    {
     "id": "lapita",
@@ -6423,8 +6428,8 @@
    {
     "id": "megafauna-australia",
     "rel": "related",
-    "note": "Māori hunted the giant moa to extinction within two centuries, one of the clearest cases of people wiping out large animals.",
-    "note_ro": "Maorii au vânat moa uriașe până la dispariție în două secole, unul dintre cele mai clare cazuri în care oamenii au distrus animale mari."
+    "note": "Māori hunted the giant moa to extinction within about 150 years, one of the clearest cases of people wiping out large animals.",
+    "note_ro": "Maorii au vânat moa uriașe până la dispariție în circa 150 de ani, unul dintre cele mai clare cazuri în care oamenii au distrus animale mari."
    }
   ],
   "sources": [
@@ -6437,6 +6442,11 @@
     "publisher": "PNAS (Wilmshurst et al., 2011)",
     "title": "High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Moa",
+    "url": "https://en.wikipedia.org/wiki/Moa"
    }
   ],
   "art": "koru",
@@ -6446,7 +6456,7 @@
     "short": "Sosirea maorilor",
     "summary": "Navigatori din Polinezia de Est, amintiți în tradiție ca venind din Hawaiki cu pirogi (waka), ajung în Aotearoa – Noua Zeelandă, unul dintre ultimele ținuturi mari de pe Pământ populate de oameni. Datarea cu radiocarbon indică perioada de circa 1250–1300.",
     "clue": "Navigatori polinezieni conduc pirogi cu două corpuri departe spre sud-vest și găsesc un ținut răcoros, cu păsări uriașe care nu zboară, pe care niciun om nu-l mai văzuse.",
-    "significance": "Trăind izolați, coloniștii au dezvoltat o cultură, o limbă și o artă maori distincte, și-au adaptat modul de viață tropical la un ținut mai rece și au vânat pasărea uriașă moa până la dispariție în circa două secole.",
+    "significance": "Trăind izolați, coloniștii au dezvoltat o cultură, o limbă și o artă maori distincte, și-au adaptat modul de viață tropical la un ținut mai rece și au vânat pasărea uriașă moa până la dispariție în circa 150 de ani.",
     "label": "c. 1250–1300",
     "tags": [
      "migrație",
@@ -6496,8 +6506,8 @@
    {
     "id": "control-of-fire",
     "rel": "related",
-    "note": "Homo erectus, probably the first fire user, is the Dmanisi species.",
-    "note_ro": "Homo erectus, probabil primul care a folosit focul, este specia de la Dmanisi."
+    "note": "The Dmanisi fossils are usually classed as Homo erectus, probably the first fire user.",
+    "note_ro": "Fosilele de la Dmanisi sunt atribuite de obicei lui Homo erectus, probabil primul care a folosit focul."
    },
    {
     "id": "homo-floresiensis",
