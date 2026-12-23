@@ -1366,11 +1366,11 @@
    "rows": [
     {
      "label": "Deaths",
-     "n": 7,
-     "maybe": 1.5
+     "n": 6,
+     "maybe": 2.5
     }
    ],
-   "note": "Estimates range from about 70 to 85 million, most of them civilians."
+   "note": "Estimates range from about 60 to 85 million, most of them civilians."
   },
   "i18n": {
    "ro": {
@@ -1387,7 +1387,7 @@
     ],
     "count": {
      "unit": "Fiecare figură = 10 milioane de oameni",
-     "note": "Estimările variază între aproximativ 70 și 85 de milioane, majoritatea civili.",
+     "note": "Estimările variază între aproximativ 60 și 85 de milioane, majoritatea civili.",
      "rows": [
       "Decese"
      ]
@@ -1559,7 +1559,7 @@
   ],
   "summary": "Charles David Keeling starts continuous CO₂ measurements at Mauna Loa, Hawaii, revealing both a seasonal 'breathing' and a relentless upward trend.",
   "clue": "Continuous air samples from a Hawaiian volcano reveal a rising, sawtooth line.",
-  "significance": "The first unambiguous evidence that humans are increasing atmospheric CO₂, the backbone of modern climate science and policy.",
+  "significance": "The first clear evidence that atmospheric CO₂ is rising fast; by the 1970s the rise was firmly tied to human emissions. A backbone of modern climate science and policy.",
   "connections": [
    {
     "id": "paris-agreement",
@@ -1613,7 +1613,7 @@
     "short": "Curba Keeling",
     "summary": "Charles David Keeling începe măsurători continue ale concentrației de CO₂ la Mauna Loa, în Hawaii; acestea dezvăluie atât o „respirație” sezonieră, cât și o tendință neîntreruptă de creștere.",
     "clue": "Probe de aer prelevate continuu pe un vulcan din Hawaii dezvăluie o linie ascendentă, în dinți de ferăstrău.",
-    "significance": "Prima dovadă neechivocă a faptului că oamenii măresc concentrația de CO₂ din atmosferă; stă la baza științei și a politicilor climatice moderne.",
+    "significance": "Prima dovadă clară că nivelul de CO₂ din atmosferă crește rapid; în anii 1970, creșterea era deja legată ferm de emisiile umane. Un fundament al științei și al politicilor climatice moderne.",
     "label": "1958",
     "tags": [
      "climă",
@@ -1657,7 +1657,7 @@
   ],
   "summary": "Neil Armstrong and Buzz Aldrin land in the Sea of Tranquility while Michael Collins orbits above; some 600 million people watch on television.",
   "clue": "Two astronauts walk in the Sea of Tranquility while a third circles overhead.",
-  "significance": "The first time humans stood on another world. It closed the Cold War space race and produced the Earthrise-era view of a small, fragile planet.",
+  "significance": "The first time humans stood on another world. It won the Cold War race to the Moon and produced the Earthrise-era view of a small, fragile planet.",
   "connections": [
    {
     "id": "jwst",
@@ -1668,8 +1668,8 @@
    {
     "id": "microprocessor",
     "rel": "related",
-    "note": "Apollo's appetite for compact integrated circuits drove the chip miniaturisation behind microprocessors.",
-    "note_ro": "Cererea Apollo de circuite integrate compacte a stimulat miniaturizarea care a dus la microprocesor."
+    "note": "Apollo was the biggest early buyer of integrated circuits, helping chips mature towards the microprocessor.",
+    "note_ro": "Programul Apollo a fost cel mai mare cumpărător timpuriu de circuite integrate, ajutând cipurile să se maturizeze pe drumul spre microprocesor."
    }
   ],
   "sources": [
@@ -1707,7 +1707,7 @@
     "short": "Apollo 11",
     "summary": "Neil Armstrong și Buzz Aldrin aselenizează în Marea Liniștii, în timp ce Michael Collins rămâne pe orbită deasupra lor; aproximativ 600 de milioane de oameni privesc la televizor.",
     "clue": "Doi astronauți pășesc în Marea Liniștii, în timp ce un al treilea rămâne pe orbită deasupra lor.",
-    "significance": "Prima dată când oamenii au pășit pe o altă lume. A încheiat cursa spațială a Războiului Rece și ține de epoca în care fotografia „Earthrise” a impus imaginea unei planete mici și fragile.",
+    "significance": "Prima dată când oamenii au pășit pe o altă lume. A câștigat cursa spre Lună din timpul Războiului Rece și ține de epoca în care fotografia „Earthrise” a impus imaginea unei planete mici și fragile.",
     "label": "20 iulie 1969",
     "tags": [
      "spațiu",
@@ -1796,7 +1796,7 @@
   "date": {
    "year": 1989
   },
-  "label": "16–27 December 1989",
+  "label": "16–25 December 1989",
   "domains": [
    "wars"
   ],
@@ -1836,7 +1836,7 @@
     "summary": "Protestele de la Timișoara se extind la București. Nicolae Ceaușescu fuge pe 22 decembrie și este executat pe 25; o mare parte a revoltei este transmisă în direct la televizor.",
     "clue": "Proteste începute la Timișoara pun capăt unei dictaturi în zece zile, iar evenimentele sunt transmise în mare parte în direct la televizor.",
     "significance": "Singura dintre revoluțiile din 1989 în care un regim comunist a fost răsturnat prin violență, cu peste o mie de morți. A deschis drumul României spre democrație și spre aderarea la NATO (2004) și la UE (2007).",
-    "label": "16–27 decembrie 1989",
+    "label": "16–25 decembrie 1989",
     "tags": [
      "revoluție",
      "1989",
@@ -1949,7 +1949,7 @@
   ],
   "summary": "Nearly every nation agrees to hold global warming well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C.",
   "clue": "Nearly every nation signs on to keep warming 'well below 2 °C'.",
-  "significance": "The first near-universal climate treaty, built on national pledges reviewed every five years. Its targets are now the yardstick for climate policy, although the United States left the agreement again in January 2026.",
+  "significance": "The first climate treaty under which nearly all countries, rich and poor, make their own national pledges, renewed every five years. Its targets are now the yardstick for climate policy, although the United States left the agreement again in January 2026.",
   "connections": [],
   "sources": [
    {
@@ -1975,7 +1975,7 @@
     "short": "Acordul de la Paris",
     "summary": "Aproape toate statele lumii convin să mențină încălzirea globală mult sub 2 °C față de nivelul preindustrial și să depună eforturi pentru a o limita la 1,5 °C.",
     "clue": "Aproape toate statele semnează angajamentul de a menține încălzirea „mult sub 2 °C”.",
-    "significance": "Primul tratat aproape universal privind clima, bazat pe angajamente naționale revizuite la fiecare cinci ani. Obiectivele sale sunt acum etalonul politicilor climatice, deși Statele Unite au ieșit din nou din acord în ianuarie 2026.",
+    "significance": "Primul tratat climatic în care aproape toate statele, bogate și sărace, își asumă propriile angajamente naționale, reînnoite la fiecare cinci ani. Obiectivele sale sunt acum etalonul politicilor climatice, deși Statele Unite au ieșit din nou din acord în ianuarie 2026.",
     "label": "12 decembrie 2015",
     "tags": [
      "climă",
