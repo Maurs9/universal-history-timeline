@@ -69,7 +69,7 @@
  },
  {
   "id": "neacsu-letter",
-  "title": "Neacșu's Letter: oldest surviving Romanian text",
+  "title": "Neacșu's Letter: oldest dated Romanian text",
   "short": "Neacșu's Letter",
   "icon": "✉️",
   "date": {
@@ -93,7 +93,7 @@
   ],
   "summary": "Neacșu, a merchant of Câmpulung, warns the mayor of Brașov of Ottoman troop movements in a letter written in Romanian with Cyrillic letters.",
   "clue": "A merchant from Câmpulung warns Brașov about Ottoman troops, in his own vernacular.",
-  "significance": "The oldest surviving document written in Romanian, a Latin-derived language then written in Cyrillic. It anchors the written history of the language.",
+  "significance": "The oldest surviving precisely dated document in Romanian, a Latin-derived language then written in Cyrillic. The Hurmuzaki Psalter, dated by its paper to about 1491–1504, may be older. It anchors the written history of the language.",
   "connections": [],
   "sources": [
    {
@@ -110,11 +110,11 @@
   "art": "letter",
   "i18n": {
    "ro": {
-    "title": "Scrisoarea lui Neacșu: cel mai vechi text românesc păstrat",
+    "title": "Scrisoarea lui Neacșu: cel mai vechi text românesc datat",
     "short": "Neacșu din Câmpulung",
     "summary": "Neacșu, negustor din Câmpulung, îl avertizează pe judele Brașovului asupra mișcărilor trupelor otomane, într-o scrisoare redactată în limba română, cu litere chirilice.",
     "clue": "Un negustor din Câmpulung avertizează Brașovul despre trupele otomane, în graiul său de zi cu zi.",
-    "significance": "Cel mai vechi document păstrat redactat în limba română, o limbă de origine latină scrisă pe atunci cu alfabet chirilic. Este punctul de reper al istoriei scrise a limbii.",
+    "significance": "Cel mai vechi document păstrat în limba română care poate fi datat cu precizie, într-o limbă de origine latină scrisă pe atunci cu alfabet chirilic. Psaltirea Hurmuzaki, datată după hârtie în intervalul 1491–1504, ar putea fi mai veche. Este punctul de reper al istoriei scrise a limbii.",
     "label": "1521",
     "tags": [
      "limba română",
