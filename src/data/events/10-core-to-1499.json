@@ -5045,8 +5045,8 @@
    {
     "id": "maya-classic",
     "rel": "related",
-    "note": "Teotihuacan meddled in Maya politics, installing a king at Tikal in 378.",
-    "note_ro": "Teotihuacanul s-a amestecat în politica mayașă, instalând un rege la Tikal în 378."
+    "note": "Teotihuacan meddled in Maya politics, backing a new ruling line at Tikal from 378.",
+    "note_ro": "Teotihuacanul s-a amestecat în politica mayașă, sprijinind din 378 o nouă dinastie la Tikal."
    }
   ],
   "sources": [
@@ -5059,6 +5059,11 @@
     "publisher": "Wikipedia",
     "title": "Teotihuacan",
     "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Tikal",
+    "url": "https://en.wikipedia.org/wiki/Tikal"
    }
   ],
   "i18n": {
@@ -5129,6 +5134,11 @@
     "publisher": "Wikipedia",
     "title": "Ezana of Axum",
     "url": "https://en.wikipedia.org/wiki/Ezana_of_Axum"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Kingdom of Aksum",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
    }
   ],
   "i18n": {
