@@ -2878,8 +2878,8 @@
    {
     "id": "copernicus",
     "rel": "led_to",
-    "note": "Print gave Copernicus accurate astronomical tables and a wide readership.",
-    "note_ro": "Tiparul i-a oferit lui Copernic tabele astronomice exacte și cititori numeroși."
+    "note": "Print put astronomical tables in Copernicus’s hands and gave him a wide readership.",
+    "note_ro": "Tiparul i-a pus lui Copernic la îndemână tabele astronomice și i-a adus cititori numeroși."
    }
   ],
   "sources": [
@@ -2892,6 +2892,11 @@
     "publisher": "Wikipedia",
     "title": "Gutenberg Bible",
     "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Printing press",
+    "url": "https://en.wikipedia.org/wiki/Printing_press"
    }
   ],
   "art": "press",
@@ -3223,7 +3228,7 @@
    },
    {
     "publisher": "cIMeC (Romanian Ministry of Culture museum guide)",
-    "title": "Suceviţa Monastery",
+    "title": "Sucevița Monastery",
     "url": "https://ghidulmuzeelor.cimec.ro/idEN.asp?k=582"
    }
   ],
