@@ -8547,7 +8547,7 @@
   ],
   "summary": "Models suggest the first stars, made only of hydrogen and helium, were often tens to hundreds of times the Sun's mass and burned out within a few million years. Their explosions, probably within a few hundred million years of the Big Bang, scattered freshly made carbon, oxygen, silicon and iron into space.",
   "clue": "Giant stars of pure hydrogen and helium live fast, die young and blast the first 'metals' into the gas around them.",
-  "significance": "Each blast seeded later generations of stars and planets with heavier elements, starting the chemical enrichment that made rocky worlds and life possible. No first-generation star has been seen directly; the timing rests on simulations and on the chemical fingerprints of very old, metal-poor stars in our galaxy.",
+  "significance": "Each blast seeded later generations of stars and planets with heavier elements, starting the chemical enrichment that made rocky worlds and life possible. No first-generation star has been confirmed by direct observation (a few distant candidates have been reported); the timing rests on simulations and on the chemical fingerprints of very old, metal-poor stars in our galaxy.",
   "connections": [
    {
     "id": "big-bang",
@@ -8605,7 +8605,7 @@
     "label": "acum c. 13,5 miliarde de ani (estimare bazată pe modele)",
     "summary": "Modelele arată că primele stele, alcătuite doar din hidrogen și heliu, aveau adesea de zeci sau sute de ori masa Soarelui și se stingeau în câteva milioane de ani. Exploziile lor, probabil la câteva sute de milioane de ani după Big Bang, au împrăștiat în spațiu carbon, oxigen, siliciu și fier proaspăt formate.",
     "clue": "Stele uriașe, făcute numai din hidrogen și heliu, trăiesc repede, mor tinere și aruncă primele „metale” în gazul din jur.",
-    "significance": "Fiecare explozie a îmbogățit generațiile următoare de stele și planete cu elemente mai grele, pornind evoluția chimică ce a făcut posibile lumile stâncoase și viața. Nicio stea din prima generație nu a fost observată direct; datarea se sprijină pe simulări și pe amprenta chimică a unor stele foarte vechi și sărace în metale din galaxia noastră.",
+    "significance": "Fiecare explozie a îmbogățit generațiile următoare de stele și planete cu elemente mai grele, pornind evoluția chimică ce a făcut posibile lumile stâncoase și viața. Nicio stea din prima generație nu a fost confirmată prin observație directă (au fost raportați câțiva candidați îndepărtați); datarea se sprijină pe simulări și pe amprenta chimică a unor stele foarte vechi și sărace în metale din galaxia noastră.",
     "tags": [
      "supernove",
      "stele din Populația III",
@@ -8687,6 +8687,11 @@
     "title": "Sogdiana",
     "publisher": "World History Encyclopedia",
     "url": "https://www.worldhistory.org/sogdiana/"
+   },
+   {
+    "publisher": "Smithsonian National Museum of Asian Art (The Sogdians)",
+    "title": "Ancient Letters",
+    "url": "https://sogdians.si.edu/ancient-letters/"
    }
   ],
   "art": "silk-bale",
