@@ -2989,6 +2989,11 @@
     "publisher": "Wikipedia",
     "title": "Columbian exchange",
     "url": "https://en.wikipedia.org/wiki/Columbian_exchange"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Christopher Columbus",
+    "url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
    }
   ],
   "art": "caravel",
@@ -3039,7 +3044,7 @@
    "temples",
    "Hindu cosmology"
   ],
-  "summary": "Under King Suryavarman II the Khmer build a vast temple-mountain modelled on Mount Meru, wrapped in kilometres of carved bas-reliefs.",
+  "summary": "Under King Suryavarman II the Khmer build a vast temple-mountain modelled on Mount Meru, wrapped in hundreds of metres of carved bas-reliefs.",
   "clue": "A Khmer king builds a temple-mountain modelled on Mount Meru, surrounded by a moat like a cosmic ocean.",
   "significance": "The largest religious monument on Earth shows how Khmer engineering and water management sustained one of the great medieval cities; it later shifted from Hindu to Buddhist use and became Cambodia's national symbol.",
   "connections": [
@@ -3067,7 +3072,7 @@
    "ro": {
     "title": "Construirea templului Angkor Wat",
     "short": "Angkor Wat",
-    "summary": "Sub domnia regelui Suryavarman al II-lea, khmerii construiesc un vast templu-munte după modelul muntelui Meru, înconjurat de kilometri de basoreliefuri sculptate.",
+    "summary": "Sub domnia regelui Suryavarman al II-lea, khmerii construiesc un vast templu-munte după modelul muntelui Meru, înconjurat de sute de metri de basoreliefuri sculptate.",
     "clue": "Un rege khmer construiește un templu-munte după modelul muntelui Meru, înconjurat de un șanț cu apă asemenea unui ocean cosmic.",
     "significance": "Cel mai mare monument religios de pe Pământ arată cum ingineria khmerilor și sistemul lor de gestionare a apei au susținut unul dintre marile orașe medievale; ulterior a trecut de la cultul hindus la cel budist și a devenit simbolul național al Cambodgiei.",
     "label": "c. 1113–1150",
@@ -3163,9 +3168,9 @@
    "year": 1487
   },
   "end": {
-   "year": 1583
+   "year": 1601
   },
-  "label": "c. 1487–1583 (exterior frescoes mostly 1530s–1540s)",
+  "label": "c. 1487–1601 (exterior frescoes mostly 1530s–1540s)",
   "domains": [
    "art",
    "philosophy"
@@ -3215,6 +3220,11 @@
     "publisher": "Wikipedia",
     "title": "Painted churches of northern Moldavia",
     "url": "https://en.wikipedia.org/wiki/Painted_churches_of_northern_Moldavia"
+   },
+   {
+    "publisher": "cIMeC (Romanian Ministry of Culture museum guide)",
+    "title": "Suceviţa Monastery",
+    "url": "https://ghidulmuzeelor.cimec.ro/idEN.asp?k=582"
    }
   ],
   "art": "monastery",
@@ -3225,7 +3235,7 @@
     "summary": "Biserici din nordul Moldovei, printre care Voroneț, Humor și Sucevița, sunt pictate în interior și în exterior cu fresce în stil bizantin, inclusiv celebrul „albastru de Voroneț”.",
     "clue": "Biserici moldovenești au fresce pe zidurile exterioare; una este celebră pentru o nuanță de albastru care îi poartă numele.",
     "significance": "O sinteză unică între arta bizantină și tradiția locală, care îi învăța pe credincioși Scripturile sub cerul liber și afirma identitatea Moldovei în fața presiunii otomane.",
-    "label": "c. 1487–1583 (frescele exterioare mai ales în anii 1530–1540)",
+    "label": "c. 1487–1601 (frescele exterioare mai ales în anii 1530–1540)",
     "tags": [
      "Moldova",
      "Ștefan cel Mare",
@@ -3549,8 +3559,8 @@
    "Triassic",
    "dinosaurs"
   ],
-  "summary": "Small, fast, two-legged dinosaurs such as Eoraptor and Herrerasaurus appear in rocks of the Late Triassic, notably in Argentina's Ischigualasto valley and in southern Brazil.",
-  "clue": "Small two-legged hunters appear in the Triassic rocks of Argentina's 'Valley of the Moon'.",
+  "summary": "Early two-legged dinosaurs, from small Eoraptor to the much larger hunter Herrerasaurus, appear in rocks of the Late Triassic, notably in Argentina's Ischigualasto valley and in southern Brazil.",
+  "clue": "Two-legged newcomers appear in the Triassic rocks of Argentina's 'Valley of the Moon'.",
   "significance": "After the Great Dying, dinosaurs began as one group among many. After another mass extinction about 201 million years ago they dominated life on land until 66 million years ago. Birds are their living descendants.",
   "connections": [
    {
@@ -3587,8 +3597,8 @@
    "ro": {
     "title": "Primii dinozauri",
     "short": "Primii dinozauri",
-    "summary": "Dinozauri mici, rapizi și bipezi, precum Eoraptor și Herrerasaurus, apar în rocile Triasicului târziu, mai ales în valea Ischigualasto din Argentina și în sudul Braziliei.",
-    "clue": "Mici vânători bipezi apar în rocile triasice din „Valea Lunii”, în Argentina.",
+    "summary": "Primii dinozauri bipezi, de la micul Eoraptor până la mult mai marele prădător Herrerasaurus, apar în rocile Triasicului târziu, mai ales în valea Ischigualasto din Argentina și în sudul Braziliei.",
+    "clue": "Niște nou-veniți bipezi apar în rocile triasice din „Valea Lunii”, în Argentina.",
     "significance": "După Marea Extincție, dinozaurii au fost la început un grup printre multe altele. După o altă extincție în masă, acum circa 201 milioane de ani, au dominat viața pe uscat până acum 66 de milioane de ani. Păsările sunt descendenții lor de astăzi.",
     "label": "c. 231 de milioane de ani în urmă",
     "tags": [
