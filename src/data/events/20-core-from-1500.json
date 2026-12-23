@@ -1030,8 +1030,8 @@
    {
     "id": "insulin",
     "rel": "related",
-    "note": "Wartime occupation of Bucharest interrupted Paulescu's research on pancreatic extract.",
-    "note_ro": "Ocupația Bucureștiului în război a întrerupt cercetările lui Paulescu asupra extractului pancreatic."
+    "note": "The war interrupted Paulescu's research on pancreatic extract.",
+    "note_ro": "Războiul a întrerupt cercetările lui Paulescu asupra extractului pancreatic."
    }
   ],
   "sources": [
