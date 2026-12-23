@@ -4017,15 +4017,15 @@
    "settlement",
    "wall paintings"
   ],
-  "summary": "A large Neolithic town on the Konya Plain of Anatolia. Thousands of people lived in mud-brick houses packed so tightly that they entered through the roofs, and decorated their walls with paintings and reliefs.",
+  "summary": "A large Neolithic town on the Konya Plain of Anatolia. Hundreds, perhaps thousands, of people lived in mud-brick houses packed so tightly that they entered through the roofs, and decorated their walls with paintings and reliefs.",
   "clue": "A town with no streets: neighbours walked across the roofs and climbed down ladders into their homes.",
   "significance": "One of the best-preserved early farming towns, it shows daily life, art and ritual in the first permanent communities.",
   "connections": [
    {
     "id": "neolithic-revolution",
     "rel": "caused_by",
-    "note": "Farming surpluses let thousands live together in this early town.",
-    "note_ro": "Surplusul agricol a permis ca mii de oameni să trăiască împreună în acest oraș timpuriu."
+    "note": "Farming surpluses let many people live together in this early town.",
+    "note_ro": "Surplusul agricol a permis ca mulți oameni să trăiască împreună în acest oraș timpuriu."
    },
    {
     "id": "gobekli-tepe",
@@ -4050,7 +4050,7 @@
    "ro": {
     "title": "Çatalhöyük",
     "short": "Çatalhöyük",
-    "summary": "Un mare oraș neolitic din Câmpia Konya, în Anatolia. Mii de oameni locuiau în case din cărămidă nearsă, înghesuite atât de strâns încât se intra în ele prin acoperiș, și își decorau pereții cu picturi și reliefuri.",
+    "summary": "Un mare oraș neolitic din Câmpia Konya, în Anatolia. Sute, poate mii de oameni locuiau în case din cărămidă nearsă, înghesuite atât de strâns încât se intra în ele prin acoperiș, și își decorau pereții cu picturi și reliefuri.",
     "clue": "Un oraș fără străzi: vecinii mergeau pe acoperișuri și coborau pe scări în casele lor.",
     "significance": "Unul dintre cele mai bine păstrate orașe agricole timpurii, arată viața de zi cu zi, arta și ritualurile primelor comunități permanente.",
     "label": "c. 7100–5950 î.Hr.",
