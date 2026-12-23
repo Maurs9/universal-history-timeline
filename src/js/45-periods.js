@@ -45,7 +45,7 @@ function renderPeriods() {
     }
     const w = x1 - x0, label = w > 46 ? p.tag : '';
     if (b._l !== label) { b.textContent = label; b._l = label; }
-    if (b._lang !== LANG) { b.setAttribute('aria-label', `${p.label}, ${fmtYear(p.start)} – ${fmtYear(p.end)}`); b._lang = LANG; }
+    if (b._lang !== LANG) { b.setAttribute('aria-label', `${p.label.includes(p.tag) ? '' : p.tag + ', '}${p.label}, ${fmtYear(p.start)} – ${fmtYear(p.end)}`); b._lang = LANG; }
     b.style.transform = `translate(${x0.toFixed(1)}px,${(y0 + lane * PLANE).toFixed(1)}px)`;
     b.style.width = w.toFixed(1) + 'px';
     b.classList.toggle('narrow', w < 14);

@@ -61,7 +61,7 @@
       <button data-lang-set="ro" lang="ro" aria-pressed="false" title="Română">RO</button>
     </div>
     <div class="menu-wrap">
-      <button class="btn icon" id="moreBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="moreMenu" aria-label="More options" data-ia="aria-label:moreAria"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4.5" cy="10" r="1.8"/><circle cx="10" cy="10" r="1.8"/><circle cx="15.5" cy="10" r="1.8"/></svg></button>
+      <button class="btn icon" id="moreBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="moreMenu" aria-label="More options" data-ia="aria-label:moreAria"><svg class="ico" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4.5" cy="10" r="1.8"/><circle cx="10" cy="10" r="1.8"/><circle cx="15.5" cy="10" r="1.8"/></svg></button>
       <div class="menu" id="moreMenu" role="menu" hidden>
         <button role="menuitem" data-act="import" data-i="mImport">Load custom JSON…</button>
         <button role="menuitem" data-act="wikidata" data-i="mWikidata">Import from Wikidata…</button>
@@ -138,15 +138,15 @@
         aria-label="Timeline chart with one row per domain. Drag or use arrow keys to move through time; plus and minus zoom; Tab moves between events.">
         <canvas id="bg" aria-hidden="true"></canvas>
         <div class="today" id="today" aria-hidden="true"></div>
-        <div class="periods" id="periods"></div>
         <div class="cards" id="cards"></div>
         <div class="stacks" id="stacks"></div>
+        <div class="periods" id="periods"></div>
         <div class="rowlabels" id="rowLabels" aria-hidden="true"></div>
         <div class="tip" id="tip" hidden></div>
         <div class="note" id="note" hidden></div>
       </section>
-      <section class="index" id="index" aria-label="Chronological list of events" data-ia="aria-label:listAria" hidden></section>
-      <section class="mapview" id="map" aria-label="Map of events" data-ia="aria-label:mapAria" hidden>
+      <section class="index" id="index" tabindex="-1" aria-label="Chronological list of events" data-ia="aria-label:listAria" hidden></section>
+      <section class="mapview" id="map" tabindex="-1" aria-label="Map of events" data-ia="aria-label:mapAria" hidden>
         <div class="map-bar">
           <div class="seg" role="group" aria-label="Region" data-ia="aria-label:regionAria">
             <button data-region="world" aria-pressed="true" data-i="rWorld">World</button>
@@ -173,7 +173,8 @@
       aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="">
       <canvas id="mini" aria-hidden="true"></canvas>
     </div>
-    <footer class="status" id="status" aria-live="polite"></footer>
+    <footer class="status" id="status"></footer>
+    <p class="sr-only" id="liveMatch" role="status"></p>
   </main>
 </div>
 
@@ -186,7 +187,7 @@
 
 <dialog class="modal" id="help" aria-labelledby="helpTitle">
   <header><h2 id="helpTitle" data-i="mHelp">Shortcuts &amp; how it works</h2><button class="btn sm" data-close data-i="close">Close</button></header>
-  <div class="body" data-i="helpBody">
+  <div class="body" data-i="helpBody" tabindex="0">
     <h3>Reading the chart</h3>
     <p>Each row is a domain and each pictogram an event, placed at its moment in time. Hover a pictogram to see its full title and its causes and consequences as threads. Events too close together to show one by one become a tally under the row: one dot per event and a "10" token for every ten. Click a tally to list them or zoom in.</p>
     <h3>Categories, book lenses and learning paths</h3>

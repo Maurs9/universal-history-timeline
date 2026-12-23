@@ -71,7 +71,7 @@ function renderIndex() {
   ixGroups = groups; ixObserver?.disconnect();
   // every era gets its heading at once (so era jumps work); rows arrive in pages as they scroll near, so thousands of imports stay instant
   el.innerHTML = ERAS.filter(er => groups.has(er.key)).map(er =>
-    `<section class="ix-group" id="ix-${er.key}"><h3 class="ix-head">${esc(er.name)} <span>${t('nEvents', { n: groups.get(er.key).length })}</span></h3>` +
+    `<section class="ix-group" id="ix-${er.key}"><h2 class="ix-head">${esc(er.name)} <span>${t('nEvents', { n: groups.get(er.key).length })}</span></h2>` +
     `<ol class="ix-list" data-era="${er.key}" data-n="0"></ol><div class="ix-more" data-era="${er.key}" aria-hidden="true"></div></section>`).join('');
   ixObserver = new IntersectionObserver(entries => entries.forEach(en => { if (en.isIntersecting) ixPage(en.target.dataset.era); }), { root: el, rootMargin: '900px 0px' });
   $$('.ix-more', el).forEach(m => ixObserver.observe(m));
@@ -131,6 +131,16 @@ function renderChrome() {
   $('[data-act=study]').setAttribute('aria-checked', String(state.study.on));
   $$('[data-theme-set]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.themeSet === state.theme)));
   $$('[data-lang-set]').forEach(x => x.setAttribute(x.getAttribute('role') === 'menuitemradio' ? 'aria-checked' : 'aria-pressed', String(x.dataset.langSet === LANG)));
+}
+// the status line changes with every pan, so screen readers hear only what filtering and searching change
+let saidMatch = null, sayT = 0;
+function announceMatches() {
+  clearTimeout(sayT);
+  sayT = setTimeout(() => {
+    const s = t('stMatch', { n: filtered.length, m: events.length }).replace(/<[^>]*>/g, '');
+    if (saidMatch !== null && s !== saidMatch) $('#liveMatch').textContent = s;
+    saidMatch = s;
+  }, 700);
 }
 function renderStatus() {
   const due = dueCount(), drawer = state.layout === 'drawer';

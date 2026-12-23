@@ -144,6 +144,8 @@ function setLayout(l) {
 }
 function setRail(open) {
   railEl.classList.toggle('open', open); $('#scrim').hidden = !open; $('#filtersBtn').setAttribute('aria-expanded', String(open));
+  // while the drawer covers a narrow screen, Tab stays inside it
+  $('#main').inert = $('.top').inert = $('.skip').inert = open && matchMedia('(max-width:900px)').matches;
   if (open) railEl.querySelector('button')?.focus(); else if (matchMedia('(max-width:900px)').matches) $('#filtersBtn').focus();
 }
 function setMenu(open) { menuEl.hidden = !open; moreBtn.setAttribute('aria-expanded', String(open)); if (open) menuEl.querySelector('button')?.focus(); }
@@ -179,6 +181,10 @@ function doAct(act) {
     case 'copy-link': copyLink(); break;
   }
 }
+
+matchMedia('(max-width:900px)').addEventListener('change', () => { if (railEl.classList.contains('open')) setRail(false); });
+// the skip link goes to whichever view is showing, and leaves the address bar alone
+$('.skip').addEventListener('click', ev => { ev.preventDefault(); (state.layout === 'index' ? $('#index') : state.layout === 'map' ? mapEl : $('#drawer')).focus(); });
 
 /* ================= import ================= */
 async function importFiles(files) {
@@ -237,14 +243,16 @@ function renderSuggest() {
     sugList.map((e, i) => `<li role="option" id="sg-${i}" data-open="${esc(e.id)}" aria-selected="${i === sugIdx}" style="--c:var(--${DOMAIN[e.domains[0]].cv})">` +
     `<span class="s-sym">${picto(artOf(e))}</span><span class="s-title">${hidesTitle() ? t('hiddenCard') : esc(e.title)}</span><span class="s-date">${hidesDate() ? '· · · ·' : esc(fmtSpan(e))}</span></li>`).join('')
     : hiddenN ? note(esc(t('sugHidden', { n: hiddenN }))) + `<li role="option" id="sg-reset" class="s-act" data-reset>${t('resetFilters')}</li>`
-    : note(t('sugEmpty') + `<span class="s-eg">${t('sugTry').split('|').map(x => `<button type="button" class="chip" tabindex="-1" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</span>`);
+    : note(t('sugEmpty')) + t('sugTry').split('|').map((x, i) => `<li role="option" id="sg-eg${i}" class="chip s-eg" aria-selected="false" data-q="${esc(x)}">${esc(x)}</li>`).join('');
   sugEl.hidden = false; qEl.setAttribute('aria-expanded', 'true');
   if (sugIdx >= 0) qEl.setAttribute('aria-activedescendant', 'sg-0'); else qEl.removeAttribute('aria-activedescendant');
 }
+const sugOptions = () => $$('[role=option]', sugEl);
 function moveSuggest(d) {
-  if (!sugList.length) return; sugIdx = (sugIdx + d + sugList.length) % sugList.length;
-  $$('li', sugEl).forEach((li, i) => li.setAttribute('aria-selected', String(i === sugIdx)));
-  qEl.setAttribute('aria-activedescendant', 'sg-' + sugIdx); $('#sg-' + sugIdx)?.scrollIntoView({ block: 'nearest' });
+  const opts = sugEl.hidden ? [] : sugOptions(); if (!opts.length) return;
+  sugIdx = sugIdx < 0 ? (d > 0 ? 0 : opts.length - 1) : (sugIdx + d + opts.length) % opts.length;
+  opts.forEach((li, i) => li.setAttribute('aria-selected', String(i === sugIdx)));
+  qEl.setAttribute('aria-activedescendant', opts[sugIdx].id); opts[sugIdx].scrollIntoView({ block: 'nearest' });
 }
 qEl.addEventListener('input', () => runSearch(qEl.value));
 qEl.addEventListener('focus', () => { warmSearch(); renderSuggest(); });
@@ -252,7 +260,13 @@ qEl.addEventListener('blur', () => setTimeout(() => { sugEl.hidden = true; qEl.s
 qEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { ev.preventDefault(); moveSuggest(1); }
   else if (ev.key === 'ArrowUp') { ev.preventDefault(); moveSuggest(-1); }
-  else if (ev.key === 'Enter') { ev.preventDefault(); if (sugIdx >= 0) { const id = sugList[sugIdx].id; sugEl.hidden = true; openCard(id); } else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters(); }
+  else if (ev.key === 'Enter') {
+    ev.preventDefault();
+    const eg = !sugEl.hidden && sugOptions()[sugIdx]?.dataset.q;
+    if (eg) runSearch(eg);
+    else if (sugList[sugIdx]) { sugEl.hidden = true; openCard(sugList[sugIdx].id); }
+    else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters();
+  }
   else if (ev.key === 'Escape') { if (!sugEl.hidden) sugEl.hidden = true; else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
 });
 function runSearch(q) { qEl.value = state.f.q = q; computeFiltered(); invalidate('filtered'); renderSuggest(); syncHash(); }

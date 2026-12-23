@@ -44,7 +44,9 @@ function cardLabel(e, st) {
   const dom = e.domains.map(d => DOMAIN[d].name).join(', '), pl = e.places.map(placeName).join(', ');
   const status = st !== 'new' ? ` ${statusName(st)}.` : '';
   if (hidesTitle()) return t('cardHidden', { dom, pl, date: hidesDate() ? '' : '; ' + fmtSpan(e) }) + status;
-  return `${e.title}, ${hidesDate() ? t('dateHiddenLc') : longDate(e)}. ${dom}.${status}`;
+  // the name contains the words on the tile, so speaking them selects it
+  const short = caption(e), name = e.title.includes(short) ? e.title : `${short}: ${e.title}`;
+  return `${name}, ${hidesDate() ? t('dateHiddenLc') : longDate(e)}. ${dom}.${status}`;
 }
 function capW(e) {
   const k = e.id + '|b'; if (lwCache.has(k)) return lwCache.get(k);

@@ -41,7 +41,7 @@ function frame(now) {
 function frameBody(now) {
   if (anim) stepAnim(now);
   // 'filtered': the list was just recomputed (typing), only the drawing is left
-  if (DIRTY.filter || DIRTY.filtered) { closePeek(); if (DIRTY.filter) computeFiltered(); DIRTY.filter = DIRTY.filtered = false; Object.assign(DIRTY, { rows: 1, cards: 1, canvas: 1, mini: 1, rail: 1, index: 1, status: 1, chrome: 1, map: 1 }); }
+  if (DIRTY.filter || DIRTY.filtered) { closePeek(); if (DIRTY.filter) computeFiltered(); DIRTY.filter = DIRTY.filtered = false; Object.assign(DIRTY, { rows: 1, cards: 1, canvas: 1, mini: 1, rail: 1, index: 1, status: 1, chrome: 1, map: 1 }); announceMatches(); }
   if (DIRTY.measure) { measure(); DIRTY.measure = false; Object.assign(DIRTY, { rows: 1, cards: 1, canvas: 1, mini: 1, map: 1 }); }
   if (DIRTY.content) { clearPool(); DIRTY.content = false; DIRTY.cards = 1; }
   if (state.layout === 'drawer' && GEO.w > 0) {
