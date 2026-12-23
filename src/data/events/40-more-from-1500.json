@@ -3442,5 +3442,625 @@
     ]
    }
   }
+ },
+ {
+  "id": "great-famine-ireland",
+  "title": "The Great Irish Famine",
+  "short": "Irish Famine",
+  "icon": "🥔",
+  "date": {
+   "year": 1845
+  },
+  "end": {
+   "year": 1852
+  },
+  "label": "1845–1852",
+  "domains": [
+   "geography",
+   "wars"
+  ],
+  "places": [
+   "IE",
+   "GB"
+  ],
+  "scope": "national",
+  "topics": [
+   "farming",
+   "economy",
+   "states"
+  ],
+  "tags": [
+   "potato blight",
+   "emigration",
+   "hunger",
+   "Ireland"
+  ],
+  "summary": "From 1845 a disease, potato blight, destroys the crop on which millions of poor people in Ireland live. About a million die of hunger and disease, and more than a million emigrate. Food goes on being shipped out of the country while the British government’s relief proves far from enough.",
+  "clue": "A sickness of one crop empties villages and sends crowded ships across the ocean.",
+  "significance": "Ireland’s population fell by a fifth to a quarter and went on falling for about a century, and a large Irish diaspora grew, above all in North America and Britain. The memory fed Irish nationalism. Most historians blame both the blight and government policy; the question of whether the policy amounted to genocide is raised, though most of them reject it.",
+  "count": {
+   "symbol": "person",
+   "unit": "Each figure = 500,000 people",
+   "rows": [
+    {
+     "label": "Population around 1845",
+     "n": 17
+    },
+    {
+     "label": "Died",
+     "n": 2
+    },
+    {
+     "label": "Emigrated",
+     "n": 2,
+     "maybe": 1
+    }
+   ],
+   "note": "About 8.5 million people; around a million died and more than a million left."
+  },
+  "connections": [
+   {
+    "id": "columbian-exchange",
+    "rel": "caused_by",
+    "note": "The potato had come to Europe from the Americas.",
+    "note_ro": "Cartoful venise în Europa din America."
+   },
+   {
+    "id": "revolutions-1848",
+    "rel": "related",
+    "note": "The same blight added to the unrest that broke out across Europe in 1848.",
+    "note_ro": "Aceeași mană a sporit nemulțumirile care au izbucnit în toată Europa în 1848."
+   },
+   {
+    "id": "wealth-of-nations",
+    "rel": "related",
+    "note": "The government’s trust in the free market delayed and limited aid.",
+    "note_ro": "Încrederea guvernului în piața liberă a întârziat și a limitat ajutorul."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Irish Potato Famine",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/articles/irish-potato-famine"
+   },
+   {
+    "title": "A Short History of the Famine",
+    "publisher": "University College Cork",
+    "url": "https://www.ucc.ie/en/media/projectsandcentres/irishrevolution/documents/U1.ASHORTHISTORYOFTHEFAMINE.pdf"
+   },
+   {
+    "title": "Great Famine (Ireland)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+   }
+  ],
+  "art": "blighted-potato",
+  "i18n": {
+   "ro": {
+    "title": "Marea Foamete din Irlanda",
+    "short": "Foametea irlandeză",
+    "label": "1845–1852",
+    "summary": "Începând din 1845, o boală, mana cartofului, distruge recolta din care trăiesc milioane de oameni săraci din Irlanda. Aproximativ un milion mor de foame și de boli, iar peste un milion emigrează. Alimentele continuă să fie scoase din țară, în timp ce ajutorul guvernului britanic se dovedește cu mult prea mic.",
+    "clue": "Boala unei singure culturi golește sate și trimite peste ocean corăbii pline de oameni.",
+    "significance": "Populația Irlandei a scăzut cu o cincime până la un sfert și a continuat să scadă aproape un secol, iar o mare diasporă irlandeză s-a format, mai ales în America de Nord și în Marea Britanie. Amintirea a hrănit naționalismul irlandez. Cei mai mulți istorici dau vina atât pe mană, cât și pe politica guvernului; se ridică întrebarea dacă această politică a fost un genocid, deși majoritatea lor resping ideea.",
+    "tags": [
+     "mana cartofului",
+     "emigrare",
+     "foamete",
+     "Irlanda"
+    ],
+    "count": {
+     "unit": "Fiecare figură = 500.000 de oameni",
+     "note": "Circa 8,5 milioane de locuitori; în jur de un milion au murit și peste un milion au plecat.",
+     "rows": [
+      "Populația în jurul lui 1845",
+      "Morți",
+      "Emigranți"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "telephone",
+  "title": "Bell patents the telephone",
+  "short": "Telephone",
+  "icon": "☎️",
+  "date": {
+   "year": 1876
+  },
+  "label": "1876",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "global",
+  "topics": [
+   "technology"
+  ],
+  "tags": [
+   "Bell",
+   "Gray",
+   "Meucci",
+   "patent"
+  ],
+  "summary": "On 7 March 1876 Alexander Graham Bell receives a United States patent for a device that carries speech over a wire. Three days later, in Boston, he speaks into it and his assistant Thomas Watson hears him in another room: “Mr. Watson, come here — I want to see you.”",
+  "clue": "An inventor calls his assistant from the next room, and a voice travels along a wire.",
+  "significance": "Telephone companies and exchanges soon joined homes and businesses, making talk at a distance an everyday thing. Priority is disputed: Elisha Gray filed a notice of a similar device on 14 February 1876, the same day Bell’s application arrived, and Antonio Meucci had worked on a voice telegraph years earlier. Lawsuits followed, and Bell’s patent was upheld.",
+  "connections": [
+   {
+    "id": "telegraph",
+    "rel": "caused_by",
+    "note": "Bell came to the telephone while trying to send several telegraph messages over one wire.",
+    "note_ro": "Bell a ajuns la telefon încercând să trimită mai multe mesaje telegrafice pe același fir."
+   },
+   {
+    "id": "transatlantic-cable",
+    "rel": "related",
+    "note": "Wires under the ocean had already joined Europe and America.",
+    "note_ro": "Firele de pe fundul oceanului legaseră deja Europa de America."
+   },
+   {
+    "id": "smartphone",
+    "rel": "led_to",
+    "note": "Its distant descendant is the phone carried in a pocket.",
+    "note_ro": "Urmașul său îndepărtat este telefonul purtat în buzunar."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Alexander Graham Bell's first telephone call",
+    "publisher": "OUPblog (Oxford University Press)",
+    "url": "https://blog.oup.com/2012/03/alexander-graham-bell-first-telephone-call/"
+   },
+   {
+    "title": "Invention of the telephone",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone"
+   },
+   {
+    "title": "Elisha Gray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Elisha_Gray"
+   }
+  ],
+  "art": "bell-telephone",
+  "i18n": {
+   "ro": {
+    "title": "Bell brevetează telefonul",
+    "short": "Telefonul",
+    "label": "1876",
+    "summary": "La 7 martie 1876, Alexander Graham Bell primește în Statele Unite un brevet pentru un aparat care transmite vorbirea printr-un fir. Trei zile mai târziu, la Boston, vorbește în el, iar asistentul său, Thomas Watson, îl aude din altă încăpere: „Domnule Watson, veniți aici, vreau să vă văd.”",
+    "clue": "Un inventator își cheamă asistentul din camera alăturată, iar o voce călătorește pe un fir.",
+    "significance": "Companiile și centralele telefonice au legat curând casele și firmele, făcând din convorbirea la distanță un lucru obișnuit. Întâietatea este disputată: Elisha Gray a depus o notificare privind un aparat asemănător la 14 februarie 1876, în aceeași zi în care a sosit cererea lui Bell, iar Antonio Meucci lucrase la un telegraf vocal cu ani în urmă. Au urmat procese, iar brevetul lui Bell a rămas valabil.",
+    "tags": [
+     "Bell",
+     "Gray",
+     "Meucci",
+     "brevet"
+    ]
+   }
+  }
+ },
+ {
+  "id": "freud-dreams",
+  "title": "Freud’s The Interpretation of Dreams",
+  "short": "Freud's Dreams",
+  "icon": "💭",
+  "date": {
+   "year": 1899
+  },
+  "label": "1899",
+  "domains": [
+   "science",
+   "philosophy"
+  ],
+  "places": [
+   "AT"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "culture"
+  ],
+  "tags": [
+   "Freud",
+   "psychoanalysis",
+   "unconscious",
+   "dreams"
+  ],
+  "summary": "In November 1899 the Viennese doctor Sigmund Freud publishes The Interpretation of Dreams, dated 1900. He argues that a dream is a disguised fulfilment of a wish and calls its interpretation the “royal road” to the unconscious. The first print run of 600 copies takes eight years to sell.",
+  "clue": "A Viennese doctor reads what people see at night as a disguised wish.",
+  "significance": "The book laid the foundations of psychoanalysis and made the idea of an unconscious mind part of everyday talk, art and literature. Critics, the philosopher Karl Popper among them, argue that its claims cannot be properly tested, and later sleep research has offered other explanations of why we dream, though its influence on culture remains large.",
+  "count": {
+   "symbol": "book",
+   "unit": "Each book = 100 copies",
+   "rows": [
+    {
+     "label": "First print run",
+     "n": 6
+    }
+   ],
+   "note": "600 copies, which took eight years to sell."
+  },
+  "connections": [
+   {
+    "id": "origin-of-species",
+    "rel": "related",
+    "note": "Freud read Darwin and, like him, set human beings within nature.",
+    "note_ro": "Freud l-a citit pe Darwin și, ca acesta, a așezat omul în cadrul naturii."
+   },
+   {
+    "id": "holocaust",
+    "rel": "related",
+    "note": "In 1938, after the Nazis took over Austria, Freud fled to London.",
+    "note_ro": "În 1938, după ce naziștii au anexat Austria, Freud s-a refugiat la Londra."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Interpretation of Dreams",
+    "publisher": "Freud Museum London",
+    "url": "https://www.freud.org.uk/schools/resources/the-interpretation-of-dreams/"
+   },
+   {
+    "title": "The Interpretation of Dreams",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/The_Interpretation_of_Dreams"
+   },
+   {
+    "title": "Psychoanalysis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Psychoanalysis"
+   }
+  ],
+  "art": "dream-cloud",
+  "i18n": {
+   "ro": {
+    "title": "„Interpretarea viselor” de Freud",
+    "short": "Visele lui Freud",
+    "label": "1899",
+    "summary": "În noiembrie 1899, medicul vienez Sigmund Freud publică „Interpretarea viselor”, cu anul 1900 pe copertă. El susține că visul este împlinirea deghizată a unei dorințe și numește interpretarea viselor „calea regală” spre inconștient. Primul tiraj, de 600 de exemplare, se vinde abia în opt ani.",
+    "clue": "Un medic din Viena citește ce văd oamenii noaptea ca pe o dorință deghizată.",
+    "significance": "Cartea a pus bazele psihanalizei și a făcut din ideea unei minți inconștiente un bun al vorbirii de zi cu zi, al artei și al literaturii. Criticii, printre ei filozoful Karl Popper, susțin că afirmațiile ei nu pot fi verificate cum se cuvine, iar cercetările ulterioare despre somn au propus alte explicații pentru vise, deși influența cărții asupra culturii rămâne mare.",
+    "tags": [
+     "Freud",
+     "psihanaliză",
+     "inconștient",
+     "vise"
+    ],
+    "count": {
+     "unit": "Fiecare carte = 100 de exemplare",
+     "note": "600 de exemplare, vândute abia în opt ani.",
+     "rows": [
+      "Primul tiraj"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "contraceptive-pill",
+  "title": "The contraceptive pill is approved",
+  "short": "The Pill",
+  "icon": "💊",
+  "date": {
+   "year": 1960
+  },
+  "label": "1960",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "US",
+   "PR"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "rights"
+  ],
+  "tags": [
+   "contraception",
+   "Pincus",
+   "Sanger",
+   "women"
+  ],
+  "summary": "In 1960 the United States drug agency approves Enovid for preventing pregnancy. It rests on work by Gregory Pincus and John Rock, urged on by the birth-control campaigner Margaret Sanger and paid for largely by Katharine McCormick. Key trials were run on women in Puerto Rico.",
+  "clue": "A small daily tablet, long wanted by two campaigning women, gives its users a new choice.",
+  "significance": "Women gained a reliable way to decide whether and when to have children, which helped them study and plan careers, and today more than 100 million use pills of this kind. The early doses were very high and caused side effects, and the women in the trials were told little, which is now widely judged unethical. In much of the United States, legal access came only later.",
+  "connections": [
+   {
+    "id": "wollstonecraft",
+    "rel": "related",
+    "note": "Both belong to the long argument over women’s control of their own lives.",
+    "note_ro": "Amândouă țin de lunga dezbatere despre dreptul femeilor de a-și conduce singure viața."
+   },
+   {
+    "id": "nz-suffrage",
+    "rel": "related",
+    "note": "After the vote, the next campaigns concerned work, family and the body.",
+    "note_ro": "După dreptul de vot, campaniile următoare au privit munca, familia și corpul."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Enovid: The First Hormonal Birth Control Pill (1957–1988)",
+    "publisher": "The Embryo Project Encyclopedia (Arizona State University)",
+    "url": "https://embryo.asu.edu/pages/enovid-first-hormonal-birth-control-pill-1957-1988"
+   },
+   {
+    "title": "Combined oral contraceptive pill",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill"
+   }
+  ],
+  "art": "pill-pack",
+  "i18n": {
+   "ro": {
+    "title": "Pilula contraceptivă este aprobată",
+    "short": "Pilula",
+    "label": "1960",
+    "summary": "În 1960, agenția americană a medicamentului aprobă Enovid pentru prevenirea sarcinii. La baza lui stau cercetările lui Gregory Pincus și John Rock, îndemnate de militanta pentru controlul nașterilor Margaret Sanger și finanțate în mare parte de Katharine McCormick. Studii esențiale au fost făcute pe femei din Puerto Rico.",
+    "clue": "Un comprimat mic, luat zilnic, dorit de mult de două militante, le dă femeilor o nouă posibilitate de alegere.",
+    "significance": "Femeile au căpătat o cale sigură de a hotărî dacă și când să aibă copii, ceea ce le-a ajutat să studieze și să-și plănuiască o carieră, iar astăzi peste 100 de milioane iau pilule de acest fel. Primele doze erau foarte mari și provocau efecte secundare, iar femeilor din studii li s-a spus foarte puțin, lucru considerat azi pe larg lipsit de etică. În multe state americane, accesul legal a venit abia mai târziu.",
+    "tags": [
+     "contracepție",
+     "Pincus",
+     "Sanger",
+     "femei"
+    ]
+   }
+  }
+ },
+ {
+  "id": "financial-crisis-2008",
+  "title": "The 2008 financial crisis",
+  "short": "2008 Crisis",
+  "icon": "📉",
+  "date": {
+   "year": 2008
+  },
+  "label": "2007–2009",
+  "domains": [
+   "geography",
+   "philosophy"
+  ],
+  "places": [
+   "US",
+   "GB",
+   "RO"
+  ],
+  "scope": "global",
+  "topics": [
+   "economy",
+   "states"
+  ],
+  "tags": [
+   "Lehman Brothers",
+   "banks",
+   "recession",
+   "subprime"
+  ],
+  "summary": "American banks had lent heavily to home buyers who could not repay, and sold those loans on around the world. When house prices fell, losses spread, and on 15 September 2008 the bank Lehman Brothers went bankrupt. Credit froze, and governments spent vast sums to stop the banking system from collapsing.",
+  "clue": "Bad house loans, passed from bank to bank, bring a famous firm down and stall the world’s economy.",
+  "significance": "A deep global recession followed, with millions of jobs lost; in the United States unemployment rose from under 5% to 10%. States tightened bank rules and central banks bought assets on a huge scale. Economists still argue about how much was due to low interest rates, weak regulation and risky lending.",
+  "connections": [
+   {
+    "id": "romania-eu",
+    "rel": "related",
+    "note": "Soon after joining the European Union, Romania saw its economy shrink in 2009.",
+    "note_ro": "La scurt timp după aderarea la Uniunea Europeană, România a avut în 2009 o economie în scădere."
+   },
+   {
+    "id": "wealth-of-nations",
+    "rel": "related",
+    "note": "The crisis reopened the old argument about how far markets can be left alone.",
+    "note_ro": "Criza a redeschis vechea dispută despre cât de mult pot fi lăsate piețele în voia lor."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Great Recession and Its Aftermath",
+    "publisher": "Federal Reserve History",
+    "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"
+   },
+   {
+    "title": "2008 financial crisis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2008_financial_crisis"
+   },
+   {
+    "title": "Economy of Romania",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Economy_of_Romania"
+   }
+  ],
+  "art": "falling-bank",
+  "i18n": {
+   "ro": {
+    "title": "Criza financiară din 2008",
+    "short": "Criza din 2008",
+    "label": "2007–2009",
+    "summary": "Bănci americane dăduseră multe împrumuturi unor cumpărători de case care nu le puteau rambursa și vânduseră mai departe aceste datorii în toată lumea. Când prețul locuințelor a scăzut, pierderile s-au răspândit, iar la 15 septembrie 2008 banca Lehman Brothers a dat faliment. Creditul a înghețat, iar guvernele au cheltuit sume uriașe ca să oprească prăbușirea sistemului bancar.",
+    "clue": "Împrumuturi proaste pentru case, trecute de la o bancă la alta, doboară o firmă celebră și gripează economia lumii.",
+    "significance": "A urmat o recesiune mondială adâncă, cu milioane de locuri de muncă pierdute; în Statele Unite șomajul a crescut de la sub 5% la 10%. Statele au înăsprit regulile bancare, iar băncile centrale au cumpărat active pe scară uriașă. Economiștii se mai contrazic în privința cât au cântărit dobânzile mici, reglementarea slabă și creditarea riscantă.",
+    "tags": [
+     "Lehman Brothers",
+     "bănci",
+     "recesiune",
+     "subprime"
+    ]
+   }
+  }
+ },
+ {
+  "id": "arab-spring",
+  "title": "The Arab Spring",
+  "short": "Arab Spring",
+  "icon": "📣",
+  "date": {
+   "year": 2010
+  },
+  "end": {
+   "year": 2012
+  },
+  "label": "2010–2012",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "TN",
+   "EG",
+   "LY",
+   "SY",
+   "YE",
+   "BH"
+  ],
+  "scope": "regional",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "protests",
+   "Tunisia",
+   "Egypt",
+   "Syria"
+  ],
+  "summary": "In December 2010 the self-immolation of Mohamed Bouazizi, a young street vendor in Tunisia, sets off protests against corruption, poverty and dictatorship. They spread across the Arab world. Rulers fall in Tunisia, Egypt, Libya and Yemen, while in Bahrain the protests are crushed and in Syria they turn into civil war.",
+  "clue": "One young trader’s desperate act sets squares full of people from one country to the next.",
+  "significance": "The hopes of 2011 were mostly disappointed: Libya, Syria and Yemen sank into long wars, and Egypt returned to military rule in 2013. Tunisia held free elections but later slid back towards one-man rule. Social media helped people organise and spread news, though historians debate how much.",
+  "connections": [
+   {
+    "id": "facebook-social",
+    "rel": "related",
+    "note": "Protesters in Tunisia and Egypt used Facebook to organise and to spread news.",
+    "note_ro": "Protestatarii din Tunisia și Egipt au folosit Facebook ca să se organizeze și să răspândească vești."
+   },
+   {
+    "id": "revolutions-1848",
+    "rel": "related",
+    "note": "The name recalls 1848, the “Springtime of Nations”.",
+    "note_ro": "Numele amintește de 1848, „Primăvara popoarelor”."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Arab Spring",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/topics/middle-east/arab-spring"
+   },
+   {
+    "title": "Arab Spring",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arab_Spring"
+   },
+   {
+    "title": "Kais Saied",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kais_Saied"
+   }
+  ],
+  "art": "square-crowd",
+  "i18n": {
+   "ro": {
+    "title": "Primăvara Arabă",
+    "short": "Primăvara Arabă",
+    "label": "2010–2012",
+    "summary": "În decembrie 2010, autoincendierea lui Mohamed Bouazizi, un tânăr vânzător ambulant din Tunisia, declanșează proteste împotriva corupției, sărăciei și dictaturii. Ele se răspândesc în lumea arabă. Conducători cad în Tunisia, Egipt, Libia și Yemen, în Bahrain protestele sunt înăbușite, iar în Siria se transformă în război civil.",
+    "clue": "Gestul disperat al unui tânăr negustor umple piețele cu oameni, dintr-o țară în alta.",
+    "significance": "Speranțele din 2011 au fost în cea mai mare parte dezamăgite: Libia, Siria și Yemen s-au afundat în războaie lungi, iar Egiptul a revenit în 2013 la un regim militar. Tunisia a organizat alegeri libere, dar a alunecat mai târziu spre puterea unui singur om. Rețelele sociale i-au ajutat pe oameni să se organizeze și să răspândească vești, deși istoricii nu se înțeleg asupra măsurii.",
+    "tags": [
+     "proteste",
+     "Tunisia",
+     "Egipt",
+     "Siria"
+    ]
+   }
+  }
+ },
+ {
+  "id": "gravitational-waves",
+  "title": "Gravitational waves are detected",
+  "short": "Gravity waves",
+  "icon": "🌊",
+  "date": {
+   "year": 2015
+  },
+  "label": "2015",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "global",
+  "topics": [
+   "physics",
+   "astronomy",
+   "discovery"
+  ],
+  "tags": [
+   "LIGO",
+   "black holes",
+   "Einstein",
+   "spacetime"
+  ],
+  "summary": "On 14 September 2015 the two LIGO detectors in the United States pick up a faint ripple in space itself. It comes from two black holes, about 36 and 29 times the mass of the Sun, spiralling together and merging more than a billion years ago. The discovery is announced in February 2016.",
+  "clue": "Two huge arms of laser light measure a tremble smaller than an atom’s heart, sent by two dark giants colliding.",
+  "significance": "It was the first direct detection of the waves Einstein had predicted a century earlier, and the first sight of two black holes merging. It opened a new way of observing the universe; in 2017 a collision of neutron stars was seen both in waves and in light. Rainer Weiss, Barry Barish and Kip Thorne received the 2017 Nobel Prize in Physics.",
+  "connections": [
+   {
+    "id": "general-relativity",
+    "rel": "caused_by",
+    "note": "General relativity predicted that moving masses send waves through spacetime.",
+    "note_ro": "Relativitatea generală prezicea că masele în mișcare trimit unde prin spațiu-timp."
+   },
+   {
+    "id": "black-hole-image",
+    "rel": "related",
+    "note": "Another way of seeing black holes followed in 2019, with a picture of one’s shadow.",
+    "note_ro": "Un alt fel de a vedea găurile negre a urmat în 2019, cu imaginea umbrei uneia dintre ele."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Gravitational Waves Detected 100 Years After Einstein's Prediction",
+    "publisher": "LIGO Caltech",
+    "url": "https://www.ligo.caltech.edu/news/ligo20160211"
+   },
+   {
+    "title": "First observation of gravitational waves",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+   },
+   {
+    "title": "GW170817",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/GW170817"
+   }
+  ],
+  "art": "merging-holes",
+  "i18n": {
+   "ro": {
+    "title": "Sunt detectate undele gravitaționale",
+    "short": "Unde gravitaționale",
+    "label": "2015",
+    "summary": "La 14 septembrie 2015, cele două detectoare LIGO din Statele Unite înregistrează o încrețitură slabă a spațiului însuși. Ea vine de la două găuri negre, cu mase de circa 36 și 29 de ori masa Soarelui, care s-au rotit una în jurul celeilalte și s-au contopit cu peste un miliard de ani în urmă. Descoperirea este anunțată în februarie 2016.",
+    "clue": "Două brațe uriașe de lumină laser măsoară un tremur mai mic decât nucleul unui atom, trimis de ciocnirea a doi giganți întunecați.",
+    "significance": "A fost prima detectare directă a undelor pe care Einstein le prezisese cu un secol înainte și prima observare a contopirii a două găuri negre. A deschis o cale nouă de a observa universul; în 2017, o ciocnire de stele neutronice a fost văzută și prin unde, și prin lumină. Rainer Weiss, Barry Barish și Kip Thorne au primit Premiul Nobel pentru Fizică în 2017.",
+    "tags": [
+     "LIGO",
+     "găuri negre",
+     "Einstein",
+     "spațiu-timp"
+    ]
+   }
+  }
  }
 ]
