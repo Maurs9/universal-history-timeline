@@ -1702,7 +1702,7 @@
     "short": "Apollo 11",
     "summary": "Neil Armstrong și Buzz Aldrin aselenizează în Marea Liniștii, în timp ce Michael Collins rămâne pe orbită deasupra lor; aproximativ 600 de milioane de oameni privesc la televizor.",
     "clue": "Doi astronauți pășesc în Marea Liniștii, în timp ce un al treilea rămâne pe orbită deasupra lor.",
-    "significance": "Prima dată când oamenii au pășit pe o altă lume. A încheiat cursa spațială a Războiului Rece și, în epoca fotografiei „Earthrise”, a impus imaginea unei planete mici și fragile.",
+    "significance": "Prima dată când oamenii au pășit pe o altă lume. A încheiat cursa spațială a Războiului Rece și ține de epoca în care fotografia „Earthrise” a impus imaginea unei planete mici și fragile.",
     "label": "20 iulie 1969",
     "tags": [
      "spațiu",
@@ -2796,7 +2796,7 @@
    "industrialisation"
   ],
   "summary": "Japan's shogunate falls and power returns to the young Emperor Meiji. The new government ends the samurai's privileges and rapidly builds railways, factories, schools and a modern army.",
-  "clue": "A shogun steps down; four years later the country opens its first railway, from Tokyo to Yokohama.",
+  "clue": "A shogunate falls; four years later the country opens its first railway, from Tokyo to Yokohama.",
   "significance": "Japan became the first non-Western industrial power within a generation, with consequences that ran from victory over Russia in 1905 to imperial expansion and the Pacific War.",
   "connections": [
    {
@@ -2830,7 +2830,7 @@
     "title": "Restaurația Meiji",
     "short": "Meiji",
     "summary": "Shogunatul Japoniei cade, iar puterea revine tânărului împărat Meiji. Noul guvern pune capăt privilegiilor samurailor și construiește rapid căi ferate, fabrici, școli și o armată modernă.",
-    "clue": "Un shogun se retrage; patru ani mai târziu, țara își inaugurează prima cale ferată, de la Tokyo la Yokohama.",
+    "clue": "Un shogunat se prăbușește; patru ani mai târziu, țara își inaugurează prima cale ferată, de la Tokyo la Yokohama.",
     "significance": "În decursul unei generații, Japonia a devenit prima putere industrială non-occidentală, cu urmări care s-au întins de la victoria asupra Rusiei din 1905 până la expansiunea imperială și Războiul din Pacific.",
     "label": "1868",
     "tags": [
@@ -3250,7 +3250,7 @@
    "communism"
   ],
   "summary": "After winning the Chinese Civil War, Mao Zedong proclaims the People's Republic from Tiananmen Gate in Beijing. The Nationalist government retreats to Taiwan.",
-  "clue": "A proclamation from the gate of the Forbidden City ends a long civil war.",
+  "clue": "A proclamation from an old imperial gate in Beijing comes as a long civil war is ending.",
   "significance": "Reunited mainland China under one government after a century of turmoil, setting the stage for the Great Leap Forward, the Cultural Revolution and, from 1978, rapid economic reform.",
   "connections": [
    {
@@ -3283,7 +3283,7 @@
     "title": "Este proclamată Republica Populară Chineză",
     "short": "Proclamarea RPC",
     "summary": "După ce câștigă Războiul Civil Chinez, Mao Zedong proclamă Republica Populară de pe Poarta Tiananmen din Beijing. Guvernul naționalist se retrage în Taiwan.",
-    "clue": "O declarație solemnă rostită de la poarta Orașului Interzis pune capăt unui lung război civil.",
+    "clue": "O proclamație rostită de pe o veche poartă imperială din Beijing vine pe când un lung război civil se încheie.",
     "significance": "A reunificat China continentală sub un singur guvern după un secol de frământări, pregătind terenul pentru Marele Salt Înainte, Revoluția Culturală și, din 1978, reforme economice rapide.",
     "label": "1 octombrie 1949",
     "tags": [
@@ -3717,7 +3717,7 @@
     "short": "Genomul uman",
     "summary": "Proiectul Genomului Uman, un program internațional, finalizează o secvență de referință a celor aproximativ 3 miliarde de „litere” ale ADN-ului din cromozomii umani, la 50 de ani după descoperirea dublei elice.",
     "clue": "Circa 3 miliarde de litere din „manualul de instrucțiuni” al corpului nostru, citite de un proiect internațional.",
-    "significance": "A făcut posibile medicina genetică, testele genetice de ascendență și noi studii despre evoluția umană, inclusiv cercetările de ADN antic asupra neandertalienilor și a primilor europeni.",
+    "significance": "A făcut posibile medicina genetică, testele genetice de ascendență și noi studii despre evoluția umană, inclusiv cercetările de ADN antic asupra neanderthalienilor și a primilor europeni.",
     "label": "2003 (secvență completă, fără lacune, în 2022)",
     "tags": [
      "genetică",
@@ -4601,7 +4601,7 @@
     "title": "Brasília, o capitală construită de la zero",
     "short": "Brasília",
     "label": "21 aprilie 1960",
-    "summary": "Brazilia își inaugurează noua capitală pe platoul central slab populat, construită în mai puțin de patru ani. Planul lui Lúcio Costa, în formă de pasăre sau de avion, este umplut cu clădirile moderniste ale lui Oscar Niemeyer, precum turnurile gemene și cupolele Congresului Național.",
+    "summary": "Brazilia își inaugurează noua capitală pe platoul central slab populat, construită în mai puțin de patru ani. Pe planul lui Lúcio Costa, în formă de pasăre sau de avion, se înalță clădirile moderniste ale lui Oscar Niemeyer, precum turnurile gemene și cupolele Congresului Național.",
     "clue": "Un președinte promite „cincizeci de ani în cinci”, iar un oraș în formă de pasăre se înalță pe un platou îndepărtat din America de Sud.",
     "significance": "Mutarea sediului guvernului de la Rio de Janeiro spre centrul țării, obiectiv înscris încă în Constituția din 1891, urmărea dezvoltarea vastului interior al Braziliei. Reper al urbanismului modernist și sit al patrimoniului mondial din 1987, orașul este criticat și pentru că a fost gândit pentru mașini, nu pentru oameni.",
     "tags": [
@@ -7369,7 +7369,7 @@
   ],
   "summary": "Werner Heisenberg (1925) and Erwin Schrödinger (1926) create two equivalent versions of a new mechanics of atoms, building on Planck, Einstein and Bohr. With Max Born's probabilities and Heisenberg's uncertainty principle (1927), chance becomes fundamental to physics.",
   "clue": "A theory in which an electron has no exact position and speed at once, prompting Einstein's objection that God 'does not throw dice'.",
-  "significance": "The most precisely tested theory in science, it explains chemistry, lasers and semiconductors. Without it there would be no transistor, microchip or MRI scanner.",
+  "significance": "One of the most precisely tested theories in science, it explains chemistry, lasers and semiconductors. Without it there would be no transistor, microchip or MRI scanner.",
   "connections": [
    {
     "id": "rutherford-nucleus",
@@ -7410,7 +7410,7 @@
     "label": "1925–1927",
     "summary": "Werner Heisenberg (1925) și Erwin Schrödinger (1926) creează două versiuni echivalente ale unei noi mecanici a atomilor, pornind de la Planck, Einstein și Bohr. Odată cu probabilitățile lui Max Born și principiul incertitudinii al lui Heisenberg (1927), hazardul devine fundamental în fizică.",
     "clue": "O teorie în care un electron nu are în același timp o poziție și o viteză exacte, ceea ce îl face pe Einstein să obiecteze că Dumnezeu „nu joacă zaruri”.",
-    "significance": "Cea mai precis verificată teorie din știință explică chimia, laserele și semiconductorii. Fără ea nu ar exista tranzistorul, microcipul sau aparatul RMN.",
+    "significance": "Una dintre cele mai precis verificate teorii din știință, explică chimia, laserele și semiconductorii. Fără ea nu ar exista tranzistorul, microcipul sau aparatul RMN.",
     "tags": [
      "fizică",
      "teoria cuantică",
@@ -7810,7 +7810,7 @@
     "title": "„Revoluția verde”",
     "short": "Revoluția verde",
     "label": "anii 1960",
-    "summary": "Grâul cu randament mare și pai scurt creat în Mexic de Norman Borlaug și „orezul-minune” IR8 al IRRI se răspândesc în Asia împreună cu irigațiile și îngrășămintele; în India, schimbarea este susținută de M. S. Swaminathan. Recolta de grâu a Indiei aproape se dublează între 1965 și 1972.",
+    "summary": "Grâul cu randament mare și pai scurt creat în Mexic de Norman Borlaug și „orezul-minune” IR8 al IRRI se răspândesc în Asia împreună cu irigațiile și îngrășămintele; în India, schimbarea este susținută de M. S. Swaminathan. Recolta de grâu a Indiei se dublează aproximativ între 1965 și 1972.",
     "clue": "Grâul pitic creat în Mexic ajută India să treacă, în doar un deceniu, de la teama de foamete la autosuficiența în cereale.",
     "significance": "Este creditată cu evitarea foametei în masă, într-o perioadă în care populația creștea rapid; Borlaug a primit Premiul Nobel pentru Pace în 1970. Criticii semnalează consumul mare de apă și substanțe chimice, scăderea diversității culturilor și beneficiile inegale pentru micii fermieri.",
     "tags": [
@@ -9925,7 +9925,7 @@
     "short": "Deep Blue",
     "label": "11 mai 1997",
     "summary": "Într-o revanșă de șase partide la New York, calculatorul Deep Blue al IBM îl învinge pe campionul mondial de șah Garry Kasparov cu 3½–2½, câștigând ultima partidă pe 11 mai 1997. A fost primul meci pierdut de un campion mondial en titre în fața unui calculator, în condiții standard de turneu.",
-    "clue": "Un supercalculator construit special, care cântărește circa 200 de milioane de poziții pe secundă, își ia revanșa pentru înfrângerea din 1996 în fața campionului en titre.",
+    "clue": "Un supercalculator construit special, care evaluează circa 200 de milioane de poziții pe secundă, își ia revanșa pentru înfrângerea din 1996 în fața campionului en titre.",
     "significance": "Șahul fusese multă vreme considerat un vârf al intelectului uman, așa că rezultatul a devenit un simbol al mașinilor care îi depășesc pe oameni la anumite sarcini mentale. Totuși, mașina se baza pe căutare prin forță brută și pe reguli scrise de oameni, nu pe învățare.",
     "tags": [
      "inteligență artificială",
