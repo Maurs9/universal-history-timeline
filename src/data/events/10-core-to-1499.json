@@ -3511,7 +3511,7 @@
   ],
   "summary": "Small, fast, two-legged dinosaurs such as Eoraptor and Herrerasaurus appear in rocks of the Late Triassic, notably in Argentina's Ischigualasto valley and in southern Brazil.",
   "clue": "Small two-legged hunters appear in the Triassic rocks of Argentina's 'Valley of the Moon'.",
-  "significance": "After the Great Dying cleared the way, dinosaurs dominated life on land for more than 160 million years. Birds are their living descendants.",
+  "significance": "After the Great Dying, dinosaurs began as one group among many. After another mass extinction about 201 million years ago they dominated life on land until 66 million years ago. Birds are their living descendants.",
   "connections": [
    {
     "id": "great-dying",
@@ -3522,8 +3522,8 @@
    {
     "id": "chicxulub",
     "rel": "led_to",
-    "note": "The asteroid ended some 165 million years of dinosaur dominance.",
-    "note_ro": "Asteroidul a pus capăt celor circa 165 de milioane de ani de dominație a dinozaurilor."
+    "note": "The asteroid ended the dinosaurs’ long dominance; only birds survived.",
+    "note_ro": "Asteroidul a pus capăt lungii dominații a dinozaurilor; au supraviețuit doar păsările."
    }
   ],
   "sources": [
@@ -3536,6 +3536,11 @@
     "publisher": "Wikipedia",
     "title": "Eoraptor",
     "url": "https://en.wikipedia.org/wiki/Eoraptor"
+   },
+   {
+    "publisher": "Natural History Museum",
+    "title": "The Triassic Period: the rise of the dinosaurs",
+    "url": "https://www.nhm.ac.uk/discover/the-triassic-period-the-rise-of-the-dinosaurs.html"
    }
   ],
   "i18n": {
@@ -3544,7 +3549,7 @@
     "short": "Primii dinozauri",
     "summary": "Dinozauri mici, rapizi și bipezi, precum Eoraptor și Herrerasaurus, apar în rocile Triasicului târziu, mai ales în valea Ischigualasto din Argentina și în sudul Braziliei.",
     "clue": "Mici vânători bipezi apar în rocile triasice din „Valea Lunii”, în Argentina.",
-    "significance": "După ce Marea Extincție le-a făcut loc, dinozaurii au dominat viața pe uscat timp de peste 160 de milioane de ani. Păsările sunt descendenții lor de astăzi.",
+    "significance": "După Marea Extincție, dinozaurii au fost la început un grup printre multe altele. După o altă extincție în masă, acum circa 201 milioane de ani, au dominat viața pe uscat până acum 66 de milioane de ani. Păsările sunt descendenții lor de astăzi.",
     "label": "c. 231 de milioane de ani în urmă",
     "tags": [
      "evoluție",
