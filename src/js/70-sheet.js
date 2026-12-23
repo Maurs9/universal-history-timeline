@@ -96,11 +96,14 @@ function closePull() {
 }
 function tagsHTML(e) {
   return e.domains.map(k => { const d = DOMAIN[k]; return `<span class="tag" style="--tc:var(--${d.cv})">${picto(DOMAIN_ART[k])}${esc(d.name)}</span>`; }).join('') +
-    e.places.map(pl => `<span class="tag plain">${placeIcon(pl) ? `<span aria-hidden="true">${placeIcon(pl)}</span>` : ''}${esc(placeLabel(pl, e))}</span>`).join('') +
-    `<span class="tag plain">${esc(t('impactTag', { s: SCOPE[e.scope]?.name || e.scope }))}</span><span class="tag plain">${esc(ERA[e._era].name)}</span>` +
-    `<span class="tag-row">${e.topics.map(k => `<button class="tag topic" data-filter-topic="${k}" title="${esc(t('filterBy', { x: TOPIC[k].name }))}">${picto(TOPIC[k].art)}${esc(TOPIC[k].name)}</button>`).join('')}` +
-    LENS_KEYS.filter(k => e[LENSES[k].prop]).map(k => { const L = LENSES[k], part = L.map[e[L.prop]];
-      return `<button class="tag sapiens ${k}" data-filter-lens="${k}" data-part="${part.key}" title="${esc(t('filterBy', { x: part.name }))}"><span class="sap-dot" aria-hidden="true">${L.list.indexOf(part) + L.base}</span>${esc(t(L.tag, { x: part.name }))}</button>`; }).join('') + '</span>';
+    e.places.map(pl => `<span class="tag plain">${placeIcon(pl) ? `<span aria-hidden="true">${placeIcon(pl)}</span>` : ''}${esc(placeLabel(pl, e))}</span>`).join('');
+}
+// the finer filing sits under the story; era and lens parts follow from the date, so they hide with it
+function metaHTML(e, h) {
+  return `<div class="tags meta"><span class="tag plain">${esc(t('impactTag', { s: SCOPE[e.scope]?.name || e.scope }))}</span>${h.d ? '' : `<span class="tag plain">${esc(ERA[e._era].name)}</span>`}` +
+    e.topics.map(k => `<button class="tag topic" data-filter-topic="${k}" title="${esc(t('filterBy', { x: TOPIC[k].name }))}">${picto(TOPIC[k].art)}${esc(TOPIC[k].name)}</button>`).join('') +
+    LENS_KEYS.filter(k => !h.d && e[LENSES[k].prop]).map(k => { const L = LENSES[k], part = L.map[e[L.prop]];
+      return `<button class="tag sapiens ${k}" data-filter-lens="${k}" data-part="${part.key}" title="${esc(t('filterBy', { x: part.name }))}"><span class="sap-dot" aria-hidden="true">${L.list.indexOf(part) + L.base}</span>${esc(t(L.tag, { x: part.name }))}</button>`; }).join('') + '</div>';
 }
 // the states and dynasties the event happened under; hidden while dates are quizzed, since they give the era away
 function duringHTML(e, h) {
@@ -140,15 +143,7 @@ function renderPull() {
       `<button class="btn sm" data-act="skip">${t('skip')}</button>` : `<button class="btn sm" data-act="resume">${t('resume', { i: s.i + 1, n: s.queue.length })}</button>` : '') +
     (s || onPath ? '' : `<button class="btn sm icon" data-act="copy-link" title="${t('copyLinkEv')}" aria-label="${t('copyLinkEv')}"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.5 3.5 0 0 0 5 0l2.6-2.6a3.5 3.5 0 0 0-5-5L9.8 5.2M11.5 8.5a3.5 3.5 0 0 0-5 0l-2.6 2.6a3.5 3.5 0 0 0 5 5l1.3-1.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>`) +
     `<button class="btn sm close" data-act="close">${t('close')} <kbd>Esc</kbd></button>`;
-  const groups = { caused_by: [], led_to: [], related: [] };
-  e._links.forEach(l => groups[l.rel].push(l.ev));
-  const chip = x => `<button class="link-chip" data-open="${esc(x.id)}" style="--c:var(--${DOMAIN[x.domains[0]].cv})"><span class="lsym">${picto(artOf(x))}</span>` +
-    `<span class="lc-title">${esc(hidesTitle() && pull.session ? t('hiddenCard') : x.title)}</span><span class="lc-date">${esc(fmtSpan(x))}</span></button>`;
-  const LBL = { caused_by: t('lCaused'), led_to: t('lLed'), related: t('lRel') };
-  const noteOf = new Map(e._links.map(l => [l.ev.id, (LANG === 'ro' && l.note.ro) || l.note.en]));
-  const row = x => noteOf.get(x.id) ? `<div class="link-row">${chip(x)}<span class="lnote">${esc(noteOf.get(x.id))}</span></div>` : chip(x);
-  const linkHTML = h.t ? `<div class="masked">${t('maskLinks')}</div>` : e._links.length ? `<div class="links">${Object.entries(groups).filter(([, v]) => v.length).map(([k, v]) =>
-    `<div><h4>${LBL[k]}</h4>${v.sort((a, b) => a.y - b.y).map(row).join('')}</div>`).join('')}</div>` : `<p class="prompt">${t('noLinks')}</p>`;
+  const linkHTML = h.t ? `<div class="masked">${t('maskLinks')}</div>` : e._links.length ? chainHTML(e, h) : `<p class="prompt">${t('noLinks')}</p>`;
   const why = (h.o || h.t) ? `<div class="masked">${t('maskWhy')}</div>` : `<p>${esc(e.significance || t('noWhy'))}</p>`;
   const numbers = e.count && !h.t ? `<section class="sect" style="--k:2;--c:var(--${d0.cv})"><h3>${t('inNumbers')} <span>${t('oneSymbol')}</span></h3>${countChart(e)}</section>` : '';
   const sources = h.t ? `<div class="masked">${t('maskSources')}</div>`
@@ -156,14 +151,21 @@ function renderPull() {
       : `<p class="prompt">${t('noSources')}</p>`) + `<p class="more-data">${t('wantMore', { btn: `<button class="link" data-act="import">${t('loadJson')}</button>` })}</p>`;
   const kws = h.t ? '' : `<div class="kw" aria-label="${t('keywords')}">${e.tags.filter(Boolean).map(tg => `<span>${esc(tg)}</span>`).join('')}</div>`;
   const enter = !motionOK() ? '' : pull.mode === 'intro' ? 'reveal-in' : pull.mode === 'calm' ? 'calm' : '';
+  // while quizzed, rating sits right under the reveal; when reading, it follows the story and your own explanation
+  const quizzing = studying();
+  const open = !h.t && !h.d;
   pullBody.innerHTML = `<div class="${enter}">` +
     (onPath ? pathNoteHTML(PTH, pi) : '') +
-    `<article class="hero" style="--c:var(--${d0.cv});--k:0">${heroScene(e)}<div class="hero-body"><div class="tags">${tagsHTML(e)}</div>${duringHTML(e, h)}${titleBlock(e, h)}</div></article>` +
-    `${learn ? '' : rate}${numbers}` +
-    `<section class="sect" style="--k:3"><h3>${t('whyMattered')} <span>${t('trajectory')}</span></h3>${why}</section>${learn ? rate : ''}` +
-    `<section class="sect" style="--k:4"><h3>${t('explain')}</h3><p class="prompt">${esc(PROMPTS()[hashIdx(e.id) % PROMPTS().length])}</p>` +
+    `<article class="hero" style="--c:var(--${d0.cv});--k:0">${heroScene(e)}<div class="hero-body"><div class="tags">${tagsHTML(e)}</div>${titleBlock(e, h)}${duringHTML(e, h)}${metaHTML(e, h)}</div></article>` +
+    (quizzing && !learn ? rate : '') +
+    `<section class="sect" style="--k:2"><h3>${t('whyMattered')} <span>${t('trajectory')}</span></h3>${why}</section>${learn ? rate : ''}` +
+    `${numbers}${open ? scaleHTML(e) : ''}` +
+    `<section class="sect" style="--k:3"><h3>${t('connected')}</h3>${linkHTML}</section>` +
+    (open && !s ? meanwhileHTML(e) : '') +
+    `<section class="sect" style="--k:5"><h3>${t('explain')}</h3><p class="prompt">${esc(PROMPTS()[hashIdx(e.id) % PROMPTS().length])}</p>` +
     `<textarea class="note-in" id="noteIn" placeholder="${t('notePh')}" aria-label="${t('noteAria')}">${esc(notes[e.id] || '')}</textarea><span class="note-saved" id="noteSaved" aria-live="polite"></span></section>` +
-    `<section class="sect" style="--k:5"><h3>${t('connected')}</h3>${linkHTML}</section>` +
+    (quizzing ? '' : rate) +
+    (open && !s && !onPath ? neighboursHTML(e) : '') +
     `<section class="sect" style="--k:6"><h3>${t('sourcesH')}</h3>${sources}</section>${kws}</div>`;
   pull.mode = 'calm';
 }
