@@ -2976,5 +2976,350 @@
     ]
    }
   }
+ },
+ {
+  "id": "trajan-bridge",
+  "title": "Trajan’s bridge across the Danube",
+  "short": "Trajan’s Bridge",
+  "icon": "🌉",
+  "date": {
+   "year": 105
+  },
+  "label": "105",
+  "domains": [
+   "science",
+   "wars"
+  ],
+  "places": [
+   "RO",
+   "RS"
+  ],
+  "scope": "regional",
+  "topics": [
+   "technology",
+   "states"
+  ],
+  "tags": [
+   "Trajan",
+   "Apollodorus",
+   "Drobeta",
+   "Danube"
+  ],
+  "summary": "Between 103 and 105 the architect Apollodorus of Damascus builds for the emperor Trajan a bridge over the Danube at Drobeta, today Drobeta-Turnu Severin. Twenty piers carry wooden arches, and the whole structure is about 1.1 km long. It is ready for Trajan’s second war against the Dacians.",
+  "clue": "An emperor’s architect carries a road on wooden arches across a great river, just before a war.",
+  "significance": "The bridge let Roman armies and supplies cross the river in any season, and it is often considered the longest arch bridge, in span and total length, for more than a thousand years. The historian Cassius Dio writes that Hadrian later removed the upper structure, for fear that invaders would use it. The end piers can still be seen on the Romanian and Serbian banks.",
+  "count": {
+   "symbol": "square",
+   "unit": "Each square = 1 pier",
+   "rows": [
+    {
+     "label": "Piers in the river",
+     "n": 20
+    }
+   ]
+  },
+  "connections": [
+   {
+    "id": "dacian-wars",
+    "rel": "related",
+    "note": "The bridge was built between Trajan’s two Dacian wars and served the second.",
+    "note_ro": "Podul a fost construit între cele două războaie dacice ale lui Traian și a slujit celui de-al doilea."
+   },
+   {
+    "id": "tropaeum-traiani",
+    "rel": "related",
+    "note": "Another work by which Trajan’s reign marked the lower Danube.",
+    "note_ro": "O altă lucrare prin care domnia lui Traian și-a lăsat amprenta la Dunărea de Jos."
+   },
+   {
+    "id": "aurelian-retreat",
+    "rel": "related",
+    "note": "Some 165 years later Rome gave up Dacia, north of the river the bridge had crossed.",
+    "note_ro": "După vreo 165 de ani, Roma a părăsit Dacia, de la nord de fluviul pe care îl traversa podul."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Trajan's Bridge",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Trajan's_Bridge"
+   },
+   {
+    "title": "Apollodorus of Damascus",
+    "publisher": "Encyclopaedia Romana (University of Chicago)",
+    "url": "https://penelope.uchicago.edu/encyclopaedia_romana/imperialfora/trajan/apollodorus.html"
+   }
+  ],
+  "art": "trajan-bridge",
+  "i18n": {
+   "ro": {
+    "title": "Podul lui Traian peste Dunăre",
+    "short": "Podul lui Traian",
+    "label": "105",
+    "summary": "Între 103 și 105, arhitectul Apolodor din Damasc construiește pentru împăratul Traian un pod peste Dunăre la Drobeta, astăzi Drobeta-Turnu Severin. Douăzeci de piloni susțin arcade de lemn, iar întreaga construcție are aproximativ 1,1 km. Podul este gata pentru al doilea război al lui Traian împotriva dacilor.",
+    "clue": "Arhitectul unui împărat trece un drum pe arcade de lemn peste un fluviu mare, chiar înaintea unui război.",
+    "significance": "Podul permitea armatelor romane și proviziilor să treacă fluviul în orice anotimp și este adesea considerat cel mai lung pod cu arcade, ca deschidere și lungime totală, timp de peste o mie de ani. Istoricul Cassius Dio scrie că Hadrian i-a demontat mai târziu suprastructura, de teamă că îl vor folosi năvălitorii. Pilonii de la capete se văd și astăzi pe malul românesc și pe cel sârbesc.",
+    "tags": [
+     "Traian",
+     "Apolodor",
+     "Drobeta",
+     "Dunăre"
+    ],
+    "count": {
+     "unit": "Fiecare pătrat = 1 pilon",
+     "rows": [
+      "Piloni în fluviu"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "east-west-schism",
+  "title": "The East–West Schism",
+  "short": "Great Schism",
+  "icon": "🗝️",
+  "date": {
+   "year": 1054
+  },
+  "label": "1054",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "TR",
+   "IT"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion"
+  ],
+  "tags": [
+   "Orthodox",
+   "Catholic",
+   "Constantinople",
+   "excommunication"
+  ],
+  "summary": "In 1054 legates sent by Pope Leo IX lay a bull of excommunication on the altar of Hagia Sophia against Michael Cerularius, the patriarch of Constantinople, who answers by excommunicating them. The quarrel turns on the pope’s authority, on a phrase added to the Creed and on the bread used in communion.",
+  "clue": "Envoys leave a letter on a great church’s altar, and two halves of Christianity go separate ways.",
+  "significance": "The date became the symbol of the split between the Catholic and Orthodox Churches, although the two had been drifting apart for centuries and the break hardened only later, especially after crusaders sacked Constantinople in 1204. In 1965 Pope Paul VI and Patriarch Athenagoras I lifted the excommunications of 1054, but communion has not been restored.",
+  "connections": [
+   {
+    "id": "hagia-sophia",
+    "rel": "related",
+    "note": "The bull of excommunication was laid on the altar of Hagia Sophia.",
+    "note_ro": "Bula de excomunicare a fost depusă pe altarul Sfintei Sofii."
+   },
+   {
+    "id": "baptism-of-rus",
+    "rel": "related",
+    "note": "Rus had taken its Christianity from Constantinople, and it stayed on the Eastern side.",
+    "note_ro": "Rusia Kieveană își luase creștinismul de la Constantinopol și a rămas de partea răsăriteană."
+   },
+   {
+    "id": "first-crusade",
+    "rel": "related",
+    "note": "In 1095 the Byzantine emperor still asked the West for soldiers against the Turks.",
+    "note_ro": "În 1095, împăratul bizantin încă cerea Apusului soldați împotriva turcilor."
+   },
+   {
+    "id": "reformation",
+    "rel": "related",
+    "note": "The next great split divided Western Christianity itself.",
+    "note_ro": "Următoarea mare ruptură avea să dezbine chiar creștinismul apusean."
+   }
+  ],
+  "sources": [
+   {
+    "title": "East–West Schism",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism"
+   },
+   {
+    "title": "Great Schism",
+    "publisher": "National Geographic Education",
+    "url": "https://education.nationalgeographic.org/resource/great-schism"
+   }
+  ],
+  "art": "split-keys",
+  "i18n": {
+   "ro": {
+    "title": "Marea Schismă dintre Răsărit și Apus",
+    "short": "Marea Schismă",
+    "label": "1054",
+    "summary": "În 1054, trimișii papei Leon al IX-lea depun pe altarul Sfintei Sofii o bulă de excomunicare împotriva patriarhului Constantinopolului, Mihail Cerularie, care răspunde excomunicându-i pe aceștia. Disputa privește autoritatea papei, o expresie adăugată în Crez și pâinea folosită la împărtășanie.",
+    "clue": "Niște soli lasă o scrisoare pe altarul unei mari biserici, iar două jumătăți ale creștinătății o iau pe drumuri diferite.",
+    "significance": "Data a devenit simbolul despărțirii dintre Biserica Catolică și cea Ortodoxă, deși cele două se îndepărtau de secole, iar ruptura s-a adâncit abia mai târziu, mai ales după ce cruciații au prădat Constantinopolul în 1204. În 1965, papa Paul al VI-lea și patriarhul Atenagora I au ridicat excomunicările din 1054, dar comuniunea nu a fost refăcută.",
+    "tags": [
+     "ortodox",
+     "catolic",
+     "Constantinopol",
+     "excomunicare"
+    ]
+   }
+  }
+ },
+ {
+  "id": "norman-conquest",
+  "title": "The Norman Conquest of England",
+  "short": "Norman Conquest",
+  "icon": "🏰",
+  "date": {
+   "year": 1066
+  },
+  "label": "1066",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "GB",
+   "FR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Hastings",
+   "William the Conqueror",
+   "Domesday",
+   "castles"
+  ],
+  "summary": "In 1066 William, duke of Normandy, crosses the Channel with an army, defeats and kills King Harold at Hastings on 14 October and is crowned at Westminster on Christmas Day. Over the next years he crushes revolts, gives English land to his followers and covers the country with castles.",
+  "clue": "A duke from across the water wins one long day of battle and is crowned at Christmas.",
+  "significance": "The English-born landowning elite was almost wholly replaced, and French became the language of the court and the ruling class, leaving English with thousands of French words. In 1086 the Domesday survey recorded land and property in great detail. The violence, above all the devastation of the north in 1069–1070, caused great suffering.",
+  "connections": [
+   {
+    "id": "magna-carta",
+    "rel": "related",
+    "note": "Magna Carta later limited a monarchy that had been remade by the conquest.",
+    "note_ro": "Magna Carta a limitat mai târziu o monarhie refăcută de cucerire."
+   },
+   {
+    "id": "norse-vinland",
+    "rel": "related",
+    "note": "The Normans descended partly from Vikings, from the same Norse world whose sailors reached America.",
+    "note_ro": "Normanzii se trăgeau în parte din vikingi, din aceeași lume nordică ai cărei navigatori au ajuns în America."
+   },
+   {
+    "id": "shakespeare",
+    "rel": "related",
+    "note": "The English of Shakespeare’s plays carries many French words that arrived after 1066.",
+    "note_ro": "Engleza pieselor lui Shakespeare poartă multe cuvinte franțuzești venite după 1066."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Impact of the Norman Conquest of England",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/article/1323/the-impact-of-the-norman-conquest-of-england/"
+   },
+   {
+    "title": "Norman Conquest",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Norman_Conquest"
+   }
+  ],
+  "art": "norman-keep",
+  "i18n": {
+   "ro": {
+    "title": "Cucerirea normandă a Angliei",
+    "short": "Cucerirea normandă",
+    "label": "1066",
+    "summary": "În 1066, Wilhelm, ducele Normandiei, traversează Canalul Mânecii cu o armată, îl învinge și îl ucide pe regele Harold la Hastings, la 14 octombrie, și este încoronat la Westminster în ziua de Crăciun. În anii următori zdrobește răscoalele, împarte pământurile englezilor între oamenii săi și umple țara de castele.",
+    "clue": "Un duce venit de peste apă câștigă o bătălie care ține o zi întreagă și este încoronat de Crăciun.",
+    "significance": "Elita de proprietari de pământ născută în Anglia a fost aproape complet înlocuită, iar franceza a devenit limba curții și a clasei conducătoare, lăsând în engleză mii de cuvinte franțuzești. În 1086, ancheta Domesday a consemnat amănunțit pământurile și bunurile. Violențele, mai ales pustiirea nordului în 1069–1070, au provocat suferințe cumplite.",
+    "tags": [
+     "Hastings",
+     "Wilhelm Cuceritorul",
+     "Domesday",
+     "castele"
+    ]
+   }
+  }
+ },
+ {
+  "id": "liber-abaci",
+  "title": "Fibonacci’s Liber Abaci",
+  "short": "Liber Abaci",
+  "icon": "🔢",
+  "date": {
+   "year": 1202
+  },
+  "label": "1202",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "IT",
+   "DZ"
+  ],
+  "scope": "continental",
+  "topics": [
+   "mathematics",
+   "economy",
+   "writing"
+  ],
+  "tags": [
+   "Fibonacci",
+   "numerals",
+   "zero",
+   "merchants"
+  ],
+  "summary": "In 1202 Leonardo of Pisa, known as Fibonacci, completes a Latin book of calculation. As a boy in Bugia, today Béjaïa in Algeria, he learned to reckon with nine Indian figures and the sign for zero. He shows merchants how to use them for prices, profits and money changing, and sets the famous puzzle of the breeding rabbits.",
+  "clue": "A merchant’s son shows Europe how to count with ten signs, and poses a puzzle about rabbits.",
+  "significance": "The book helped to spread the Hindu–Arabic numerals in Europe, where Roman numerals and the counting board were the custom. The change was slow: it was not complete until the sixteenth century, sped up by printing. The number sequence from the rabbit puzzle, known much earlier in India, now bears Fibonacci’s name.",
+  "connections": [
+   {
+    "id": "zero-brahmagupta",
+    "rel": "caused_by",
+    "note": "The nine figures and the zero he teaches go back to Indian mathematics.",
+    "note_ro": "Cele nouă cifre și zeroul pe care le predă vin din matematica indiană."
+   },
+   {
+    "id": "house-of-wisdom",
+    "rel": "related",
+    "note": "Fibonacci drew on the algebra of scholars writing in Arabic.",
+    "note_ro": "Fibonacci s-a inspirat din algebra învățaților care scriau în arabă."
+   },
+   {
+    "id": "gutenberg",
+    "rel": "related",
+    "note": "Printing later sped up the spread of the new numerals.",
+    "note_ro": "Tiparul a grăbit mai târziu răspândirea noilor cifre."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Leonardo Pisano Fibonacci",
+    "publisher": "MacTutor History of Mathematics (University of St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+   },
+   {
+    "title": "Liber Abaci",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+   }
+  ],
+  "art": "rabbit-numerals",
+  "i18n": {
+   "ro": {
+    "title": "Liber Abaci a lui Fibonacci",
+    "short": "Liber Abaci",
+    "label": "1202",
+    "summary": "În 1202, Leonardo din Pisa, numit Fibonacci, încheie o carte de calcul scrisă în latină. Copil fiind, la Bugia, astăzi Béjaïa, în Algeria, învățase să socotească cu nouă cifre indiene și cu semnul pentru zero. Le arată negustorilor cum să le folosească la prețuri, câștiguri și schimb de bani și propune celebra problemă a iepurilor care se înmulțesc.",
+    "clue": "Fiul unui negustor îi arată Europei cum să numere cu zece semne și pune o problemă despre iepuri.",
+    "significance": "Cartea a ajutat la răspândirea cifrelor hindu-arabe în Europa, unde obișnuite erau cifrele romane și abacul. Schimbarea a fost lentă: s-a încheiat abia în secolul al XVI-lea, grăbită de tipar. Șirul de numere din problema iepurilor, cunoscut cu mult înainte în India, poartă astăzi numele lui Fibonacci.",
+    "tags": [
+     "Fibonacci",
+     "cifre",
+     "zero",
+     "negustori"
+    ]
+   }
+  }
  }
 ]
