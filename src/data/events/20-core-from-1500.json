@@ -6912,7 +6912,7 @@
    "biology",
    "Brno"
   ],
-  "summary": "Gregor Mendel, an Augustinian friar in Brno, reports eight years of crossing some 28,000 pea plants: traits such as seed colour pass on as discrete units in predictable ratios, like 3:1. He publishes in 1866.",
+  "summary": "Gregor Mendel, an Augustinian friar in Brno, reports eight years of crossing some 28,000 plants, mostly peas: traits such as seed colour pass on as discrete units in predictable ratios, like 3:1. He publishes in 1866.",
   "clue": "A friar in Brno counts green and yellow seeds in his monastery garden and keeps finding a 3:1 ratio.",
   "significance": "Ignored for 35 years, his laws were rediscovered in 1900 and became the basis of genetics. They were combined with Darwin's natural selection in the 1930s–40s and explained by DNA in 1953.",
   "connections": [
@@ -6953,7 +6953,7 @@
     "title": "Mendel descoperă legile eredității",
     "short": "Mazărea lui Mendel",
     "label": "1865",
-    "summary": "Gregor Mendel, călugăr augustinian din Brno, prezintă rezultatele a opt ani de încrucișări pe circa 28.000 de plante de mazăre: trăsături precum culoarea semințelor se transmit ca unități distincte, în proporții previzibile, cum ar fi 3:1. Publică rezultatele în 1866.",
+    "summary": "Gregor Mendel, călugăr augustinian din Brno, prezintă rezultatele a opt ani de încrucișări pe circa 28.000 de plante, majoritatea de mazăre: trăsături precum culoarea semințelor se transmit ca unități distincte, în proporții previzibile, cum ar fi 3:1. Publică rezultatele în 1866.",
     "clue": "Un călugăr din Brno numără semințe verzi și galbene în grădina mănăstirii și găsește mereu raportul 3:1.",
     "significance": "Ignorate timp de 35 de ani, legile sale au fost redescoperite în 1900 și au devenit baza geneticii. Au fost combinate cu selecția naturală a lui Darwin în anii 1930–1940 și explicate prin ADN în 1953.",
     "tags": [
@@ -8896,7 +8896,7 @@
   ],
   "summary": "In Paris, Victor Babeș and Victor Cornil publish Les bactéries, one of the first treatises of bacteriology, describing the bacteria behind many infectious diseases. Babeș later founds an institute in Bucharest that offers rabies vaccination.",
   "clue": "A Vienna-born Romanian pathologist co-writes in Paris a pioneering textbook on germs, and gives his name to a genus of tick-borne parasites.",
-  "significance": "It helped turn germ theory into a systematic science of disease. The parasite genus Babesia and the 'Babeș-Negri bodies' of rabies keep his name in medicine.",
+  "significance": "It helped turn germ theory into a systematic science of disease. The parasite genus Babesia keeps his name in medicine, and the rabies inclusions known abroad as Negri bodies are also called 'Babeș-Negri bodies'.",
   "connections": [
    {
     "id": "pasteur",
@@ -8937,7 +8937,7 @@
     "label": "1885",
     "summary": "La Paris, Victor Babeș și Victor Cornil publică „Les bactéries”, unul dintre primele tratate de bacteriologie, care descrie bacteriile ce cauzează multe boli infecțioase. Babeș întemeiază apoi la București un institut care oferă vaccinare antirabică.",
     "clue": "Un tânăr patolog român născut la Viena scrie la Paris, împreună cu un coleg, un manual de pionierat despre microbi și dă numele unui gen de paraziți transmiși de căpușe.",
-    "significance": "A contribuit la transformarea teoriei germenilor într-o știință sistematică a bolilor. Genul de paraziți Babesia și „corpusculii Babeș-Negri” din turbare îi păstrează numele în medicină.",
+    "significance": "A contribuit la transformarea teoriei germenilor într-o știință sistematică a bolilor. Genul de paraziți Babesia îi păstrează numele în medicină, iar incluziunile din turbare, cunoscute în străinătate drept corpusculii Negri, sunt numite și „corpusculi Babeș-Negri”.",
     "tags": [
      "bacteriologie",
      "patologie",
@@ -9403,6 +9403,11 @@
     "title": "Gerovital",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Gerovital"
+   },
+   {
+    "publisher": "Academia Română (Academica, 2024)",
+    "title": "Ana Aslan — articol omagial",
+    "url": "https://acad.ro/institutia/ACADEMICA/2024/nr06/06_art07.pdf"
    }
   ],
   "art": "ampoule",
@@ -9447,15 +9452,15 @@
    "Bucharest",
    "Vrancea"
   ],
-  "summary": "At 21:22 a magnitude-7.4 earthquake, about 90 km deep beneath the Vrancea Mountains, strikes Romania. About 1,578 people die, 1,424 of them in Bucharest, where dozens of tall buildings collapse; over 11,000 are injured.",
+  "summary": "At 21:22 a magnitude-7.4 earthquake (7.5 in some international catalogues), about 90 km deep beneath the Vrancea Mountains, strikes Romania. About 1,578 people die, 1,424 of them in Bucharest, where dozens of tall buildings collapse; over 11,000 are injured.",
   "clue": "On an early-spring evening, a deep tremor beneath the bend of the Carpathians topples dozens of apartment blocks in a capital more than 150 km away.",
   "significance": "Romania's deadliest earthquake of modern times. It led to stricter building codes, and the regime later used the damage as a pretext for large demolitions in old Bucharest.",
   "connections": [
    {
     "id": "plate-tectonics",
     "rel": "related",
-    "note": "A sinking slab of old ocean crust causes Vrancea's deep quakes.",
-    "note_ro": "O placă de crustă oceanică veche care se scufundă provoacă cutremurele adânci din Vrancea."
+    "note": "Vrancea's deep quakes are tied to a sinking slab, probably old ocean floor.",
+    "note_ro": "Cutremurele adânci din Vrancea sunt legate de o placă în scufundare, probabil vechi fund oceanic."
    },
    {
     "id": "romanian-revolution",
@@ -9497,7 +9502,7 @@
     "title": "Cutremurul din 4 martie 1977",
     "short": "Cutremurul din 1977",
     "label": "4 martie 1977",
-    "summary": "La ora 21:22, un cutremur cu magnitudinea 7,4, produs la circa 90 km adâncime sub Munții Vrancei, lovește România. Mor aproximativ 1.578 de oameni, dintre care 1.424 în București, unde se prăbușesc zeci de clădiri înalte; peste 11.000 sunt răniți.",
+    "summary": "La ora 21:22, un cutremur cu magnitudinea 7,4 (7,5 în unele cataloage internaționale), produs la circa 90 km adâncime sub Munții Vrancei, lovește România. Mor aproximativ 1.578 de oameni, dintre care 1.424 în București, unde se prăbușesc zeci de clădiri înalte; peste 11.000 sunt răniți.",
     "clue": "Într-o seară de la începutul primăverii, o mișcare adâncă a pământului sub curbura Carpaților dărâmă zeci de blocuri dintr-o capitală aflată la peste 150 km distanță.",
     "significance": "Cel mai grav seism din istoria modernă a României. A dus la norme de construcție mai stricte, iar regimul a folosit ulterior pagubele drept pretext pentru demolări masive în Bucureștiul vechi.",
     "tags": [
@@ -9547,7 +9552,7 @@
   ],
   "summary": "In 1837 William Cooke and Charles Wheatstone patent an electric telegraph in Britain, while Samuel Morse seeks a US patent for his own system. On 24 May 1844 Morse sends 'What hath God wrought' from Washington to Baltimore.",
   "clue": "A painter-turned-inventor taps out a Bible verse in dots and dashes along a wire between two American cities.",
-  "significance": "For the first time, messages travelled faster than any messenger, horse or ship. Wire networks transformed news, markets, railways and the running of empires and armies.",
+  "significance": "Messages now crossed great distances in moments, by day or night and in any weather, unlike earlier semaphore lines. Wire networks transformed news, markets, railways and the running of empires and armies.",
   "connections": [
    {
     "id": "faraday",
@@ -9594,7 +9599,7 @@
     "label": "1837–1844",
     "summary": "În 1837, William Cooke și Charles Wheatstone brevetează un telegraf electric în Marea Britanie, în timp ce Samuel Morse încearcă să-și breveteze propriul sistem în Statele Unite. Pe 24 mai 1844, Morse transmite mesajul „What hath God wrought” („Iată ce a făcut Dumnezeu”) de la Washington la Baltimore.",
     "clue": "Un pictor devenit inventator transmite un verset biblic în puncte și linii, de-a lungul unui fir care leagă două orașe americane.",
-    "significance": "Pentru prima dată, mesajele au călătorit mai repede decât orice curier, cal sau corabie. Rețelele de fire au transformat presa, piețele, căile ferate și modul de conducere a imperiilor și armatelor.",
+    "significance": "Mesajele străbăteau acum în câteva clipe distanțe mari, ziua și noaptea, pe orice vreme, spre deosebire de vechile linii de semafoare optice. Rețelele de fire au transformat presa, piețele, căile ferate și modul de conducere a imperiilor și armatelor.",
     "tags": [
      "comunicare",
      "electricitate",
@@ -9709,7 +9714,7 @@
    "propaganda"
   ],
   "summary": "In June 1920 Marconi's works at Chelmsford, England, broadcast a concert by soprano Nellie Melba, and on 2 November Westinghouse's KDKA in Pittsburgh airs US presidential election results. Within a few years, licensed stations and the BBC (1922) reach millions of homes.",
-  "clue": "A Pittsburgh station reads out the Harding–Cox election returns to listeners wearing headphones in their homes.",
+  "clue": "A Pittsburgh station reads out the Harding–Cox election returns to a small audience gathered around early wireless sets.",
   "significance": "For the first time a single voice could reach a whole nation live. It gave leaders like Roosevelt a direct line to citizens, and gave the Nazi and Soviet regimes a powerful tool of centralised propaganda.",
   "connections": [
    {
@@ -9750,7 +9755,7 @@
     "short": "Radiodifuziunea",
     "label": "1920 (KDKA: 2 noiembrie)",
     "summary": "În iunie 1920, fabrica lui Marconi de la Chelmsford, în Anglia, transmite un concert al sopranei Nellie Melba, iar pe 2 noiembrie postul KDKA al companiei Westinghouse din Pittsburgh difuzează rezultatele alegerilor prezidențiale americane. În câțiva ani, posturile autorizate și BBC (1922) ajung în milioane de case.",
-    "clue": "Un post din Pittsburgh citește rezultatele alegerilor dintre Harding și Cox pentru ascultători care poartă căști în propriile case.",
+    "clue": "Un post din Pittsburgh citește rezultatele alegerilor dintre Harding și Cox pentru un public restrâns, adunat în jurul primelor receptoare.",
     "significance": "Pentru prima dată, o singură voce putea ajunge în direct la o țară întreagă. Le-a oferit liderilor precum Roosevelt o legătură directă cu cetățenii, iar regimurilor nazist și sovietic un instrument puternic de propagandă centralizată.",
     "tags": [
      "radio",
@@ -10281,7 +10286,7 @@
   ],
   "summary": "In Seoul, AlphaGo, built by London-based Google DeepMind, defeats Lee Sedol, one of the world's strongest Go players, 4–1. It combines deep neural networks, tree search and learning from millions of games, including games against itself.",
   "clue": "In a five-game match in Seoul, a program's 37th move in game two strikes professional commentators as a mistake, then proves brilliant.",
-  "significance": "Go has more possible positions than there are atoms in the observable universe, and many experts had expected this milestone to be a decade away. Harari points to the surprising Move 37 as a sign that AI can reach ideas no human foresaw or fully grasps.",
+  "significance": "Go has more possible positions than there are atoms in the observable universe, and most experts had thought this milestone was still years, perhaps a decade, away. Harari points to the surprising Move 37 as a sign that AI can reach ideas no human foresaw or fully grasps.",
   "connections": [
    {
     "id": "alexnet",
@@ -10322,7 +10327,7 @@
     "label": "9–15 martie 2016",
     "summary": "La Seul, AlphaGo, creat de Google DeepMind, cu sediul la Londra, îl învinge cu 4–1 pe Lee Sedol, unul dintre cei mai puternici jucători de go din lume. Programul combină rețele neuronale profunde, căutarea în arbore și învățarea din milioane de partide, inclusiv jucate împotriva lui însuși.",
     "clue": "Într-un meci de cinci partide la Seul, a 37-a mutare a unui program în partida a doua le pare comentatorilor profesioniști o greșeală, dar se dovedește genială.",
-    "significance": "Go-ul are mai multe poziții posibile decât atomi în universul observabil, iar mulți experți se așteptau ca acest prag să fie atins abia peste un deceniu. Harari vede în surprinzătoarea mutare 37 un semn că IA poate ajunge la idei pe care niciun om nu le-a prevăzut sau nu le înțelege pe deplin.",
+    "significance": "Go-ul are mai multe poziții posibile decât atomi în universul observabil, iar cei mai mulți experți credeau că până la acest prag mai erau ani buni, poate un deceniu. Harari vede în surprinzătoarea mutare 37 un semn că IA poate ajunge la idei pe care niciun om nu le-a prevăzut sau nu le înțelege pe deplin.",
     "tags": [
      "inteligență artificială",
      "go",
@@ -10476,8 +10481,8 @@
    {
     "id": "voc",
     "rel": "related",
-    "note": "Dutch fleets raided the galleons and rivalled Spain for the trade of Asia.",
-    "note_ro": "Flotele olandeze atacau galioanele și rivalizau cu Spania pentru comerțul Asiei."
+    "note": "Dutch fleets tried to seize the galleons and rivalled Spain for the trade of Asia.",
+    "note_ro": "Flotele olandeze încercau să captureze galioanele și rivalizau cu Spania pentru comerțul Asiei."
    },
    {
     "id": "latin-independence",
