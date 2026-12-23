@@ -7,12 +7,14 @@ function renderRail() {
   const byCont = {}, others = new Set();
   for (const e of events) {
     e.places.forEach(p => { if (CONT[p]) return; const cs = COUNTRIES[p]?.cont || []; if (!cs.length) others.add(p); cs.forEach(c => (byCont[c] ||= new Set()).add(p)); });
-    if (passes(e, 'domains', now)) e.domains.forEach(d => dc[d] = (dc[d] || 0) + 1);
-    if (passes(e, 'places', now)) { e._cont.forEach(c => pc[c] = (pc[c] || 0) + 1); e.places.forEach(p => { if (!CONT[p]) pc[p] = (pc[p] || 0) + 1; }); }
-    if (passes(e, 'scopes', now)) sc[e.scope] = (sc[e.scope] || 0) + 1;
-    if (passes(e, 'topics', now)) e.topics.forEach(k => tc[k] = (tc[k] || 0) + 1);
-    const L = LENSES[state.lens]; if (e[L.prop] && passes(e, L.f, now)) sapc[e[L.prop]] = (sapc[e[L.prop]] || 0) + 1;
-    if (passes(e, 'status', now)) { stc.all++; const s = statusOf(e, now); if (s === 'due' || s === 'new') stc[s]++; if (progress[e.id]) stc[progress[e.id].s]++; }
+    const miss = soleMiss(e, now); if (miss === null) continue;
+    const counts = facet => !miss || miss === facet;
+    if (counts('domains')) e.domains.forEach(d => dc[d] = (dc[d] || 0) + 1);
+    if (counts('places')) { e._cont.forEach(c => pc[c] = (pc[c] || 0) + 1); e.places.forEach(p => { if (!CONT[p]) pc[p] = (pc[p] || 0) + 1; }); }
+    if (counts('scopes')) sc[e.scope] = (sc[e.scope] || 0) + 1;
+    if (counts('topics')) e.topics.forEach(k => tc[k] = (tc[k] || 0) + 1);
+    const L = LENSES[state.lens]; if (e[L.prop] && counts(L.f)) sapc[e[L.prop]] = (sapc[e[L.prop]] || 0) + 1;
+    if (counts('status')) { stc.all++; const s = statusOf(e, now); if (s === 'due' || s === 'new') stc[s]++; if (progress[e.id]) stc[progress[e.id].s]++; }
   }
   const byName = (a, b) => COUNTRIES[a].name.localeCompare(COUNTRIES[b].name, LOC());
   const chip = (key, label, n, icon = '') => `<button class="chip" data-fk="pl-${esc(key)}" data-place="${esc(key)}" aria-pressed="${f.places.has(key)}"${n ? '' : ' data-empty'}>` +
@@ -130,11 +132,12 @@ function renderChrome() {
 function renderStatus() {
   const due = dueCount(), drawer = state.layout === 'drawer';
   const map = state.layout === 'map', mc = MAPG.counts || { pins: 0, tray: 0 };
-  $('#status').innerHTML = (drawer ? `<span class="st-shown">${t('stShown', { n: shown })}${stacked ? ` · ${t('stDots', { n: stacked })} <span class="key" aria-hidden="true"><i></i>${t('stKey')}</span>` : ''}</span>`
+  const el = $('#status'), html = (drawer ? `<span class="st-shown">${t('stShown', { n: shown })}${stacked ? ` · ${t('stDots', { n: stacked })} <span class="key" aria-hidden="true"><i></i>${t('stKey')}</span>` : ''}</span>`
       : map ? `<span class="st-shown">${t('stMap', { n: mc.pins })}${mc.tray ? ' · ' + t('stTray', { n: mc.tray }) : ''}</span>`
       : `<span class="st-shown">${t('stListed', { n: filtered.length })}</span>`) +
     `<span class="st-match">${t('stMatch', { n: filtered.length, m: events.length })}</span>` +
     `<span class="st-due">${t('stDueN', { n: due })}</span>` +
     `<span class="hints">${t(map ? 'mapHints' : 'hints')}</span>`;
+  if (el._h !== html) el.innerHTML = el._h = html;
 }
 

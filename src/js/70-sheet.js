@@ -196,7 +196,9 @@ function onGrade(s) {
   const btn = pullBody.querySelector(`[data-grade=${s}]`);
   if (s === 'mastered') burst(btn, 'var(--ok)');
   const p = grade(e.id, s); pull.fresh = p.h[0][0];
-  invalidate('filter', 'content', 'index');
+  // only this event's mark changes, so only its tile is rebuilt
+  pool.get(e.id)?.remove(); pool.delete(e.id);
+  invalidate('filter', 'index');
   const sess = pull.session, top = pullBody.scrollTop;
   if (sess && sess.queue[sess.i] === e.id) {
     sess.tally[s]++; pull.lock = true; renderPull(); pullBody.scrollTop = top;

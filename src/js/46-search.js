@@ -9,12 +9,25 @@ const wordsIn = s => ' ' + fold(s).split(/[^a-z0-9]+/).filter(Boolean).join(' ')
 const stemOf = w => { const m = w.match(/^(.{4,}?)(iilor|ilor|elor|ului|iile|ile|ele|lor|ul|ii|ia|ie|ea|ei|es|le|a|e|i|u|s)$/); return m ? m[1] : w; };
 const wordCache = new WeakMap();
 function searchWords(e) {
-  let c = wordCache.get(e);
-  if (!c || c.src !== e._s) {
+  let c = wordCache.get(e); const src = searchText(e);
+  if (!c || c.src !== src) {
     const tx = Object.values(e.tx);
-    wordCache.set(e, c = { src: e._s, all: wordsIn(e._s), title: wordsIn(tx.map(b => (b.title || '') + ' ' + (b.short || '')).join(' ')), tags: wordsIn(tx.flatMap(b => b.tags || []).join(' ')) });
+    wordCache.set(e, c = { src, all: wordsIn(src), title: wordsIn(tx.map(b => (b.title || '') + ' ' + (b.short || '')).join(' ')), tags: wordsIn(tx.flatMap(b => b.tags || []).join(' ')) });
   }
   return c;
+}
+// index a large catalogue in idle moments once the search box is in use, so the first letter typed doesn't pay for all of it
+let warming = false;
+function warmSearch() {
+  if (warming) return; warming = true;
+  let i = 0;
+  const later = window.requestIdleCallback || (fn => setTimeout(fn, 16));
+  const step = () => {
+    const until = performance.now() + 8;
+    while (i < events.length && performance.now() < until) searchWords(events[i++]);
+    if (i < events.length) later(step); else warming = false;
+  };
+  later(step);
 }
 let placeNames = null;
 // country and continent names in both languages: "romania" means the country, not every word starting with "roman"

@@ -116,13 +116,13 @@ function renderCards() {
   }
   const hot = hotLinks(), popping = now < popUntil && motionOK(), settling = now < settleUntil;
   cardsEl.classList.toggle('linking', !!hot);
-  const keep = new Set(); let created = 0;
+  const keep = new Set(), fresh = []; let created = 0;
   placed.sort((a, b) => a.x - b.x);
   for (const p of placed) {
     keep.add(p.e.id);
     let el = pool.get(p.e.id);
     if (!el) {
-      el = makeCard(p.e); pool.set(p.e.id, el); cardsEl.appendChild(el);
+      el = makeCard(p.e); pool.set(p.e.id, el); fresh.push([el, p]);
       if (popping) { el.classList.add('pop'); el.style.setProperty('--dl', Math.min(created * 22, 420) + 'ms'); el.addEventListener('animationend', () => el.classList.remove('pop'), { once: true }); }
       created++;
     }
@@ -143,7 +143,17 @@ function renderCards() {
     pool.delete(id);
     if (settling && motionOK()) { el.classList.add('leaving'); setTimeout(() => el.remove(), 200); } else el.remove();
   }
-  if (created && !cardsEl.contains(document.activeElement)) [...pool.values()].sort((a, b) => a._x - b._x).forEach(el => cardsEl.appendChild(el));
+  // tab order follows time: both scales are monotonic, so tiles already there never swap and only new ones need slotting in
+  // (moving every tile would restyle the whole chart on each frame of a pan)
+  if (fresh.length) {
+    const isNew = new Set(fresh.map(f => f[0]));
+    let next = null;
+    for (let i = placed.length - 1; i >= 0; i--) {
+      const el = pool.get(placed[i].e.id);
+      if (isNew.has(el)) cardsEl.insertBefore(el, next);
+      next = el;
+    }
+  }
   shown = placed.filter(p => p.x >= GEO.padL - 2 && p.x <= GEO.w).length;
   renderStacks(); renderPeriods();
   const xn = px(NOW); todayEl.style.transform = `translateX(${xn.toFixed(1)}px)`; todayEl.hidden = xn > GEO.w - 4 || xn < GEO.padL;
@@ -188,7 +198,8 @@ function renderStacks() {
     b.classList.toggle('compact', !!g.row.compact);
     b._ids = g.items.map(i => i.e.id);
     b.style.setProperty('--c', `var(--${DOMAIN[g.row.key].cv})`);
-    const html = tallyHTML(n); if (b._h !== html) { b.innerHTML = html; b._h = html; }
+    // the dots pop in only when the tally itself arrives, not again each time its count changes under a zoom
+    const html = tallyHTML(n); if (b._h !== html) { if (!counting) b.classList.remove('counting'); b.innerHTML = html; b._h = html; }
     const mid = g.items[Math.floor(n / 2)].e;
     b.setAttribute('aria-label', n === 1 ? (hidesTitle() ? t('openHidden') : t('openX', { x: g.items[0].e.title })) : t('tallyAria', { n, d: DOMAIN[g.row.key].short, y: hidesDate() ? '' : fmtYear(mid.y) }));
     b.title = n === 1 ? (hidesTitle() ? t('hiddenCard') : g.items[0].e.title) : t('tallyTitle', { n });

@@ -78,6 +78,10 @@ function exportShape(e) {
 }
 
 /* ================= catalog ================= */
+// everything an event can be found by; built on first search, not for the whole catalogue at boot
+const searchText = e => e._s ??= fold([...Object.values(e.tx).flatMap(b => [b.title, b.short, b.summary, b.significance, b.label, (b.tags || []).join(' ')]),
+  e.places.map(placeName).join(' '), e.domains.map(d => DOMAIN[d].name).join(' '), ERA[e._era].name,
+  e.topics.map(k => fold(TOPIC[k].name) + ' ' + TOPIC_GROUPS.flatMap(g => g.topics).find(x => x[0] === k).slice(1, 3).join(' ')).join(' ')].join(' '));
 let seedEvents = [], customEvents = [], events = [], byId = new Map(), filtered = [];
 let progress = store.get('progress', {}), notes = store.get('notes', {});
 function buildCatalog() {
@@ -94,9 +98,7 @@ function buildCatalog() {
     e._u = { lin: e.y, log: SCALES.log.to(e.y) };
     e._cont = new Set();
     e.places.forEach(p => { if (CONT[p]) e._cont.add(p); else (COUNTRIES[p]?.cont || []).forEach(c => e._cont.add(c)); });
-    e._s = fold([...Object.values(e.tx).flatMap(b => [b.title, b.short, b.summary, b.significance, b.label, (b.tags || []).join(' ')]),
-      e.places.map(placeName).join(' '), e.domains.map(d => DOMAIN[d].name).join(' '), ERA[e._era].name,
-      e.topics.map(k => fold(TOPIC[k].name) + ' ' + TOPIC_GROUPS.flatMap(g => g.topics).find(x => x[0] === k).slice(1, 3).join(' ')).join(' ')].join(' '));
+    e._s = null;
     e._links = [];
   }
   const seen = new Set();

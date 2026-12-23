@@ -247,7 +247,7 @@ function moveSuggest(d) {
   qEl.setAttribute('aria-activedescendant', 'sg-' + sugIdx); $('#sg-' + sugIdx)?.scrollIntoView({ block: 'nearest' });
 }
 qEl.addEventListener('input', () => runSearch(qEl.value));
-qEl.addEventListener('focus', renderSuggest);
+qEl.addEventListener('focus', () => { warmSearch(); renderSuggest(); });
 qEl.addEventListener('blur', () => setTimeout(() => { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); }, 120));
 qEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { ev.preventDefault(); moveSuggest(1); }
@@ -255,7 +255,7 @@ qEl.addEventListener('keydown', ev => {
   else if (ev.key === 'Enter') { ev.preventDefault(); if (sugIdx >= 0) { const id = sugList[sugIdx].id; sugEl.hidden = true; openCard(id); } else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters(); }
   else if (ev.key === 'Escape') { if (!sugEl.hidden) sugEl.hidden = true; else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
 });
-function runSearch(q) { qEl.value = state.f.q = q; computeFiltered(); invalidate('filter'); renderSuggest(); syncHash(); }
+function runSearch(q) { qEl.value = state.f.q = q; computeFiltered(); invalidate('filtered'); renderSuggest(); syncHash(); }
 sugEl.addEventListener('mousedown', ev => {
   ev.preventDefault();
   const eg = ev.target.closest('[data-q]'); if (eg) return runSearch(eg.dataset.q);

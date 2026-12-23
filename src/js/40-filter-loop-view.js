@@ -1,29 +1,31 @@
 /* ================= filtering ================= */
 let query = null, filterGen = 0;
 function statusOf(e, now = Date.now()) { const p = progress[e.id]; if (!p) return 'new'; if (p.due <= now) return 'due'; return p.s; }
+// one test per facet; the rail counts each facet as if it alone were unset
+const FACETS = [
+  ['domains', (e, f) => e.domains.some(d => f.domains.has(d))],
+  ['places', (e, f) => { if (!f.places.size) return true; for (const p of f.places) if (CONT[p] ? e._cont.has(p) : e.places.includes(p)) return true; return false; }],
+  ['scopes', (e, f) => !f.scopes.size || f.scopes.has(e.scope)],
+  ['topics', (e, f) => !f.topics.size || e.topics.some(k => f.topics.has(k))],
+  ...LENS_KEYS.map(k => [k, (e, f) => !f[k].size || f[k].has(e[LENSES[k].prop])]),
+  ['status', (e, f, now) => { if (f.status === 'all') return true; return f.status === 'due' || f.status === 'new' ? statusOf(e, now) === f.status : progress[e.id]?.s === f.status; }],
+  ['q', e => !query || query.test(e)],
+];
 function passes(e, skip, now) {
-  const f = state.f;
-  if (skip !== 'domains' && !e.domains.some(d => f.domains.has(d))) return false;
-  if (skip !== 'places' && f.places.size) {
-    let ok = false;
-    for (const p of f.places) if (CONT[p] ? e._cont.has(p) : e.places.includes(p)) { ok = true; break; }
-    if (!ok) return false;
-  }
-  if (skip !== 'scopes' && f.scopes.size && !f.scopes.has(e.scope)) return false;
-  if (skip !== 'topics' && f.topics.size && !e.topics.some(k => f.topics.has(k))) return false;
-  for (const k of LENS_KEYS) if (skip !== k && f[k].size && !f[k].has(e[LENSES[k].prop])) return false;
-  if (skip !== 'status' && f.status !== 'all') {
-    const s = statusOf(e, now);
-    if (f.status === 'due' || f.status === 'new' ? s !== f.status : progress[e.id]?.s !== f.status) return false;
-  }
-  if (skip !== 'q' && query && !query.test(e)) return false;
+  for (const [k, ok] of FACETS) if (k !== skip && !ok(e, state.f, now)) return false;
   return true;
+}
+// '' when the event passes every filter, the facet's name when only that one stops it, null when several do
+function soleMiss(e, now) {
+  let miss = '';
+  for (const [k, ok] of FACETS) if (!ok(e, state.f, now)) { if (miss) return null; miss = k; }
+  return miss;
 }
 function computeFiltered() {
   query = parseQuery(state.f.q);
   const now = Date.now(); filtered = events.filter(e => passes(e, null, now)); filterGen++;
 }
-const dueCount = () => { const now = Date.now(); let n = 0; for (const e of events) if (progress[e.id] && progress[e.id].due <= now) n++; return n; };
+const dueCount = () => { const now = Date.now(); let n = 0; for (const id in progress) if (byId.has(id) && progress[id].due <= now) n++; return n; };
 const activeFilterCount = () => (DOMAINS.length - state.f.domains.size) + state.f.places.size + state.f.scopes.size + state.f.topics.size + LENS_KEYS.reduce((n, k) => n + state.f[k].size, 0) + (state.f.status !== 'all' ? 1 : 0);
 
 /* ================= render loop ================= */
@@ -38,7 +40,8 @@ function frame(now) {
 }
 function frameBody(now) {
   if (anim) stepAnim(now);
-  if (DIRTY.filter) { closePeek(); computeFiltered(); DIRTY.filter = false; Object.assign(DIRTY, { rows: 1, cards: 1, canvas: 1, mini: 1, rail: 1, index: 1, status: 1, chrome: 1, map: 1 }); }
+  // 'filtered': the list was just recomputed (typing), only the drawing is left
+  if (DIRTY.filter || DIRTY.filtered) { closePeek(); if (DIRTY.filter) computeFiltered(); DIRTY.filter = DIRTY.filtered = false; Object.assign(DIRTY, { rows: 1, cards: 1, canvas: 1, mini: 1, rail: 1, index: 1, status: 1, chrome: 1, map: 1 }); }
   if (DIRTY.measure) { measure(); DIRTY.measure = false; Object.assign(DIRTY, { rows: 1, cards: 1, canvas: 1, mini: 1, map: 1 }); }
   if (DIRTY.content) { clearPool(); DIRTY.content = false; DIRTY.cards = 1; }
   if (state.layout === 'drawer' && GEO.w > 0) {

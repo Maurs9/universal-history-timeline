@@ -6,15 +6,16 @@ const MAPDATA = /*@map*/;
 const mapEl = $('#map'), mapStage = $('#mapStage'), mapSvg = $('#mapSvg'), mapLand = $('#mapLand'), pinsEl = $('#pins'), trayEl = $('#mapTray'), mapTip = $('#mapTip');
 const REGIONS = ['world', 'europe', 'africa', 'asia', 'americas', 'oceania'];
 const MAPG = { vb: null, region: null, anim: 0, grid: -1, landKey: '' };
-// decode "xxyy" base-36 pairs once per grid into one path per country
-const landPaths = MAPDATA.g.map(g => Object.fromEntries(Object.entries(g.dots).map(([code, s]) => {
+// decode "xxyy" base-36 pairs once per grid, when first drawn, into one path per country
+const landPaths = [];
+const landPathsFor = i => landPaths[i] ||= (g => Object.fromEntries(Object.entries(g.dots).map(([code, s]) => {
   let d = '';
   for (let i = 0; i < s.length; i += 4) {
     const x = (parseInt(s.slice(i, i + 2), 36) + .5) * g.step, y = (parseInt(s.slice(i + 2, i + 4), 36) + .5) * g.step;
     d += `M${x} ${y}h0`;
   }
   return [code, d];
-})));
+})))(MAPDATA.g[i]);
 function regionBox(r) {
   const b = MAPDATA.r[r] || MAPDATA.r.world, pad = r === 'world' ? 0 : 14;
   // on a tall phone the world is cropped to the inhabited band so it fills the width
@@ -61,7 +62,7 @@ function drawLand(active) {
   const key = MAPG.grid + '|' + [...active].sort().join(',');
   if (key === MAPG.landKey) return;
   MAPG.landKey = key;
-  const paths = landPaths[MAPG.grid];
+  const paths = landPathsFor(MAPG.grid);
   let off = '', on = '';
   for (const [code, d] of Object.entries(paths)) { if (active.has(code)) on += d; else off += d; }
   mapLand.innerHTML = `<path class="land" d="${off}"/><path class="land on" d="${on}"/>`;
