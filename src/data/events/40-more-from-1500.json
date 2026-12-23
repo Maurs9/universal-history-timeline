@@ -1495,8 +1495,7 @@
    "wars"
   ],
   "places": [
-   "RO",
-   "MD"
+   "RO"
   ],
   "scope": "national",
   "topics": [
@@ -1571,10 +1570,7 @@
      "Țara Românească"
     ]
    }
-  },
-  "countries": [
-   "RO"
-  ]
+  }
  },
  {
   "id": "indian-uprising-1857",
