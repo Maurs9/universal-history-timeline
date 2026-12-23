@@ -130,7 +130,8 @@ function todayPlan() {
   // exercises that fit what will have been studied by the end of today, so the pick holds still through the session
   const seen = studied.length + fresh.length, fits = EXERCISES.filter(x => x.min <= seen);
   const ready = (fits.length ? fits : EXERCISES.filter(x => x.min <= events.length)).map(x => ({ x, pool: studied.length >= x.min ? studied : events }));
-  const exDone = activity.some(a => a[0] >= s.day && a[1] !== 'review');
+  // an exercise counts once a real part of a round is answered (the shortest, ordering, has five)
+  const exDone = activity.filter(a => a[0] >= s.day && a[1] !== 'review').length >= 5;
   const ex = ready.length ? ready[Math.round(s.day / DAY) % ready.length] : null;
   return { now, due, batch, fresh, intro, reviewed, studied, ex, exDone };
 }

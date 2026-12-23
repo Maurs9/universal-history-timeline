@@ -32,14 +32,14 @@
    {
     "id": "cucuteni",
     "rel": "related",
-    "note": "A neighbouring Neolithic culture to the north, known for painted pottery and very large settlements",
-    "note_ro": "O cultură neolitică vecină, la nord, cunoscută pentru ceramica pictată și pentru așezările foarte mari"
+    "note": "A neighbouring Neolithic culture to the north, known for painted pottery and very large settlements.",
+    "note_ro": "O cultură neolitică vecină, la nord, cunoscută pentru ceramica pictată și pentru așezările foarte mari."
    },
    {
     "id": "neolithic-revolution",
     "rel": "caused_by",
-    "note": "Farming, which spread into Europe from south-west Asia, underpins settled communities like Hamangia",
-    "note_ro": "Agricultura, răspândită în Europa din sud-vestul Asiei, stă la baza comunităților stabile precum Hamangia"
+    "note": "Farming, which spread into Europe from south-west Asia, underpins settled communities like Hamangia.",
+    "note_ro": "Agricultura, răspândită în Europa din sud-vestul Asiei, stă la baza comunităților stabile precum Hamangia."
    }
   ],
   "sources": [
@@ -109,20 +109,20 @@
    {
     "id": "hamangia-thinker",
     "rel": "related",
-    "note": "Two neighbouring cultures on the western Black Sea coast, one remembered for clay figures, one for gold",
-    "note_ro": "Două culturi vecine de pe țărmul vestic al Mării Negre: una amintită pentru figurine de lut, cealaltă pentru aur"
+    "note": "Two neighbouring cultures on the western Black Sea coast, one remembered for clay figures, one for gold.",
+    "note_ro": "Două culturi vecine de pe țărmul vestic al Mării Negre: una amintită pentru figurine de lut, cealaltă pentru aur."
    },
    {
     "id": "cucuteni",
     "rel": "related",
-    "note": "A contemporary society north of the Danube that built very large settlements but left far less sign of rank",
-    "note_ro": "O societate contemporană de la nord de Dunăre, cu așezări foarte mari, dar cu mult mai puține semne de ierarhie"
+    "note": "A contemporary society north of the Danube that built very large settlements but left far less sign of rank.",
+    "note_ro": "O societate contemporană de la nord de Dunăre, cu așezări foarte mari, dar cu mult mai puține semne de ierarhie."
    },
    {
     "id": "lydian-coins",
     "rel": "related",
-    "note": "Four thousand years later, gold and silver became money struck with a mark",
-    "note_ro": "Patru mii de ani mai târziu, aurul și argintul au devenit monede marcate"
+    "note": "Four thousand years later, gold and silver became money struck with a mark.",
+    "note_ro": "Patru mii de ani mai târziu, aurul și argintul au devenit monede marcate."
    }
   ],
   "sources": [
@@ -206,14 +206,14 @@
    {
     "id": "neolithic-revolution",
     "rel": "related",
-    "note": "A different route to a dependable food supply: managing water and fish instead of sowing grain",
-    "note_ro": "O altă cale spre o hrană sigură: stăpânirea apei și a peștelui în locul semănării cerealelor"
+    "note": "A different route to a dependable food supply: managing water and fish instead of sowing grain.",
+    "note_ro": "O altă cale spre o hrană sigură: stăpânirea apei și a peștelui în locul semănării cerealelor."
    },
    {
     "id": "farming-many-cradles",
     "rel": "related",
-    "note": "More evidence that people shaped their food sources independently in many parts of the world",
-    "note_ro": "O dovadă în plus că oamenii și-au modelat sursele de hrană independent, în multe părți ale lumii"
+    "note": "More evidence that people shaped their food sources independently in many parts of the world.",
+    "note_ro": "O dovadă în plus că oamenii și-au modelat sursele de hrană independent, în multe părți ale lumii."
    }
   ],
   "sources": [
@@ -281,20 +281,20 @@
    {
     "id": "sargon-akkad",
     "rel": "caused_by",
-    "note": "Sargon made his daughter high priestess at Ur, tying the Sumerian south to his new empire",
-    "note_ro": "Sargon și-a făcut fiica mare preoteasă la Ur, legând sudul sumerian de noul său imperiu"
+    "note": "Sargon made his daughter high priestess at Ur, tying the Sumerian south to his new empire.",
+    "note_ro": "Sargon și-a făcut fiica mare preoteasă la Ur, legând sudul sumerian de noul său imperiu."
    },
    {
     "id": "cuneiform",
     "rel": "caused_by",
-    "note": "Her hymns survive because scribes copied them in cuneiform on clay",
-    "note_ro": "Imnurile ei au supraviețuit pentru că scribii le-au copiat cu scriere cuneiformă pe lut"
+    "note": "Her hymns survive because scribes copied them in cuneiform on clay.",
+    "note_ro": "Imnurile ei au supraviețuit pentru că scribii le-au copiat cu scriere cuneiformă pe lut."
    },
    {
     "id": "gilgamesh",
     "rel": "related",
-    "note": "Both belong to Mesopotamia’s earliest literature, one signed, one anonymous",
-    "note_ro": "Ambele țin de cea mai veche literatură mesopotamiană: una semnată, cealaltă anonimă"
+    "note": "Both belong to Mesopotamia’s earliest literature, one signed, one anonymous.",
+    "note_ro": "Ambele țin de cea mai veche literatură mesopotamiană: una semnată, cealaltă anonimă."
    }
   ],
   "sources": [
@@ -366,20 +366,20 @@
    {
     "id": "indo-european",
     "rel": "caused_by",
-    "note": "Its Sanskrit belongs to the Indo-European family that spread from the steppe",
-    "note_ro": "Sanscrita sa face parte din familia indo-europeană răspândită din stepă"
+    "note": "Its Sanskrit belongs to the Indo-European family that spread from the steppe.",
+    "note_ro": "Sanscrita sa face parte din familia indo-europeană răspândită din stepă."
    },
    {
     "id": "mohenjo-daro",
     "rel": "related",
-    "note": "Composed after the great Indus cities had declined, in the same broad region",
-    "note_ro": "A fost compus după declinul marilor orașe de pe Indus, în aceeași mare regiune"
+    "note": "Composed after the great Indus cities had declined, in the same broad region.",
+    "note_ro": "A fost compus după declinul marilor orașe de pe Indus, în aceeași mare regiune."
    },
    {
     "id": "buddha",
     "rel": "led_to",
-    "note": "The Vedic ritual tradition is the background against which the Buddha and others taught",
-    "note_ro": "Tradiția rituală vedică este fundalul pe care au predicat Buddha și alți învățători"
+    "note": "The Vedic ritual tradition is the background against which the Buddha and others taught.",
+    "note_ro": "Tradiția rituală vedică este fundalul pe care au predicat Buddha și alți învățători."
    }
   ],
   "sources": [
@@ -395,20 +395,6 @@
    }
   ],
   "art": "fire-hymn",
-  "count": {
-   "symbol": "book",
-   "unit": "Each book = 100 schools of Vedic recitation",
-   "rows": [
-    {
-     "label": "Once (over 1,000)",
-     "n": 10
-    },
-    {
-     "label": "Surviving (13)",
-     "n": 0.13
-    }
-   ]
-  },
   "i18n": {
    "ro": {
     "title": "Sunt compuse imnurile din Rigveda",
@@ -422,14 +408,7 @@
      "Vede",
      "tradiție orală",
      "imnuri"
-    ],
-    "count": {
-     "unit": "Fiecare carte = 100 de școli de recitare vedică",
-     "rows": [
-      "Odinioară (peste 1.000)",
-      "Păstrate (13)"
-     ]
-    }
+    ]
    }
   }
  },
@@ -471,14 +450,14 @@
    {
     "id": "giza",
     "rel": "related",
-    "note": "A thousand years after the Great Pyramid, royal memory is built as a terraced temple against a cliff",
-    "note_ro": "La o mie de ani după Marea Piramidă, memoria regală ia forma unui templu în terase, sprijinit de stâncă"
+    "note": "A thousand years after the Great Pyramid, royal memory is built as a terraced temple against a cliff.",
+    "note_ro": "La o mie de ani după Marea Piramidă, memoria regală ia forma unui templu în terase, sprijinit de stâncă."
    },
    {
     "id": "hammurabi",
     "rel": "related",
-    "note": "Two centuries earlier in Babylon, kingship was also presented as a gift of the gods",
-    "note_ro": "Cu două secole mai devreme, la Babilon, și puterea regală era prezentată drept dar al zeilor"
+    "note": "Two centuries earlier in Babylon, kingship was also presented as a gift of the gods.",
+    "note_ro": "Cu două secole mai devreme, la Babilon, și puterea regală era prezentată drept dar al zeilor."
    }
   ],
   "sources": [
@@ -553,14 +532,14 @@
    {
     "id": "hatshepsut",
     "rel": "related",
-    "note": "Two rulers of the same dynasty whose names later kings tried to erase",
-    "note_ro": "Doi suverani din aceeași dinastie ale căror nume au fost șterse de urmași"
+    "note": "Two rulers of the same dynasty whose names later kings tried to erase.",
+    "note_ro": "Doi suverani din aceeași dinastie ale căror nume au fost șterse de urmași."
    },
    {
     "id": "bronze-age-collapse",
     "rel": "related",
-    "note": "His court wrote to the great powers of a Bronze Age world that would break up about 150 years later",
-    "note_ro": "Curtea lui coresponda cu marile puteri ale unei lumi a bronzului care avea să se destrame peste vreo 150 de ani"
+    "note": "His court wrote to the great powers of a Bronze Age world that would break up about 150 years later.",
+    "note_ro": "Curtea lui coresponda cu marile puteri ale unei lumi a bronzului care avea să se destrame peste vreo 150 de ani."
    }
   ],
   "sources": [
@@ -629,20 +608,20 @@
    {
     "id": "bronze-age-collapse",
     "rel": "related",
-    "note": "Within about a century the Hittite state that signed it was gone",
-    "note_ro": "În circa un secol, statul hitit care l-a semnat dispăruse"
+    "note": "Within about a century the Hittite state that signed it was gone.",
+    "note_ro": "În circa un secol, statul hitit care l-a semnat dispăruse."
    },
    {
     "id": "cuneiform",
     "rel": "caused_by",
-    "note": "Akkadian in cuneiform was the diplomatic language of the age",
-    "note_ro": "Akkadiana scrisă cu cuneiforme era limba diplomației din epocă"
+    "note": "Akkadian in cuneiform was the diplomatic language of the age.",
+    "note_ro": "Akkadiana scrisă cu cuneiforme era limba diplomației din epocă."
    },
    {
     "id": "akhenaten",
     "rel": "related",
-    "note": "His archive at Amarna shows the same world of letters between great kings, a century earlier",
-    "note_ro": "Arhiva sa de la Amarna arată aceeași lume a scrisorilor dintre marii regi, cu un secol mai devreme"
+    "note": "His archive at Amarna shows the same world of letters between great kings, a century earlier.",
+    "note_ro": "Arhiva sa de la Amarna arată aceeași lume a scrisorilor dintre marii regi, cu un secol mai devreme."
    }
   ],
   "sources": [
@@ -714,20 +693,20 @@
    {
     "id": "homer",
     "rel": "related",
-    "note": "Around the same age, epic poems celebrated athletic contests and the glory of winning",
-    "note_ro": "Cam în aceeași vreme, poemele epice celebrau întrecerile atletice și gloria victoriei"
+    "note": "Around the same age, epic poems celebrated athletic contests and the glory of winning.",
+    "note_ro": "Cam în aceeași vreme, poemele epice celebrau întrecerile atletice și gloria victoriei."
    },
    {
     "id": "athenian-democracy",
     "rel": "related",
-    "note": "Athens and other rival city-states met at Olympia whatever their form of government",
-    "note_ro": "Atena și alte cetăți rivale se întâlneau la Olimpia, oricare le-ar fi fost forma de guvernare"
+    "note": "Athens and other rival city-states met at Olympia whatever their form of government.",
+    "note_ro": "Atena și alte cetăți rivale se întâlneau la Olimpia, oricare le-ar fi fost forma de guvernare."
    },
    {
     "id": "edict-of-milan",
     "rel": "related",
-    "note": "The Christianising of the empire that began with toleration ended in bans on the old festivals",
-    "note_ro": "Creștinarea imperiului, începută prin toleranță, s-a încheiat cu interzicerea vechilor sărbători"
+    "note": "The Christianising of the empire that began with toleration ended in bans on the old festivals.",
+    "note_ro": "Creștinarea imperiului, începută prin toleranță, s-a încheiat cu interzicerea vechilor sărbători."
    }
   ],
   "sources": [
@@ -815,20 +794,20 @@
    {
     "id": "lydian-coins",
     "rel": "related",
-    "note": "Coinage, invented in Anatolia, reached the lower Danube through Greek cities like Histria",
-    "note_ro": "Moneda, inventată în Anatolia, a ajuns la Dunărea de Jos prin cetăți grecești precum Histria"
+    "note": "Coinage, invented in Anatolia, reached the lower Danube through Greek cities like Histria.",
+    "note_ro": "Moneda, inventată în Anatolia, a ajuns la Dunărea de Jos prin cetăți grecești precum Histria."
    },
    {
     "id": "phoenician-alphabet",
     "rel": "related",
-    "note": "The Greeks carried their alphabet, adapted from the Phoenician one, to their colonies",
-    "note_ro": "Grecii și-au dus în colonii alfabetul, adaptat după cel fenician"
+    "note": "The Greeks carried their alphabet, adapted from the Phoenician one, to their colonies.",
+    "note_ro": "Grecii și-au dus în colonii alfabetul, adaptat după cel fenician."
    },
    {
     "id": "burebista",
     "rel": "related",
-    "note": "The Greek cities of the Black Sea coast came under Burebista’s power for a time",
-    "note_ro": "Cetățile grecești de la Marea Neagră au ajuns o vreme sub puterea lui Burebista"
+    "note": "The Greek cities of the Black Sea coast came under Burebista’s power for a time.",
+    "note_ro": "Cetățile grecești de la Marea Neagră au ajuns o vreme sub puterea lui Burebista."
    }
   ],
   "sources": [
@@ -898,20 +877,20 @@
    {
     "id": "gilgamesh",
     "rel": "related",
-    "note": "The fullest surviving version of the epic comes from this library",
-    "note_ro": "Cea mai completă variantă păstrată a epopeii provine din această bibliotecă"
+    "note": "The fullest surviving version of the epic comes from this library.",
+    "note_ro": "Cea mai completă variantă păstrată a epopeii provine din această bibliotecă."
    },
    {
     "id": "cuneiform",
     "rel": "caused_by",
-    "note": "Two and a half thousand years of cuneiform learning could be collected on clay",
-    "note_ro": "Două milenii și jumătate de învățătură cuneiformă au putut fi adunate pe lut"
+    "note": "Two and a half thousand years of cuneiform learning could be collected on clay.",
+    "note_ro": "Două milenii și jumătate de învățătură cuneiformă au putut fi adunate pe lut."
    },
    {
     "id": "library-alexandria",
     "rel": "related",
-    "note": "A later royal ambition to gather knowledge, written on perishable papyrus",
-    "note_ro": "O ambiție regală de mai târziu de a aduna cunoașterea, scrisă însă pe papirus perisabil"
+    "note": "A later royal ambition to gather knowledge, written on perishable papyrus.",
+    "note_ro": "O ambiție regală de mai târziu de a aduna cunoașterea, scrisă însă pe papirus perisabil."
    }
   ],
   "sources": [
@@ -980,20 +959,20 @@
    {
     "id": "rigveda",
     "rel": "caused_by",
-    "note": "The wish to keep sacred speech exact helped drive Indian study of language",
-    "note_ro": "Dorința de a păstra exact cuvântul sacru a stimulat studiul indian al limbii"
+    "note": "The wish to keep sacred speech exact helped drive Indian study of language.",
+    "note_ro": "Dorința de a păstra exact cuvântul sacru a stimulat studiul indian al limbii."
    },
    {
     "id": "euclid-elements",
     "rel": "related",
-    "note": "Two ancient systems that derive much from little by explicit rules",
-    "note_ro": "Două sisteme antice care obțin mult din puțin, prin reguli explicite"
+    "note": "Two ancient systems that derive much from little by explicit rules.",
+    "note_ro": "Două sisteme antice care obțin mult din puțin, prin reguli explicite."
    },
    {
     "id": "turing-test",
     "rel": "related",
-    "note": "Describing language by formal rules later became a foundation of computing",
-    "note_ro": "Descrierea limbii prin reguli formale a devenit mai târziu o temelie a informaticii"
+    "note": "Describing language by formal rules later became a foundation of computing.",
+    "note_ro": "Descrierea limbii prin reguli formale a devenit mai târziu o temelie a informaticii."
    }
   ],
   "sources": [
@@ -1063,14 +1042,14 @@
    {
     "id": "caral",
     "rel": "related",
-    "note": "An earlier chapter of the same Andean story of large communal works",
-    "note_ro": "Un capitol mai vechi al aceleiași povești andine a marilor lucrări colective"
+    "note": "An earlier chapter of the same Andean story of large communal works.",
+    "note_ro": "Un capitol mai vechi al aceleiași povești andine a marilor lucrări colective."
    },
    {
     "id": "inca",
     "rel": "related",
-    "note": "Two thousand years later the Incas also organised the Andean landscape around sacred lines and places",
-    "note_ro": "După aproape două milenii, și incașii au organizat peisajul andin în jurul unor linii și locuri sacre"
+    "note": "Two thousand years later the Incas also organised the Andean landscape around sacred lines and places.",
+    "note_ro": "După aproape două milenii, și incașii au organizat peisajul andin în jurul unor linii și locuri sacre."
    }
   ],
   "sources": [
@@ -1158,20 +1137,20 @@
    {
     "id": "marathon",
     "rel": "caused_by",
-    "note": "The wars with Persia, Marathon among them, are what he set out to explain",
-    "note_ro": "Războaiele cu Persia, între care Marathon, sunt ceea ce și-a propus să explice"
+    "note": "The wars with Persia, Marathon among them, are what he set out to explain.",
+    "note_ro": "Războaiele cu Persia, între care Marathon, sunt ceea ce și-a propus să explice."
    },
    {
     "id": "cyrus-persia",
     "rel": "related",
-    "note": "His stories of Cyrus shaped the European image of Persia for centuries",
-    "note_ro": "Povestirile lui despre Cyrus au modelat secole la rând imaginea Europei despre Persia"
+    "note": "His stories of Cyrus shaped the European image of Persia for centuries.",
+    "note_ro": "Povestirile lui despre Cyrus au modelat secole la rând imaginea Europei despre Persia."
    },
    {
     "id": "homer",
     "rel": "related",
-    "note": "Like Homer he preserves great deeds, but in prose and by asking people",
-    "note_ro": "Ca Homer, păstrează amintirea faptelor mari, dar în proză și întrebând oamenii"
+    "note": "Like Homer he preserves great deeds, but in prose and by asking people.",
+    "note_ro": "Ca Homer, păstrează amintirea faptelor mari, dar în proză și întrebând oamenii."
    }
   ],
   "sources": [
@@ -1238,20 +1217,20 @@
    {
     "id": "herodotus",
     "rel": "related",
-    "note": "The same Greek habit of asking for causes, applied to the body instead of the past",
-    "note_ro": "Aceeași deprindere greacă de a căuta cauze, aplicată corpului în locul trecutului"
+    "note": "The same Greek habit of asking for causes, applied to the body instead of the past.",
+    "note_ro": "Aceeași deprindere greacă de a căuta cauze, aplicată corpului în locul trecutului."
    },
    {
     "id": "vesalius",
     "rel": "related",
-    "note": "Ancient medical authority held until anatomists checked it against dissection",
-    "note_ro": "Autoritatea medicinei antice a ținut până când anatomiștii au verificat-o prin disecție"
+    "note": "Ancient medical authority held until anatomists checked it against dissection.",
+    "note_ro": "Autoritatea medicinei antice a ținut până când anatomiștii au verificat-o prin disecție."
    },
    {
     "id": "pasteur",
     "rel": "related",
-    "note": "Germ theory finally replaced explanations by bodily humours",
-    "note_ro": "Teoria germenilor a înlocuit în cele din urmă explicațiile prin umori"
+    "note": "Germ theory finally replaced explanations by bodily humours.",
+    "note_ro": "Teoria germenilor a înlocuit în cele din urmă explicațiile prin umori."
    }
   ],
   "sources": [
@@ -1318,20 +1297,20 @@
    {
     "id": "confucius",
     "rel": "related",
-    "note": "The other great answer to disorder: harmony with the Way rather than ritual and duty",
-    "note_ro": "Celălalt mare răspuns la dezordine: armonia cu Calea, în locul ritualului și datoriei"
+    "note": "The other great answer to disorder: harmony with the Way rather than ritual and duty.",
+    "note_ro": "Celălalt mare răspuns la dezordine: armonia cu Calea, în locul ritualului și datoriei."
    },
    {
     "id": "qin-unification",
     "rel": "related",
-    "note": "Both texts and rival schools grew in the Warring States that Qin brought to an end",
-    "note_ro": "Textele și școlile rivale au crescut în epoca Statelor Combatante, încheiată de dinastia Qin"
+    "note": "Both texts and rival schools grew in the Warring States that Qin brought to an end.",
+    "note_ro": "Textele și școlile rivale au crescut în epoca Statelor Combatante, încheiată de dinastia Qin."
    },
    {
     "id": "buddha",
     "rel": "related",
-    "note": "When Buddhism reached China, translators borrowed Daoist words to explain it",
-    "note_ro": "Când budismul a ajuns în China, traducătorii au împrumutat cuvinte taoiste ca să-l explice"
+    "note": "When Buddhism reached China, translators borrowed Daoist words to explain it.",
+    "note_ro": "Când budismul a ajuns în China, traducătorii au împrumutat cuvinte taoiste ca să-l explice."
    }
   ],
   "sources": [
@@ -1402,14 +1381,14 @@
    {
     "id": "burebista",
     "rel": "caused_by",
-    "note": "Burebista moves the centre of Dacian power here near the end of his reign",
-    "note_ro": "Burebista mută aici centrul puterii dacice spre sfârșitul domniei"
+    "note": "Burebista moves the centre of Dacian power here near the end of his reign.",
+    "note_ro": "Burebista mută aici centrul puterii dacice spre sfârșitul domniei."
    },
    {
     "id": "dacian-wars",
     "rel": "related",
-    "note": "Trajan’s second war ends with the siege and capture of the capital",
-    "note_ro": "Al doilea război al lui Traian se încheie cu asedierea și cucerirea capitalei"
+    "note": "Trajan’s second war ends with the siege and capture of the capital.",
+    "note_ro": "Al doilea război al lui Traian se încheie cu asedierea și cucerirea capitalei."
    }
   ],
   "sources": [
@@ -1480,20 +1459,20 @@
    {
     "id": "fall-of-rome",
     "rel": "led_to",
-    "note": "The imperial order he set up lasted in the West until 476",
-    "note_ro": "Ordinea imperială pe care a instituit-o a durat în Apus până în 476"
+    "note": "The imperial order he set up lasted in the West until 476.",
+    "note_ro": "Ordinea imperială pe care a instituit-o a durat în Apus până în 476."
    },
    {
     "id": "spartacus",
     "rel": "related",
-    "note": "Slave revolt and civil wars show the strains of the late Republic that his rule ended",
-    "note_ro": "Răscoala sclavilor și războaiele civile arată tensiunile Republicii târzii, încheiată de domnia lui"
+    "note": "Slave revolt and civil wars show the strains of the late Republic that his rule ended.",
+    "note_ro": "Răscoala sclavilor și războaiele civile arată tensiunile Republicii târzii, încheiată de domnia lui."
    },
    {
     "id": "dacian-wars",
     "rel": "related",
-    "note": "More than a century later, Trajan leads into Dacia the standing army that Augustus organised",
-    "note_ro": "După mai bine de un secol, Traian duce în Dacia armata permanentă organizată de Augustus"
+    "note": "More than a century later, Trajan leads into Dacia the standing army that Augustus organised.",
+    "note_ro": "După mai bine de un secol, Traian duce în Dacia armata permanentă organizată de Augustus."
    }
   ],
   "sources": [
@@ -1559,20 +1538,20 @@
    {
     "id": "edict-of-milan",
     "rel": "led_to",
-    "note": "Three centuries later, Constantine and Licinius grant Christians freedom of worship",
-    "note_ro": "După trei secole, Constantin și Licinius le acordă creștinilor libertatea de cult"
+    "note": "Three centuries later, Constantine and Licinius grant Christians freedom of worship.",
+    "note_ro": "După trei secole, Constantin și Licinius le acordă creștinilor libertatea de cult."
    },
    {
     "id": "aksum",
     "rel": "led_to",
-    "note": "Christianity travels beyond Rome: King Ezana of Aksum adopts it",
-    "note_ro": "Creștinismul trece dincolo de Roma: regele Ezana din Aksum îl adoptă"
+    "note": "Christianity travels beyond Rome: King Ezana of Aksum adopts it.",
+    "note_ro": "Creștinismul trece dincolo de Roma: regele Ezana din Aksum îl adoptă."
    },
    {
     "id": "hagia-sophia",
     "rel": "related",
-    "note": "The once persecuted faith later raises the great church of Constantinople",
-    "note_ro": "Credința odinioară persecutată ridică mai târziu marea biserică din Constantinopol"
+    "note": "The once persecuted faith later raises the great church of Constantinople.",
+    "note_ro": "Credința odinioară persecutată ridică mai târziu marea biserică din Constantinopol."
    }
   ],
   "sources": [
@@ -1639,14 +1618,14 @@
    {
     "id": "augustus-principate",
     "rel": "related",
-    "note": "The town’s last century was lived under the emperors who followed Augustus",
-    "note_ro": "Ultimul secol al orașului s-a scurs sub împărații care i-au urmat lui Augustus"
+    "note": "The town’s last century was lived under the emperors who followed Augustus.",
+    "note_ro": "Ultimul secol al orașului s-a scurs sub împărații care i-au urmat lui Augustus."
    },
    {
     "id": "tambora",
     "rel": "related",
-    "note": "Another eruption known from records: Tambora, in 1815, cooled the climate far from where it happened",
-    "note_ro": "O altă erupție cunoscută din mărturii: Tambora, în 1815, a răcit clima la mare distanță"
+    "note": "Another eruption known from records: Tambora, in 1815, cooled the climate far from where it happened.",
+    "note_ro": "O altă erupție cunoscută din mărturii: Tambora, în 1815, a răcit clima la mare distanță."
    }
   ],
   "sources": [
@@ -1722,20 +1701,20 @@
    {
     "id": "buddha",
     "rel": "caused_by",
-    "note": "It was built to study and keep the teaching that began with the Buddha",
-    "note_ro": "A fost ridicată pentru studiul și păstrarea învățăturii pornite de la Buddha"
+    "note": "It was built to study and keep the teaching that began with the Buddha.",
+    "note_ro": "A fost ridicată pentru studiul și păstrarea învățăturii pornite de la Buddha."
    },
    {
     "id": "xuanzang",
     "rel": "related",
-    "note": "Nalanda was a high point of Xuanzang’s journey in search of texts",
-    "note_ro": "Nalanda a fost un punct culminant al călătoriei lui Xuanzang în căutare de texte"
+    "note": "Nalanda was a high point of Xuanzang’s journey in search of texts.",
+    "note_ro": "Nalanda a fost un punct culminant al călătoriei lui Xuanzang în căutare de texte."
    },
    {
     "id": "house-of-wisdom",
     "rel": "related",
-    "note": "Another great centre where learning was gathered, taught and translated",
-    "note_ro": "Un alt mare centru unde cunoașterea era adunată, predată și tradusă"
+    "note": "Another great centre where learning was gathered, taught and translated.",
+    "note_ro": "Un alt mare centru unde cunoașterea era adunată, predată și tradusă."
    }
   ],
   "sources": [
@@ -1810,14 +1789,14 @@
    {
     "id": "black-death",
     "rel": "related",
-    "note": "The same bacterium returns eight centuries later as the Black Death",
-    "note_ro": "Aceeași bacterie revine după opt secole sub forma Morții Negre"
+    "note": "The same bacterium returns eight centuries later as the Black Death.",
+    "note_ro": "Aceeași bacterie revine după opt secole sub forma Morții Negre."
    },
    {
     "id": "hagia-sophia",
     "rel": "related",
-    "note": "It reached Justinian’s empire only four years after Hagia Sophia was dedicated",
-    "note_ro": "A ajuns în imperiul lui Iustinian la doar patru ani după sfințirea Sfintei Sofia"
+    "note": "It reached Justinian’s empire only four years after Hagia Sophia was dedicated.",
+    "note_ro": "A ajuns în imperiul lui Iustinian la doar patru ani după sfințirea Sfintei Sofia."
    }
   ],
   "sources": [
@@ -1887,20 +1866,20 @@
    {
     "id": "buddha",
     "rel": "caused_by",
-    "note": "Its reliefs and statues teach the path that began with the Buddha",
-    "note_ro": "Reliefurile și statuile lui înfățișează calea pornită de la Buddha"
+    "note": "Its reliefs and statues teach the path that began with the Buddha.",
+    "note_ro": "Reliefurile și statuile lui înfățișează calea pornită de la Buddha."
    },
    {
     "id": "nalanda",
     "rel": "related",
-    "note": "Both belong to the wide Buddhist world that linked India with South-East Asia",
-    "note_ro": "Amândouă țin de vasta lume budistă care lega India de Asia de Sud-Est"
+    "note": "Both belong to the wide Buddhist world that linked India with South-East Asia.",
+    "note_ro": "Amândouă țin de vasta lume budistă care lega India de Asia de Sud-Est."
    },
    {
     "id": "angkor-wat",
     "rel": "related",
-    "note": "Another great temple-mountain of South-East Asia, built three centuries later",
-    "note_ro": "Un alt mare templu-munte din Asia de Sud-Est, ridicat trei secole mai târziu"
+    "note": "Another great temple-mountain of South-East Asia, built three centuries later.",
+    "note_ro": "Un alt mare templu-munte din Asia de Sud-Est, ridicat trei secole mai târziu."
    }
   ],
   "sources": [
@@ -1970,14 +1949,14 @@
    {
     "id": "cahokia",
     "rel": "related",
-    "note": "In the same centuries, maize farmers on the Mississippi build the largest city north of Mexico",
-    "note_ro": "În aceleași secole, cultivatorii de porumb de pe Mississippi ridică cel mai mare oraș de la nord de Mexic"
+    "note": "In the same centuries, maize farmers on the Mississippi build the largest city north of Mexico.",
+    "note_ro": "În aceleași secole, cultivatorii de porumb de pe Mississippi ridică cel mai mare oraș de la nord de Mexic."
    },
    {
     "id": "peopling-americas",
     "rel": "caused_by",
-    "note": "Its builders descend from the first peoples who settled the Americas",
-    "note_ro": "Constructorii lui sunt urmașii primelor populații care au ajuns în Americi"
+    "note": "Its builders descend from the first peoples who settled the Americas.",
+    "note_ro": "Constructorii lui sunt urmașii primelor populații care au ajuns în Americi."
    }
   ],
   "sources": [
@@ -2045,26 +2024,26 @@
    {
     "id": "cai-lun-paper",
     "rel": "caused_by",
-    "note": "Cheap, strong paper made printing books worthwhile",
-    "note_ro": "Hârtia ieftină și rezistentă a făcut ca tipărirea cărților să merite"
+    "note": "Cheap, strong paper made printing books worthwhile.",
+    "note_ro": "Hârtia ieftină și rezistentă a făcut ca tipărirea cărților să merite."
    },
    {
     "id": "movable-type",
     "rel": "related",
-    "note": "The next Chinese step: movable characters of baked clay, in the 11th century",
-    "note_ro": "Următorul pas chinezesc: caracterele mobile din lut ars, în secolul al XI-lea"
+    "note": "The next Chinese step: movable characters of baked clay, in the 11th century.",
+    "note_ro": "Următorul pas chinezesc: caracterele mobile din lut ars, în secolul al XI-lea."
    },
    {
     "id": "gutenberg",
     "rel": "related",
-    "note": "Europe’s printed Bible followed nearly six centuries later, with metal type",
-    "note_ro": "Biblia tipărită a Europei a urmat după aproape șase secole, cu litere de metal"
+    "note": "Europe’s printed Bible followed nearly six centuries later, with metal type.",
+    "note_ro": "Biblia tipărită a Europei a urmat după aproape șase secole, cu litere de metal."
    },
    {
     "id": "buddha",
     "rel": "related",
-    "note": "The text is one of the best-known teachings of Mahayana Buddhism",
-    "note_ro": "Textul este una dintre cele mai cunoscute învățături ale budismului Mahayana"
+    "note": "The text is one of the best-known teachings of Mahayana Buddhism.",
+    "note_ro": "Textul este una dintre cele mai cunoscute învățături ale budismului Mahayana."
    }
   ],
   "sources": [
@@ -2137,20 +2116,20 @@
    {
     "id": "jesus-crucifixion",
     "rel": "caused_by",
-    "note": "Part of the long spread of Christianity, here in its Byzantine form",
-    "note_ro": "Face parte din lunga răspândire a creștinismului, aici în forma lui bizantină"
+    "note": "Part of the long spread of Christianity, here in its Byzantine form.",
+    "note_ro": "Face parte din lunga răspândire a creștinismului, aici în forma lui bizantină."
    },
    {
     "id": "hagia-sophia",
     "rel": "related",
-    "note": "The chronicle says the prince’s envoys were dazzled by the worship in Constantinople’s great church",
-    "note_ro": "Cronica spune că solii prințului au fost copleșiți de slujba din marea biserică a Constantinopolului"
+    "note": "The chronicle says the prince’s envoys were dazzled by the worship in Constantinople’s great church.",
+    "note_ro": "Cronica spune că solii prințului au fost copleșiți de slujba din marea biserică a Constantinopolului."
    },
    {
     "id": "constantinople",
     "rel": "related",
-    "note": "After the Byzantine capital fell, Moscow came to present itself as heir to its faith",
-    "note_ro": "După căderea capitalei bizantine, Moscova a ajuns să se prezinte drept moștenitoarea credinței ei"
+    "note": "After the Byzantine capital fell, Moscow came to present itself as heir to its faith.",
+    "note_ro": "După căderea capitalei bizantine, Moscova a ajuns să se prezinte drept moștenitoarea credinței ei."
    }
   ],
   "sources": [
@@ -2217,14 +2196,14 @@
    {
     "id": "columbus",
     "rel": "related",
-    "note": "Columbus’s voyage of 1492, unlike the Norse visits, joined the two hemispheres for good",
-    "note_ro": "Călătoria lui Columb din 1492, spre deosebire de vizitele nordice, a legat definitiv cele două emisfere"
+    "note": "Columbus’s voyage of 1492, unlike the Norse visits, joined the two hemispheres for good.",
+    "note_ro": "Călătoria lui Columb din 1492, spre deosebire de vizitele nordice, a legat definitiv cele două emisfere."
    },
    {
     "id": "peopling-americas",
     "rel": "related",
-    "note": "People had lived in the Americas for many thousands of years before either arrived",
-    "note_ro": "Oamenii trăiau în Americi de multe mii de ani înainte să ajungă unii sau alții"
+    "note": "People had lived in the Americas for many thousands of years before either arrived.",
+    "note_ro": "Oamenii trăiau în Americi de multe mii de ani înainte să ajungă unii sau alții."
    }
   ],
   "sources": [
@@ -2291,20 +2270,20 @@
    {
     "id": "hippocrates",
     "rel": "caused_by",
-    "note": "Its theory of four humours goes back to the Greek medicine of the Hippocratic writings",
-    "note_ro": "Teoria celor patru umori coboară din medicina greacă a scrierilor hipocratice"
+    "note": "Its theory of four humours goes back to the Greek medicine of the Hippocratic writings.",
+    "note_ro": "Teoria celor patru umori coboară din medicina greacă a scrierilor hipocratice."
    },
    {
     "id": "house-of-wisdom",
     "rel": "caused_by",
-    "note": "Arabic translations made at Baghdad and elsewhere put Greek medicine in his hands",
-    "note_ro": "Traducerile în arabă făcute la Bagdad și în alte locuri i-au pus la îndemână medicina greacă"
+    "note": "Arabic translations made at Baghdad and elsewhere put Greek medicine in his hands.",
+    "note_ro": "Traducerile în arabă făcute la Bagdad și în alte locuri i-au pus la îndemână medicina greacă."
    },
    {
     "id": "vesalius",
     "rel": "related",
-    "note": "Dissection, as practised by Vesalius, helped to loosen the hold of the old authorities",
-    "note_ro": "Disecția, așa cum o practica Vesalius, a slăbit autoritatea vechilor maeștri"
+    "note": "Dissection, as practised by Vesalius, helped to loosen the hold of the old authorities.",
+    "note_ro": "Disecția, așa cum o practica Vesalius, a slăbit autoritatea vechilor maeștri."
    }
   ],
   "sources": [
@@ -2371,14 +2350,14 @@
    {
     "id": "copernicus",
     "rel": "related",
-    "note": "Copernicus studied at Bologna and made some of his first observations there",
-    "note_ro": "Copernic a studiat la Bologna și a făcut acolo unele dintre primele sale observații"
+    "note": "Copernicus studied at Bologna and made some of his first observations there.",
+    "note_ro": "Copernic a studiat la Bologna și a făcut acolo unele dintre primele sale observații."
    },
    {
     "id": "nalanda",
     "rel": "related",
-    "note": "Nalanda had drawn students from far away centuries earlier",
-    "note_ro": "Nalanda atrăsese studenți de departe cu secole mai devreme"
+    "note": "Nalanda had drawn students from far away centuries earlier.",
+    "note_ro": "Nalanda atrăsese studenți de departe cu secole mai devreme."
    }
   ],
   "sources": [
@@ -2451,20 +2430,20 @@
    {
     "id": "jesus-crucifixion",
     "rel": "caused_by",
-    "note": "Jerusalem was the goal because of the places of Jesus’s death and resurrection",
-    "note_ro": "Ierusalimul era ținta din pricina locurilor morții și învierii lui Isus"
+    "note": "Jerusalem was the goal because of the places of Jesus’s death and resurrection.",
+    "note_ro": "Ierusalimul era ținta din pricina locurilor morții și învierii lui Isus."
    },
    {
     "id": "hijra",
     "rel": "related",
-    "note": "Jerusalem had been under Muslim rulers since the first century of Islam",
-    "note_ro": "Ierusalimul se afla sub stăpâniri musulmane din primul secol al islamului"
+    "note": "Jerusalem had been under Muslim rulers since the first century of Islam.",
+    "note_ro": "Ierusalimul se afla sub stăpâniri musulmane din primul secol al islamului."
    },
    {
     "id": "constantinople",
     "rel": "related",
-    "note": "A later crusade sacked Constantinople in 1204, weakening the city that fell in 1453",
-    "note_ro": "O cruciadă ulterioară a jefuit Constantinopolul în 1204, slăbind orașul căzut în 1453"
+    "note": "A later crusade sacked Constantinople in 1204, weakening the city that fell in 1453.",
+    "note_ro": "O cruciadă ulterioară a jefuit Constantinopolul în 1204, slăbind orașul căzut în 1453."
    }
   ],
   "sources": [
@@ -2531,14 +2510,14 @@
    {
     "id": "aksum",
     "rel": "caused_by",
-    "note": "It continues the Christian kingship, and some of the architectural forms, of Aksum",
-    "note_ro": "Continuă monarhia creștină și unele forme arhitecturale din Aksum"
+    "note": "It continues the Christian kingship, and some of the architectural forms, of Aksum.",
+    "note_ro": "Continuă monarhia creștină și unele forme arhitecturale din Aksum."
    },
    {
     "id": "great-zimbabwe",
     "rel": "related",
-    "note": "Another great African work in stone of the same age, made in the opposite way: by piling it up",
-    "note_ro": "O altă mare lucrare africană în piatră din aceeași epocă, făcută invers: prin zidire"
+    "note": "Another great African work in stone of the same age, made in the opposite way: by piling it up.",
+    "note_ro": "O altă mare lucrare africană în piatră din aceeași epocă, făcută invers: prin zidire."
    }
   ],
   "sources": [
@@ -2606,20 +2585,20 @@
    {
     "id": "mansa-musa",
     "rel": "led_to",
-    "note": "The empire he founded is the one whose gold Mansa Musa carried to Cairo",
-    "note_ro": "Imperiul întemeiat de el este cel al cărui aur l-a dus Mansa Musa la Cairo"
+    "note": "The empire he founded is the one whose gold Mansa Musa carried to Cairo.",
+    "note_ro": "Imperiul întemeiat de el este cel al cărui aur l-a dus Mansa Musa la Cairo."
    },
    {
     "id": "timbuktu",
     "rel": "led_to",
-    "note": "Under Mali, Timbuktu grew as a city of trade and learning",
-    "note_ro": "Sub stăpânirea Mali, Timbuktu a crescut ca oraș al negoțului și al învățăturii"
+    "note": "Under Mali, Timbuktu grew as a city of trade and learning.",
+    "note_ro": "Sub stăpânirea Mali, Timbuktu a crescut ca oraș al negoțului și al învățăturii."
    },
    {
     "id": "homer",
     "rel": "related",
-    "note": "Another great poem handed down by voice before it was written",
-    "note_ro": "Un alt mare poem transmis prin viu grai înainte de a fi scris"
+    "note": "Another great poem handed down by voice before it was written.",
+    "note_ro": "Un alt mare poem transmis prin viu grai înainte de a fi scris."
    }
   ],
   "sources": [
@@ -2689,14 +2668,14 @@
    {
     "id": "mongol-empire",
     "rel": "caused_by",
-    "note": "The westward campaign of the empire that Genghis Khan’s successors ruled",
-    "note_ro": "Campania spre apus a imperiului condus de urmașii lui Ginghis Han"
+    "note": "The westward campaign of the empire that Genghis Khan’s successors ruled.",
+    "note_ro": "Campania spre apus a imperiului condus de urmașii lui Ginghis Han."
    },
    {
     "id": "marco-polo",
     "rel": "related",
-    "note": "A generation later, the same Mongol empire let travellers like Marco Polo cross Asia",
-    "note_ro": "O generație mai târziu, același imperiu mongol le îngăduia călătorilor ca Marco Polo să străbată Asia"
+    "note": "A generation later, the same Mongol empire let travellers like Marco Polo cross Asia.",
+    "note_ro": "O generație mai târziu, același imperiu mongol le îngăduia călătorilor ca Marco Polo să străbată Asia."
    }
   ],
   "sources": [
@@ -2771,20 +2750,20 @@
    {
     "id": "tale-of-genji",
     "rel": "related",
-    "note": "Another masterpiece that showed what an everyday language could carry",
-    "note_ro": "O altă capodoperă care a arătat cât poate duce limba de zi cu zi"
+    "note": "Another masterpiece that showed what an everyday language could carry.",
+    "note_ro": "O altă capodoperă care a arătat cât poate duce limba de zi cu zi."
    },
    {
     "id": "shakespeare",
     "rel": "related",
-    "note": "Two writers whose works shaped the language of their countries",
-    "note_ro": "Doi scriitori ale căror opere au modelat limba țărilor lor"
+    "note": "Two writers whose works shaped the language of their countries.",
+    "note_ro": "Doi scriitori ale căror opere au modelat limba țărilor lor."
    },
    {
     "id": "homer",
     "rel": "related",
-    "note": "Dante gives Homer a place of honour among the poets of the ancient world",
-    "note_ro": "Dante îi dă lui Homer un loc de cinste între poeții lumii antice"
+    "note": "Dante gives Homer a place of honour among the poets of the ancient world.",
+    "note_ro": "Dante îi dă lui Homer un loc de cinste între poeții lumii antice."
    }
   ],
   "sources": [
@@ -2856,14 +2835,14 @@
    {
     "id": "gunpowder",
     "rel": "related",
-    "note": "Cannon were by then changing sieges and battles in this war",
-    "note_ro": "Tunurile schimbau deja asediile și bătăliile în acest război"
+    "note": "Cannon were by then changing sieges and battles in this war.",
+    "note_ro": "Tunurile schimbau deja asediile și bătăliile în acest război."
    },
    {
     "id": "constantinople",
     "rel": "related",
-    "note": "1453, the year the Byzantine capital fell, also saw the Hundred Years’ War end",
-    "note_ro": "În 1453, anul căderii capitalei bizantine, s-a încheiat și Războiul de 100 de Ani"
+    "note": "1453, the year the Byzantine capital fell, also saw the Hundred Years’ War end.",
+    "note_ro": "În 1453, anul căderii capitalei bizantine, s-a încheiat și Războiul de 100 de Ani."
    }
   ],
   "sources": [
@@ -2933,14 +2912,14 @@
    {
     "id": "phoenician-alphabet",
     "rel": "related",
-    "note": "Both put sounds into a handful of signs that are quick to learn",
-    "note_ro": "Amândouă pun sunetele în câteva semne ușor de învățat"
+    "note": "Both put sounds into a handful of signs that are quick to learn.",
+    "note_ro": "Amândouă pun sunetele în câteva semne ușor de învățat."
    },
    {
     "id": "neacsu-letter",
     "rel": "related",
-    "note": "Another step of a spoken language into writing",
-    "note_ro": "Un alt pas al unei limbi vorbite către scris"
+    "note": "Another step of a spoken language into writing.",
+    "note_ro": "Un alt pas al unei limbi vorbite către scris."
    }
   ],
   "sources": [

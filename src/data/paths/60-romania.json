@@ -118,6 +118,18 @@
    }
   },
   {
+   "id": "transylvanian-school",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Where the serfs had used force, Greek Catholic scholars used books. Their grammars and histories argued that Romanians, as heirs of Rome, deserved the same rights as Transylvania’s other nations. The emperor refused, but the argument crossed the mountains.",
+   "note_ro": "Unde iobagii folosiseră forța, cărturarii greco-catolici au folosit cărțile. Gramaticile și istoriile lor susțineau că românii, ca urmași ai Romei, meritau aceleași drepturi ca celelalte națiuni ale Transilvaniei. Împăratul a refuzat, dar argumentul a trecut munții.",
+   "think": {
+    "c": "evidence",
+    "q": "These scholars wrote history in order to win rights. How should that purpose affect the way we read their work?",
+    "q_ro": "Acești cărturari au scris istorie ca să câștige drepturi. Cum ar trebui să influențeze acest scop felul în care îi citim?"
+   }
+  },
+  {
    "id": "revolution-1821",
    "chapter": null,
    "chapter_ro": null,
@@ -142,11 +154,23 @@
    }
   },
   {
+   "id": "roma-emancipation",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The revolutionaries of 1848 had promised freedom to the enslaved Roma. It came by law in 1855–1856, after about five centuries of slavery, with compensation for the owners and neither land nor means for the freed.",
+   "note_ro": "Revoluționarii de la 1848 le promiseseră libertatea romilor robi. Ea a venit prin lege în 1855–1856, după aproximativ cinci secole de robie, cu despăgubiri pentru stăpâni și fără pământ sau mijloace de trai pentru cei eliberați.",
+   "think": {
+    "c": "ethics",
+    "q": "What does a society owe to people it has freed after centuries of slavery? Which consequences can still be seen today?",
+    "q_ro": "Ce le datorează o societate oamenilor pe care i-a eliberat după secole de robie? Ce urmări se mai văd și astăzi?"
+   }
+  },
+  {
    "id": "small-union-1859",
    "chapter": null,
    "chapter_ro": null,
-   "note": "In 1859 both assemblies chose Alexandru Ioan Cuza, a loophole the great powers had not closed. His state took over monastery lands and began land reform. Only a few years earlier, in 1855–1856, the long enslavement of the Roma had been abolished.",
-   "note_ro": "În 1859, ambele adunări l-au ales pe Alexandru Ioan Cuza, o portiță pe care marile puteri nu o închiseseră. Statul lui a secularizat averile mănăstirești și a început reforma agrară. Cu doar câțiva ani înainte, în 1855–1856, fusese abolită îndelungata robie a romilor.",
+   "note": "In 1859 both assemblies chose Alexandru Ioan Cuza, a loophole the great powers had not closed. His state took over monastery lands and began land reform.",
+   "note_ro": "În 1859, ambele adunări l-au ales pe Alexandru Ioan Cuza, o portiță pe care marile puteri nu o închiseseră. Statul lui a secularizat averile mănăstirești și a început reforma agrară.",
    "think": {
     "c": "ethics",
     "q": "The Roma were freed with little or no land or support. Why is their enslavement so often left out of the national story, and what changes when it is told?",
@@ -193,12 +217,24 @@
    "id": "losses-1940",
    "chapter": "War, dictatorship and Europe",
    "chapter_ro": "Război, dictatură și Europa",
-   "note": "In 1940 Romania lost Bessarabia, Northern Bukovina, Northern Transylvania and Southern Dobruja. Antonescu’s dictatorship then joined Hitler’s war. It was responsible for the deaths of some 280,000–380,000 Romanian and Ukrainian Jews and about 11,000 deported Roma.",
-   "note_ro": "În 1940, România a pierdut Basarabia, nordul Bucovinei, nordul Transilvaniei și Cadrilaterul. Dictatura lui Antonescu a intrat apoi în războiul lui Hitler. Ea poartă răspunderea pentru moartea a circa 280.000–380.000 de evrei români și ucraineni și a aproximativ 11.000 de romi deportați.",
+   "note": "In 1940 Romania lost Bessarabia, Northern Bukovina, Northern Transylvania and Southern Dobruja. Trust in the old order collapsed, King Carol II abdicated, and Ion Antonescu’s dictatorship took Romania into Hitler’s war.",
+   "note_ro": "În 1940, România a pierdut Basarabia, nordul Bucovinei, nordul Transilvaniei și Cadrilaterul. Încrederea în vechea ordine s-a prăbușit, regele Carol al II-lea a abdicat, iar dictatura lui Ion Antonescu a dus România în războiul lui Hitler.",
    "think": {
     "c": "ethics",
     "q": "Some defend Antonescu as the man who fought to win back Bessarabia. Can such an aim be set against the killing of civilians? What must an honest account include?",
     "q_ro": "Unii îl apără pe Antonescu drept omul care a luptat ca să recupereze Basarabia. Poate un asemenea scop să fie pus în balanță cu uciderea civililor? Ce trebuie să cuprindă o relatare cinstită?"
+   }
+  },
+  {
+   "id": "holocaust-romania",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "Antonescu’s government blamed the Jews for the losses of 1940 and made them victims of its own policy: the Iași pogrom, then massacres and deportations to Transnistria. Some 280,000 to 380,000 Romanian and Ukrainian Jews and about 11,000 Roma died.",
+   "note_ro": "Guvernul Antonescu a dat vina pe evrei pentru pierderile din 1940 și i-a făcut victimele propriei politici: pogromul de la Iași, apoi masacre și deportări în Transnistria. Au murit între 280.000 și 380.000 de evrei români și ucraineni și circa 11.000 de romi.",
+   "think": {
+    "c": "ethics",
+    "q": "For decades this chapter was hidden or blamed on Germany alone. Why does it matter who names a crime, and when?",
+    "q_ro": "Timp de decenii, acest capitol a fost ascuns sau pus numai pe seama Germaniei. De ce contează cine numește o crimă și când o face?"
    }
   },
   {
@@ -223,6 +259,18 @@
     "c": "continuity",
     "q": "Communism changed where many Romanians lived and how they worked. Which changes outlasted 1989, and which ended with the regime?",
     "q_ro": "Comunismul a schimbat locul în care trăiau mulți români și felul în care munceau. Care schimbări au supraviețuit anului 1989 și care au dispărut odată cu regimul?"
+   }
+  },
+  {
+   "id": "collectivisation-romania",
+   "chapter": null,
+   "chapter_ro": null,
+   "note": "The new regime reached every village. From 1949 to 1962, quotas, arrests and deportations pushed peasants to sign their land over to collective farms, only a generation or two after many had received it through reform.",
+   "note_ro": "Noul regim a ajuns în fiecare sat. Din 1949 până în 1962, cotele, arestările și deportările i-au împins pe țărani să-și treacă pământul în gospodăriile colective, la numai o generație sau două după ce mulți îl primiseră prin reforme.",
+   "think": {
+    "c": "continuity",
+    "q": "Compare the villages of 1907 and 1962. What had changed for those who worked the land, and what had not?",
+    "q_ro": "Compară satul din 1907 cu cel din 1962. Ce se schimbase pentru cei care munceau pământul și ce nu?"
    }
   },
   {

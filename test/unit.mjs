@@ -142,7 +142,7 @@ const DAY = 864e5;
   await a.t(`(document.querySelector('#notice').close(), openCard('constructor'))`); await a.settle();
   const injected = () => a.page.evaluate(() => !!window.pwned || !!document.querySelector('body img, a[href^="javascript"]'));
   check('imported text stays text (sheet)', !await injected());
-  await a.t(`(document.querySelector('#pull').close(), state.f.q = 'constructor', setLayout('index'), invalidate('filter'))`); await a.settle(); await a.settle();
+  await a.t(`(document.querySelector('#pull').close(), state.f.q = 'onerror', setLayout('index'), invalidate('filter'))`); await a.settle(); await a.settle();
   check('imported text stays text (list)', !await injected() && await a.page.locator('.ix-row').count() === 1);
   check('hostile import: no errors', !a.errors.length, a.errors.join(' | '));
   await a.context.close();

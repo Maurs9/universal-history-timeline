@@ -280,7 +280,7 @@ function exDrawMap() {
   svg._grid = grid; svg._unit = unit;
   const cls = c => q.done ? targets.includes(c) ? 'ok' : c === q.pick ? 'bad' : '' : c === q.pick ? 'pick' : '';
   const paths = { '': '', pick: '', ok: '', bad: '' };
-  for (const [code, d] of Object.entries(landPaths[grid])) paths[cls(code)] += d;
+  for (const [code, d] of Object.entries(landPathsFor(grid))) paths[cls(code)] += d;
   let html = Object.entries(paths).map(([k, d]) => d ? `<path class="land ${k}" d="${d}"/>` : '').join('');
   const width = (MAPDATA.g[grid].step * (grid === 0 ? .66 : .56)).toFixed(2);
   const at = xy => `translate(${xy[0].toFixed(1)} ${xy[1].toFixed(1)}) scale(${unit.toFixed(3)})`;
