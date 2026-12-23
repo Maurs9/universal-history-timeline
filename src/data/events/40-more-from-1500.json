@@ -2189,6 +2189,12 @@
     "rel": "related",
     "note": "The bombings came in the last days of the war.",
     "note_ro": "Bombardamentele au avut loc în ultimele zile ale războiului."
+   },
+   {
+    "id": "cuban-missile-crisis",
+    "rel": "led_to",
+    "note": "Knowing what these weapons do shaped the caution of 1962.",
+    "note_ro": "Știind ce fac aceste arme, conducătorii au fost mai precauți în 1962."
    }
   ],
   "sources": [
@@ -2217,6 +2223,160 @@
      "Japonia",
      "arme nucleare",
      "civili"
+    ]
+   }
+  }
+ },
+ {
+  "id": "cuban-missile-crisis",
+  "title": "The Cuban Missile Crisis",
+  "short": "Cuban Missile Crisis",
+  "icon": "🚀",
+  "date": {
+   "year": 1962
+  },
+  "label": "October 1962",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "CU",
+   "US",
+   "RU"
+  ],
+  "scope": "global",
+  "topics": [
+   "states",
+   "technology"
+  ],
+  "tags": [
+   "Cold War",
+   "nuclear weapons",
+   "Kennedy",
+   "Khrushchev"
+  ],
+  "summary": "The United States discovers Soviet nuclear missiles being installed in Cuba and blockades the island. After thirteen days, Khrushchev agrees to remove them; Kennedy promises not to invade Cuba and, secretly, to withdraw American missiles from Turkey.",
+  "clue": "For thirteen days two leaders edge toward a war neither wants, over an island.",
+  "significance": "It was the closest the Cold War came to nuclear war. Both sides then set up a direct hotline and in 1963 signed a treaty limiting nuclear tests. Cuba itself had little say in the deal.",
+  "connections": [
+   {
+    "id": "sputnik",
+    "rel": "related",
+    "note": "The same rocketry that launched satellites could carry warheads.",
+    "note_ro": "Aceeași tehnică a rachetelor care lansa sateliți putea purta focoase."
+   },
+   {
+    "id": "berlin-wall",
+    "rel": "related",
+    "note": "A year after the Wall, the rivalry moved to the Caribbean.",
+    "note_ro": "La un an după Zid, rivalitatea s-a mutat în Caraibe."
+   },
+   {
+    "id": "ussr-dissolution",
+    "rel": "related",
+    "note": "The confrontation ended only with the Soviet state itself.",
+    "note_ro": "Confruntarea s-a încheiat abia odată cu statul sovietic."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Cuban Missile Crisis, October 1962",
+    "publisher": "Office of the Historian, US Department of State",
+    "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+   },
+   {
+    "title": "Cuban Missile Crisis",
+    "publisher": "John F. Kennedy Presidential Library",
+    "url": "https://www.jfklibrary.org/JFK/JFK-in-History/Cuban-Missile-Crisis.aspx"
+   }
+  ],
+  "art": "missile-palm",
+  "i18n": {
+   "ro": {
+    "title": "Criza rachetelor din Cuba",
+    "short": "Criza rachetelor",
+    "label": "octombrie 1962",
+    "summary": "Statele Unite descoperă că în Cuba se instalează rachete nucleare sovietice și blochează insula. După treisprezece zile, Hrușciov acceptă să le retragă; Kennedy promite să nu invadeze Cuba și, în secret, să retragă rachetele americane din Turcia.",
+    "clue": "Timp de treisprezece zile, doi conducători alunecă spre un război pe care niciunul nu-l vrea, din cauza unei insule.",
+    "significance": "A fost momentul în care Războiul Rece a ajuns cel mai aproape de războiul nuclear. Cele două părți au instalat apoi o linie telefonică directă și, în 1963, au semnat un tratat de limitare a testelor nucleare. Cuba însăși a avut puțin de spus în privința înțelegerii.",
+    "tags": [
+     "Războiul Rece",
+     "arme nucleare",
+     "Kennedy",
+     "Hrușciov"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nadia-comaneci",
+  "title": "Nadia Comăneci's perfect 10",
+  "short": "Nadia: perfect 10",
+  "icon": "🤸",
+  "date": {
+   "year": 1976
+  },
+  "label": "18 July 1976",
+  "domains": [
+   "art"
+  ],
+  "places": [
+   "RO",
+   "CA"
+  ],
+  "scope": "global",
+  "topics": [
+   "culture"
+  ],
+  "tags": [
+   "gymnastics",
+   "Olympics",
+   "Montreal",
+   "sport"
+  ],
+  "summary": "At the Montreal Olympics, 14-year-old Nadia Comăneci of Romania scores the first perfect 10 in Olympic gymnastics, on the uneven bars. The scoreboard, built to show only three digits, displays 1.00.",
+  "clue": "A scoreboard has no room for the mark a fourteen-year-old has just earned.",
+  "significance": "She won three gold medals in Montreal and became one of the most famous Romanians in the world. The communist states used such victories to show off their system. She later coached in Romania and in 1989, weeks before the regime fell, crossed the border into Hungary and went on to live in the United States.",
+  "connections": [
+   {
+    "id": "romanian-revolution",
+    "rel": "related",
+    "note": "She left Romania only weeks before the regime fell.",
+    "note_ro": "A plecat din România cu doar câteva săptămâni înainte de căderea regimului."
+   },
+   {
+    "id": "enescu-oedipe",
+    "rel": "related",
+    "note": "Both carried a Romanian name far beyond the country.",
+    "note_ro": "Amândoi au dus un nume românesc mult dincolo de granițe."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Nadia Comaneci: a pioneer in perfection",
+    "publisher": "Olympics.com",
+    "url": "https://olympics.com/en/news/nadia-comaneci-a-pioneer-in-perfection"
+   },
+   {
+    "title": "Comăneci receives the first perfect score in Olympic gymnastics",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://ebsco.com/research-starters/sports-and-leisure/comaneci-receives-first-perfect-score-olympic-gymnastics"
+   }
+  ],
+  "art": "beam-gymnast",
+  "i18n": {
+   "ro": {
+    "title": "Nota 10 a Nadiei Comăneci",
+    "short": "Nadia: nota 10",
+    "label": "18 iulie 1976",
+    "summary": "La Jocurile Olimpice de la Montreal, Nadia Comăneci, de 14 ani, obține prima notă 10 din istoria gimnasticii olimpice, la paralele inegale. Tabela, făcută să afișeze doar trei cifre, arată 1,00.",
+    "clue": "O tabelă nu are loc pentru nota pe care tocmai a luat-o o fată de paisprezece ani.",
+    "significance": "A câștigat trei medalii de aur la Montreal și a devenit una dintre cele mai cunoscute românce din lume. Statele comuniste foloseau asemenea victorii ca să-și laude sistemul. Mai târziu a antrenat în România, iar în 1989, cu câteva săptămâni înainte de căderea regimului, a trecut granița în Ungaria și s-a stabilit apoi în Statele Unite.",
+    "tags": [
+     "gimnastică",
+     "Jocurile Olimpice",
+     "Montreal",
+     "sport"
     ]
    }
   }
@@ -2373,6 +2533,86 @@
      "Războiul Rece",
      "independență",
      "Elțîn"
+    ]
+   }
+  }
+ },
+ {
+  "id": "rwanda-genocide",
+  "title": "The genocide against the Tutsi",
+  "short": "Genocide in Rwanda",
+  "icon": "🕯️",
+  "date": {
+   "year": 1994
+  },
+  "label": "April–July 1994",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "RW",
+   "africa"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Rwanda",
+   "Tutsi",
+   "genocide",
+   "radio"
+  ],
+  "summary": "After the president's plane is shot down on 6 April 1994, government forces and militias organise the killing of Tutsi and of Hutu who oppose them. In about a hundred days hundreds of thousands are murdered (estimates run from half a million to over a million), often by neighbours, while the United Nations withdraws most of its peacekeepers. A Tutsi-led rebel army ends the genocide.",
+  "clue": "In a hundred days, neighbours turn on neighbours while the world's peacekeepers are pulled back.",
+  "significance": "An international tribunal gave the first conviction for genocide by an international court and held that rape could be an act of genocide; local gacaca courts tried many more. Why the world failed to act is still debated, and the failure has weighed on the United Nations ever since.",
+  "connections": [
+   {
+    "id": "holocaust",
+    "rel": "related",
+    "note": "The world had promised in 1948 to prevent and punish genocide.",
+    "note_ro": "Lumea promisese în 1948 să prevină și să pedepsească genocidul."
+   },
+   {
+    "id": "radio-broadcasting",
+    "rel": "related",
+    "note": "A private radio station spread hatred against the Tutsi.",
+    "note_ro": "Un post de radio privat a răspândit ura împotriva populației tutsi."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Rwanda: historical background",
+    "publisher": "United Nations",
+    "url": "https://static.un.org/en/preventgenocide/rwanda/historical-background.shtml"
+   },
+   {
+    "title": "UN Tribunal convicts Rwandans of genocide",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/law/un-tribunal-convicts-rwandans-genocide"
+   },
+   {
+    "title": "The Rwanda genocide",
+    "publisher": "United States Holocaust Memorial Museum",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-rwanda-genocide"
+   }
+  ],
+  "art": "grey-ribbon",
+  "i18n": {
+   "ro": {
+    "title": "Genocidul împotriva populației tutsi",
+    "short": "Genocidul din Rwanda",
+    "label": "aprilie–iulie 1994",
+    "summary": "După doborârea avionului președintelui, la 6 aprilie 1994, forțele guvernamentale și milițiile organizează uciderea populației tutsi și a celor hutu care li se opun. În aproximativ o sută de zile sunt ucise sute de mii de persoane (estimările merg de la o jumătate de milion la peste un milion), adesea de propriii vecini, în timp ce ONU își retrage cea mai mare parte a trupelor de menținere a păcii. O armată rebelă condusă de tutsi pune capăt genocidului.",
+    "clue": "Într-o sută de zile, vecini se întorc împotriva vecinilor, în timp ce trupele de pace ale lumii sunt retrase.",
+    "significance": "Un tribunal internațional a pronunțat prima condamnare pentru genocid dată de o instanță internațională și a stabilit că violul poate fi un act de genocid; tribunalele populare gacaca au judecat mult mai multe cazuri. Motivele pentru care lumea nu a intervenit sunt încă discutate, iar acest eșec apasă de atunci asupra Organizației Națiunilor Unite.",
+    "tags": [
+     "Rwanda",
+     "tutsi",
+     "genocid",
+     "radio"
     ]
    }
   }
