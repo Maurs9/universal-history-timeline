@@ -9393,6 +9393,11 @@
     "title": "Gerovital",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Gerovital"
+   },
+   {
+    "publisher": "Academia Română (Academica, 2024)",
+    "title": "Ana Aslan — articol omagial",
+    "url": "https://acad.ro/institutia/ACADEMICA/2024/nr06/06_art07.pdf"
    }
   ],
   "art": "ampoule",
@@ -9437,15 +9442,15 @@
    "Bucharest",
    "Vrancea"
   ],
-  "summary": "At 21:22 a magnitude-7.4 earthquake, about 90 km deep beneath the Vrancea Mountains, strikes Romania. About 1,578 people die, 1,424 of them in Bucharest, where dozens of tall buildings collapse; over 11,000 are injured.",
+  "summary": "At 21:22 a magnitude-7.4 earthquake (7.5 in some international catalogues), about 90 km deep beneath the Vrancea Mountains, strikes Romania. About 1,578 people die, 1,424 of them in Bucharest, where dozens of tall buildings collapse; over 11,000 are injured.",
   "clue": "On an early-spring evening, a deep tremor beneath the bend of the Carpathians topples dozens of apartment blocks in a capital more than 150 km away.",
   "significance": "Romania's deadliest earthquake of modern times. It led to stricter building codes, and the regime later used the damage as a pretext for large demolitions in old Bucharest.",
   "connections": [
    {
     "id": "plate-tectonics",
     "rel": "related",
-    "note": "A sinking slab of old ocean crust causes Vrancea's deep quakes.",
-    "note_ro": "O placă de crustă oceanică veche care se scufundă provoacă cutremurele adânci din Vrancea."
+    "note": "Vrancea's deep quakes are tied to a sinking slab, probably old ocean floor.",
+    "note_ro": "Cutremurele adânci din Vrancea sunt legate de o placă în scufundare, probabil vechi fund oceanic."
    },
    {
     "id": "romanian-revolution",
@@ -9487,7 +9492,7 @@
     "title": "Cutremurul din 4 martie 1977",
     "short": "Cutremurul din 1977",
     "label": "4 martie 1977",
-    "summary": "La ora 21:22, un cutremur cu magnitudinea 7,4, produs la circa 90 km adâncime sub Munții Vrancei, lovește România. Mor aproximativ 1.578 de oameni, dintre care 1.424 în București, unde se prăbușesc zeci de clădiri înalte; peste 11.000 sunt răniți.",
+    "summary": "La ora 21:22, un cutremur cu magnitudinea 7,4 (7,5 în unele cataloage internaționale), produs la circa 90 km adâncime sub Munții Vrancei, lovește România. Mor aproximativ 1.578 de oameni, dintre care 1.424 în București, unde se prăbușesc zeci de clădiri înalte; peste 11.000 sunt răniți.",
     "clue": "Într-o seară de la începutul primăverii, o mișcare adâncă a pământului sub curbura Carpaților dărâmă zeci de blocuri dintr-o capitală aflată la peste 150 km distanță.",
     "significance": "Cel mai grav seism din istoria modernă a României. A dus la norme de construcție mai stricte, iar regimul a folosit ulterior pagubele drept pretext pentru demolări masive în Bucureștiul vechi.",
     "tags": [
