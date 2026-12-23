@@ -5801,8 +5801,8 @@
    {
     "id": "giza",
     "rel": "related",
-    "note": "Kushite kings revived Egyptian-style pyramid building at Meroë.",
-    "note_ro": "Regii kușiți au reluat construirea piramidelor în stil egiptean la Meroe."
+    "note": "Kushite kings revived Egyptian-style pyramid building, and Meroë carried it on.",
+    "note_ro": "Regii kușiți au reluat construirea piramidelor în stil egiptean, continuată apoi la Meroë."
    },
    {
     "id": "aksum",
@@ -5821,6 +5821,11 @@
     "title": "Meroë",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Nubian pyramids",
+    "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
    }
   ],
   "art": "meroe",
@@ -6113,8 +6118,8 @@
    {
     "id": "tenochtitlan",
     "rel": "related",
-    "note": "Contemporary North American cities built around great ceremonial platforms and plazas.",
-    "note_ro": "Orașe nord-americane contemporane, construite în jurul unor mari platforme ceremoniale."
+    "note": "North American cities built around great platforms and plazas; Tenochtitlan was founded as Cahokia declined.",
+    "note_ro": "Orașe nord-americane cu mari platforme și piețe; Tenochtitlan a fost întemeiat când Cahokia era în declin."
    }
   ],
   "sources": [
@@ -6490,7 +6495,7 @@
   ],
   "summary": "Voyagers from East Polynesia, remembered in tradition as coming from Hawaiki in canoes (waka), reach Aotearoa New Zealand, one of the last large lands on Earth to be settled by humans. Radiocarbon dating points to about 1250–1300.",
   "clue": "Polynesian navigators sail double-hulled canoes far to the south-west and find a cool land of giant flightless birds that no human had ever seen.",
-  "significance": "Living in isolation, the settlers developed a distinct Māori culture, language and art, adapted tropical ways of life to a cooler land, and hunted the giant moa to extinction within about two centuries.",
+  "significance": "Living in isolation, the settlers developed a distinct Māori culture, language and art, adapted tropical ways of life to a cooler land, and hunted the giant moa to extinction within about 150 years.",
   "connections": [
    {
     "id": "lapita",
@@ -6513,8 +6518,8 @@
    {
     "id": "megafauna-australia",
     "rel": "related",
-    "note": "Māori hunted the giant moa to extinction within two centuries, one of the clearest cases of people wiping out large animals.",
-    "note_ro": "Maorii au vânat moa uriașe până la dispariție în două secole, unul dintre cele mai clare cazuri în care oamenii au distrus animale mari."
+    "note": "Māori hunted the giant moa to extinction within about 150 years, one of the clearest cases of people wiping out large animals.",
+    "note_ro": "Maorii au vânat moa uriașe până la dispariție în circa 150 de ani, unul dintre cele mai clare cazuri în care oamenii au distrus animale mari."
    }
   ],
   "sources": [
@@ -6527,6 +6532,11 @@
     "publisher": "PNAS (Wilmshurst et al., 2011)",
     "title": "High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Moa",
+    "url": "https://en.wikipedia.org/wiki/Moa"
    }
   ],
   "art": "koru",
@@ -6536,7 +6546,7 @@
     "short": "Sosirea maorilor",
     "summary": "Navigatori din Polinezia de Est, amintiți în tradiție ca venind din Hawaiki cu pirogi (waka), ajung în Aotearoa – Noua Zeelandă, unul dintre ultimele ținuturi mari de pe Pământ populate de oameni. Datarea cu radiocarbon indică perioada de circa 1250–1300.",
     "clue": "Navigatori polinezieni conduc pirogi cu două corpuri departe spre sud-vest și găsesc un ținut răcoros, cu păsări uriașe care nu zboară, pe care niciun om nu-l mai văzuse.",
-    "significance": "Trăind izolați, coloniștii au dezvoltat o cultură, o limbă și o artă maori distincte, și-au adaptat modul de viață tropical la un ținut mai rece și au vânat pasărea uriașă moa până la dispariție în circa două secole.",
+    "significance": "Trăind izolați, coloniștii au dezvoltat o cultură, o limbă și o artă maori distincte, și-au adaptat modul de viață tropical la un ținut mai rece și au vânat pasărea uriașă moa până la dispariție în circa 150 de ani.",
     "label": "c. 1250–1300",
     "tags": [
      "migrație",
@@ -6586,8 +6596,8 @@
    {
     "id": "control-of-fire",
     "rel": "related",
-    "note": "Homo erectus, probably the first fire user, is the Dmanisi species.",
-    "note_ro": "Homo erectus, probabil primul care a folosit focul, este specia de la Dmanisi."
+    "note": "The Dmanisi fossils are usually classed as Homo erectus, probably the first fire user.",
+    "note_ro": "Fosilele de la Dmanisi sunt atribuite de obicei lui Homo erectus, probabil primul care a folosit focul."
    },
    {
     "id": "homo-floresiensis",
@@ -7467,7 +7477,7 @@
   ],
   "summary": "In Lydia, in western Anatolia, lumps of electrum, a natural alloy of gold and silver, are made to fixed weights and stamped with a lion's head, so they can be counted rather than weighed. King Croesus later issues separate gold and silver coins.",
   "clue": "Pale gold-silver nuggets from the Pactolus river at Sardis are cut to set weights and marked with a roaring lion; a king named Croesus follows with pure gold.",
-  "significance": "Coins guaranteed by a ruler's stamp spread quickly to Greek cities and Persia and became the model for most of the world's money for over two thousand years. Coinage also arose independently in China and India at around the same time.",
+  "significance": "Coins guaranteed by a ruler's stamp spread quickly to Greek cities and Persia and became the model for most of the world's money for over two thousand years. China, and probably India, developed coins independently at around the same time.",
   "connections": [
    {
     "id": "silver-shekel",
@@ -7489,9 +7499,14 @@
     "url": "https://en.wikipedia.org/wiki/Lydia"
    },
    {
-    "title": "Coinage",
-    "publisher": "World History Encyclopedia",
-    "url": "https://www.worldhistory.org/coinage/"
+    "publisher": "Sardis Expedition (J. H. Kroll, 2010)",
+    "title": "The Coins of Sardis",
+    "url": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "History of coins",
+    "url": "https://en.wikipedia.org/wiki/History_of_coins"
    }
   ],
   "art": "coin-lion",
@@ -7502,7 +7517,7 @@
     "label": "c. 630–600 î.Hr.",
     "summary": "În Lidia, în vestul Anatoliei, bucăți de electrum, un aliaj natural de aur și argint, sunt aduse la greutăți fixe și ștanțate cu un cap de leu, astfel încât să poată fi numărate, nu cântărite. Regele Cresus emite mai târziu monede separate de aur și de argint.",
     "clue": "Pepite palide de aur și argint din râul Pactol, la Sardes, sunt tăiate la greutăți stabilite și marcate cu un leu care rage; un rege pe nume Cresus continuă cu aur pur.",
-    "significance": "Monedele garantate de ștampila unui conducător s-au răspândit repede în cetățile grecești și în Persia și au devenit modelul pentru cea mai mare parte a banilor lumii vreme de peste două milenii. Moneda a apărut independent și în China și India, cam în aceeași perioadă.",
+    "significance": "Monedele garantate de ștampila unui conducător s-au răspândit repede în cetățile grecești și în Persia și au devenit modelul pentru cea mai mare parte a banilor lumii vreme de peste două milenii. China, și probabil India, au creat monede în mod independent cam în aceeași perioadă.",
     "tags": [
      "monedă",
      "bani",
@@ -7740,6 +7755,11 @@
     "title": "Euclid of Alexandria",
     "publisher": "MacTutor, University of St Andrews",
     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+   },
+   {
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "title": "Newton's Philosophiae Naturalis Principia Mathematica",
+    "url": "https://plato.stanford.edu/entries/newton-principia/"
    }
   ],
   "art": "compass-geometry",
@@ -7868,8 +7888,8 @@
    "saltpetre",
    "Song dynasty"
   ],
-  "summary": "Chinese alchemists seeking elixirs find that saltpetre, sulfur and charcoal burn violently; a Daoist text usually dated to the mid-9th century warns against the mixture. The Wujing Zongyao (1044) records the first written gunpowder formulas for weapons.",
-  "clue": "Daoist alchemists searching for an elixir of immortality mix saltpetre, sulfur and charcoal, and burn down the house.",
+  "summary": "Chinese alchemists seeking elixirs find that mixtures of saltpetre, sulfur and carbon-rich matter burn violently; a Daoist text usually dated to the mid-9th century warns that heating saltpetre, sulfur and realgar with honey has burned faces and even houses. The Wujing Zongyao (1044) records the first written gunpowder formulas for weapons.",
+  "clue": "Daoist alchemists searching for an elixir of immortality heat saltpetre and sulfur with honey, and burn down the house.",
   "significance": "Spreading across Asia to the Islamic world and Europe by the 13th century, it gave rise to fireworks, rockets, guns and cannon. Siege cannon made medieval walls obsolete, as the Ottoman bombardment of Constantinople in 1453 showed, reshaping warfare and states.",
   "connections": [
    {
@@ -7909,8 +7929,8 @@
     "title": "Praful de pușcă este inventat în China",
     "short": "Praful de pușcă",
     "label": "c. 850 d.Hr. (cel mai vechi text)",
-    "summary": "Alchimiștii chinezi aflați în căutarea elixirelor descoperă că salpetrul, sulful și cărbunele ard violent; un text daoist datat de obicei la mijlocul secolului al IX-lea avertizează asupra amestecului. „Wujing Zongyao” (1044) consemnează primele rețete scrise de praf de pușcă pentru arme.",
-    "clue": "Alchimiști daoiști care caută elixirul nemuririi amestecă salpetru, sulf și cărbune – și dau foc casei.",
+    "summary": "Alchimiștii chinezi aflați în căutarea elixirelor descoperă că amestecurile de salpetru, sulf și materii bogate în carbon ard violent; un text daoist datat de obicei la mijlocul secolului al IX-lea avertizează că salpetrul, sulful și realgarul încălzite cu miere au ars fețe și chiar case. „Wujing Zongyao” (1044) consemnează primele rețete scrise de praf de pușcă pentru arme.",
+    "clue": "Alchimiști daoiști care caută elixirul nemuririi încălzesc salpetru și sulf cu miere – și dau foc casei.",
     "significance": "Răspândit prin Asia până în lumea islamică și în Europa până în secolul al XIII-lea, a dat naștere artificiilor, rachetelor, puștilor și tunurilor. Tunurile de asediu au făcut inutile zidurile medievale, așa cum a arătat bombardarea otomană a Constantinopolului din 1453, schimbând războiul și statele.",
     "tags": [
      "chimie",
@@ -8059,6 +8079,11 @@
     "title": "Tropaeum Traiani",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Tropaeum_Traiani"
+   },
+   {
+    "publisher": "Radio Romania International",
+    "title": "Tropaeum Traiani (history feature)",
+    "url": "https://www.rri.ro/en?p=169564"
    }
   ],
   "art": "tropaeum",
@@ -8141,6 +8166,11 @@
     "title": "Retragerea romană din Dacia",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Retragerea_roman%C4%83_din_Dacia"
+   },
+   {
+    "publisher": "Livius (Jona Lendering)",
+    "title": "Roman Dacia",
+    "url": "https://www.livius.org/articles/place/dacia/roman-dacia"
    }
   ],
   "art": "legion-retreat",
@@ -8187,7 +8217,7 @@
   ],
   "summary": "Retreating through a narrow Carpathian pass, the army of King Charles I Robert of Hungary is ambushed by the forces of Basarab I. The king barely escapes, and Wallachia frees itself, in practice, from Hungarian overlordship.",
   "clue": "A Hungarian king's army, trapped in a wooded gorge on the way home, is crushed by archers and falling rocks from the slopes above.",
-  "significance": "It secured Wallachia as an independent principality, the first of the two Romanian principalities, ruled by Basarab's dynasty.",
+  "significance": "It secured Wallachia as an independent principality, the first of the two Romanian principalities, ruled by Basarab's dynasty, though Hungarian kings kept claiming overlordship and at times briefly regained it.",
   "connections": [
    {
     "id": "moldavia-founding",
@@ -8218,6 +8248,11 @@
     "title": "Bătălia de la Posada",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/B%C4%83t%C4%83lia_de_la_Posada"
+   },
+   {
+    "publisher": "EBSCO Research Starters",
+    "title": "Basarab Defeats the Hungarians",
+    "url": "https://www.ebsco.com/research-starters/history/basarab-defeats-hungarians"
    }
   ],
   "art": "mountain-ambush",
@@ -8228,7 +8263,7 @@
     "label": "9–12 noiembrie 1330",
     "summary": "În retragere printr-un defileu îngust din Carpați, armata regelui Carol Robert de Anjou este prinsă în ambuscadă de oastea lui Basarab I. Regele scapă cu greu, iar Țara Românească se eliberează, în fapt, de suzeranitatea maghiară.",
     "clue": "Armata unui rege maghiar, prinsă într-o vale împădurită la întoarcere, este zdrobită de arcași și de pietrele prăvălite de pe versanți.",
-    "significance": "A consolidat Țara Românească drept principat independent, primul dintre cele două principate românești, condus de dinastia Basarabilor.",
+    "significance": "A consolidat Țara Românească drept principat independent, primul dintre cele două principate românești, condus de dinastia Basarabilor, deși regii Ungariei au continuat să-i revendice suzeranitatea și uneori au redobândit-o pentru scurt timp.",
     "tags": [
      "Țara Românească",
      "ambuscadă",
@@ -8298,6 +8333,11 @@
     "title": "Descălecatul Moldovei",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Desc%C4%83lecatul_Moldovei"
+   },
+   {
+    "publisher": "Internet Encyclopedia of Ukraine",
+    "title": "Moldavia",
+    "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CO%5CMoldavia.htm"
    }
   ],
   "art": "aurochs-head",
@@ -8343,7 +8383,7 @@
    "Mircea the Elder",
    "Bayezid I"
   ],
-  "summary": "Prince Mircea of Wallachia fights Sultan Bayezid I's invading army in marshy ground at Rovine. Both the date and the result are debated: the Ottomans suffered heavy losses, but Mircea soon lost his throne for a time.",
+  "summary": "Prince Mircea of Wallachia fights Sultan Bayezid I's invading army in marshy ground at Rovine. Both the date and the result are debated: both armies suffered heavy losses, and Mircea soon lost his throne for a time.",
   "clue": "A Wallachian prince meets a sultan nicknamed 'the Thunderbolt' among marshes; historians still argue over the year and who really won.",
   "significance": "It slowed the Ottoman advance north of the Danube. Mircea regained power and kept Wallachia autonomous, agreeing to pay tribute late in his reign but never becoming an Ottoman province.",
   "connections": [
@@ -8376,6 +8416,11 @@
     "title": "Bătălia de la Rovine",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/B%C4%83t%C4%83lia_de_la_Rovine"
+   },
+   {
+    "publisher": "Balcanica Posnaniensia (Ilona Czamańska, 2024)",
+    "title": "A few observations on the battle of Rovine (1395)",
+    "url": "https://pressto.amu.edu.pl/index.php/bp/article/view/44549"
    }
   ],
   "art": "marsh-battle",
@@ -8384,7 +8429,7 @@
     "title": "Mircea cel Bătrân la Rovine",
     "short": "Bătălia de la Rovine",
     "label": "17 mai 1395 (sau 10 octombrie 1394)",
-    "summary": "Mircea, domnul Țării Românești, înfruntă oastea invadatoare a sultanului Baiazid I pe un teren mlăștinos, la Rovine. Atât data, cât și rezultatul sunt disputate: otomanii au avut pierderi grele, dar Mircea și-a pierdut curând tronul pentru o vreme.",
+    "summary": "Mircea, domnul Țării Românești, înfruntă oastea invadatoare a sultanului Baiazid I pe un teren mlăștinos, la Rovine. Atât data, cât și rezultatul sunt disputate: ambele oștiri au avut pierderi grele, iar Mircea și-a pierdut curând tronul pentru o vreme.",
     "clue": "Un domn muntean se luptă printre mlaștini cu un sultan poreclit „Fulgerul”; istoricii încă dezbat anul și cine a câștigat de fapt.",
     "significance": "A încetinit înaintarea otomană la nord de Dunăre. Mircea și-a recăpătat domnia și a păstrat autonomia Țării Românești, care a acceptat plata tributului spre sfârșitul domniei sale, dar n-a devenit niciodată provincie otomană.",
     "tags": [
@@ -8454,6 +8499,11 @@
     "title": "Vlad the Impaler",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Vlad_the_Impaler"
+   },
+   {
+    "publisher": "Warfare History Network",
+    "title": "The Origins of Dracula: Vlad the Impaler",
+    "url": "https://warfarehistorynetwork.com/article/the-origins-of-dracula-vlad-the-impaler/"
    }
   ],
   "art": "night-attack",
@@ -8587,7 +8637,7 @@
   ],
   "summary": "Models suggest the first stars, made only of hydrogen and helium, were often tens to hundreds of times the Sun's mass and burned out within a few million years. Their explosions, probably within a few hundred million years of the Big Bang, scattered freshly made carbon, oxygen, silicon and iron into space.",
   "clue": "Giant stars of pure hydrogen and helium live fast, die young and blast the first 'metals' into the gas around them.",
-  "significance": "Each blast seeded later generations of stars and planets with heavier elements, starting the chemical enrichment that made rocky worlds and life possible. No first-generation star has been seen directly; the timing rests on simulations and on the chemical fingerprints of very old, metal-poor stars in our galaxy.",
+  "significance": "Each blast seeded later generations of stars and planets with heavier elements, starting the chemical enrichment that made rocky worlds and life possible. No first-generation star has been confirmed by direct observation (a few distant candidates have been reported); the timing rests on simulations and on the chemical fingerprints of very old, metal-poor stars in our galaxy.",
   "connections": [
    {
     "id": "big-bang",
@@ -8645,7 +8695,7 @@
     "label": "acum c. 13,5 miliarde de ani (estimare bazată pe modele)",
     "summary": "Modelele arată că primele stele, alcătuite doar din hidrogen și heliu, aveau adesea de zeci sau sute de ori masa Soarelui și se stingeau în câteva milioane de ani. Exploziile lor, probabil la câteva sute de milioane de ani după Big Bang, au împrăștiat în spațiu carbon, oxigen, siliciu și fier proaspăt formate.",
     "clue": "Stele uriașe, făcute numai din hidrogen și heliu, trăiesc repede, mor tinere și aruncă primele „metale” în gazul din jur.",
-    "significance": "Fiecare explozie a îmbogățit generațiile următoare de stele și planete cu elemente mai grele, pornind evoluția chimică ce a făcut posibile lumile stâncoase și viața. Nicio stea din prima generație nu a fost observată direct; datarea se sprijină pe simulări și pe amprenta chimică a unor stele foarte vechi și sărace în metale din galaxia noastră.",
+    "significance": "Fiecare explozie a îmbogățit generațiile următoare de stele și planete cu elemente mai grele, pornind evoluția chimică ce a făcut posibile lumile stâncoase și viața. Nicio stea din prima generație nu a fost confirmată prin observație directă (au fost raportați câțiva candidați îndepărtați); datarea se sprijină pe simulări și pe amprenta chimică a unor stele foarte vechi și sărace în metale din galaxia noastră.",
     "tags": [
      "supernove",
      "stele din Populația III",
@@ -8727,6 +8777,11 @@
     "title": "Sogdiana",
     "publisher": "World History Encyclopedia",
     "url": "https://www.worldhistory.org/sogdiana/"
+   },
+   {
+    "publisher": "Smithsonian National Museum of Asian Art (The Sogdians)",
+    "title": "Ancient Letters",
+    "url": "https://sogdians.si.edu/ancient-letters/"
    }
   ],
   "art": "silk-bale",
@@ -9281,7 +9336,7 @@
    "spice trade",
    "Calicut"
   ],
-  "summary": "Leaving Lisbon in July 1497 with four ships, Vasco da Gama rounds the Cape of Good Hope, sails up the East African coast and, guided by a local pilot from Malindi, reaches Calicut on India's Malabar Coast on 20 May 1498. Only two ships and perhaps a third of the crew return in 1499, but the pepper and spices they bring sell for many times the voyage's cost.",
+  "summary": "Leaving Lisbon in July 1497 with four ships, Vasco da Gama rounds the Cape of Good Hope, sails up the East African coast and, guided by a pilot taken on at Malindi, reaches Calicut on India's Malabar Coast on 20 May 1498. Only two ships and perhaps a third of the crew return in 1499, but the pepper and spices they bring sell for many times the voyage's cost.",
   "clue": "A Portuguese sailor in Calicut, asked what his fleet has come for, reportedly answers: Christians and spices.",
   "significance": "The first direct sea route from Europe to Asia let Portugal tap the spice trade without Venetian or Middle Eastern middlemen, and soon to build an armed trading empire from Mozambique to Malacca. It opened an age of European seaborne power in the Indian Ocean that later Dutch and British companies extended.",
   "connections": [
@@ -9334,7 +9389,7 @@
     "title": "Vasco da Gama ajunge pe mare în India",
     "short": "Da Gama în India",
     "label": "1498 (Calicut: 20 mai)",
-    "summary": "Plecat din Lisabona în iulie 1497 cu patru corăbii, Vasco da Gama ocolește Capul Bunei Speranțe, urcă de-a lungul coastei Africii de Est și, călăuzit de un pilot localnic din Malindi, ajunge la Calicut, pe coasta Malabar a Indiei, pe 20 mai 1498. Doar două corăbii și poate o treime din echipaj se întorc în 1499, dar piperul și mirodeniile aduse se vând de multe ori mai scump decât costul călătoriei.",
+    "summary": "Plecat din Lisabona în iulie 1497 cu patru corăbii, Vasco da Gama ocolește Capul Bunei Speranțe, urcă de-a lungul coastei Africii de Est și, călăuzit de un pilot angajat la Malindi, ajunge la Calicut, pe coasta Malabar a Indiei, pe 20 mai 1498. Doar două corăbii și poate o treime din echipaj se întorc în 1499, dar piperul și mirodeniile aduse se vând de multe ori mai scump decât costul călătoriei.",
     "clue": "Un marinar portughez ajuns la Calicut, întrebat ce caută flota lui, ar fi răspuns: creștini și mirodenii.",
     "significance": "Prima rută maritimă directă din Europa în Asia a permis Portugaliei să intre în comerțul cu mirodenii fără intermediari venețieni sau din Orientul Mijlociu și să construiască în curând un imperiu comercial înarmat, de la Mozambic la Malacca. A deschis o epocă a puterii navale europene în Oceanul Indian, pe care companiile olandeze și britanice au extins-o apoi.",
     "tags": [
