@@ -1872,7 +1872,7 @@
    "internet",
    "information"
   ],
-  "summary": "At CERN, Tim Berners-Lee proposes and builds a hypertext system of URLs, HTTP and HTML. The first website goes online in 1991, and the software is released royalty-free in 1993.",
+  "summary": "At CERN, Tim Berners-Lee proposes and builds a hypertext system of URLs, HTTP and HTML. The first website goes online at CERN in December 1990, the Web opens to the wider internet in 1991, and the software is released royalty-free in 1993.",
   "clue": "A physicist at a Geneva laboratory invents URLs, HTTP and HTML so scientists can share documents.",
   "significance": "The biggest change in publishing since Gutenberg. It made the world's information linkable, including the sources cited in this catalog.",
   "connections": [
@@ -1899,6 +1899,11 @@
     "publisher": "Wikipedia",
     "title": "World Wide Web",
     "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "History of the World Wide Web",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web"
    }
   ],
   "art": "web",
@@ -1906,7 +1911,7 @@
    "ro": {
     "title": "World Wide Web",
     "short": "World Wide Web",
-    "summary": "La CERN, Tim Berners-Lee propune și construiește un sistem de hipertext bazat pe URL-uri, HTTP și HTML. Primul site web devine accesibil online în 1991, iar software-ul este pus la dispoziție fără redevențe în 1993.",
+    "summary": "La CERN, Tim Berners-Lee propune și construiește un sistem de hipertext bazat pe URL-uri, HTTP și HTML. Primul site web apare la CERN în decembrie 1990, Web-ul se deschide către restul internetului în 1991, iar software-ul este pus la dispoziție fără redevențe în 1993.",
     "clue": "Un fizician de la un laborator din Geneva inventează URL-urile, HTTP și HTML pentru ca oamenii de știință să poată partaja documente.",
     "significance": "Cea mai mare schimbare în domeniul publicării de la Gutenberg încoace. A permis legarea prin linkuri a informațiilor din întreaga lume, inclusiv a surselor citate în acest catalog.",
     "label": "1989–1991",
