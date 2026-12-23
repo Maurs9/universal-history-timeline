@@ -823,5 +823,1230 @@
     ]
    }
   }
+ },
+ {
+  "id": "congress-vienna",
+  "title": "The Congress of Vienna",
+  "short": "Congress of Vienna",
+  "icon": "🗺️",
+  "date": {
+   "year": 1814
+  },
+  "end": {
+   "year": 1815
+  },
+  "label": "1814–1815",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "AT",
+   "europe"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "diplomacy",
+   "balance of power",
+   "Metternich",
+   "Napoleon"
+  ],
+  "summary": "After Napoleon's defeat, the European powers meet in Vienna to redraw the map. Austria, Britain, Russia and Prussia, soon joined by France, take the main decisions; the Final Act is signed in June 1815, days before Waterloo.",
+  "clue": "Victors and the vanquished dance and bargain while redrawing the map after a great war.",
+  "significance": "It built a balance of power and the habit of great powers consulting one another, the Concert of Europe, which helped avoid a general European war until 1914. It did so largely without asking the peoples concerned, restoring monarchs that the national and liberal movements of 1848 would challenge. It also condemned the slave trade and opened the Danube and Rhine to navigation.",
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "caused_by",
+    "note": "It was the powers' answer to a quarter century of revolution and war.",
+    "note_ro": "A fost răspunsul puterilor la un sfert de secol de revoluție și război."
+   },
+   {
+    "id": "revolutions-1848",
+    "rel": "led_to",
+    "note": "The order it restored was shaken by revolutions across Europe.",
+    "note_ro": "Ordinea pe care a restaurat-o a fost zguduită de revoluțiile din toată Europa."
+   },
+   {
+    "id": "ww1",
+    "rel": "related",
+    "note": "Its system of consultation finally broke down in 1914.",
+    "note_ro": "Sistemul său de consultare s-a prăbușit definitiv în 1914."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Congress of Vienna",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vienna_Congress"
+   },
+   {
+    "title": "Congress and Treaty of Vienna",
+    "publisher": "New World Encyclopedia",
+    "url": "https://newworldencyclopedia.org/entry/Congress_and_Treaty_of_Vienna"
+   }
+  ],
+  "art": "balance-crowns",
+  "i18n": {
+   "ro": {
+    "title": "Congresul de la Viena",
+    "short": "Congresul de la Viena",
+    "label": "1814–1815",
+    "summary": "După înfrângerea lui Napoleon, puterile europene se reunesc la Viena ca să redeseneze harta. Austria, Marea Britanie, Rusia și Prusia, cărora li se alătură curând Franța, iau deciziile principale; Actul final este semnat în iunie 1815, cu câteva zile înainte de Waterloo.",
+    "clue": "Învingători și învinși dansează și se târguiesc în timp ce redesenează harta după un mare război.",
+    "significance": "A construit un echilibru de putere și obișnuința marilor puteri de a se consulta, „concertul european”, care a ajutat la evitarea unui război european general până în 1914. A făcut-o în mare măsură fără a întreba popoarele, readucând monarhi pe care mișcările naționale și liberale de la 1848 aveau să-i conteste. A condamnat și comerțul cu sclavi și a deschis Dunărea și Rinul navigației.",
+    "tags": [
+     "diplomație",
+     "echilibru de putere",
+     "Metternich",
+     "Napoleon"
+    ]
+   }
+  }
+ },
+ {
+  "id": "sequoyah-syllabary",
+  "title": "Sequoyah's Cherokee syllabary",
+  "short": "Sequoyah",
+  "icon": "🔤",
+  "date": {
+   "year": 1821
+  },
+  "label": "c. 1821",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "national",
+  "topics": [
+   "writing",
+   "rights"
+  ],
+  "tags": [
+   "Cherokee",
+   "writing system",
+   "literacy",
+   "Native Americans"
+  ],
+  "summary": "Sequoyah, a Cherokee silversmith who could not read English, finishes a writing system of about 85 signs, one for each syllable of his language. Within a few years many Cherokee can read and write it.",
+  "clue": "A man who reads no language at all invents a writing system for his own.",
+  "significance": "It is a rare known case of someone without literacy creating a complete script. Cherokee literacy spread fast, and from 1828 the Cherokee Phoenix newspaper printed in the script alongside English. It did not stop the forced removal of the Cherokee in the 1830s, but the script is still taught and used today.",
+  "connections": [
+   {
+    "id": "phoenician-alphabet",
+    "rel": "related",
+    "note": "Like the Phoenician letters, a small set of signs made reading much easier to learn.",
+    "note_ro": "La fel ca literele feniciene, un set mic de semne a făcut cititul mult mai ușor de învățat."
+   },
+   {
+    "id": "rosetta",
+    "rel": "related",
+    "note": "While Europeans were deciphering an ancient script, Sequoyah was inventing a new one.",
+    "note_ro": "În timp ce europenii descifrau o scriere antică, Sequoyah inventa una nouă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Native American syllabaries",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/language-and-linguistics/native-american-syllabaries"
+   },
+   {
+    "title": "Sequoyah and the creation of the Cherokee syllabary",
+    "publisher": "National Geographic Education",
+    "url": "https://education.nationalgeographic.org/resource/sequoyah-and-creation-cherokee-syllabary/"
+   }
+  ],
+  "art": "syllabary",
+  "i18n": {
+   "ro": {
+    "title": "Silabarul cherokee al lui Sequoyah",
+    "short": "Sequoyah",
+    "label": "c. 1821",
+    "summary": "Sequoyah, un argintar cherokee care nu știa să citească engleza, termină un sistem de scriere de circa 85 de semne, câte unul pentru fiecare silabă a limbii sale. În câțiva ani, mulți cherokee ajung să-l citească și să-l scrie.",
+    "clue": "Un om care nu citește în nicio limbă inventează o scriere pentru limba lui.",
+    "significance": "Este un caz rar cunoscut în care cineva neștiutor de carte creează o scriere completă. Alfabetizarea s-a răspândit repede printre cherokee, iar din 1828 ziarul Cherokee Phoenix a tipărit în această scriere, alături de engleză. Nu a oprit strămutarea forțată a poporului cherokee din anii 1830, dar scrierea este învățată și folosită și azi.",
+    "tags": [
+     "cherokee",
+     "sistem de scriere",
+     "alfabetizare",
+     "amerindieni"
+    ]
+   }
+  }
+ },
+ {
+  "id": "beethoven-ninth",
+  "title": "Beethoven's Ninth Symphony",
+  "short": "Beethoven's Ninth",
+  "icon": "🎼",
+  "date": {
+   "year": 1824
+  },
+  "label": "7 May 1824",
+  "domains": [
+   "art"
+  ],
+  "places": [
+   "AT",
+   "DE"
+  ],
+  "scope": "continental",
+  "topics": [
+   "arts"
+  ],
+  "tags": [
+   "music",
+   "Vienna",
+   "Ode to Joy",
+   "deafness"
+  ],
+  "summary": "In Vienna, Ludwig van Beethoven's Ninth Symphony is first performed. He is by then almost completely deaf. In the last movement, soloists and a choir sing Schiller's Ode to Joy, something no major symphony had done before.",
+  "clue": "A composer who can hardly hear anything adds human voices to a symphony.",
+  "significance": "It widened what a symphony could be and weighed on composers for the rest of the century. Its hymn to human brotherhood has been claimed by very different causes; its melody is today the anthem of the European Union.",
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "related",
+    "note": "Schiller's ode shares the era's ideal of universal brotherhood.",
+    "note_ro": "Oda lui Schiller împărtășește idealul epocii despre frăția universală."
+   },
+   {
+    "id": "romania-eu",
+    "rel": "related",
+    "note": "Its melody is the anthem of the Union Romania joined in 2007.",
+    "note_ro": "Melodia ei este imnul Uniunii în care România a intrat în 2007."
+   },
+   {
+    "id": "enescu-oedipe",
+    "rel": "related",
+    "note": "Enescu, too, joined orchestra and voices on a monumental scale.",
+    "note_ro": "Și Enescu a unit orchestra și vocile la o scară monumentală."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Beethoven's Ninth Symphony",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/beethovens-ninth-symphony"
+   },
+   {
+    "title": "Beethoven's Ninth Symphony at 200",
+    "publisher": "The Conversation",
+    "url": "https://theconversation.com/beethovens-ninth-symphony-at-200-revolutionary-work-of-art-has-spawned-two-centuries-of-joy-goodwill-and-propaganda-221734"
+   }
+  ],
+  "art": "ear-trumpet",
+  "i18n": {
+   "ro": {
+    "title": "Simfonia a IX-a de Beethoven",
+    "short": "Simfonia a IX-a",
+    "label": "7 mai 1824",
+    "summary": "La Viena are loc prima execuție a Simfoniei a IX-a de Ludwig van Beethoven. Compozitorul este deja aproape complet surd. În ultima parte, soliști și un cor cântă „Oda bucuriei” de Schiller, lucru pe care nicio mare simfonie nu-l făcuse.",
+    "clue": "Un compozitor care nu mai aude aproape nimic adaugă voci omenești într-o simfonie.",
+    "significance": "A lărgit ceea ce putea fi o simfonie și i-a apăsat pe compozitori tot restul secolului. Imnul ei închinat frăției oamenilor a fost revendicat de cauze foarte diferite; melodia ei este astăzi imnul Uniunii Europene.",
+    "tags": [
+     "muzică",
+     "Viena",
+     "Oda bucuriei",
+     "surditate"
+    ]
+   }
+  }
+ },
+ {
+  "id": "photography",
+  "title": "The invention of photography",
+  "short": "Photography",
+  "icon": "📷",
+  "date": {
+   "year": 1826
+  },
+  "end": {
+   "year": 1839
+  },
+  "label": "c. 1826–1839",
+  "domains": [
+   "art",
+   "science"
+  ],
+  "places": [
+   "FR"
+  ],
+  "scope": "global",
+  "topics": [
+   "technology",
+   "arts",
+   "chemistry"
+  ],
+  "tags": [
+   "camera",
+   "Niépce",
+   "Daguerre",
+   "image"
+  ],
+  "summary": "Around 1826 Nicéphore Niépce records the view from his window on a metal plate, the oldest surviving photograph made in a camera. In 1839 Louis Daguerre's much faster process is announced in Paris, where the state pensions him and publishes the method, while William Henry Fox Talbot in England develops a negative that can be copied.",
+  "clue": "For the first time, light itself draws the view from a window and it stays.",
+  "significance": "Likenesses once reserved for those who could pay a painter became cheap and common, and pictures became evidence in news, science and courts. Painters, freed from the task of copying appearances, explored other things, and film grew out of the same technique.",
+  "connections": [
+   {
+    "id": "cinema",
+    "rel": "led_to",
+    "note": "Moving pictures are photographs shown in quick succession.",
+    "note_ro": "Imaginile în mișcare sunt fotografii proiectate în succesiune rapidă."
+   },
+   {
+    "id": "impressionism",
+    "rel": "led_to",
+    "note": "With the camera able to record appearances, painters turned to light and impression.",
+    "note_ro": "Cum aparatul putea înregistra aparențele, pictorii s-au îndreptat spre lumină și impresie."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Niépce Heliograph",
+    "publisher": "Harry Ransom Center",
+    "url": "https://www.hrc.utexas.edu/niepce-heliograph/"
+   },
+   {
+    "title": "Daguerre (1787–1851) and the Invention of Photography",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/daguerre-1787-1851-and-the-invention-of-photography"
+   },
+   {
+    "title": "Dawn's Early Light: Daguerre and Talbot",
+    "publisher": "Cornell University Library",
+    "url": "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/daguerre-and-talbot"
+   }
+  ],
+  "art": "daguerre-camera",
+  "i18n": {
+   "ro": {
+    "title": "Inventarea fotografiei",
+    "short": "Fotografia",
+    "label": "c. 1826–1839",
+    "summary": "În jurul anului 1826, Nicéphore Niépce fixează pe o placă de metal priveliștea de la fereastra sa, cea mai veche fotografie păstrată făcută cu o cameră. În 1839, procedeul mult mai rapid al lui Louis Daguerre este anunțat la Paris, unde statul îi acordă o pensie și face publică metoda, în timp ce în Anglia William Henry Fox Talbot dezvoltă un negativ care poate fi copiat.",
+    "clue": "Pentru prima oară, lumina însăși desenează priveliștea de la o fereastră, iar imaginea rămâne.",
+    "significance": "Portretele, rezervate până atunci celor care își permiteau un pictor, au devenit ieftine și obișnuite, iar imaginile au ajuns dovezi în presă, știință și tribunale. Pictorii, eliberați de sarcina de a copia aparențele, au explorat alte căi, iar filmul s-a născut din aceeași tehnică.",
+    "tags": [
+     "aparat foto",
+     "Niépce",
+     "Daguerre",
+     "imagine"
+    ]
+   }
+  }
+ },
+ {
+  "id": "great-wave",
+  "title": "Hokusai's Great Wave",
+  "short": "The Great Wave",
+  "icon": "🌊",
+  "date": {
+   "year": 1831
+  },
+  "label": "c. 1831",
+  "domains": [
+   "art"
+  ],
+  "places": [
+   "JP"
+  ],
+  "scope": "global",
+  "topics": [
+   "arts",
+   "exploration"
+  ],
+  "tags": [
+   "Hokusai",
+   "ukiyo-e",
+   "woodblock print",
+   "Mount Fuji"
+  ],
+  "summary": "In Edo, Katsushika Hokusai, then in his seventies, publishes Under the Wave off Kanagawa in his series Thirty-six Views of Mount Fuji: a huge wave claws over three boats while Fuji sits small in the distance. As a woodblock print, it is made in many copies and sold cheaply.",
+  "clue": "A cheap print of a claw-like sea dwarfing a sacred mountain becomes one of the most copied images in the world.",
+  "significance": "It joined Japanese print design with Western perspective and the imported Prussian blue pigment. When Japan opened to trade, prints like it reached Europe and shaped painters such as Monet and Van Gogh, a craze known as japonisme.",
+  "connections": [
+   {
+    "id": "tokugawa-japan",
+    "rel": "caused_by",
+    "note": "It grew out of the city culture of Tokugawa Japan.",
+    "note_ro": "S-a născut din cultura urbană a Japoniei Tokugawa."
+   },
+   {
+    "id": "impressionism",
+    "rel": "led_to",
+    "note": "Japanese prints gave European painters new ways to compose a picture.",
+    "note_ro": "Stampele japoneze le-au oferit pictorilor europeni noi moduri de a compune un tablou."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hokusai's Iconic “Great Wave”",
+    "publisher": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/articles/great-wave"
+   },
+   {
+    "title": "From The Great Wave to Starry Night: how a blue pigment changed the world",
+    "publisher": "The Conversation",
+    "url": "https://theconversation.com/friday-essay-from-the-great-wave-to-starry-night-how-a-blue-pigment-changed-the-world-81031"
+   }
+  ],
+  "art": "great-wave",
+  "i18n": {
+   "ro": {
+    "title": "Marele val al lui Hokusai",
+    "short": "Marele val",
+    "label": "c. 1831",
+    "summary": "La Edo, Katsushika Hokusai, trecut de 70 de ani, publică „Sub marele val din Kanagawa” în seria „36 de vederi ale muntelui Fuji”: un val uriaș se încovoaie peste trei bărci, iar Fuji se vede mic în depărtare. Fiind o xilogravură, se tipărește în multe exemplare și se vinde ieftin.",
+    "clue": "O stampă ieftină, cu o mare ca o gheară ce face un munte sacru să pară mic, ajunge una dintre cele mai copiate imagini din lume.",
+    "significance": "A unit desenul stampei japoneze cu perspectiva occidentală și cu pigmentul importat albastru de Prusia. Când Japonia s-a deschis comerțului, asemenea stampe au ajuns în Europa și au influențat pictori precum Monet și Van Gogh, o modă numită japonism.",
+    "tags": [
+     "Hokusai",
+     "ukiyo-e",
+     "stampă",
+     "muntele Fuji"
+    ]
+   }
+  }
+ },
+ {
+  "id": "slavery-abolition-1833",
+  "title": "Britain abolishes slavery",
+  "short": "Slavery abolished",
+  "icon": "🕊️",
+  "date": {
+   "year": 1833
+  },
+  "end": {
+   "year": 1838
+  },
+  "label": "1833–1838",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "GB",
+   "americas",
+   "africa"
+  ],
+  "scope": "global",
+  "topics": [
+   "rights",
+   "economy"
+  ],
+  "tags": [
+   "slavery",
+   "abolition",
+   "Caribbean",
+   "compensation"
+  ],
+  "summary": "After decades of campaigning and a great slave rising in Jamaica in 1831–32, Parliament passes the Slavery Abolition Act in 1833. It takes effect in 1834, but most freed people must keep working for their former owners as 'apprentices' until 1838.",
+  "clue": "A parliament ends slavery across an empire and pays the owners, not the enslaved.",
+  "significance": "Around 800,000 people were freed. The government paid £20 million in compensation to slave owners and nothing to the enslaved, and part of the borrowing for it was still on the government’s books until 2015. Historians weigh the roles of enslaved resistance, religious and popular campaigns, and changing economic interests.",
+  "connections": [
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "caused_by",
+    "note": "It was the answer to a system built on the Atlantic trade in people.",
+    "note_ro": "A fost răspunsul la un sistem clădit pe comerțul atlantic cu oameni."
+   },
+   {
+    "id": "haitian-revolution",
+    "rel": "related",
+    "note": "Haiti had already shown that the enslaved could win their freedom by arms.",
+    "note_ro": "Haiti arătase deja că cei înrobiți își pot cuceri libertatea cu armele."
+   },
+   {
+    "id": "roma-emancipation",
+    "rel": "related",
+    "note": "In the Romanian principalities, the enslaved Roma were freed two decades later.",
+    "note_ro": "În principatele române, romii robi au fost eliberați două decenii mai târziu."
+   },
+   {
+    "id": "us-civil-war",
+    "rel": "related",
+    "note": "In the United States slavery survived three more decades and ended in war.",
+    "note_ro": "În Statele Unite sclavia a mai durat trei decenii și s-a încheiat prin război."
+   }
+  ],
+  "sources": [
+   {
+    "title": "1833 Abolition of Slavery Act and compensation claims",
+    "publisher": "The National Archives (UK)",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/"
+   },
+   {
+    "title": "The government loan to pay slave owners compensation",
+    "publisher": "Full Fact",
+    "url": "https://fullfact.org/economy/slavery-abolition-act-loan/"
+   },
+   {
+    "title": "Slavery Abolition Act 1833",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+   }
+  ],
+  "art": "act-shackle",
+  "i18n": {
+   "ro": {
+    "title": "Marea Britanie abolește sclavia",
+    "short": "Abolirea sclaviei",
+    "label": "1833–1838",
+    "summary": "După decenii de campanii și o mare răscoală a sclavilor din Jamaica în 1831–1832, Parlamentul adoptă în 1833 legea de abolire a sclaviei. Ea intră în vigoare în 1834, dar cei mai mulți eliberați trebuie să lucreze în continuare pentru foștii stăpâni, ca „ucenici”, până în 1838.",
+    "clue": "Un parlament pune capăt sclaviei într-un imperiu și îi plătește pe stăpâni, nu pe cei înrobiți.",
+    "significance": "Au fost eliberați circa 800.000 de oameni. Guvernul a plătit proprietarilor de sclavi despăgubiri de 20 de milioane de lire, iar celor înrobiți nimic, iar o parte din împrumutul făcut pentru aceasta a rămas în datoria statului până în 2015. Istoricii cântăresc rolul rezistenței celor înrobiți, al campaniilor religioase și populare și al schimbării intereselor economice.",
+    "tags": [
+     "sclavie",
+     "abolire",
+     "Caraibe",
+     "despăgubiri"
+    ]
+   }
+  }
+ },
+ {
+  "id": "opium-war",
+  "title": "The First Opium War",
+  "short": "First Opium War",
+  "icon": "⚓",
+  "date": {
+   "year": 1839
+  },
+  "end": {
+   "year": 1842
+  },
+  "label": "1839–1842",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "CN",
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "states",
+   "economy"
+  ],
+  "tags": [
+   "China",
+   "Qing",
+   "opium",
+   "unequal treaties"
+  ],
+  "summary": "Britain's merchants sell Indian opium in China against the law. When Qing officials seize and destroy the stocks at Guangzhou in 1839, Britain sends a fleet. Its steam-powered gunboats win, and the Treaty of Nanking (1842) opens five ports and hands Hong Kong to Britain.",
+  "clue": "A government goes to war to protect the sale of a drug another country has banned.",
+  "significance": "It was the first of the 'unequal treaties' that limited China's control over its own trade and courts, and the start of what Chinese history calls the century of humiliation. It showed how far industrial weapons had outrun those of the old empires, and scholars in Japan drew the lesson.",
+  "connections": [
+   {
+    "id": "steam-engine",
+    "rel": "caused_by",
+    "note": "Steam-powered iron gunboats could push up China's rivers.",
+    "note_ro": "Canonierele de fier cu aburi puteau urca pe râurile Chinei."
+   },
+   {
+    "id": "meiji",
+    "rel": "related",
+    "note": "China's defeat was a warning that helped push Japan to reform.",
+    "note_ro": "Înfrângerea Chinei a fost un avertisment care a împins Japonia spre reforme."
+   },
+   {
+    "id": "prc-1949",
+    "rel": "related",
+    "note": "The end of foreign privileges became a founding claim of the People's Republic.",
+    "note_ro": "Sfârșitul privilegiilor străine a devenit una dintre pretențiile fondatoare ale Republicii Populare."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Opium War, 1839–1842",
+    "publisher": "National Army Museum",
+    "url": "https://nam.ac.uk/explore/opium-war-1839-1842"
+   },
+   {
+    "title": "Opium Wars",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://ebsco.com/research-starters/history/opium-wars"
+   },
+   {
+    "title": "Treaty of Nanking",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nanjing_Treaty"
+   }
+  ],
+  "art": "poppy-steamer",
+  "i18n": {
+   "ro": {
+    "title": "Primul Război al Opiului",
+    "short": "Războiul Opiului",
+    "label": "1839–1842",
+    "summary": "Negustorii britanici vând în China, împotriva legii, opiu din India. Când oficialii dinastiei Qing confiscă și distrug stocurile la Canton în 1839, Marea Britanie trimite o flotă. Canonierele ei cu aburi înving, iar Tratatul de la Nanjing (1842) deschide cinci porturi și cedează Hong Kongul britanicilor.",
+    "clue": "Un guvern pornește un război ca să apere vânzarea unui drog pe care altă țară l-a interzis.",
+    "significance": "A fost primul dintre „tratatele inegale” care au îngrădit controlul Chinei asupra propriului comerț și asupra justiției și începutul a ceea ce istoria chineză numește secolul umilinței. A arătat cât de mult depășiseră armele industriale pe cele ale vechilor imperii, iar cărturarii japonezi au tras învățăminte.",
+    "tags": [
+     "China",
+     "Qing",
+     "opiu",
+     "tratate inegale"
+    ]
+   }
+  }
+ },
+ {
+  "id": "communist-manifesto",
+  "title": "The Communist Manifesto",
+  "short": "Communist Manifesto",
+  "icon": "📢",
+  "date": {
+   "year": 1848
+  },
+  "label": "February 1848",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "GB",
+   "DE"
+  ],
+  "scope": "global",
+  "topics": [
+   "rights",
+   "economy",
+   "writing"
+  ],
+  "tags": [
+   "Marx",
+   "Engels",
+   "socialism",
+   "class"
+  ],
+  "summary": "Karl Marx and Friedrich Engels publish in London a short pamphlet for the Communist League. It presents history as a struggle between classes, praises and condemns industrial capitalism, and ends by calling the workers of all countries to unite.",
+  "clue": "A thin pamphlet printed in London opens with a spectre haunting Europe.",
+  "significance": "It had little effect on the revolutions of that year but later became one of the most read political texts in the world. Parties from social democrats to Bolsheviks claimed it, and states governing hundreds of millions invoked it; how much those regimes followed its ideas is fiercely debated.",
+  "connections": [
+   {
+    "id": "russian-revolution",
+    "rel": "led_to",
+    "note": "Lenin's Bolsheviks took power in the name of its ideas.",
+    "note_ro": "Bolșevicii lui Lenin au luat puterea în numele ideilor sale."
+   },
+   {
+    "id": "revolutions-1848",
+    "rel": "related",
+    "note": "It appeared just as revolutions broke out across Europe.",
+    "note_ro": "A apărut chiar când izbucneau revoluții în toată Europa."
+   },
+   {
+    "id": "wealth-of-nations",
+    "rel": "related",
+    "note": "Marx built on and argued against the political economy that began with Smith.",
+    "note_ro": "Marx a pornit de la economia politică începută cu Smith și a combătut-o."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Marx and Engels issue the Communist Manifesto",
+    "publisher": "History of Information",
+    "url": "https://historyofinformation.com/detail.php?entryid=3066"
+   },
+   {
+    "title": "The Communist Manifesto",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Communist_Manifesto"
+   }
+  ],
+  "art": "manifesto",
+  "i18n": {
+   "ro": {
+    "title": "Manifestul Partidului Comunist",
+    "short": "Manifestul Comunist",
+    "label": "februarie 1848",
+    "summary": "Karl Marx și Friedrich Engels publică la Londra o broșură scurtă pentru Liga Comuniștilor. Ea prezintă istoria ca pe o luptă între clase, laudă și condamnă capitalismul industrial și se încheie chemând muncitorii din toate țările să se unească.",
+    "clue": "O broșură subțire tipărită la Londra începe cu o stafie care umblă prin Europa.",
+    "significance": "A avut puțin efect asupra revoluțiilor din acel an, dar a devenit apoi unul dintre cele mai citite texte politice din lume. Partide de la social-democrați la bolșevici l-au revendicat, iar state care conduceau sute de milioane de oameni s-au referit la el; cât au urmat acele regimuri ideile lui este aprig disputat.",
+    "tags": [
+     "Marx",
+     "Engels",
+     "socialism",
+     "clasă"
+    ]
+   }
+  }
+ },
+ {
+  "id": "roma-emancipation",
+  "title": "The end of Roma slavery",
+  "short": "Roma slavery ends",
+  "icon": "⛓️",
+  "date": {
+   "year": 1855
+  },
+  "end": {
+   "year": 1856
+  },
+  "label": "1855–1856",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "RO",
+   "MD"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Roma",
+   "slavery",
+   "Moldavia",
+   "Wallachia"
+  ],
+  "summary": "In Moldavia (December 1855) and Wallachia (February 1856), laws free the last enslaved Roma, those owned by private landlords and boyars. Slaves of the state and of monasteries had been freed in the 1840s. The slavery had lasted about five centuries.",
+  "clue": "People who had been bought, sold and given as dowry become legally free in two neighbouring principalities.",
+  "significance": "Perhaps around a quarter of a million people became legally free. Owners received compensation; the freed received no land or means, and many stayed dependent or left. Prejudice and poverty outlived the law. Romania has marked 20 February since 2011 as the day commemorating the emancipation of the Roma.",
+  "connections": [
+   {
+    "id": "slavery-abolition-1833",
+    "rel": "related",
+    "note": "Abolitionists in the principalities followed the debates and laws of Western Europe.",
+    "note_ro": "Aboliționiștii din principate urmăreau dezbaterile și legile din Europa de Vest."
+   },
+   {
+    "id": "revolutions-1848",
+    "rel": "caused_by",
+    "note": "The 1848 programme in Wallachia had already demanded the Roma's freedom.",
+    "note_ro": "Programul de la 1848 din Țara Românească ceruse deja libertatea romilor."
+   },
+   {
+    "id": "small-union-1859",
+    "rel": "related",
+    "note": "It was among the reforms of the years just before the Union.",
+    "note_ro": "A fost una dintre reformele din anii de dinaintea Unirii."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wallachia and Moldavia (factsheets on Romani history)",
+    "publisher": "Council of Europe",
+    "url": "https://rm.coe.int/wallachia-and-moldavia-factsheets-on-romani-history/16808b19be"
+   },
+   {
+    "title": "On February 20 Romania marks the Day of the Liberation of the Roma",
+    "publisher": "Radio România Actualități",
+    "url": "https://romania-actualitati.ro/news-in-english/on-february-20-romania-marks-the-day-of-the-liberation-of-the-roma-id161758.html"
+   },
+   {
+    "title": "Slavery in Romania",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Slavery_in_Romania"
+   }
+  ],
+  "art": "anvil-ring",
+  "i18n": {
+   "ro": {
+    "title": "Dezrobirea romilor",
+    "short": "Dezrobirea romilor",
+    "label": "1855–1856",
+    "summary": "În Moldova (decembrie 1855) și în Țara Românească (februarie 1856), legi speciale îi eliberează pe ultimii robi romi, cei aflați în stăpânirea particularilor, mai ales a boierilor. Robii statului și ai mănăstirilor fuseseră eliberați în anii 1840. Robia durase aproximativ cinci secole.",
+    "clue": "Oameni care puteau fi vânduți, cumpărați și dați ca zestre devin liberi prin lege în două principate vecine.",
+    "significance": "Poate în jur de un sfert de milion de oameni au devenit liberi în fața legii. Stăpânii au primit despăgubiri; cei eliberați nu au primit pământ sau mijloace de trai și mulți au rămas dependenți ori au plecat. Prejudecățile și sărăcia au supraviețuit legii. Din 2011, România marchează la 20 februarie Ziua dezrobirii romilor.",
+    "tags": [
+     "romi",
+     "robie",
+     "Moldova",
+     "Țara Românească"
+    ]
+   }
+  }
+ },
+ {
+  "id": "indian-uprising-1857",
+  "title": "The Indian uprising of 1857",
+  "short": "Uprising of 1857",
+  "icon": "🚩",
+  "date": {
+   "year": 1857
+  },
+  "end": {
+   "year": 1858
+  },
+  "label": "1857–1858",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "IN"
+  ],
+  "scope": "national",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "India",
+   "East India Company",
+   "sepoys",
+   "British Raj"
+  ],
+  "summary": "Indian soldiers of the East India Company mutiny at Meerut in May 1857, after rumours that new rifle cartridges were greased with cow and pig fat, and march on Delhi. The revolt spreads across northern India, joined by princes, landholders and civilians, and is crushed in 1858 with great violence on both sides.",
+  "clue": "A rumour about the grease on new rifle cartridges helps set half a subcontinent in revolt.",
+  "significance": "Britain abolished Company rule: from 1858 the Crown governed India directly. The last Mughal emperor was exiled to Burma, the army was reorganised, and mistrust between rulers and ruled deepened. Indians later called it the First War of Independence; historians still debate how national it was.",
+  "connections": [
+   {
+    "id": "mughal-empire",
+    "rel": "caused_by",
+    "note": "The rebels gathered round the last Mughal emperor in Delhi.",
+    "note_ro": "Răsculații s-au strâns în jurul ultimului împărat mogul, la Delhi."
+   },
+   {
+    "id": "indian-independence",
+    "rel": "led_to",
+    "note": "It became a founding memory for the independence movement.",
+    "note_ro": "A devenit o amintire fondatoare pentru mișcarea de independență."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Why did the Indian Mutiny happen?",
+    "publisher": "National Army Museum",
+    "url": "https://nam.ac.uk/explore/why-did-indian-mutiny-happen"
+   },
+   {
+    "title": "Sepoy Mutiny Against British Rule",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/sepoy-mutiny-against-british-rule"
+   },
+   {
+    "title": "Indian Rebellion of 1857",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+   }
+  ],
+  "art": "red-fort",
+  "i18n": {
+   "ro": {
+    "title": "Răscoala indiană din 1857",
+    "short": "Răscoala din 1857",
+    "label": "1857–1858",
+    "summary": "În mai 1857, soldații indieni ai Companiei Britanice a Indiilor de Est se răzvrătesc la Meerut, după zvonul că noile cartușe de pușcă sunt unse cu grăsime de vacă și de porc, și pornesc spre Delhi. Revolta cuprinde nordul Indiei, cu prinți, proprietari de pământ și civili, și este înăbușită în 1858, cu mare violență de ambele părți.",
+    "clue": "Un zvon despre grăsimea de pe noile cartușe ajută la răscularea unei jumătăți de subcontinent.",
+    "significance": "Marea Britanie a desființat stăpânirea Companiei: din 1858, India a fost guvernată direct de Coroană. Ultimul împărat mogul a fost exilat în Birmania, armata a fost reorganizată, iar neîncrederea dintre stăpâni și supuși s-a adâncit. Indienii au numit-o mai târziu Primul Război de Independență; istoricii încă discută cât de națională a fost.",
+    "tags": [
+     "India",
+     "Compania Indiilor de Est",
+     "sipai",
+     "Rajul britanic"
+    ]
+   }
+  }
+ },
+ {
+  "id": "romanian-latin-alphabet",
+  "title": "Romanian switches to Latin letters",
+  "short": "Latin alphabet",
+  "icon": "🔠",
+  "date": {
+   "year": 1862
+  },
+  "label": "1862",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "RO"
+  ],
+  "scope": "national",
+  "topics": [
+   "writing",
+   "states"
+  ],
+  "tags": [
+   "Romanian language",
+   "Cyrillic",
+   "Cuza",
+   "orthography"
+  ],
+  "summary": "After decades of mixed 'transitional' alphabets, the authorities of the United Principalities, under Alexandru Ioan Cuza, decree in 1862 that the Latin alphabet replaces Cyrillic in official publications.",
+  "clue": "A language written for centuries in Cyrillic letters officially changes its script.",
+  "significance": "It tied written Romanian visibly to the other Romance languages and made a single standard easier for the new state. Arguments over spelling, between etymological and phonetic rules, went on for decades. The change was not immediate everywhere: the Orthodox Church gave up Cyrillic only in 1881.",
+  "connections": [
+   {
+    "id": "transylvanian-school",
+    "rel": "caused_by",
+    "note": "The Transylvanian scholars had argued for Latin letters since the 1780s.",
+    "note_ro": "Cărturarii ardeleni pledau pentru literele latine încă din anii 1780."
+   },
+   {
+    "id": "neacsu-letter",
+    "rel": "related",
+    "note": "Neacșu's letter of 1521 was written in the Cyrillic script now replaced.",
+    "note_ro": "Scrisoarea lui Neacșu din 1521 era scrisă cu alfabetul chirilic acum înlocuit."
+   },
+   {
+    "id": "small-union-1859",
+    "rel": "caused_by",
+    "note": "The union under Cuza made a common official script a practical step.",
+    "note_ro": "Unirea sub Cuza a făcut din scrisul oficial comun un pas firesc."
+   },
+   {
+    "id": "junimea",
+    "rel": "related",
+    "note": "Junimea then fought to settle a sensible spelling.",
+    "note_ro": "Junimea s-a luptat apoi să impună o ortografie rațională."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Romanian handwriting: history",
+    "publisher": "Brigham Young University (Script Tutorial)",
+    "url": "https://script.byu.edu/romanian-handwriting/alphabet/handwriting-history"
+   },
+   {
+    "title": "Romanian transitional alphabet",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Romanian_transitional_alphabet"
+   }
+  ],
+  "art": "cyrillic-latin",
+  "i18n": {
+   "ro": {
+    "title": "Româna trece la alfabetul latin",
+    "short": "Alfabetul latin",
+    "label": "1862",
+    "summary": "După decenii de alfabete „de tranziție”, amestecate, autoritățile Principatelor Unite, sub Alexandru Ioan Cuza, decretează în 1862 că alfabetul latin îl înlocuiește pe cel chirilic în publicațiile oficiale.",
+    "clue": "O limbă scrisă secole întregi cu litere chirilice își schimbă oficial alfabetul.",
+    "significance": "A legat vizibil româna scrisă de celelalte limbi romanice și a ușurat apariția unui singur standard pentru noul stat. Disputele de ortografie, între regulile etimologice și cele fonetice, au continuat decenii. Schimbarea nu s-a produs peste tot deodată: Biserica Ortodoxă a renunțat la chirilică abia în 1881.",
+    "tags": [
+     "limba română",
+     "chirilică",
+     "Cuza",
+     "ortografie"
+    ]
+   }
+  }
+ },
+ {
+  "id": "suez-canal",
+  "title": "The Suez Canal",
+  "short": "Suez Canal",
+  "icon": "🚢",
+  "date": {
+   "year": 1869
+  },
+  "label": "17 November 1869",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "global",
+  "topics": [
+   "technology",
+   "exploration",
+   "economy"
+  ],
+  "tags": [
+   "canal",
+   "Egypt",
+   "shipping",
+   "Lesseps"
+  ],
+  "summary": "A canal across the Isthmus of Suez, promoted by Ferdinand de Lesseps and dug over ten years, partly by Egyptian forced labour, links the Mediterranean to the Red Sea.",
+  "clue": "Ships from Europe to India no longer need to sail round Africa.",
+  "significance": "It cut thousands of kilometres from the voyage between Europe and Asia and favoured steamships. Egypt's debts led it to sell its shares to Britain in 1875, British troops occupied the country in 1882, and its nationalisation in 1956 caused an international crisis. It remains one of the world's busiest trade routes.",
+  "connections": [
+   {
+    "id": "steam-engine",
+    "rel": "caused_by",
+    "note": "Steamships made the canal practical: sailing ships struggled in the Red Sea.",
+    "note_ro": "Vapoarele au făcut canalul practic: corăbiile cu pânze se descurcau greu în Marea Roșie."
+   },
+   {
+    "id": "panama-canal",
+    "rel": "led_to",
+    "note": "Lesseps went on to try, and fail, to dig across Panama.",
+    "note_ro": "Lesseps a încercat apoi, fără succes, să sape prin Panama."
+   },
+   {
+    "id": "vasco-da-gama",
+    "rel": "related",
+    "note": "It replaced the long route round Africa opened by the Portuguese.",
+    "note_ro": "A înlocuit drumul lung pe lângă Africa deschis de portughezi."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Suez Canal opens",
+    "publisher": "HISTORY",
+    "url": "https://www.history.com/this-day-in-history/suez-canal-opens"
+   },
+   {
+    "title": "How the groundbreaking Suez Canal forever transformed the world's shipping routes",
+    "publisher": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smart-news/how-the-groundbreaking-suez-canal-forever-transformed-the-worlds-shipping-routes-180985273/"
+   }
+  ],
+  "art": "suez-ship",
+  "i18n": {
+   "ro": {
+    "title": "Canalul Suez",
+    "short": "Canalul Suez",
+    "label": "17 noiembrie 1869",
+    "summary": "Un canal prin istmul Suez, promovat de Ferdinand de Lesseps și săpat timp de zece ani, în parte prin muncă forțată egipteană, leagă Mediterana de Marea Roșie.",
+    "clue": "Corăbiile din Europa spre India nu mai trebuie să ocolească Africa.",
+    "significance": "A scurtat cu mii de kilometri drumul dintre Europa și Asia și a favorizat vapoarele. Datoriile au silit Egiptul să-și vândă acțiunile Marii Britanii în 1875, trupele britanice au ocupat țara în 1882, iar naționalizarea din 1956 a provocat o criză internațională. Rămâne una dintre cele mai circulate rute comerciale din lume.",
+    "tags": [
+     "canal",
+     "Egipt",
+     "navigație",
+     "Lesseps"
+    ]
+   }
+  }
+ },
+ {
+  "id": "cinema",
+  "title": "The first cinema show",
+  "short": "Cinema",
+  "icon": "🎞️",
+  "date": {
+   "year": 1895
+  },
+  "label": "28 December 1895",
+  "domains": [
+   "art",
+   "science"
+  ],
+  "places": [
+   "FR"
+  ],
+  "scope": "global",
+  "topics": [
+   "arts",
+   "technology"
+  ],
+  "tags": [
+   "film",
+   "Lumière",
+   "moving pictures",
+   "Paris"
+  ],
+  "summary": "In a room under a Paris café, Auguste and Louis Lumière project short films for a paying audience, using their Cinématographe, a camera that also printed and projected. Others, including Thomas Edison's team, had already made moving pictures.",
+  "clue": "People pay to sit in the dark and watch workers leaving a factory.",
+  "significance": "Within a few years films were travelling the world, and in the 20th century they became a mass art and a mass industry, from Hollywood to Indian and Japanese studios, shaping how people saw other places, fashions and politics.",
+  "connections": [
+   {
+    "id": "photography",
+    "rel": "caused_by",
+    "note": "A film is a fast series of photographs.",
+    "note_ro": "Un film este o serie rapidă de fotografii."
+   },
+   {
+    "id": "electric-light",
+    "rel": "related",
+    "note": "Projectors needed a strong, steady light.",
+    "note_ro": "Proiectoarele aveau nevoie de o lumină puternică și constantă."
+   },
+   {
+    "id": "radio-broadcasting",
+    "rel": "related",
+    "note": "Together they built the mass media of the 20th century.",
+    "note_ro": "Împreună au construit mass-media secolului al XX-lea."
+   }
+  ],
+  "sources": [
+   {
+    "title": "First commercial projection of motion pictures",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/history/first-commercial-projection-motion-pictures"
+   },
+   {
+    "title": "Salon Indien du Grand Café",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9"
+   }
+  ],
+  "art": "film-projector",
+  "i18n": {
+   "ro": {
+    "title": "Prima proiecție de cinema",
+    "short": "Cinematograful",
+    "label": "28 decembrie 1895",
+    "summary": "Într-o sală de la subsolul unei cafenele din Paris, Auguste și Louis Lumière proiectează filme scurte pentru un public plătitor, cu Cinematograful lor, un aparat care filma, copia și proiecta. Alții, între care echipa lui Thomas Edison, făcuseră deja imagini în mișcare.",
+    "clue": "Oameni plătesc ca să stea pe întuneric și să privească niște muncitori ieșind dintr-o fabrică.",
+    "significance": "În câțiva ani filmele călătoreau prin lume, iar în secolul al XX-lea au ajuns artă și industrie de masă, de la Hollywood la studiourile indiene și japoneze, modelând felul în care oamenii vedeau alte locuri, mode și politici.",
+    "tags": [
+     "film",
+     "Lumière",
+     "imagini în mișcare",
+     "Paris"
+    ]
+   }
+  }
+ },
+ {
+  "id": "guernica",
+  "title": "Picasso paints Guernica",
+  "short": "Guernica",
+  "icon": "🖼️",
+  "date": {
+   "year": 1937
+  },
+  "label": "1937",
+  "domains": [
+   "art",
+   "wars"
+  ],
+  "places": [
+   "ES",
+   "FR"
+  ],
+  "scope": "global",
+  "topics": [
+   "arts",
+   "rights"
+  ],
+  "tags": [
+   "Picasso",
+   "Spanish Civil War",
+   "bombing",
+   "painting"
+  ],
+  "summary": "On 26 April 1937 German and Italian planes fighting for Franco bomb the Basque town of Guernica. Picasso responds with a huge black, white and grey canvas for the Spanish Republic's pavilion at the Paris World's Fair.",
+  "clue": "A giant painting without colour answers the bombing of a market town.",
+  "significance": "It became one of the best-known images against war. It spent decades on loan in New York and was allowed back to Spain only in 1981, after the end of the dictatorship; it now hangs in Madrid's Reina Sofía museum.",
+  "connections": [
+   {
+    "id": "ww2",
+    "rel": "related",
+    "note": "The bombing of civilians in Spain foreshadowed that of the Second World War.",
+    "note_ro": "Bombardarea civililor în Spania a prevestit-o pe cea din al Doilea Război Mondial."
+   },
+   {
+    "id": "photography",
+    "rel": "related",
+    "note": "Picasso learned of the attack from the newspapers, in an age of press photography.",
+    "note_ro": "Picasso a aflat de atac din ziare, într-o epocă a fotografiei de presă."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Guernica",
+    "publisher": "Museo Reina Sofía",
+    "url": "https://museoreinasofia.es/en/collections/artwork/guernica-0"
+   },
+   {
+    "title": "Picasso's Guernica",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/pablo-picasso-guernica-painting-history"
+   }
+  ],
+  "art": "mural-lamp",
+  "i18n": {
+   "ro": {
+    "title": "Picasso pictează „Guernica”",
+    "short": "Guernica",
+    "label": "1937",
+    "summary": "La 26 aprilie 1937, avioane germane și italiene care luptau de partea lui Franco bombardează orașul basc Guernica. Picasso răspunde cu o pânză uriașă în negru, alb și gri, pentru pavilionul Republicii Spaniole la Expoziția Mondială de la Paris.",
+    "clue": "Un tablou uriaș, fără culori, răspunde bombardării unui orășel de târg.",
+    "significance": "A devenit una dintre cele mai cunoscute imagini împotriva războiului. A stat decenii în custodie la New York și s-a întors în Spania abia în 1981, după sfârșitul dictaturii; azi se află la muzeul Reina Sofía din Madrid.",
+    "tags": [
+     "Picasso",
+     "Războiul Civil Spaniol",
+     "bombardament",
+     "pictură"
+    ]
+   }
+  }
+ },
+ {
+  "id": "holocaust",
+  "title": "The Holocaust",
+  "short": "Holocaust",
+  "icon": "🕯️",
+  "date": {
+   "year": 1941
+  },
+  "end": {
+   "year": 1945
+  },
+  "label": "1941–1945",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "europe",
+   "DE",
+   "PL"
+  ],
+  "scope": "continental",
+  "topics": [
+   "rights",
+   "states",
+   "religion"
+  ],
+  "tags": [
+   "genocide",
+   "Jews",
+   "Nazi Germany",
+   "Auschwitz"
+  ],
+  "summary": "Nazi Germany and its allies and collaborators systematically murder about six million Jews: by mass shootings, in ghettos and camps, and in gas chambers at sites such as Auschwitz-Birkenau and Treblinka. Roma, people with disabilities, Poles, Soviet prisoners of war and others are also persecuted and killed. Persecution had begun in 1933.",
+  "clue": "A state turns its offices, railways and camps to the murder of a whole people across a continent.",
+  "significance": "It destroyed Jewish communities that had lived in Europe for centuries. It gave the world the word 'genocide' its legal weight: the Nuremberg trials, the 1948 Genocide Convention and the Universal Declaration of Human Rights all answered it. Remembering it, and refusing denial, remains a public duty in many countries.",
+  "connections": [
+   {
+    "id": "ww2",
+    "rel": "caused_by",
+    "note": "The war gave the Nazi regime the cover and the territory to carry out mass murder.",
+    "note_ro": "Războiul i-a oferit regimului nazist paravanul și teritoriile pentru uciderea în masă."
+   },
+   {
+    "id": "udhr",
+    "rel": "led_to",
+    "note": "The crimes moved the new United Nations to set out universal human rights.",
+    "note_ro": "Crimele au determinat noua Organizație a Națiunilor Unite să formuleze drepturi universale ale omului."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Introduction to the Holocaust",
+    "publisher": "United States Holocaust Memorial Museum",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+   },
+   {
+    "title": "The Holocaust, 1933–1945",
+    "publisher": "United Nations",
+    "url": "https://un.org/en/holocaustremembrance/permanentexhibition/theholocaust1933-1945"
+   }
+  ],
+  "art": "memorial-candle",
+  "i18n": {
+   "ro": {
+    "title": "Holocaustul",
+    "short": "Holocaustul",
+    "label": "1941–1945",
+    "summary": "Germania nazistă, aliații și colaboratorii ei ucid sistematic aproximativ șase milioane de evrei: prin împușcări în masă, în ghetouri și lagăre și în camere de gazare, în locuri precum Auschwitz-Birkenau și Treblinka. Romii, persoanele cu dizabilități, polonezii, prizonierii de război sovietici și alții sunt și ei persecutați și uciși. Persecuția începuse în 1933.",
+    "clue": "Un stat își pune birourile, căile ferate și lagărele în slujba uciderii unui întreg popor de pe un continent.",
+    "significance": "A distrus comunități evreiești care trăiau în Europa de secole. A dat greutate juridică cuvântului „genocid”: procesele de la Nürnberg, Convenția din 1948 pentru prevenirea genocidului și Declarația Universală a Drepturilor Omului au fost răspunsuri la el. Păstrarea memoriei și respingerea negării rămân o datorie publică în multe țări.",
+    "tags": [
+     "genocid",
+     "evrei",
+     "Germania nazistă",
+     "Auschwitz"
+    ]
+   }
+  }
  }
 ]
