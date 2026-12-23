@@ -3688,7 +3688,7 @@
   "date": {
    "ma": 1
   },
-  "label": "c. 1 million years ago (Wonderwerk Cave)",
+  "label": "c. 1 million years ago or earlier (Wonderwerk Cave)",
   "domains": [
    "science"
   ],
@@ -3705,7 +3705,7 @@
    "fire",
    "Homo erectus"
   ],
-  "summary": "Burnt bone and plant ash deep in South Africa's Wonderwerk Cave are among the earliest evidence that human ancestors, probably Homo erectus, used fire about a million years ago.",
+  "summary": "Burnt bone and plant ash deep in South Africa's Wonderwerk Cave are among the earliest evidence that human ancestors, probably Homo erectus, used fire about a million years ago; a 2026 study suggests even earlier, up to 1.8 million. Making fire came far later: the oldest clear evidence, at Barnham in England, is about 400,000 years old.",
   "clue": "Ash and burnt bone deep inside a South African cave, a million years old.",
   "significance": "Fire gave warmth, light, protection and cooked food, which is easier to digest and may have fuelled bigger brains. Firelight also lengthened the social day.",
   "connections": [
@@ -3718,14 +3718,14 @@
    {
     "id": "homo-sapiens",
     "rel": "related",
-    "note": "Cooking freed energy for larger brains, a step toward Sapiens.",
-    "note_ro": "Gătitul a eliberat energie pentru creiere mai mari, un pas spre Sapiens."
+    "note": "Cooking may have freed energy for larger brains, a step toward Sapiens.",
+    "note_ro": "Gătitul ar fi putut elibera energie pentru creiere mai mari, un pas spre Sapiens."
    },
    {
     "id": "neanderthals",
     "rel": "led_to",
-    "note": "Neanderthals used fire routinely to cook and to survive Ice Age Europe.",
-    "note_ro": "Neanderthalienii foloseau curent focul pentru a găti și a supraviețui în Europa glaciară."
+    "note": "Neanderthals used fire to cook and keep warm, though how routinely is debated.",
+    "note_ro": "Neanderthalienii foloseau focul pentru gătit și încălzire, deși cât de des este încă disputat."
    }
   ],
   "sources": [
@@ -3738,16 +3738,21 @@
     "publisher": "Wikipedia",
     "title": "Wonderwerk Cave",
     "url": "https://en.wikipedia.org/wiki/Wonderwerk_Cave"
+   },
+   {
+    "publisher": "National Museum of Natural Sciences (MNCN-CSIC), 2026",
+    "title": "Scientists discover the oldest evidence of opportunistic and recurrent fire use by our ancestors",
+    "url": "https://www.mncn.csic.es/en/communication/scientists-discover-oldest-evidence-opportunistic-and-recurrent-fire-use-our"
    }
   ],
   "i18n": {
    "ro": {
     "title": "Primii oameni stăpânesc focul",
     "short": "Focul",
-    "summary": "Oase arse și cenușă vegetală din adâncul peșterii Wonderwerk din Africa de Sud se numără printre cele mai vechi dovezi că strămoșii oamenilor, probabil Homo erectus, foloseau focul acum aproximativ un milion de ani.",
+    "summary": "Oase arse și cenușă vegetală din adâncul peșterii Wonderwerk din Africa de Sud se numără printre cele mai vechi dovezi că strămoșii oamenilor, probabil Homo erectus, foloseau focul acum aproximativ un milion de ani; un studiu din 2026 sugerează că și mai devreme, chiar până la 1,8 milioane. Aprinderea focului a venit mult mai târziu: cea mai veche dovadă clară, de la Barnham, în Anglia, are circa 400.000 de ani.",
     "clue": "Cenușă și oase arse în adâncul unei peșteri sud-africane, vechi de un milion de ani.",
     "significance": "Focul a oferit căldură, lumină, protecție și hrană gătită, mai ușor de digerat, care ar fi putut sprijini dezvoltarea unor creiere mai mari. Lumina focului a prelungit și timpul zilnic dedicat vieții sociale.",
-    "label": "c. 1 milion de ani în urmă (peștera Wonderwerk)",
+    "label": "c. 1 milion de ani în urmă sau mai devreme (peștera Wonderwerk)",
     "tags": [
      "evoluția umană",
      "foc",
@@ -3848,7 +3853,7 @@
    "migration",
    "human evolution"
   ],
-  "summary": "Groups of Homo sapiens leave Africa and spread across Asia, reaching Australia by at least 50,000 years ago and Europe soon after, meeting and interbreeding with Neanderthals and Denisovans.",
+  "summary": "Groups of Homo sapiens leave Africa and spread across Asia, reaching Australia by roughly 50,000 years ago (the exact date is debated) and Europe at about the same time, meeting and interbreeding with Neanderthals and Denisovans.",
   "clue": "Small groups leave one continent and, within a few hundred generations, reach Australia.",
   "significance": "Almost everyone outside Africa descends largely from this dispersal. It is why human genetic diversity is greatest within Africa.",
   "connections": [
@@ -3887,13 +3892,18 @@
     "publisher": "Wikipedia",
     "title": "Early human migrations",
     "url": "https://en.wikipedia.org/wiki/Early_human_migrations"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Peopling of Australia",
+    "url": "https://en.wikipedia.org/wiki/Peopling_of_Australia"
    }
   ],
   "i18n": {
    "ro": {
     "title": "Oamenii moderni se răspândesc în afara Africii",
     "short": "Ieșirea din Africa",
-    "summary": "Grupuri de Homo sapiens părăsesc Africa și se răspândesc în Asia, ajungând în Australia cel târziu acum 50.000 de ani și în Europa la scurt timp după aceea, întâlnindu-se și încrucișându-se cu neanderthalienii și denisovanii.",
+    "summary": "Grupuri de Homo sapiens părăsesc Africa și se răspândesc în Asia, ajungând în Australia cam acum 50.000 de ani (data exactă este disputată) și în Europa cam în aceeași perioadă, întâlnindu-se și încrucișându-se cu neanderthalienii și denisovanii.",
     "clue": "Grupuri mici părăsesc un continent și, în câteva sute de generații, ajung în Australia.",
     "significance": "Aproape toți oamenii din afara Africii descind în mare parte din acest val de migrație. De aceea, diversitatea genetică umană este cea mai mare în Africa.",
     "label": "c. 70.000–50.000 de ani în urmă (principalul val de migrație)",
@@ -3930,9 +3940,9 @@
    "Beringia",
    "footprints"
   ],
-  "summary": "Human footprints at White Sands, New Mexico, dated to about 23,000–21,000 years ago, suggest people were in North America during the last ice age, having come from Asia by way of Beringia.",
+  "summary": "Human footprints at White Sands, New Mexico, dated to about 23,000–21,000 years ago, suggest people were in North America during the last ice age, having come from Asia by way of Beringia. The dating is still debated.",
   "clue": "Fossilised footprints of children and adults in New Mexico, pressed into mud during the last ice age.",
-  "significance": "Pushes back the settlement of the Americas by thousands of years and shows people crossed from Asia while ice sheets still covered much of the continent.",
+  "significance": "If the dates hold, people arrived thousands of years earlier than long thought, when huge ice sheets still covered much of the north of the continent.",
   "connections": [
    {
     "id": "last-glacial-maximum",
@@ -3957,15 +3967,20 @@
     "publisher": "US National Park Service",
     "title": "Fossilized footprints, White Sands",
     "url": "https://www.nps.gov/whsa/learn/nature/fossilized-footprints.htm"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "White Sands fossil footprints",
+    "url": "https://en.wikipedia.org/wiki/White_Sands_fossil_footprints"
    }
   ],
   "i18n": {
    "ro": {
     "title": "Oamenii ajung în Americi",
     "short": "Popularea Americilor",
-    "summary": "Urmele de pași umani de la White Sands, în New Mexico, vechi de circa 23.000–21.000 de ani, sugerează că oamenii se aflau în America de Nord în timpul ultimei ere glaciare, după ce veniseră din Asia prin Beringia.",
+    "summary": "Urmele de pași umani de la White Sands, în New Mexico, vechi de circa 23.000–21.000 de ani, sugerează că oamenii se aflau în America de Nord în timpul ultimei ere glaciare, după ce veniseră din Asia prin Beringia. Datarea este încă disputată.",
     "clue": "Urme de pași fosilizate ale unor copii și adulți, imprimate în noroi în New Mexico în timpul ultimei ere glaciare.",
-    "significance": "Plasează cu mii de ani mai devreme popularea Americilor și arată că oamenii au trecut din Asia în timp ce calotele glaciare acopereau încă o mare parte a continentului.",
+    "significance": "Dacă datele se confirmă, oamenii au ajuns cu mii de ani mai devreme decât s-a crezut mult timp, când calote glaciare uriașe acopereau încă o mare parte din nordul continentului.",
     "label": "cel târziu acum c. 23.000–21.000 de ani (urmele de la White Sands)",
     "tags": [
      "migrație",
