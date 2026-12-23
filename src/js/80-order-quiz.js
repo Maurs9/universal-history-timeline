@@ -2,19 +2,23 @@
 const ordEl = $('#order'), ordList = $('#ordList'), ordStatus = $('#ordStatus'), ordGo = $('#ordGo'), ordSub = $('#ordSub');
 const ord = { ids: [], src: null, checked: false, from: '' };
 // two events are fair to order if their spans don't overlap and the gap is real for their age (8% of how long ago, at least 3 years)
-function ordApart(a, b) {
+function ordApart(a, b, share = .08, least = 3) {
   const lo = a.y <= b.y ? a : b, hi = lo === a ? b : a;
   if ((lo.y2 ?? lo.y) >= hi.y) return false;
-  return hi.y - lo.y >= Math.max(3, 0.08 * (NOW - hi.y));
+  return hi.y - lo.y >= Math.max(least, share * (NOW - hi.y));
 }
-// up to n events far enough apart that their order is knowable, never two that share a year
+// up to n events far enough apart that their order is knowable; a tight selection gets a smaller gap, never overlapping or near-equal dates
 function ordPick(pool, n = 5) {
-  const uniq = []; const seen = new Set();
-  for (const e of shuffle(pool.slice())) { const k = Math.round(e.y); if (!seen.has(k)) { seen.add(k); uniq.push(e); } }
-  if (uniq.length <= n) return uniq;
-  const out = [];
-  for (const e of uniq) { if (out.length >= n) break; if (out.every(o => ordApart(o, e))) out.push(e); }
-  return out.length >= 3 ? out : uniq.slice(0, n);
+  for (const [share, least] of [[.08, 3], [.02, 2]]) {
+    let best = [];
+    for (let k = 0; k < 12 && best.length < n; k++) {
+      const out = [];
+      for (const e of shuffle(pool.slice())) if (out.length < n && out.every(o => ordApart(o, e, share, least))) out.push(e);
+      if (out.length > best.length) best = out;
+    }
+    if (best.length >= 3) return best;
+  }
+  return [];
 }
 function ordShuffle(list) {
   const sorted = list.slice().sort((a, b) => a.y - b.y).map(e => e.id).join();
@@ -72,7 +76,8 @@ ordList.addEventListener('click', ev => {
   const m = ev.target.closest('[data-ord-move]');
   if (m) return ordMove(m.closest('.ord-item').dataset.id, +m.dataset.ordMove);
   const o = ev.target.closest('[data-ord-open]');
-  if (o) { ordEl.close(); openCard(o.dataset.ordOpen); }
+  // a quiz started over the sheet has to close first; otherwise it stays underneath, to come back to
+  if (o) { if (pullEl.open) ordEl.close(); openCard(o.dataset.ordOpen); if (!pull.revealed) { pull.revealed = true; renderPull(); } }
 });
 let ordDrag = null;
 ordList.addEventListener('dragstart', ev => { const li = ev.target.closest('.ord-item'); if (!li || ord.checked) return; ordDrag = li.dataset.id; li.classList.add('dragging'); ev.dataTransfer.effectAllowed = 'move'; ev.dataTransfer.setData('text/plain', ordDrag); });

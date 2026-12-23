@@ -215,7 +215,8 @@ function exChain(e, rel) {
   return out;
 }
 function exDistract(e, ans, cause) {
-  const no = new Set([e.id, ...e._links.map(l => l.ev.id), ...exChain(e, cause ? 'caused_by' : 'led_to')]);
+  // the answer's own neighbours are the likeliest to be arguably right too
+  const no = new Set([e.id, ...e._links.map(l => l.ev.id), ...ans._links.map(l => l.ev.id), ...exChain(e, cause ? 'caused_by' : 'led_to')]);
   let list = events.filter(x => !no.has(x.id) && (cause ? x.y < e.y : x.y > e.y));
   if (list.length < 3) list = events.filter(x => !no.has(x.id));
   return exNearest(list, x => Math.abs(exAge(x.y) - exAge(ans.y)) * 3 + (x.domains.some(d => ans.domains.includes(d) || e.domains.includes(d)) ? 0 : .6));
@@ -223,6 +224,9 @@ function exDistract(e, ans, cause) {
 
 /* ---------- where did it happen ---------- */
 const exCountries = e => e.places.filter(p => !CONT[p] && MAPDATA.c[p]);
+// journeys, empires and slow spreads have no single right country; Apollo 11 and Webb happened off the Earth
+const EX_NOWHERE = new Set(('neolithic-revolution animal-domestication indo-european bronze-age-collapse wheel alexander silk-road peopling-americas xuanzang marco-polo ibn-battuta ' +
+  'zheng-he vasco-da-gama magellan-elcano atlantic-slave-trade manila-galleon great-game revolutions-1848 apollo-11 jwst').split(' '));
 const exCountry = c => { const n = COUNTRIES[c]?.name; if (n && n !== c) return n; try { return new Intl.DisplayNames([LANG], { type: 'region' }).of(c); } catch { return c; } };
 // adjectives and older names that give a country away when they appear in a title
 const EX_DEMONYM = { RO: 'roman dacia dacian', FR: 'french francez', GB: 'british brit english engle', NL: 'dutch olandez', CH: 'swiss elvet', GR: 'greek grec athen aten',
@@ -238,7 +242,8 @@ function exGives(e) {
 const exFar = (a, b) => Math.hypot(MAPDATA.c[a][0] - MAPDATA.c[b][0], MAPDATA.c[a][1] - MAPDATA.c[b][1]);
 function exWhereMake(e) {
   const target = exCountries(e)[0];
-  const known = [...new Set(events.flatMap(exCountries))].filter(c => !e.places.includes(c));
+  // where an event also names a whole continent, any country there could be defended
+  const known = [...new Set(events.flatMap(exCountries))].filter(c => !e.places.includes(c) && !COUNTRIES[c]?.cont.some(k => e.places.includes(k)));
   const near = shuffle(known.sort((a, b) => exFar(a, target) - exFar(b, target)).slice(0, 8)).slice(0, 3);
   return { id: e.id, target, opts: shuffle([target, ...near]), pick: null };
 }
@@ -412,7 +417,7 @@ const EXT = {
     focus: () => $('.ex-opt', exStage),
   },
   where: {
-    art: 'world-map', eligible: pool => pool.filter(e => exCountries(e).length), prefer: e => !exGives(e),
+    art: 'world-map', eligible: pool => pool.filter(e => exCountries(e).length && !EX_NOWHERE.has(e.id)), prefer: e => !exGives(e),
     make: exWhereMake,
     html(q, e) {
       const seg = (attr, list, on, label) => `<div class="seg" role="group" aria-label="${esc(label)}">${list.map(([k, n]) => `<button type="button" ${attr}="${k}" aria-pressed="${k === on}">${esc(n)}</button>`).join('')}</div>`;
@@ -541,7 +546,9 @@ function exNext() {
 // only when asked: the missed events join spaced repetition as "difficult", so they return tomorrow
 function exAddToReview() {
   const missed = exMissedList();
-  missed.forEach(e => grade(e.id, 'difficult'));
+  // scheduling is not an answer, so the entry that grade() logs is taken back out
+  missed.forEach(e => { grade(e.id, 'difficult'); activity.pop(); });
+  store.set('activity', activity);
   ex.added = missed.length;
   invalidate('filter', 'content', 'index');
   $('[data-ex=add]', exStage).disabled = true;
@@ -570,6 +577,8 @@ exEl.addEventListener('click', ev => {
     // a sheet that is already open lies under this dialog, so this one has to close first
     if (pullEl.open) exEl.close();
     openCard(open.dataset.exOpen, { from: open.querySelector('.lsym') });
+    // the answer has been shown already, so study mode has nothing left to hide
+    if (!pull.revealed) { pull.revealed = true; renderPull(); }
     return;
   }
   const q = ex.qs[ex.i], T = EXT[ex.key];
@@ -645,6 +654,8 @@ exEl.addEventListener('close', () => {
   const back = ex.opener;
   if (back?.isConnected && back !== document.body && back.getClientRects().length) back.focus(); else $('#learnBtn')?.focus();
 });
+// filtering from a sheet means "show me the timeline", so whatever exercise lies under it closes too
+pullEl.addEventListener('click', ev => { if (ev.target.closest('[data-filter-topic],[data-filter-lens],[data-period]')) { exEl.close(); ordEl.close(); } }, true);
 addEventListener('resize', () => { if (exEl.open && ex.key === 'where' && ex.phase === 'q') exDrawMap(); });
 // every language switch sets <html lang>; redraw what is open from its state
 let exLang = '';
