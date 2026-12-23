@@ -2560,5 +2560,246 @@
     ]
    }
   }
+ },
+ {
+  "id": "sundiata-mali",
+  "title": "Sundiata Keita founds the Mali Empire",
+  "short": "Sundiata and Mali",
+  "icon": "🪘",
+  "date": {
+   "year": 1235
+  },
+  "label": "c. 1235",
+  "domains": [
+   "languages",
+   "geography"
+  ],
+  "places": [
+   "ML",
+   "GN"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "culture"
+  ],
+  "tags": [
+   "Mali",
+   "Sundiata",
+   "griots",
+   "oral tradition"
+  ],
+  "summary": "Around 1235, at Kirina, Sundiata Keita defeats Sumanguru, the king of Sosso, and goes on to build the Mali Empire. An assembly of clan chiefs proclaims him supreme ruler and lays down rules for public life, remembered as the Manden Charter.",
+  "clue": "His story was carried for centuries by singers, who tell how a victory made him ruler of rulers in West Africa.",
+  "significance": "Mali grew into the largest and richest state of West Africa in its time. Its founder is known above all from the epic passed on by griots, hereditary historians and musicians, written down much later; Arab writers do not always agree with it, so dates and details are approximate. The epic is still performed.",
+  "connections": [
+   {
+    "id": "mansa-musa",
+    "rel": "led_to",
+    "note": "The empire he founded is the one whose gold Mansa Musa carried to Cairo",
+    "note_ro": "Imperiul întemeiat de el este cel al cărui aur l-a dus Mansa Musa la Cairo"
+   },
+   {
+    "id": "timbuktu",
+    "rel": "led_to",
+    "note": "Under Mali, Timbuktu grew as a city of trade and learning",
+    "note_ro": "Sub stăpânirea Mali, Timbuktu a crescut ca oraș al negoțului și al învățăturii"
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Another great poem handed down by voice before it was written",
+    "note_ro": "Un alt mare poem transmis prin viu grai înainte de a fi scris"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Sundiata Keita",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Sundiata_Keita/"
+   },
+   {
+    "title": "Sundiata Keita",
+    "publisher": "National Geographic Education",
+    "url": "https://education.nationalgeographic.org/resource/sundiata-keita/"
+   }
+  ],
+  "art": "kora-griot",
+  "i18n": {
+   "ro": {
+    "title": "Sundiata Keita întemeiază Imperiul Mali",
+    "short": "Sundiata și Mali",
+    "label": "c. 1235",
+    "summary": "În jurul anului 1235, la Kirina, Sundiata Keita îl învinge pe Sumanguru, regele statului Sosso, și apoi clădește Imperiul Mali. O adunare a căpeteniilor de clan îl proclamă conducător suprem și stabilește reguli pentru viața publică, rămase în memorie drept Carta Manden.",
+    "clue": "Povestea lui a fost dusă mai departe secole la rând de cântăreți, care spun cum o victorie l-a făcut stăpân peste stăpâni în Africa de Vest.",
+    "significance": "Mali a ajuns cel mai mare și mai bogat stat al Africii de Vest din vremea sa. Întemeietorul lui este cunoscut mai ales din epopeea transmisă de grioți, istorici și muzicieni din tată în fiu, scrisă mult mai târziu; autorii arabi nu sunt mereu de acord cu ea, așa că datele și amănuntele sunt aproximative. Epopeea se cântă și astăzi.",
+    "tags": [
+     "Mali",
+     "Sundiata",
+     "grioți",
+     "tradiție orală"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mongol-invasion-1241",
+  "title": "The Mongols overrun Hungary and Transylvania",
+  "short": "Mongols in 1241",
+  "icon": "🏹",
+  "date": {
+   "year": 1241
+  },
+  "end": {
+   "year": 1242
+  },
+  "label": "1241–1242",
+  "domains": [
+   "wars",
+   "geography"
+  ],
+  "places": [
+   "HU",
+   "RO"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Mongols",
+   "Transylvania",
+   "Mohi",
+   "Béla IV"
+  ],
+  "summary": "In 1241 Mongol armies break into the Kingdom of Hungary, which then included Transylvania, and in April crush King Béla IV’s army at Mohi. Towns and villages are devastated before the invaders withdraw in 1242.",
+  "clue": "Horsemen from the far east break a king’s army in April and are gone the following year.",
+  "significance": "Estimates put the kingdom’s losses at 15–25% of its people, and in the plains many settlements were wiped out. The shock showed how few stone strongholds there were, and Béla IV’s reforms brought a wave of castle building. Why the Mongols left is still uncertain: the death of the Great Khan Ögedei is often cited, but a Cuman revolt, losses, hard sieges and lack of pasture may have counted too.",
+  "connections": [
+   {
+    "id": "mongol-empire",
+    "rel": "caused_by",
+    "note": "The westward campaign of the empire that Genghis Khan’s successors ruled",
+    "note_ro": "Campania spre apus a imperiului condus de urmașii lui Ginghis Han"
+   },
+   {
+    "id": "marco-polo",
+    "rel": "related",
+    "note": "A generation later, the same Mongol empire let travellers like Marco Polo cross Asia",
+    "note_ro": "O generație mai târziu, același imperiu mongol le îngăduia călătorilor ca Marco Polo să străbată Asia"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Battle of the Sajó River",
+    "publisher": "EBSCO Research Starters",
+    "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-sajo-river"
+   },
+   {
+    "title": "First Mongol invasion of Hungary",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary"
+   }
+  ],
+  "art": "mongol-arrows",
+  "i18n": {
+   "ro": {
+    "title": "Mongolii pustiesc Ungaria și Transilvania",
+    "short": "Mongolii în 1241",
+    "label": "1241–1242",
+    "summary": "În 1241, armatele mongole pătrund în Regatul Ungariei, din care făcea parte atunci și Transilvania, iar în aprilie zdrobesc armata regelui Béla al IV-lea la Mohi. Orașe și sate sunt pustiite până la retragerea invadatorilor, în 1242.",
+    "clue": "Călăreți veniți din Răsăritul îndepărtat sfărâmă în aprilie oastea unui rege și pleacă în anul următor.",
+    "significance": "Estimările pun pierderile regatului la 15–25% din populație, iar la câmpie multe așezări au fost șterse de pe fața pământului. Șocul a arătat cât de puține erau cetățile de piatră, iar reformele lui Béla al IV-lea au adus un val de construcții fortificate. Nu se știe sigur de ce au plecat mongolii: este invocată adesea moartea marelui han Ögedei, dar pot fi contat și o revoltă a cumanilor, pierderile, asediile grele și lipsa pășunilor.",
+    "tags": [
+     "mongoli",
+     "Transilvania",
+     "Mohi",
+     "Béla al IV-lea"
+    ]
+   }
+  }
+ },
+ {
+  "id": "divine-comedy",
+  "title": "Dante writes the Divine Comedy",
+  "short": "Divine Comedy",
+  "icon": "✒️",
+  "date": {
+   "year": 1304
+  },
+  "end": {
+   "year": 1321
+  },
+  "label": "c. 1304–1321",
+  "domains": [
+   "art",
+   "languages"
+  ],
+  "places": [
+   "IT"
+  ],
+  "scope": "continental",
+  "topics": [
+   "culture",
+   "writing"
+  ],
+  "tags": [
+   "Dante",
+   "Florence",
+   "Italian",
+   "poetry"
+  ],
+  "summary": "Exiled for life from Florence, Dante composes a long poem in which he journeys through Hell, Purgatory and Paradise, in 100 cantos, with the Roman poet Virgil as his first guide. He writes it not in Latin, the language of learning, but in the Italian people speak.",
+  "clue": "An exile writes of a journey through three realms of the dead, in everyday speech instead of Latin.",
+  "significance": "Writing in the vernacular opened a serious work to a far wider public and helped make Dante’s Tuscan the basis of standard Italian. He died in Ravenna in 1321 without returning home; an amnesty offered in 1315 asked for a heavy fine and public penance, and he refused it.",
+  "connections": [
+   {
+    "id": "tale-of-genji",
+    "rel": "related",
+    "note": "Another masterpiece that showed what an everyday language could carry",
+    "note_ro": "O altă capodoperă care a arătat cât poate duce limba de zi cu zi"
+   },
+   {
+    "id": "shakespeare",
+    "rel": "related",
+    "note": "Two writers whose works shaped the language of their countries",
+    "note_ro": "Doi scriitori ale căror opere au modelat limba țărilor lor"
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Dante gives Homer a place of honour among the poets of the ancient world",
+    "note_ro": "Dante îi dă lui Homer un loc de cinste între poeții lumii antice"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Dante Alighieri",
+    "publisher": "World History Encyclopedia",
+    "url": "https://www.worldhistory.org/Dante_Alighieri/"
+   },
+   {
+    "title": "Dante Alighieri",
+    "publisher": "Academy of American Poets",
+    "url": "https://poets.org/poet/dante-alighieri"
+   }
+  ],
+  "art": "cosmos-circles",
+  "i18n": {
+   "ro": {
+    "title": "Dante scrie Divina Comedie",
+    "short": "Divina Comedie",
+    "label": "c. 1304–1321",
+    "summary": "Izgonit pe viață din Florența, Dante compune un lung poem în care călătorește prin Infern, Purgatoriu și Paradis, în 100 de cânturi, avându-l ca prim ghid pe poetul roman Vergiliu. Îl scrie nu în latină, limba învățaților, ci în italiana vorbită de oameni.",
+    "clue": "Un exilat scrie despre o călătorie prin trei tărâmuri ale morților, în graiul de zi cu zi, nu în latină.",
+    "significance": "Scriind în limba poporului, a deschis o operă serioasă unui public mult mai larg și a ajutat ca toscana lui Dante să devină baza italienei literare. A murit la Ravenna în 1321, fără să se mai întoarcă acasă; amnistia oferită în 1315 cerea o amendă mare și o penitență publică, iar el a refuzat-o.",
+    "tags": [
+     "Dante",
+     "Florența",
+     "italiană",
+     "poezie"
+    ]
+   }
+  }
  }
 ]
