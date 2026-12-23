@@ -359,7 +359,7 @@
    "coal"
   ],
   "summary": "James Watt patents a separate condenser that makes steam engines far more efficient, soon powering mines, mills and, later, railways.",
-  "clue": "A Glasgow instrument-maker adds a separate condenser and quadruples an engine's efficiency.",
+  "clue": "A Glasgow instrument-maker adds a separate condenser and slashes the fuel an engine burns.",
   "significance": "Unlocked fossil-fuel energy at scale, driving the Industrial Revolution and the rise in atmospheric CO₂ measured since.",
   "connections": [
    {
@@ -393,7 +393,7 @@
     "title": "Mașina cu abur perfecționată a lui Watt",
     "short": "Mașina cu abur",
     "summary": "James Watt brevetează un condensator separat care face mașinile cu abur mult mai eficiente; acestea vor deveni curând forța motrice a minelor, a fabricilor și, mai târziu, a căilor ferate.",
-    "clue": "Un constructor de instrumente din Glasgow adaugă un condensator separat și mărește de patru ori randamentul unei mașini.",
+    "clue": "Un constructor de instrumente din Glasgow adaugă un condensator separat și reduce drastic combustibilul ars de o mașină.",
     "significance": "A făcut posibilă folosirea pe scară largă a energiei combustibililor fosili, fiind motorul Revoluției Industriale și al creșterii concentrației de CO₂ din atmosferă, măsurate de atunci încoace.",
     "label": "1769 (brevet)",
     "tags": [
@@ -2723,7 +2723,7 @@
    "smallpox"
   ],
   "summary": "Edward Jenner inoculates a boy, James Phipps, with material from a cowpox sore and shows that he is then protected from smallpox. 'Vaccine' comes from vacca, Latin for cow.",
-  "clue": "A country doctor notices that milkmaids who caught cowpox seem safe from a deadly disease.",
+  "clue": "A country doctor puts to the test a local belief that a mild disease caught from cows protects against a deadly one.",
   "significance": "The first vaccine. Worldwide vaccination eventually eradicated smallpox in 1980, the only human disease wiped out so far.",
   "connections": [
    {
@@ -2761,6 +2761,11 @@
     "publisher": "World Health Organization",
     "title": "Smallpox",
     "url": "https://www.who.int/health-topics/smallpox"
+   },
+   {
+    "publisher": "Journal of the Royal Society of Medicine (PMC)",
+    "title": "Boylston: the myth of the milkmaid",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3758677"
    }
   ],
   "i18n": {
@@ -2768,7 +2773,7 @@
     "title": "Vaccinul lui Jenner împotriva variolei",
     "short": "Vaccinarea",
     "summary": "Edward Jenner îi inoculează unui băiat, James Phipps, materie prelevată dintr-o pustulă de variolă bovină și arată că acesta este apoi protejat împotriva variolei. Cuvântul „vaccin” vine din latinescul vacca, „vacă”.",
-    "clue": "Un medic de la țară observă că mulgătoarele care s-au molipsit de o boală a vacilor par ferite de o boală mortală.",
+    "clue": "Un medic de la țară pune la încercare o credință locală: o boală ușoară luată de la vaci ar feri de una mortală.",
     "significance": "Primul vaccin. Vaccinarea la nivel mondial a dus în cele din urmă la eradicarea variolei în 1980, singura boală umană eliminată până acum.",
     "label": "1796",
     "tags": [
@@ -3120,6 +3125,11 @@
     "publisher": "Wikipedia",
     "title": "Russian Revolution",
     "url": "https://en.wikipedia.org/wiki/Russian_Revolution"
+   },
+   {
+    "publisher": "Encyclopedia.com",
+    "title": "Russian Revolutions of 1917",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/russian-revolutions-1917"
    }
   ],
   "i18n": {
