@@ -7665,6 +7665,11 @@
     "title": "Euclid of Alexandria",
     "publisher": "MacTutor, University of St Andrews",
     "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+   },
+   {
+    "publisher": "Stanford Encyclopedia of Philosophy",
+    "title": "Newton's Philosophiae Naturalis Principia Mathematica",
+    "url": "https://plato.stanford.edu/entries/newton-principia/"
    }
   ],
   "art": "compass-geometry",
@@ -7793,8 +7798,8 @@
    "saltpetre",
    "Song dynasty"
   ],
-  "summary": "Chinese alchemists seeking elixirs find that saltpetre, sulfur and charcoal burn violently; a Daoist text usually dated to the mid-9th century warns against the mixture. The Wujing Zongyao (1044) records the first written gunpowder formulas for weapons.",
-  "clue": "Daoist alchemists searching for an elixir of immortality mix saltpetre, sulfur and charcoal, and burn down the house.",
+  "summary": "Chinese alchemists seeking elixirs find that mixtures of saltpetre, sulfur and carbon-rich matter burn violently; a Daoist text usually dated to the mid-9th century warns that heating saltpetre, sulfur and realgar with honey has burned faces and even houses. The Wujing Zongyao (1044) records the first written gunpowder formulas for weapons.",
+  "clue": "Daoist alchemists searching for an elixir of immortality heat saltpetre and sulfur with honey, and burn down the house.",
   "significance": "Spreading across Asia to the Islamic world and Europe by the 13th century, it gave rise to fireworks, rockets, guns and cannon. Siege cannon made medieval walls obsolete, as the Ottoman bombardment of Constantinople in 1453 showed, reshaping warfare and states.",
   "connections": [
    {
@@ -7834,8 +7839,8 @@
     "title": "Praful de pușcă este inventat în China",
     "short": "Praful de pușcă",
     "label": "c. 850 d.Hr. (cel mai vechi text)",
-    "summary": "Alchimiștii chinezi aflați în căutarea elixirelor descoperă că salpetrul, sulful și cărbunele ard violent; un text daoist datat de obicei la mijlocul secolului al IX-lea avertizează asupra amestecului. „Wujing Zongyao” (1044) consemnează primele rețete scrise de praf de pușcă pentru arme.",
-    "clue": "Alchimiști daoiști care caută elixirul nemuririi amestecă salpetru, sulf și cărbune – și dau foc casei.",
+    "summary": "Alchimiștii chinezi aflați în căutarea elixirelor descoperă că amestecurile de salpetru, sulf și materii bogate în carbon ard violent; un text daoist datat de obicei la mijlocul secolului al IX-lea avertizează că salpetrul, sulful și realgarul încălzite cu miere au ars fețe și chiar case. „Wujing Zongyao” (1044) consemnează primele rețete scrise de praf de pușcă pentru arme.",
+    "clue": "Alchimiști daoiști care caută elixirul nemuririi încălzesc salpetru și sulf cu miere – și dau foc casei.",
     "significance": "Răspândit prin Asia până în lumea islamică și în Europa până în secolul al XIII-lea, a dat naștere artificiilor, rachetelor, puștilor și tunurilor. Tunurile de asediu au făcut inutile zidurile medievale, așa cum a arătat bombardarea otomană a Constantinopolului din 1453, schimbând războiul și statele.",
     "tags": [
      "chimie",
@@ -7984,6 +7989,11 @@
     "title": "Tropaeum Traiani",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Tropaeum_Traiani"
+   },
+   {
+    "publisher": "Radio Romania International",
+    "title": "Tropaeum Traiani (history feature)",
+    "url": "https://www.rri.ro/en?p=169564"
    }
   ],
   "art": "tropaeum",
@@ -8066,6 +8076,11 @@
     "title": "Retragerea romană din Dacia",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Retragerea_roman%C4%83_din_Dacia"
+   },
+   {
+    "publisher": "Livius (Jona Lendering)",
+    "title": "Roman Dacia",
+    "url": "https://www.livius.org/articles/place/dacia/roman-dacia"
    }
   ],
   "art": "legion-retreat",
@@ -8112,7 +8127,7 @@
   ],
   "summary": "Retreating through a narrow Carpathian pass, the army of King Charles I Robert of Hungary is ambushed by the forces of Basarab I. The king barely escapes, and Wallachia frees itself, in practice, from Hungarian overlordship.",
   "clue": "A Hungarian king's army, trapped in a wooded gorge on the way home, is crushed by archers and falling rocks from the slopes above.",
-  "significance": "It secured Wallachia as an independent principality, the first of the two Romanian principalities, ruled by Basarab's dynasty.",
+  "significance": "It secured Wallachia as an independent principality, the first of the two Romanian principalities, ruled by Basarab's dynasty, though Hungarian kings kept claiming overlordship and at times briefly regained it.",
   "connections": [
    {
     "id": "moldavia-founding",
@@ -8143,6 +8158,11 @@
     "title": "Bătălia de la Posada",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/B%C4%83t%C4%83lia_de_la_Posada"
+   },
+   {
+    "publisher": "EBSCO Research Starters",
+    "title": "Basarab Defeats the Hungarians",
+    "url": "https://www.ebsco.com/research-starters/history/basarab-defeats-hungarians"
    }
   ],
   "art": "mountain-ambush",
@@ -8153,7 +8173,7 @@
     "label": "9–12 noiembrie 1330",
     "summary": "În retragere printr-un defileu îngust din Carpați, armata regelui Carol Robert de Anjou este prinsă în ambuscadă de oastea lui Basarab I. Regele scapă cu greu, iar Țara Românească se eliberează, în fapt, de suzeranitatea maghiară.",
     "clue": "Armata unui rege maghiar, prinsă într-o vale împădurită la întoarcere, este zdrobită de arcași și de pietrele prăvălite de pe versanți.",
-    "significance": "A consolidat Țara Românească drept principat independent, primul dintre cele două principate românești, condus de dinastia Basarabilor.",
+    "significance": "A consolidat Țara Românească drept principat independent, primul dintre cele două principate românești, condus de dinastia Basarabilor, deși regii Ungariei au continuat să-i revendice suzeranitatea și uneori au redobândit-o pentru scurt timp.",
     "tags": [
      "Țara Românească",
      "ambuscadă",
@@ -8223,6 +8243,11 @@
     "title": "Descălecatul Moldovei",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/Desc%C4%83lecatul_Moldovei"
+   },
+   {
+    "publisher": "Internet Encyclopedia of Ukraine",
+    "title": "Moldavia",
+    "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CO%5CMoldavia.htm"
    }
   ],
   "art": "aurochs-head",
@@ -8268,7 +8293,7 @@
    "Mircea the Elder",
    "Bayezid I"
   ],
-  "summary": "Prince Mircea of Wallachia fights Sultan Bayezid I's invading army in marshy ground at Rovine. Both the date and the result are debated: the Ottomans suffered heavy losses, but Mircea soon lost his throne for a time.",
+  "summary": "Prince Mircea of Wallachia fights Sultan Bayezid I's invading army in marshy ground at Rovine. Both the date and the result are debated: both armies suffered heavy losses, and Mircea soon lost his throne for a time.",
   "clue": "A Wallachian prince meets a sultan nicknamed 'the Thunderbolt' among marshes; historians still argue over the year and who really won.",
   "significance": "It slowed the Ottoman advance north of the Danube. Mircea regained power and kept Wallachia autonomous, agreeing to pay tribute late in his reign but never becoming an Ottoman province.",
   "connections": [
@@ -8301,6 +8326,11 @@
     "title": "Bătălia de la Rovine",
     "publisher": "Wikipedia (Romanian)",
     "url": "https://ro.wikipedia.org/wiki/B%C4%83t%C4%83lia_de_la_Rovine"
+   },
+   {
+    "publisher": "Balcanica Posnaniensia (Ilona Czamańska, 2024)",
+    "title": "A few observations on the battle of Rovine (1395)",
+    "url": "https://pressto.amu.edu.pl/index.php/bp/article/view/44549"
    }
   ],
   "art": "marsh-battle",
@@ -8309,7 +8339,7 @@
     "title": "Mircea cel Bătrân la Rovine",
     "short": "Bătălia de la Rovine",
     "label": "17 mai 1395 (sau 10 octombrie 1394)",
-    "summary": "Mircea, domnul Țării Românești, înfruntă oastea invadatoare a sultanului Baiazid I pe un teren mlăștinos, la Rovine. Atât data, cât și rezultatul sunt disputate: otomanii au avut pierderi grele, dar Mircea și-a pierdut curând tronul pentru o vreme.",
+    "summary": "Mircea, domnul Țării Românești, înfruntă oastea invadatoare a sultanului Baiazid I pe un teren mlăștinos, la Rovine. Atât data, cât și rezultatul sunt disputate: ambele oștiri au avut pierderi grele, iar Mircea și-a pierdut curând tronul pentru o vreme.",
     "clue": "Un domn muntean se luptă printre mlaștini cu un sultan poreclit „Fulgerul”; istoricii încă dezbat anul și cine a câștigat de fapt.",
     "significance": "A încetinit înaintarea otomană la nord de Dunăre. Mircea și-a recăpătat domnia și a păstrat autonomia Țării Românești, care a acceptat plata tributului spre sfârșitul domniei sale, dar n-a devenit niciodată provincie otomană.",
     "tags": [
@@ -8379,6 +8409,11 @@
     "title": "Vlad the Impaler",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Vlad_the_Impaler"
+   },
+   {
+    "publisher": "Warfare History Network",
+    "title": "The Origins of Dracula: Vlad the Impaler",
+    "url": "https://warfarehistorynetwork.com/article/the-origins-of-dracula-vlad-the-impaler/"
    }
   ],
   "art": "night-attack",
