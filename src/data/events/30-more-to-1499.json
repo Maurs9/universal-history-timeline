@@ -2682,9 +2682,9 @@
    "Mohi",
    "Béla IV"
   ],
-  "summary": "In 1241 Mongol armies break into the Kingdom of Hungary, which then included Transylvania, and in April crush King Béla IV’s army at Mohi. Towns and villages are devastated before the invaders withdraw in 1242.",
+  "summary": "In 1241 Mongol armies break into the Kingdom of Hungary, which then included Transylvania, forcing the Carpathians at the end of March, and on 11 April crush King Béla IV’s army at Mohi. Towns and villages are devastated before the invaders withdraw in 1242.",
   "clue": "Horsemen from the far east break a king’s army in April and are gone the following year.",
-  "significance": "Estimates put the kingdom’s losses at 15–25% of its people, and in the plains many settlements were wiped out. The shock showed how few stone strongholds there were, and Béla IV’s reforms brought a wave of castle building. Why the Mongols left is still uncertain: the death of the Great Khan Ögedei is often cited, but a Cuman revolt, losses, hard sieges and lack of pasture may have counted too.",
+  "significance": "Estimates put the kingdom’s losses at 15–25% of its people, and in the plains many settlements were wiped out. In Transylvania the invasion wrecked the military system that had guarded the kingdom’s eastern side. The shock showed how few stone strongholds there were, and Béla IV’s reforms brought a wave of castle building. Why the Mongols left is still uncertain: the death of the Great Khan Ögedei is often cited, but a Cuman revolt, losses, hard sieges and lack of pasture may have counted too.",
   "connections": [
    {
     "id": "mongol-empire",
@@ -2700,6 +2700,11 @@
    }
   ],
   "sources": [
+   {
+    "title": "Tudor Sălăgean, The Mongol Invasion of 1241–1242 in Transylvania: Military and Political Preliminaries",
+    "publisher": "Transylvanian Review",
+    "url": "https://dspace.bcucluj.ro/jspui/bitstream/123456789/181278/1/Supplement%203%202012%20T%20Salagean.pdf"
+   },
    {
     "title": "Battle of the Sajó River",
     "publisher": "EBSCO Research Starters",
@@ -2717,9 +2722,9 @@
     "title": "Mongolii pustiesc Ungaria și Transilvania",
     "short": "Mongolii în 1241",
     "label": "1241–1242",
-    "summary": "În 1241, armatele mongole pătrund în Regatul Ungariei, din care făcea parte atunci și Transilvania, iar în aprilie zdrobesc armata regelui Béla al IV-lea la Mohi. Orașe și sate sunt pustiite până la retragerea invadatorilor, în 1242.",
+    "summary": "În 1241, armatele mongole pătrund în Regatul Ungariei, din care făcea parte atunci și Transilvania, trecând Carpații la sfârșitul lui martie, iar pe 11 aprilie zdrobesc armata regelui Béla al IV-lea la Mohi. Orașe și sate sunt pustiite până la retragerea invadatorilor, în 1242.",
     "clue": "Călăreți veniți din Răsăritul îndepărtat sfărâmă în aprilie oastea unui rege și pleacă în anul următor.",
-    "significance": "Estimările pun pierderile regatului la 15–25% din populație, iar la câmpie multe așezări au fost șterse de pe fața pământului. Șocul a arătat cât de puține erau cetățile de piatră, iar reformele lui Béla al IV-lea au adus un val de construcții fortificate. Nu se știe sigur de ce au plecat mongolii: este invocată adesea moartea marelui han Ögedei, dar pot fi contat și o revoltă a cumanilor, pierderile, asediile grele și lipsa pășunilor.",
+    "significance": "Estimările pun pierderile regatului la 15–25% din populație, iar la câmpie multe așezări au fost șterse de pe fața pământului. În Transilvania, invazia a distrus sistemul militar care păzise flancul de răsărit al regatului. Șocul a arătat cât de puține erau cetățile de piatră, iar reformele lui Béla al IV-lea au adus un val de construcții fortificate. Nu se știe sigur de ce au plecat mongolii: este invocată adesea moartea marelui han Ögedei, dar pot fi contat și o revoltă a cumanilor, pierderile, asediile grele și lipsa pășunilor.",
     "tags": [
      "mongoli",
      "Transilvania",
