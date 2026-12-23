@@ -11,9 +11,9 @@ Object.assign(I18N.en, {
   exFew_place: v => `This selection has only ${v.n} event${v.n === 1 ? '' : 's'},`,
   exFew_who: v => `Only ${v.n} event${v.n === 1 ? ' in this selection has' : 's in this selection have'} a clue,`,
   exFew_cause: v => `Only ${v.n} event${v.n === 1 ? ' in this selection has' : 's in this selection have'} a recorded cause or effect,`,
-  exFew_where: v => `Only ${v.n} event${v.n === 1 ? ' in this selection is' : 's in this selection are'} tied to a country,`,
+  exFew_where: v => `Only ${v.n} event${v.n === 1 ? '' : 's'} in this selection can be pinned to one country,`,
   exNone_place: 'This selection has no events.', exNone_who: 'No event in this selection has a clue.',
-  exNone_cause: 'No event in this selection has a recorded cause or effect.', exNone_where: 'No event in this selection is tied to a country.',
+  exNone_cause: 'No event in this selection has a recorded cause or effect.', exNone_where: 'No event in this selection can be pinned to one country.',
   exPlaceQ: 'When did it happen? Set your date on the axis.', exNotPlaced: 'No date set yet', exSlider: 'Your date for this event', exToday: 'today',
   exDeep: 'Logarithmic scale, years ago: equal widths mean equal ratios, so 1 Ga to 100 Ma is as wide as 10 Ma to 1 Ma. Ga = billion, Ma = million, ka = thousand years ago.',
   exLin: 'Linear scale, {a} to {b}: every year gets the same width.', exType: 'Or type a date',
@@ -44,9 +44,9 @@ Object.assign(I18N.ro, {
   exFew_place: v => v.n === 1 ? 'Selecția conține un singur eveniment,' : `Selecția conține doar ${nEv(v.n, true)},`,
   exFew_who: v => v.n === 1 ? 'Un singur eveniment din selecție are un indiciu,' : `Doar ${nEv(v.n, true)} din selecție au un indiciu,`,
   exFew_cause: v => v.n === 1 ? 'Un singur eveniment din selecție are consemnată o cauză sau un efect,' : `Doar ${nEv(v.n, true)} din selecție au consemnată o cauză sau un efect,`,
-  exFew_where: v => v.n === 1 ? 'Un singur eveniment din selecție este legat de o țară,' : `Doar ${nEv(v.n, true)} din selecție sunt legate de o țară,`,
+  exFew_where: v => v.n === 1 ? 'Un singur eveniment din selecție poate fi legat de o țară anume,' : `Doar ${nEv(v.n, true)} din selecție pot fi legate de o țară anume,`,
   exNone_place: 'Selecția nu conține niciun eveniment.', exNone_who: 'Niciun eveniment din selecție nu are indiciu.',
-  exNone_cause: 'Niciun eveniment din selecție nu are consemnată o cauză sau un efect.', exNone_where: 'Niciun eveniment din selecție nu este legat de o țară.',
+  exNone_cause: 'Niciun eveniment din selecție nu are consemnată o cauză sau un efect.', exNone_where: 'Niciun eveniment din selecție nu poate fi legat de o țară anume.',
   exPlaceQ: 'Când s-a întâmplat? Pune data pe axă.', exNotPlaced: 'Nicio dată aleasă încă', exSlider: 'Data pe care o propui pentru eveniment', exToday: 'azi',
   exDeep: 'Scară logaritmică, în ani în urmă: aceeași lățime înseamnă același raport, așa că de la 1 Ga la 100 Ma e la fel de lat ca de la 10 Ma la 1 Ma. Ga = miliarde, Ma = milioane, ka = mii de ani în urmă.',
   exLin: 'Scară liniară, de la {a} la {b}: fiecare an ocupă aceeași lățime.', exType: 'Sau scrie o dată',
@@ -126,9 +126,9 @@ const exOption = (i, value, inner, q, answer, picked) => {
   return `<li><button type="button" class="ex-opt${state}" data-opt="${esc(value)}" ${q.done ? 'disabled' : ''}><kbd aria-hidden="true">${i + 1}</kbd>${inner}` +
     `<span class="ex-tick-mark">${state === ' ok' ? `<span aria-hidden="true">✓</span><span class="sr-only">${t('ordRight')}</span>` : state === ' bad' ? `<span aria-hidden="true">✗</span><span class="sr-only">${t('ordWrong')}</span>` : ''}</span></button></li>`;
 };
-const exEventOption = (i, id, q, answer) => {
+const exEventOption = (i, id, q, answer, art = true) => {
   const e = byId.get(id);
-  return exOption(i, id, `<span class="ex-opt-sym" style="${exInk(e)}">${picto(artOf(e))}</span><span class="ex-opt-t"><b>${esc(e.title)}</b>${q.done ? `<small>${esc(longDate(e))}</small>` : ''}</span>`, q, answer, q.pick);
+  return exOption(i, id, (art ? `<span class="ex-opt-sym" style="${exInk(e)}">${picto(artOf(e))}</span>` : '') + `<span class="ex-opt-t"><b>${esc(e.title)}</b>${q.done ? `<small>${esc(longDate(e))}</small>` : ''}</span>`, q, answer, q.pick);
 };
 
 /* ---------- place it on the timeline ---------- */
@@ -228,10 +228,10 @@ const exCountries = e => e.places.filter(p => !CONT[p] && MAPDATA.c[p]);
 const EX_NOWHERE = new Set(('neolithic-revolution animal-domestication indo-european bronze-age-collapse wheel alexander silk-road peopling-americas xuanzang marco-polo ibn-battuta ' +
   'zheng-he vasco-da-gama magellan-elcano atlantic-slave-trade manila-galleon great-game revolutions-1848 apollo-11 jwst').split(' '));
 const exCountry = c => { const n = COUNTRIES[c]?.name; if (n && n !== c) return n; try { return new Intl.DisplayNames([LANG], { type: 'region' }).of(c); } catch { return c; } };
-// adjectives and older names that give a country away when they appear in a title
-const EX_DEMONYM = { RO: 'roman dacia dacian', FR: 'french francez', GB: 'british brit english engle', NL: 'dutch olandez', CH: 'swiss elvet', GR: 'greek grec athen aten',
+// adjectives, cities and older names that give a country away when they appear in a title
+const EX_DEMONYM = { RO: 'roman dacia dacian', FR: 'french francez paris', GB: 'british brit english engle london londr', NL: 'dutch olandez', CH: 'swiss elvet', GR: 'greek grec athen aten',
   ES: 'spanish spani', DK: 'dane danish', PL: 'polish polon', SE: 'swedish suedez', TR: 'ottoman otoman turk turc', IR: 'persia persan', CN: 'chin', EG: 'egypt egipt',
-  US: 'america', PT: 'portug', DE: 'german', IN: 'india', IT: 'italy italia', RU: 'russia rus soviet', IQ: 'mesopotam sumer babylon babilon', PE: 'inca', MX: 'aztec maya', JP: 'japan japon', HT: 'haiti', MN: 'mongol' };
+  US: 'america', PT: 'portug', DE: 'german berlin', IN: 'india', IT: 'italy italia rome roma', RU: 'russia rus soviet', IQ: 'mesopotam sumer babylon babilon', PE: 'inca', MX: 'aztec maya', JP: 'japan japon', HT: 'haiti', MN: 'mongol' };
 function exGives(e) {
   const text = fold(Object.values(e.tx).map(b => `${b.title || ''} ${b.short || ''}`).join(' '));
   return exCountries(e).some(c => {
@@ -243,7 +243,7 @@ const exFar = (a, b) => Math.hypot(MAPDATA.c[a][0] - MAPDATA.c[b][0], MAPDATA.c[
 function exWhereMake(e) {
   const target = exCountries(e)[0];
   // where an event also names a whole continent, any country there could be defended
-  const known = [...new Set(events.flatMap(exCountries))].filter(c => !e.places.includes(c) && !COUNTRIES[c]?.cont.some(k => e.places.includes(k)));
+  const known = [...new Set(events.flatMap(exCountries))].filter(c => c !== 'VA' && !e.places.includes(c) && !COUNTRIES[c]?.cont.some(k => e.places.includes(k)));
   const near = shuffle(known.sort((a, b) => exFar(a, target) - exFar(b, target)).slice(0, 8)).slice(0, 3);
   return { id: e.id, target, opts: shuffle([target, ...near]), pick: null };
 }
@@ -447,7 +447,8 @@ const EXT = {
     html(q, e) {
       const clue = exRedact(e.clue || e.summary, e);
       let form = '';
-      if (q.four) form = `<ol class="ex-opts">${q.opts.map((id, i) => exEventOption(i, id, q, q.id)).join('')}</ol>`;
+      // no pictograms until answered: matching one to the clue's would give the answer away
+      if (q.four) form = `<ol class="ex-opts">${q.opts.map((id, i) => exEventOption(i, id, q, q.id, !!q.done)).join('')}</ol>`;
       else if (!q.done) form = `<div class="guess ex-type"><label for="exIn">${t('exName')}</label><div class="ex-row"><input id="exIn" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(q.typed)}">` +
         `<button type="button" class="btn primary" data-ex="submit">${t('exCheck')}</button></div><span class="ex-hint"></span></div>` +
         `<div class="ex-alt"><button type="button" class="btn sm" data-ex="four">${t('exFour')}</button><button type="button" class="link" data-ex="giveup">${t('exGiveUp')}</button></div>`;
@@ -648,12 +649,16 @@ exEl.addEventListener('keydown', ev => {
     ev.preventDefault(); opts[(opts.indexOf(el) + (ev.key === 'ArrowDown' ? 1 : opts.length - 1)) % opts.length].focus();
   }
 });
-exEl.addEventListener('close', () => {
-  exDragging = false; exLive.textContent = '';
-  if (document.querySelector('dialog[open]')) return;
-  const back = ex.opener;
-  if (back?.isConnected && back !== document.body && back.getClientRects().length) back.focus(); else $('#learnBtn')?.focus();
-});
+// the hub redraws itself under an open exercise (after a sheet, say), so its button is found again by key
+function exReturn(opener) {
+  if (pullEl.open) return;
+  const key = opener?.dataset.hk, back = opener?.isConnected ? opener : key && $(`[data-hk="${CSS.escape(key)}"]`);
+  if (back && back !== document.body && back.getClientRects().length) back.focus();
+  else (hubEl.open ? $('[role=tab][aria-selected=true]', hubEl) : $('#learnBtn'))?.focus();
+}
+exEl.addEventListener('close', () => { exDragging = false; exLive.textContent = ''; exReturn(ex.opener); });
+let exOrderFrom = null;
+ordEl.addEventListener('close', () => { if (hubEl.open) exReturn(exOrderFrom); });
 // filtering from a sheet means "show me the timeline", so whatever exercise lies under it closes too
 pullEl.addEventListener('click', ev => { if (ev.target.closest('[data-filter-topic],[data-filter-lens],[data-period]')) { exEl.close(); ordEl.close(); } }, true);
 addEventListener('resize', () => { if (exEl.open && ex.key === 'where' && ex.phase === 'q') exDrawMap(); });
@@ -670,4 +675,4 @@ for (const key of ['place', 'cause', 'where', 'who']) {
   const K = key[0].toUpperCase() + key.slice(1);
   EXERCISES.push({ key, art: EXT[key].art, name: () => t(`ex${K}N`), desc: () => t(`ex${K}D`), min: 1, start: (pool, from) => exStart(key, pool, from) });
 }
-EXERCISES.push({ key: 'order', art: 'terraces', name: () => t('exOrderN'), desc: () => t('exOrderD'), min: 3, start: (pool, from) => openOrder(pool.map(e => e.id), from) });
+EXERCISES.push({ key: 'order', art: 'terraces', name: () => t('exOrderN'), desc: () => t('exOrderD'), min: 3, start: (pool, from) => { exOrderFrom = document.activeElement; openOrder(pool.map(e => e.id), from); } });
