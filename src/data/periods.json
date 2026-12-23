@@ -36,7 +36,7 @@
   "id": "wallachia",
   "name": "Principality of Wallachia",
   "short": "Wallachia",
-  "start": 1310,
+  "start": 1330,
   "end": 1859,
   "places": [
    "RO"
@@ -56,7 +56,8 @@
   "end": 1859,
   "places": [
    "RO",
-   "MD"
+   "MD",
+   "UA"
   ],
   "kind": "state",
   "url": "https://en.wikipedia.org/wiki/Moldavia",
@@ -88,7 +89,9 @@
   "start": 1859,
   "end": 1881,
   "places": [
-   "RO"
+   "RO",
+   "MD",
+   "UA"
   ],
   "kind": "state",
   "url": "https://en.wikipedia.org/wiki/United_Principalities_of_Moldavia_and_Wallachia",
@@ -766,9 +769,10 @@
   "name": "Kingdom of Aksum",
   "short": "Aksum",
   "start": 100,
-  "end": 940,
+  "end": 960,
   "places": [
-   "ET"
+   "ET",
+   "ER"
   ],
   "kind": "kingdom",
   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
@@ -814,10 +818,11 @@
   "name": "Mali Empire",
   "short": "Mali",
   "start": 1235,
-  "end": 1670,
+  "end": 1610,
   "places": [
    "ML",
-   "SN"
+   "SN",
+   "GN"
   ],
   "kind": "empire",
   "url": "https://en.wikipedia.org/wiki/Mali_Empire",
@@ -833,7 +838,8 @@
   "start": 1464,
   "end": 1591,
   "places": [
-   "ML"
+   "ML",
+   "NE"
   ],
   "kind": "empire",
   "url": "https://en.wikipedia.org/wiki/Songhai_Empire",
@@ -934,7 +940,9 @@
   "end": 1940,
   "places": [
    "RO",
-   "MD"
+   "MD",
+   "UA",
+   "BG"
   ],
   "kind": "kingdom",
   "url": "https://en.wikipedia.org/wiki/Greater_Romania",
@@ -987,7 +995,7 @@
    "UA"
   ],
   "kind": "state",
-  "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina",
+  "url": "https://en.wikipedia.org/wiki/Bukovina",
   "ro": {
    "name": "Bucovina habsburgică",
    "short": "Bucovina"
@@ -1014,7 +1022,7 @@
   "name": "Hittite Empire",
   "short": "Hittites",
   "start": -1650,
-  "end": -1178,
+  "end": -1190,
   "places": [
    "TR",
    "SY"
@@ -1054,7 +1062,9 @@
   "places": [
    "TN",
    "ES",
-   "IT"
+   "IT",
+   "DZ",
+   "LY"
   ],
   "kind": "empire",
   "url": "https://en.wikipedia.org/wiki/Ancient_Carthage",
