@@ -276,7 +276,7 @@
   ],
   "summary": "Enheduanna, daughter of Sargon of Akkad, serves as high priestess of the moon god Nanna at Ur. Hymns to the goddess Inanna and a cycle of 42 temple hymns are attributed to her, and in some she names herself.",
   "clue": "A king’s daughter and high priestess signs her own poetry, long before Homer.",
-  "significance": "She is the earliest author we can name, and a woman. A stone disk found at Ur in 1927 shows her leading a rite, so her existence is secure. Her authorship is debated: the copies of the poems were made centuries later, and some scholars think they were composed for or about her.",
+  "significance": "She is the earliest author we can name, and a woman. A stone disk found at Ur in 1927 carries her name and a scene of a rite, so her existence is secure. Her authorship is debated: the copies of the poems were made centuries later, and some scholars think they were composed for or about her.",
   "connections": [
    {
     "id": "sargon-akkad",
@@ -307,6 +307,11 @@
     "title": "Enheduanna",
     "publisher": "World History Encyclopedia",
     "url": "https://worldhistory.org/Enheduanna/"
+   },
+   {
+    "title": "Enheduanna",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Enheduanna"
    }
   ],
   "art": "ur-disk",
@@ -317,7 +322,7 @@
     "label": "c. 2300 î.Hr.",
     "summary": "Enheduanna, fiica lui Sargon din Akkad, este mare preoteasă a zeului lunii, Nanna, la Ur. Îi sunt atribuite imnuri către zeița Inanna și un ciclu de 42 de imnuri pentru temple, iar în unele își spune numele.",
     "clue": "O fiică de rege și mare preoteasă își semnează poemele, cu mult înainte de Homer.",
-    "significance": "Este cel mai vechi autor pe care îl putem numi, și este o femeie. Un disc de piatră găsit la Ur în 1927 o arată conducând un ritual, deci existența ei e sigură. Paternitatea textelor e discutată: copiile poemelor sunt cu secole mai târzii, iar unii specialiști cred că au fost compuse pentru ea sau despre ea.",
+    "significance": "Este cel mai vechi autor pe care îl putem numi, și este o femeie. Un disc de piatră găsit la Ur în 1927 îi poartă numele și o scenă de ritual, deci existența ei e sigură. Paternitatea textelor e discutată: copiile poemelor sunt cu secole mai târzii, iar unii specialiști cred că au fost compuse pentru ea sau despre ea.",
     "tags": [
      "femei",
      "poezie",
@@ -386,7 +391,7 @@
    {
     "title": "Rigveda",
     "publisher": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Rigved"
+    "url": "https://en.wikipedia.org/wiki/Rigveda"
    },
    {
     "title": "Tradition of Vedic chanting",
@@ -872,7 +877,7 @@
   ],
   "summary": "The Assyrian king Ashurbanipal, who boasted that he could read old and difficult texts, gathers at Nineveh a great collection of tablets: literature, omens, medicine, mathematics and word lists. In 612 BCE the city is sacked and burned.",
   "clue": "A king who boasts of reading ancient script fills his palace with clay books; the fire that ends his empire helps save them.",
-  "significance": "More than 30,000 tablets and fragments, now mostly in the British Museum, are a main source for Mesopotamian thought. Found from 1850 by Austen Henry Layard and Hormuzd Rassam, they returned the Epic of Gilgamesh to the world; a flood story read in 1872 caused a sensation for its likeness to Noah’s.",
+  "significance": "More than 30,000 tablets and fragments, now mostly in the British Museum, are a main source for Mesopotamian thought. Found from 1849 by Austen Henry Layard and Hormuzd Rassam, they returned the Epic of Gilgamesh to the world; a flood story read in 1872 caused a sensation for its likeness to Noah’s.",
   "connections": [
    {
     "id": "gilgamesh",
@@ -903,6 +908,11 @@
     "title": "Library of Ashurbanipal",
     "publisher": "World History Encyclopedia",
     "url": "https://www.worldhistory.org/Library_of_Ashurbanipal/"
+   },
+   {
+    "title": "Library of Ashurbanipal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
    }
   ],
   "art": "tablet-shelves",
@@ -913,7 +923,7 @@
     "label": "c. 650–612 î.Hr.",
     "summary": "Regele asirian Assurbanipal, care se lăuda că poate citi texte vechi și grele, strânge la Ninive o mare colecție de tăblițe: literatură, preziceri, medicină, matematică și liste de cuvinte. În 612 î.Hr. orașul este prădat și incendiat.",
     "clue": "Un rege mândru că descifrează scrieri vechi își umple palatul cu cărți de lut; focul care îi distruge imperiul ajută la salvarea lor.",
-    "significance": "Peste 30.000 de tăblițe și fragmente, aflate azi mai ales la British Museum, sunt o sursă de căpătâi pentru gândirea mesopotamiană. Descoperite din 1850 de Austen Henry Layard și Hormuzd Rassam, au redat lumii Epopeea lui Ghilgameș; o poveste a potopului, citită în 1872, a făcut senzație prin asemănarea cu cea a lui Noe.",
+    "significance": "Peste 30.000 de tăblițe și fragmente, aflate azi mai ales la British Museum, sunt o sursă de căpătâi pentru gândirea mesopotamiană. Descoperite din 1849 de Austen Henry Layard și Hormuzd Rassam, au redat lumii Epopeea lui Ghilgameș; o poveste a potopului, citită în 1872, a făcut senzație prin asemănarea cu cea a lui Noe.",
     "tags": [
      "Asiria",
      "cuneiforme",
