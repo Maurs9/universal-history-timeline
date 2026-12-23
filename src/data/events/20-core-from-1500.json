@@ -2425,6 +2425,11 @@
     "publisher": "Wikipedia",
     "title": "Michael the Brave",
     "url": "https://en.wikipedia.org/wiki/Michael_the_Brave"
+   },
+   {
+    "publisher": "Encyclopedia.com",
+    "title": "Michael the Brave",
+    "url": "https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/michael-brave"
    }
   ],
   "i18n": {
@@ -2828,6 +2833,11 @@
     "publisher": "Wikipedia",
     "title": "Meiji Restoration",
     "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+   },
+   {
+    "publisher": "Columbia University, Asia for Educators",
+    "title": "The Meiji Restoration and Modernization",
+    "url": "https://afe.easia.columbia.edu/special/japan_1750_meiji.htm"
    }
   ],
   "i18n": {
@@ -5757,7 +5767,7 @@
    "J. Robert Oppenheimer",
    "New Mexico"
   ],
-  "summary": "At 5:29 a.m. in the New Mexico desert, Manhattan Project scientists led by J. Robert Oppenheimer detonate a plutonium implosion device, the 'Gadget'. Its blast, equal to roughly 20,000 tonnes of TNT, proves the design dropped on Nagasaki on 9 August.",
+  "summary": "At 5:29 a.m. in the New Mexico desert, Manhattan Project scientists led by J. Robert Oppenheimer detonate a plutonium implosion device, the 'Gadget'. Its blast, equal to about 25,000 tonnes of TNT by a recent reanalysis, proves the design dropped on Nagasaki on 9 August.",
   "clue": "Before dawn in the Jornada del Muerto desert, a plutonium device nicknamed 'the Gadget' turns the sand to green glass.",
   "significance": "It opened the nuclear age: within weeks atomic bombs destroyed Hiroshima and Nagasaki, and a nuclear arms race followed. Fallout drifted over nearby communities, who were neither warned nor evacuated.",
   "connections": [
@@ -5790,6 +5800,11 @@
     "title": "The Trinity Test",
     "publisher": "atomicarchive.com",
     "url": "https://www.atomicarchive.com/history/manhattan-project/p5s5.html"
+   },
+   {
+    "publisher": "Los Alamos National Laboratory",
+    "title": "Trinity by the numbers: the revised yield",
+    "url": "https://www.lanl.gov/media/publications/1663/0922-revising-trinity"
    }
   ],
   "art": "mushroom-cloud",
@@ -5798,7 +5813,7 @@
     "title": "Trinity, primul test al bombei atomice",
     "short": "Testul Trinity",
     "label": "16 iulie 1945",
-    "summary": "La 5:29 dimineața, în deșertul din New Mexico, oamenii de știință ai Proiectului Manhattan conduși de J. Robert Oppenheimer detonează un dispozitiv cu plutoniu prin implozie, „Gadget”. Explozia, echivalentă cu aproximativ 20.000 de tone de TNT, confirmă proiectul bombei lansate asupra orașului Nagasaki pe 9 august.",
+    "summary": "La 5:29 dimineața, în deșertul din New Mexico, oamenii de știință ai Proiectului Manhattan conduși de J. Robert Oppenheimer detonează un dispozitiv cu plutoniu prin implozie, „Gadget”. Explozia, echivalentă, potrivit unei reanalize recente, cu circa 25.000 de tone de TNT, confirmă proiectul bombei lansate asupra orașului Nagasaki pe 9 august.",
     "clue": "Înainte de zori, în deșertul Jornada del Muerto, un dispozitiv cu plutoniu poreclit „Gadget” transformă nisipul în sticlă verde.",
     "significance": "A deschis era nucleară: în câteva săptămâni, bombele atomice au distrus Hiroshima și Nagasaki, iar apoi a urmat cursa înarmărilor nucleare. Precipitațiile radioactive s-au abătut asupra comunităților din apropiere, care nu au fost nici avertizate, nici evacuate.",
     "tags": [
