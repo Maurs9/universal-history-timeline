@@ -14,7 +14,7 @@
     "summary": "Jennifer Doudna and Emmanuelle Charpentier adapt the bacterial CRISPR-Cas9 system into a precise, programmable tool for editing DNA in living cells.",
     "clue": "A bacterial immune system was turned into a pair of molecular scissors that can rewrite genes.",
     "significance": "Made targeted genome editing fast, cheap and accessible, accelerating research and opening gene therapies. Awarded the 2020 Nobel Prize in Chemistry.",
-    "art": "dna",
+    "art": "bubbles",
     "connections": [
       { "id": "human-genome", "rel": "caused_by", "note": "Built on the knowledge of DNA sequence and earlier gene-editing attempts.", "note_ro": "S-a bazat pe cunoașterea secvenței ADN și pe încercările anterioare de editare genică." }
     ],
@@ -29,6 +29,303 @@
         "summary": "Jennifer Doudna și Emmanuelle Charpentier transformă sistemul bacterian CRISPR-Cas9 într-un instrument precis și programabil pentru editarea ADN-ului în celule vii.",
         "clue": "Un sistem imunitar bacterian a fost transformat în foarfece moleculare care pot rescrie gene.",
         "significance": "A făcut editarea țintită a genomului rapidă, ieftină și accesibilă, accelerând cercetarea și deschizând terapii genice. Premiul Nobel pentru Chimie 2020."
+      }
+    }
+  },
+  {
+    "id": "gravitational-waves",
+    "title": "First detection of gravitational waves",
+    "short": "Gravitational waves",
+    "icon": "〰️",
+    "date": { "year": 2015 },
+    "label": "14 September 2015",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "cosmic",
+    "topics": ["physics", "astronomy"],
+    "tags": ["general relativity", "ligo", "nobel"],
+    "summary": "LIGO detectors record the spacetime ripples from the merger of two black holes 1.3 billion light-years away, confirming a 100-year-old prediction of Einstein.",
+    "clue": "Two black holes collided and the resulting ripples in spacetime were heard on Earth a billion years later.",
+    "significance": "Opened gravitational-wave astronomy, a new window on the universe, and confirmed strong-field general relativity. 2017 Nobel Prize in Physics.",
+    "art": "bang",
+    "connections": [
+      { "id": "big-bang", "rel": "related", "note": "Gravitational waves are a prediction of the same theory that describes the expanding universe.", "note_ro": "Undele gravitaționale sunt o predicție a aceleiași teorii care descrie universul în expansiune." }
+    ],
+    "sources": [
+      { "publisher": "LIGO", "title": "Observation of Gravitational Waves from a Binary Black Hole Merger", "url": "https://www.ligo.caltech.edu/page/detection-companion-papers" },
+      { "publisher": "Nobel Prize", "title": "The Nobel Prize in Physics 2017", "url": "https://www.nobelprize.org/prizes/physics/2017/summary/" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Prima detectare a undelor gravitaționale",
+        "short": "Unde gravitaționale",
+        "summary": "Detectoarele LIGO înregistrează undele din spațiu-timp generate de fuziunea a două găuri negre aflate la 1,3 miliarde de ani-lumină, confirmând o predicție a lui Einstein veche de 100 de ani.",
+        "clue": "Două găuri negre s-au ciocnit și undele rezultate în spațiu-timp au fost auzite pe Pământ un miliard de ani mai târziu.",
+        "significance": "A deschis astronomia undelor gravitaționale, o nouă fereastră către univers, și a confirmat relativitatea generală în câmp puternic. Premiul Nobel pentru Fizică 2017."
+      }
+    }
+  },
+  {
+    "id": "jwst-launch",
+    "title": "James Webb Space Telescope launch",
+    "short": "JWST",
+    "icon": "🔭",
+    "date": { "year": 2021 },
+    "label": "25 December 2021",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "cosmic",
+    "topics": ["astronomy"],
+    "tags": ["space", "telescope", "infrared"],
+    "summary": "The James Webb Space Telescope is launched, the most powerful space observatory ever built, designed to see the first galaxies and peer into exoplanet atmospheres.",
+    "clue": "A tennis-court-sized infrared telescope was sent a million miles from Earth to look at the universe’s infancy.",
+    "significance": "Delivered the deepest infrared views of the early universe and the first spectra of exoplanet atmospheres, transforming cosmology and planetary science.",
+    "art": "stars",
+    "connections": [
+      { "id": "hubble", "rel": "caused_by", "note": "Successor to the Hubble Space Telescope, extending observations into the infrared.", "note_ro": "Succesor al telescopului spațial Hubble, extinzând observațiile în infraroșu." }
+    ],
+    "sources": [
+      { "publisher": "NASA", "title": "James Webb Space Telescope", "url": "https://science.nasa.gov/mission/webb/" },
+      { "publisher": "ESA", "title": "Webb launch", "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Lansarea telescopului spațial James Webb",
+        "short": "JWST",
+        "summary": "Este lansat telescopul spațial James Webb, cel mai puternic observator spațial construit vreodată, conceput să vadă primele galaxii și să analizeze atmosferele exoplanetelor.",
+        "clue": "Un telescop în infraroșu de mărimea unui teren de tenis a fost trimis la un milion de mile de Pământ ca să privească copilăria universului.",
+        "significance": "A oferit cele mai profunde imagini în infraroșu ale universului timpuriu și primele spectre ale atmosfereelor exoplanetelor, transformând cosmologia și știința planetară."
+      }
+    }
+  },
+  {
+    "id": "mrna-vaccines",
+    "title": "First mRNA vaccines approved",
+    "short": "mRNA vaccines",
+    "icon": "💉",
+    "date": { "year": 2020 },
+    "label": "December 2020",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "global",
+    "topics": ["medicine", "biology"],
+    "tags": ["vaccine", "covid-19", "mrna"],
+    "summary": "The first mRNA vaccines (Pfizer-BioNTech and Moderna) receive emergency authorization against COVID-19, after decades of foundational research.",
+    "clue": "A new vaccine technology taught cells to make a harmless piece of the virus, training the immune system in record time.",
+    "significance": "Proved mRNA platforms could be developed and deployed at pandemic speed, opening a new class of vaccines and therapeutics.",
+    "art": "bubbles",
+    "connections": [
+      { "id": "crispr-cas9", "rel": "related", "note": "Both rely on precise molecular biology tools developed in the 21st century.", "note_ro": "Ambele se bazează pe instrumente precise de biologie moleculară dezvoltate în secolul 21." }
+    ],
+    "sources": [
+      { "publisher": "FDA", "title": "COVID-19 Vaccines", "url": "https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/covid-19-vaccines" },
+      { "publisher": "Nature", "title": "The history of mRNA vaccines", "url": "https://www.nature.com/articles/d41586-021-02483-w" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Primele vaccinuri ARNm aprobate",
+        "short": "Vaccinuri ARNm",
+        "summary": "Primele vaccinuri ARNm (Pfizer-BioNTech și Moderna) primesc autorizare de urgență împotriva COVID-19, după decenii de cercetare fundamentală.",
+        "clue": "O nouă tehnologie de vaccin a învățat celulele să producă o bucată inofensivă a virusului, antrenând sistemul imunitar în timp record.",
+        "significance": "A demonstrat că platformele ARNm pot fi dezvoltate și implementate cu viteza unei pandemii, deschizând o nouă clasă de vaccinuri și terapii."
+      }
+    }
+  },
+  {
+    "id": "higgs-boson",
+    "title": "Discovery of the Higgs boson",
+    "short": "Higgs boson",
+    "icon": "⚛️",
+    "date": { "year": 2012 },
+    "label": "4 July 2012",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "global",
+    "topics": ["physics"],
+    "tags": ["cern", "standard model", "nobel"],
+    "summary": "ATLAS and CMS experiments at the LHC announce the discovery of a particle consistent with the Higgs boson, completing the Standard Model of particle physics.",
+    "clue": "A particle predicted in 1964 was finally found after decades of searching with the world’s largest machine.",
+    "significance": "Confirmed the mechanism that gives elementary particles mass. 2013 Nobel Prize in Physics to François Englert and Peter Higgs.",
+    "art": "heliocentric",
+    "connections": [
+      { "id": "gravitational-waves", "rel": "related", "note": "Both are landmark experimental confirmations of fundamental physics theories.", "note_ro": "Ambele sunt confirmări experimentale de referință ale teoriilor fundamentale de fizică." }
+    ],
+    "sources": [
+      { "publisher": "CERN", "title": "Higgs boson", "url": "https://home.cern/science/physics/higgs-boson" },
+      { "publisher": "Nobel Prize", "title": "The Nobel Prize in Physics 2013", "url": "https://www.nobelprize.org/prizes/physics/2013/summary/" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Descoperirea bosonului Higgs",
+        "short": "Bosonul Higgs",
+        "summary": "Experimentele ATLAS și CMS de la LHC anunță descoperirea unei particule compatibile cu bosonul Higgs, completând Modelul Standard al fizicii particulelor.",
+        "clue": "O particulă prezisă în 1964 a fost în sfârșit găsită după decenii de căutări cu cea mai mare mașină din lume.",
+        "significance": "A confirmat mecanismul care dă masă particulelor elementare. Premiul Nobel pentru Fizică 2013 lui François Englert și Peter Higgs."
+      }
+    }
+  },
+  {
+    "id": "exoplanets-thousands",
+    "title": "Thousands of exoplanets confirmed",
+    "short": "Exoplanets",
+    "icon": "🪐",
+    "date": { "year": 2010 },
+    "label": "by the 2010s",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "cosmic",
+    "topics": ["astronomy"],
+    "tags": ["kepler", "planets", "habitable zone"],
+    "summary": "The Kepler mission and ground-based surveys confirm thousands of planets orbiting other stars, showing that planetary systems are common.",
+    "clue": "Most stars in the galaxy have planets; some may be in the right place for liquid water.",
+    "significance": "Transformed the search for life beyond Earth from speculation to statistical science and identified candidates for atmospheric study.",
+    "art": "disk",
+    "connections": [
+      { "id": "jwst-launch", "rel": "led_to", "note": "JWST was designed in part to study the atmospheres of the exoplanets discovered by Kepler and others.", "note_ro": "JWST a fost conceput parțial pentru a studia atmosferele exoplanetelor descoperite de Kepler și altele." }
+    ],
+    "sources": [
+      { "publisher": "NASA", "title": "Exoplanet Exploration", "url": "https://exoplanets.nasa.gov/" },
+      { "publisher": "NASA Kepler", "title": "Kepler Mission", "url": "https://www.nasa.gov/mission_pages/kepler/main/index.html" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Mii de exoplanete confirmate",
+        "short": "Exoplanete",
+        "summary": "Misiunea Kepler și sondajele de la sol confirmă mii de planete care orbitează alte stele, arătând că sistemele planetare sunt comune.",
+        "clue": "Majoritatea stelelor din galaxie au planete; unele pot fi în locul potrivit pentru apă lichidă.",
+        "significance": "A transformat căutarea vieții dincolo de Pământ din speculație în știință statistică și a identificat candidați pentru studii atmosferice."
+      }
+    }
+  },
+  {
+    "id": "alphafold",
+    "title": "AlphaFold solves protein folding",
+    "short": "AlphaFold",
+    "icon": "🤖",
+    "date": { "year": 2020 },
+    "label": "2020–2021",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "global",
+    "topics": ["biology", "computing"],
+    "tags": ["ai", "proteins", "deepmind", "nobel"],
+    "summary": "DeepMind’s AlphaFold AI predicts the 3D structure of proteins from their amino-acid sequence with near-experimental accuracy, solving a 50-year-old challenge.",
+    "clue": "An AI learned to fold proteins almost as accurately as laboratory experiments that take months.",
+    "significance": "Accelerated drug discovery and structural biology worldwide. 2024 Nobel Prize in Chemistry shared by Demis Hassabis, John Jumper and David Baker.",
+    "art": "scholar",
+    "connections": [
+      { "id": "crispr-cas9", "rel": "related", "note": "Both transform biology by making previously slow, specialist work routine.", "note_ro": "Ambele transformă biologia făcând muncă anterior lentă și specializată să devină de rutină." }
+    ],
+    "sources": [
+      { "publisher": "Nature", "title": "Highly accurate protein structure prediction with AlphaFold", "url": "https://www.nature.com/articles/s41586-021-03819-2" },
+      { "publisher": "Nobel Prize", "title": "The Nobel Prize in Chemistry 2024", "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "AlphaFold rezolvă plierea proteinelor",
+        "short": "AlphaFold",
+        "summary": "AI-ul AlphaFold de la DeepMind prezice structura 3D a proteinelor din secvența de aminoacizi cu precizie aproape experimentală, rezolvând o provocare veche de 50 de ani.",
+        "clue": "Un AI a învățat să plieze proteinele aproape la fel de precis ca experimentele de laborator care durează luni.",
+        "significance": "A accelerat descoperirea de medicamente și biologia structurală la nivel mondial. Premiul Nobel pentru Chimie 2024."
+      }
+    }
+  },
+  {
+    "id": "black-hole-image",
+    "title": "First image of a black hole",
+    "short": "Black hole image",
+    "icon": "🕳️",
+    "date": { "year": 2019 },
+    "label": "10 April 2019",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "cosmic",
+    "topics": ["astronomy", "physics"],
+    "tags": ["event horizon", "m87", "radio astronomy"],
+    "summary": "The Event Horizon Telescope releases the first direct image of a black hole’s shadow, the supermassive black hole at the center of galaxy M87.",
+    "clue": "A planet-sized network of radio telescopes photographed the dark silhouette of a black hole 55 million light-years away.",
+    "significance": "Provided the first visual confirmation of the extreme spacetime predicted by general relativity around a black hole.",
+    "art": "disk",
+    "connections": [
+      { "id": "gravitational-waves", "rel": "related", "note": "Both are direct observations of strong-field general relativity.", "note_ro": "Ambele sunt observații directe ale relativității generale în câmp puternic." }
+    ],
+    "sources": [
+      { "publisher": "Event Horizon Telescope", "title": "First M87 Event Horizon Telescope Results", "url": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole" },
+      { "publisher": "Astrophysical Journal", "title": "First M87 Event Horizon Telescope Results", "url": "https://iopscience.iop.org/journal/2041-8205/page/Focus_on_EHT" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Prima imagine a unei găuri negre",
+        "short": "Imagine gaură neagră",
+        "summary": "Event Horizon Telescope publică prima imagine directă a umbrei unei găuri negre, gaura neagră supermasivă din centrul galaxiei M87.",
+        "clue": "O rețea de radiotelescoape de mărimea planetei a fotografiat silueta întunecată a unei găuri negre aflate la 55 de milioane de ani-lumină.",
+        "significance": "A oferit prima confirmare vizuală a spațiu-timpului extrem prezis de relativitatea generală în jurul unei găuri negre."
+      }
+    }
+  },
+  {
+    "id": "casgevy",
+    "title": "First CRISPR therapy approved",
+    "short": "Casgevy",
+    "icon": "🩺",
+    "date": { "year": 2023 },
+    "label": "December 2023",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "global",
+    "topics": ["medicine", "biology"],
+    "tags": ["gene therapy", "sickle cell", "crispr"],
+    "summary": "The FDA and MHRA approve Casgevy, the first therapy based on CRISPR-Cas9 gene editing, for sickle-cell disease and beta-thalassemia.",
+    "clue": "Patients’ own blood stem cells were edited so they would produce a form of hemoglobin that stops red cells from sickling.",
+    "significance": "Marked the arrival of clinical genome editing for genetic blood disorders after more than a decade of laboratory work.",
+    "art": "bubbles",
+    "connections": [
+      { "id": "crispr-cas9", "rel": "caused_by", "note": "Direct clinical application of the 2012 CRISPR-Cas9 breakthrough.", "note_ro": "Aplicație clinică directă a descoperirii CRISPR-Cas9 din 2012." }
+    ],
+    "sources": [
+      { "publisher": "FDA", "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease" },
+      { "publisher": "Nature", "title": "CRISPR therapy approved", "url": "https://www.nature.com/articles/d41586-023-03816-7" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Prima terapie CRISPR aprobată",
+        "short": "Casgevy",
+        "summary": "FDA și MHRA aprobă Casgevy, prima terapie bazată pe editarea genică CRISPR-Cas9, pentru boala celulelor falciforme și beta-talasemie.",
+        "clue": "Celulele stem din sângele pacienților au fost editate ca să producă o formă de hemoglobină care oprește falciformarea.",
+        "significance": "A marcat sosirea editării genomice clinice pentru bolile genetice ale sângelui după mai bine de un deceniu de lucru de laborator."
+      }
+    }
+  },
+  {
+    "id": "human-genome-project",
+    "title": "Human Genome Project completed",
+    "short": "Human Genome",
+    "icon": "🧬",
+    "date": { "year": 2003 },
+    "label": "April 2003",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "global",
+    "topics": ["biology", "medicine"],
+    "tags": ["genomics", "dna", "sequencing"],
+    "summary": "The international Human Genome Project publishes a finished sequence covering essentially the entire human genome, a reference for biology and medicine.",
+    "clue": "After 13 years the full instruction book of a human was read for the first time.",
+    "significance": "Provided the foundational map used by virtually all subsequent genomic research, including CRISPR and personalized medicine.",
+    "art": "tablet",
+    "connections": [
+      { "id": "crispr-cas9", "rel": "led_to", "note": "Knowing the sequence made it possible to design precise guides for gene editing.", "note_ro": "Cunoașterea secvenței a făcut posibilă proiectarea ghidurilor precise pentru editarea genică." }
+    ],
+    "sources": [
+      { "publisher": "NIH", "title": "Human Genome Project", "url": "https://www.genome.gov/human-genome-project" },
+      { "publisher": "Nature", "title": "Initial sequencing and analysis of the human genome", "url": "https://www.nature.com/articles/35057062" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Proiectul Genomului Uman finalizat",
+        "short": "Genomul uman",
+        "summary": "Proiectul internațional al Genomului Uman publică o secvență finisată care acoperă practic întregul genom uman, o referință pentru biologie și medicină.",
+        "clue": "După 13 ani, cartea completă de instrucțiuni a unui om a fost citită pentru prima dată.",
+        "significance": "A oferit harta fundamentală folosită de aproape toată cercetarea genomică ulterioară, inclusiv CRISPR și medicina personalizată."
       }
     }
   }
