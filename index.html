@@ -1241,6 +1241,59 @@ button.tag:active{scale:.96}
   .tour-spd button{height:36px;padding:0 8px}
   .tour-toggle,.tour-stop{width:38px;height:38px}
 }
+/* Restrained polish: clearer type, steadier controls, and surfaces that stay readable in both languages. */
+
+.brand h1{letter-spacing:-.018em}
+.search input{height:40px}
+.search>svg{top:11px}
+.search>kbd{top:10px}
+
+.toolbar{gap:10px}
+.toolbar .seg{align-items:center}
+.era-chip{letter-spacing:.01em}
+.era-chip:hover{background:var(--surface-2)}
+
+.period{font-weight:600;letter-spacing:.01em;color:var(--ink)}
+.period:hover,.period:focus-visible{color:var(--ink)}
+.ev-date{color:var(--ink-2)}
+.ev-title{letter-spacing:-.008em}
+
+.dom{align-items:center}
+.dname{line-height:1.25;min-width:0}
+.dom .n{font-variant-numeric:tabular-nums}
+
+.card-title{letter-spacing:-.02em}
+.card-date{color:var(--ink-2);letter-spacing:.01em}
+.card-summary,.sect p{text-wrap:pretty}
+.sect h3{letter-spacing:-.012em}
+.lnote{line-height:1.45;color:var(--ink-2)}
+.ctx-card{box-shadow:0 1px 0 color-mix(in oklab,var(--ink) 4%,transparent)}
+.sources{gap:0}
+.sources li{padding:8px 0;border-top:1px solid var(--line-2)}
+.sources li:first-child{border-top:0;padding-top:2px}
+.sources a{text-underline-offset:3px}
+
+.grade button:disabled{opacity:1;background:var(--surface-2);color:var(--ink-2);cursor:not-allowed}
+.grade button:disabled small{color:var(--ink-3)}
+.grade button:disabled::before{opacity:.7}
+.rate{border:1px solid var(--line-2)}
+
+.studybar{box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--philosophy) 8%,transparent)}
+
+:root[data-theme=dark] .period{color:var(--ink)}
+:root[data-theme=dark] .ev-date{color:var(--ink-2)}
+:root[data-theme=dark] .grade button:disabled{background:var(--surface-2);color:var(--ink-2)}
+:root[data-theme=dark] .ctx-card{box-shadow:none}
+
+@media (max-width:560px){
+  .search input{height:44px}
+  .search>svg{top:13px}
+  .brand h1{letter-spacing:-.01em}
+  .tags{row-gap:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ctx-card{transition:none}
+}
 /* ================= print: the open event, or the chronological list, on white paper ================= */
 @media print{
   @page{margin:14mm}
