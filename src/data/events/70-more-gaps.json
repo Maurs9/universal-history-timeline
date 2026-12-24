@@ -1,0 +1,1328 @@
+[
+ {
+  "id": "lascaux",
+  "title": "Lascaux cave paintings",
+  "short": "Lascaux",
+  "icon": "🐂",
+  "date": { "year": -17000 },
+  "label": "c. 19,000–15,000 BCE",
+  "domains": ["art"],
+  "places": ["FR"],
+  "scope": "local",
+  "topics": ["culture", "evolution"],
+  "tags": ["cave art", "Palaeolithic", "Dordogne"],
+  "summary": "In a cave above the Vézère valley, painters cover walls and ceilings with more than 600 figures: horses, bulls, deer and a famous scene of a wounded bison facing a bird-headed man. The animals are drawn with shading, overlapping and a sense of movement.",
+  "clue": "A cave sealed for millennia holds a hall of bulls and horses painted in ochre, charcoal and manganese.",
+  "significance": "Discovered in 1940, Lascaux became one of the best-known ensembles of Upper Palaeolithic art. UNESCO lists it with the decorated caves of the Vézère. The cave was closed to the public in 1963 to protect the paintings.",
+  "connections": [
+   { "id": "chauvet", "rel": "related", "note": "Chauvet is older; Lascaux belongs to a later Magdalenian flowering of cave art in the same region of France.", "note_ro": "Chauvet este mai veche; Lascaux ține de o înflorire magdaleniană mai târzie a artei rupestre din aceeași regiune a Franței." },
+   { "id": "lion-man", "rel": "related", "note": "Both show Ice Age artists in Europe working with animals as the main subject of their images.", "note_ro": "Ambele arată artiști din epoca glaciară din Europa care lucrează cu animalele ca subiect principal al imaginilor." },
+   { "id": "sulawesi-cave-art", "rel": "related", "note": "Narrative animal scenes appear in Sulawesi tens of thousands of years before Lascaux.", "note_ro": "Scene narative cu animale apar în Sulawesi cu zeci de mii de ani înainte de Lascaux." }
+  ],
+  "sources": [
+   { "publisher": "UNESCO World Heritage Centre", "title": "Prehistoric Sites and Decorated Caves of the Vézère Valley", "url": "https://whc.unesco.org/en/list/85" },
+   { "publisher": "Wikipedia", "title": "Lascaux", "url": "https://en.wikipedia.org/wiki/Lascaux" }
+  ],
+  "art": "lascaux-bull",
+  "i18n": { "ro": {
+   "title": "Picturile rupestre de la Lascaux",
+   "short": "Lascaux",
+   "label": "c. 19.000–15.000 î.Hr.",
+   "summary": "Într-o peșteră de deasupra văii Vézère, pictorii acoperă pereții și tavanele cu peste 600 de figuri: cai, tauri, cerbi și o scenă celebră cu un bizon rănit în fața unui om cu cap de pasăre. Animalele sunt desenate cu umbre, suprapuneri și un simț al mișcării.",
+   "clue": "O peșteră pecetluită milenii întregi păstrează o sală cu tauri și cai pictați în ocru, cărbune și mangan.",
+   "significance": "Descoperită în 1940, Lascaux a devenit unul dintre cele mai cunoscute ansambluri de artă din paleoliticul superior. UNESCO o înscrie alături de peșterile decorate din valea Vézère. Peștera a fost închisă publicului în 1963 pentru a proteja picturile.",
+   "tags": ["artă rupestră", "paleolitic", "Dordogne"]
+  } }
+ },
+ {
+  "id": "archimedes-syracuse",
+  "title": "Archimedes works in Syracuse",
+  "short": "Archimedes",
+  "icon": "👑",
+  "date": { "year": -250 },
+  "label": "c. 287–212 BCE",
+  "domains": ["science"],
+  "places": ["IT"],
+  "scope": "global",
+  "topics": ["mathematics", "physics", "technology"],
+  "tags": ["Syracuse", "hydrostatics", "pi"],
+  "summary": "In the Greek city of Syracuse on Sicily, Archimedes studies levers, floating bodies and the geometry of spheres. He shows that a sphere has two-thirds the volume of the cylinder that encloses it, and that pi lies between 3 10/71 and 3 1/7.",
+  "clue": "A mathematician in a Sicilian port city works out why a ship floats and how large a sphere really is.",
+  "significance": "He founded hydrostatics with the principle that bears his name and pushed Greek geometry toward problems later solved by calculus. He was killed when Rome took Syracuse in 212 or 211 BCE.",
+  "connections": [
+   { "id": "euclid-elements", "rel": "caused_by", "note": "Archimedes worked in the tradition of rigorous proof that Euclid had set out in the Elements.", "note_ro": "Arhimede a lucrat în tradiția demonstrației riguroase pe care Euclid o expusese în Elemente." },
+   { "id": "library-alexandria", "rel": "related", "note": "He corresponded with scholars of Alexandria, including Eratosthenes and Conon of Samos.", "note_ro": "A corespondat cu învățați din Alexandria, între care Eratostene și Conon din Samos." },
+   { "id": "principia", "rel": "related", "note": "Newton later treated the same problems of motion, centres of gravity and mathematical proof.", "note_ro": "Newton a tratat mai târziu aceleași probleme ale mișcării, centrelor de greutate și demonstrației matematice." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Archimedes", "url": "https://www.britannica.com/biography/Archimedes" },
+   { "publisher": "Wikipedia", "title": "Archimedes", "url": "https://en.wikipedia.org/wiki/Archimedes" }
+  ],
+  "art": "buoyant-crown",
+  "i18n": { "ro": {
+   "title": "Arhimede lucrează la Siracuza",
+   "short": "Arhimede",
+   "label": "c. 287–212 î.Hr.",
+   "summary": "În cetatea greacă Siracuza din Sicilia, Arhimede studiază pârghiile, corpurile plutitoare și geometria sferelor. Arată că o sferă are două treimi din volumul cilindrului care o cuprinde și că pi se află între 3 10/71 și 3 1/7.",
+   "clue": "Un matematician dintr-un oraș-port sicilian află de ce plutește o corabie și cât de mare este cu adevărat o sferă.",
+   "significance": "A întemeiat hidrostatica prin principiul care îi poartă numele și a dus geometria greacă spre probleme rezolvate mai târziu de calculul infinitezimal. A fost ucis când Roma a cucerit Siracuza în 212 sau 211 î.Hr.",
+   "tags": ["Siracuza", "hidrostatică", "pi"]
+  } }
+ },
+ {
+  "id": "battle-of-cannae",
+  "title": "Hannibal destroys a Roman army at Cannae",
+  "short": "Cannae",
+  "icon": "🛡️",
+  "date": { "year": -216 },
+  "label": "August 216 BCE",
+  "domains": ["wars"],
+  "places": ["IT"],
+  "scope": "regional",
+  "topics": ["states"],
+  "tags": ["Hannibal", "Second Punic War", "Carthage"],
+  "summary": "Near the village of Cannae in south-eastern Italy, Hannibal's smaller Carthaginian army surrounds and destroys a much larger Roman force. Ancient writers give Roman losses of about 55,000 to 70,000.",
+  "clue": "A Carthaginian general lets his centre fall back until a Roman army is closed inside a ring.",
+  "significance": "Military historians still study Cannae as a classic double envelopment. Rome did not surrender; it returned to a strategy of avoiding pitched battle and eventually defeated Hannibal.",
+  "connections": [
+   { "id": "alexander", "rel": "related", "note": "A century earlier Alexander had shown how a smaller, better-handled army could break a larger one.", "note_ro": "Cu un secol mai devreme, Alexandru arătase cum o armată mai mică, dar mai bine condusă, poate zdrobi una mai mare." },
+   { "id": "spartacus", "rel": "related", "note": "Rome's later slave war also unfolded in Italy, under a republic that had survived Cannae.", "note_ro": "Războiul sclavilor de mai târziu s-a desfășurat tot în Italia, într-o republică care supraviețuise Cannaei." },
+   { "id": "augustus-principate", "rel": "related", "note": "The republic that endured Cannae later became the empire Augustus ruled.", "note_ro": "Republica care a rezistat la Cannae a devenit mai târziu imperiul condus de Augustus." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Battle of Cannae", "url": "https://www.britannica.com/event/Battle-of-Cannae" },
+   { "publisher": "Wikipedia", "title": "Battle of Cannae", "url": "https://en.wikipedia.org/wiki/Battle_of_Cannae" }
+  ],
+  "art": "cannae-ring",
+  "i18n": { "ro": {
+   "title": "Hannibal nimicește o armată romană la Cannae",
+   "short": "Cannae",
+   "label": "august 216 î.Hr.",
+   "summary": "Lângă satul Cannae din sud-estul Italiei, armata cartagineză mai mică a lui Hannibal încercuiește și distruge o oaste romană mult mai numeroasă. Autorii antici dau pierderi romane de circa 55.000–70.000.",
+   "clue": "Un general cartaginez își lasă centrul să se retragă până când o armată romană este închisă într-un inel.",
+   "significance": "Istoricii militari studiază și azi Cannae ca exemplu clasic de dublă învăluire. Roma nu s-a predat; a revenit la o strategie de evitare a bătăliilor deschise și l-a învins în cele din urmă pe Hannibal.",
+   "tags": ["Hannibal", "al doilea război punic", "Cartagina"]
+  } }
+ },
+ {
+  "id": "mahabharata",
+  "title": "The Mahabharata takes shape",
+  "short": "Mahabharata",
+  "icon": "🏹",
+  "date": { "year": -400 },
+  "end": { "year": 400 },
+  "label": "c. 400 BCE–400 CE",
+  "domains": ["languages", "philosophy"],
+  "places": ["IN"],
+  "scope": "continental",
+  "topics": ["writing", "religion", "culture"],
+  "tags": ["Sanskrit", "epic", "Bhagavad Gita"],
+  "summary": "Over several centuries, Indian poets gather a huge Sanskrit epic around a war between the Pandava and Kaurava cousins at Kurukshetra. The poem, traditionally ascribed to Vyasa, grows to nearly 100,000 couplets and includes the Bhagavad Gita.",
+  "clue": "Two royal families fight for a kingdom, and a god speaks to a hesitant archer before the battle.",
+  "significance": "With the Ramayana, it is one of the two great Sanskrit epics. It became a source of Hindu ideas of dharma and was retold across South and Southeast Asia, including in reliefs at Angkor.",
+  "connections": [
+   { "id": "rigveda", "rel": "caused_by", "note": "The epic grew in a culture already shaped by Vedic hymns, sacrifice and kingship.", "note_ro": "Epopeea a crescut într-o cultură deja modelată de imnurile vedice, de sacrificiu și de regalitate." },
+   { "id": "buddha", "rel": "related", "note": "The poem took shape in the same centuries when Buddhism and Jainism were spreading in India.", "note_ro": "Poemul a prins formă în aceleași secole în care budismul și jainismul se răspândeau în India." },
+   { "id": "angkor-wat", "rel": "related", "note": "Scenes from the Mahabharata were later carved on temples at Angkor.", "note_ro": "Scene din Mahabharata au fost sculptate mai târziu pe templele de la Angkor." },
+   { "id": "homer", "rel": "related", "note": "Like the Greek epics, it is a long poem of war, exile and the duties of heroes.", "note_ro": "Ca epopeile grecești, este un poem lung despre război, exil și datoriile eroilor." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Mahabharata", "url": "https://www.britannica.com/topic/Mahabharata" },
+   { "publisher": "Wikipedia", "title": "Mahabharata", "url": "https://en.wikipedia.org/wiki/Mahabharata" }
+  ],
+  "art": "kurukshetra-chariot",
+  "i18n": { "ro": {
+   "title": "Mahabharata prinde formă",
+   "short": "Mahabharata",
+   "label": "c. 400 î.Hr.–400 d.Hr.",
+   "summary": "De-a lungul mai multor secole, poeți indieni adună o uriașă epopee sanscrită în jurul unui război dintre verii Pandava și Kaurava la Kurukshetra. Poemul, atribuit în mod tradițional lui Vyasa, ajunge la aproape 100.000 de distihuri și include Bhagavad Gita.",
+   "clue": "Două familii regale se luptă pentru un regat, iar un zeu îi vorbește unui arcaș șovăielnic înainte de bătălie.",
+   "significance": "Alături de Ramayana, este una dintre cele două mari epopei sanscrite. A devenit o sursă a ideilor hinduse despre dharma și a fost repovestită în Asia de Sud și de Sud-Est, inclusiv în reliefurile de la Angkor.",
+   "tags": ["sanscrită", "epopee", "Bhagavad Gita"]
+  } }
+ },
+ {
+  "id": "aristotle-lyceum",
+  "title": "Aristotle founds the Lyceum",
+  "short": "Aristotle",
+  "icon": "📜",
+  "date": { "year": -335 },
+  "label": "335 BCE",
+  "domains": ["philosophy", "science"],
+  "places": ["GR"],
+  "scope": "global",
+  "topics": ["religion", "biology", "writing"],
+  "tags": ["Athens", "logic", "Lyceum"],
+  "summary": "After years of travel and a spell as tutor to the young Alexander, Aristotle returns to Athens and founds his own school, the Lyceum. There he lectures on logic, ethics, politics, physics and the study of animals.",
+  "clue": "A former pupil of Plato opens a school in Athens and sets out to classify both arguments and living things.",
+  "significance": "His logic, ethics and natural philosophy became the framework of later Islamic and Christian learning. Much of what survives is lecture notes, edited centuries afterward.",
+  "connections": [
+   { "id": "alexander", "rel": "related", "note": "Aristotle had tutored Alexander before returning to Athens to teach.", "note_ro": "Aristotel îl instruise pe Alexandru înainte de a se întoarce la Atena ca să predea." },
+   { "id": "library-alexandria", "rel": "related", "note": "Alexandrian scholars later collected and studied the works of Aristotle's school.", "note_ro": "Învățații din Alexandria au adunat și au studiat mai târziu lucrările școlii lui Aristotel." },
+   { "id": "house-of-wisdom", "rel": "led_to", "note": "Baghdad translators rendered Aristotle into Arabic, and Latin Europe later received him through that tradition.", "note_ro": "Traducătorii din Bagdad l-au trecut pe Aristotel în arabă, iar Europa latină l-a primit mai târziu prin acea tradiție." },
+   { "id": "euclid-elements", "rel": "related", "note": "Both built lasting systems of reasoning, one in philosophy and natural science, one in geometry.", "note_ro": "Amândoi au construit sisteme durabile de raționament, unul în filosofie și științele naturii, celălalt în geometrie." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Aristotle", "url": "https://www.britannica.com/biography/Aristotle" },
+   { "publisher": "Wikipedia", "title": "Aristotle", "url": "https://en.wikipedia.org/wiki/Aristotle" }
+  ],
+  "art": "lyceum-scroll",
+  "i18n": { "ro": {
+   "title": "Aristotel întemeiază Liceul",
+   "short": "Aristotel",
+   "label": "335 î.Hr.",
+   "summary": "După ani de călătorii și o perioadă ca dascăl al tânărului Alexandru, Aristotel se întoarce la Atena și își întemeiază propria școală, Liceul. Acolo predă logică, etică, politică, fizică și studiul animalelor.",
+   "clue": "Un fost elev al lui Platon deschide o școală la Atena și își propune să clasifice atât argumentele, cât și viețuitoarele.",
+   "significance": "Logica, etica și filosofia sa naturală au devenit cadrul învățăturii islamice și creștine de mai târziu. Mare parte din ce s-a păstrat sunt note de curs, editate secole mai târziu.",
+   "tags": ["Atena", "logică", "Liceu"]
+  } }
+ },
+ {
+  "id": "parthenon",
+  "title": "The Parthenon is built on the Acropolis",
+  "short": "Parthenon",
+  "icon": "🏛️",
+  "date": { "year": -447 },
+  "end": { "year": -432 },
+  "label": "447–432 BCE",
+  "domains": ["art", "philosophy"],
+  "places": ["GR"],
+  "scope": "global",
+  "topics": ["culture", "religion", "states"],
+  "tags": ["Athens", "Athena", "Doric"],
+  "summary": "Under Pericles, Athens builds a marble temple to Athena Parthenos on the Acropolis. Ictinus and Callicrates design it, and Phidias oversees the sculpture, including a gold-and-ivory statue dedicated in 438 BCE.",
+  "clue": "A city that has just beaten Persia crowns its sacred hill with a Doric temple of white marble.",
+  "significance": "It is widely treated as the high point of the Doric order. The building later served as a church, a mosque and a powder store, and was ruined by an explosion in 1687.",
+  "connections": [
+   { "id": "athenian-democracy", "rel": "related", "note": "The temple belonged to the democratic city whose assembly voted the building programme.", "note_ro": "Templul aparținea cetății democratice a cărei adunare a votat programul de construcții." },
+   { "id": "marathon", "rel": "related", "note": "The rebuilding of the Acropolis followed the Persian sack during the wars that began with Marathon.", "note_ro": "Reconstruirea Acropolei a urmat jefuirii persane din războaiele începute la Marathon." },
+   { "id": "hagia-sophia", "rel": "related", "note": "Both became world-famous sacred buildings that later changed religion and use.", "note_ro": "Ambele au devenit clădiri sacre de faimă mondială, care și-au schimbat mai târziu religia și folosirea." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Parthenon", "url": "https://www.britannica.com/topic/Parthenon" },
+   { "publisher": "Wikipedia", "title": "Parthenon", "url": "https://en.wikipedia.org/wiki/Parthenon" }
+  ],
+  "art": "parthenon-front",
+  "i18n": { "ro": {
+   "title": "Partenonul este construit pe Acropole",
+   "short": "Partenon",
+   "label": "447–432 î.Hr.",
+   "summary": "Sub Pericle, Atena ridică pe Acropole un templu de marmură pentru Atena Parthenos. Ictinos și Callicrates îl proiectează, iar Fidias supraveghează sculptura, inclusiv o statuie de aur și fildeș dedicată în 438 î.Hr.",
+   "clue": "O cetate care tocmai a învins Persia își încununează dealul sacru cu un templu doric de marmură albă.",
+   "significance": "Este tratat pe scară largă ca punctul culminant al ordinului doric. Clădirea a slujit mai târziu ca biserică, moschee și depozit de pulbere și a fost ruinată de o explozie în 1687.",
+   "tags": ["Atena", "Atena zeița", "doric"]
+  } }
+ },
+ {
+  "id": "nicaea",
+  "title": "The First Council of Nicaea",
+  "short": "Nicaea 325",
+  "icon": "✝️",
+  "date": { "year": 325 },
+  "label": "May–August 325 CE",
+  "domains": ["philosophy"],
+  "places": ["TR"],
+  "scope": "continental",
+  "topics": ["religion", "states"],
+  "tags": ["Christianity", "Constantine", "Arianism"],
+  "summary": "Emperor Constantine summons bishops to Nicaea to settle the dispute over Arius, who taught that the Son was created and not eternal. The council issues a creed declaring the Son of the same substance as the Father, and sets rules for church order and the date of Easter.",
+  "clue": "An emperor who has just legalised Christianity gathers bishops to decide whether the Son is eternal.",
+  "significance": "The Nicene formula became a foundation of mainstream Christian doctrine. The council also showed a Roman emperor acting as convener of a church-wide assembly.",
+  "connections": [
+   { "id": "edict-of-milan", "rel": "caused_by", "note": "Only after Christianity was legal could an emperor convene bishops from across the empire.", "note_ro": "Abia după legalizarea creștinismului un împărat a putut convoca episcopi din tot imperiul." },
+   { "id": "jesus-crucifixion", "rel": "related", "note": "The council argued over how to describe the Christ whose death Christians already commemorated.", "note_ro": "Sinodul a dezbătut cum să-l descrie pe Hristos, a cărui moarte creștinii o comemorau deja." },
+   { "id": "east-west-schism", "rel": "related", "note": "Later splits between Greek and Latin churches still argued from the creed first framed at Nicaea.", "note_ro": "Rupturile de mai târziu dintre bisericile greacă și latină au argumentat încă pe baza crezului formulat întâi la Niceea." },
+   { "id": "armenia-christianity", "rel": "related", "note": "Armenia had already adopted Christianity as a state religion before the council met.", "note_ro": "Armenia adoptase deja creștinismul ca religie de stat înainte ca sinodul să se întrunească." }
+  ],
+  "sources": [
+   { "publisher": "Wikipedia", "title": "First Council of Nicaea", "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea" },
+   { "publisher": "Catholic Encyclopedia (New Advent)", "title": "The First Council of Nicaea", "url": "https://www.newadvent.org/cathen/11044a.htm" }
+  ],
+  "art": "nicaea-cross",
+  "i18n": { "ro": {
+   "title": "Primul Sinod de la Niceea",
+   "short": "Niceea 325",
+   "label": "mai–august 325 d.Hr.",
+   "summary": "Împăratul Constantin convoacă episcopii la Niceea ca să încheie disputa despre Arie, care învăța că Fiul a fost creat și nu este veșnic. Sinodul dă un crez care declară că Fiul este de aceeași ființă cu Tatăl și stabilește reguli pentru rânduiala bisericii și data Paștelui.",
+   "clue": "Un împărat care tocmai a legalizat creștinismul adună episcopii ca să hotărască dacă Fiul este veșnic.",
+   "significance": "Formula de la Niceea a devenit o temelie a doctrinei creștine majoritare. Sinodul a arătat și un împărat roman care convoacă o adunare a întregii Biserici.",
+   "tags": ["creștinism", "Constantin", "arianism"]
+  } }
+ },
+ {
+  "id": "ibn-al-haytham",
+  "title": "Ibn al-Haytham writes the Book of Optics",
+  "short": "Ibn al-Haytham",
+  "icon": "👁️",
+  "date": { "year": 1021 },
+  "label": "c. 1011–1021",
+  "domains": ["science"],
+  "places": ["IQ", "EG"],
+  "scope": "global",
+  "topics": ["physics", "discovery", "astronomy"],
+  "tags": ["optics", "vision", "experiment"],
+  "summary": "Working in Cairo after leaving Basra, Ibn al-Haytham completes Kitāb al-Manāẓir, the Book of Optics. He argues that vision happens when light from objects enters the eye, and he studies reflection and refraction by experiment and geometry.",
+  "clue": "A scholar in Cairo shows that we see because light comes into the eye, not because the eye sends rays out.",
+  "significance": "His book overturned older emission theories of vision and influenced later writers including Roger Bacon and Kepler. It joined mathematical proof with controlled observation.",
+  "connections": [
+   { "id": "house-of-wisdom", "rel": "related", "note": "He inherited the translation and mathematical culture that Baghdad's scholars had built.", "note_ro": "A moștenit cultura traducerii și a matematicii pe care o construiseră învățații din Bagdad." },
+   { "id": "canon-of-medicine", "rel": "related", "note": "Ibn Sina's medical encyclopaedia and Ibn al-Haytham's optics belong to the same age of Arabic science.", "note_ro": "Enciclopedia medicală a lui Ibn Sina și optica lui Ibn al-Haytham țin de aceeași epocă a științei arabe." },
+   { "id": "galileo", "rel": "related", "note": "Kepler, who prepared the way for telescopic astronomy, drew on the optical tradition Ibn al-Haytham shaped.", "note_ro": "Kepler, care a pregătit drumul astronomiei cu telescopul, s-a sprijinit pe tradiția optică modelată de Ibn al-Haytham." },
+   { "id": "euclid-elements", "rel": "related", "note": "He used Euclidean geometry to analyse reflection, refraction and the camera obscura.", "note_ro": "A folosit geometria euclidiană ca să analizeze reflexia, refracția și camera obscură." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Ibn al-Haytham", "url": "https://www.britannica.com/biography/Ibn-al-Haytham" },
+   { "publisher": "Wikipedia", "title": "Ibn al-Haytham", "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham" }
+  ],
+  "art": "optics-eye",
+  "i18n": { "ro": {
+   "title": "Ibn al-Haytham scrie Cartea opticii",
+   "short": "Ibn al-Haytham",
+   "label": "c. 1011–1021",
+   "summary": "Lucrând la Cairo după ce a părăsit Basra, Ibn al-Haytham termină Kitāb al-Manāẓir, Cartea opticii. Susține că vederea se produce când lumina de la obiecte intră în ochi și studiază reflexia și refracția prin experiment și geometrie.",
+   "clue": "Un învățat din Cairo arată că vedem pentru că lumina intră în ochi, nu pentru că ochiul trimite raze în afară.",
+   "significance": "Cartea sa a răsturnat vechile teorii ale vederii prin emisie și i-a influențat pe autori de mai târziu, între care Roger Bacon și Kepler. A unit demonstrația matematică de observația controlată.",
+   "tags": ["optică", "vedere", "experiment"]
+  } }
+ },
+ {
+  "id": "magnetic-compass",
+  "title": "Chinese mariners steer by the magnetic needle",
+  "short": "Magnetic compass",
+  "icon": "🧭",
+  "date": { "year": 1117 },
+  "label": "c. 1111–1117",
+  "domains": ["science", "geography"],
+  "places": ["CN"],
+  "scope": "global",
+  "topics": ["technology", "exploration", "physics"],
+  "tags": ["navigation", "Song dynasty", "lodestone"],
+  "summary": "Song writers describe a magnetised needle used at sea. Zhu Yu's Pingzhou table talks, written about 1111–1117, say that pilots look to the south-pointing needle in dark weather, after steering by stars at night and by the sun in daytime.",
+  "clue": "When clouds hide the sky, a ship's pilot watches a needle that settles pointing south.",
+  "significance": "The mariner's compass let ships hold a course out of sight of land. Chinese use is recorded around 1100; European and Islamic notices follow in the later 12th and 13th centuries.",
+  "connections": [
+   { "id": "zheng-he", "rel": "led_to", "note": "Ming treasure fleets later crossed the Indian Ocean with compasses among their navigational tools.", "note_ro": "Flotele de comori ale dinastiei Ming au traversat mai târziu Oceanul Indian având busole printre instrumentele de navigație." },
+   { "id": "vasco-da-gama", "rel": "related", "note": "Portuguese pilots on the Cape route also depended on the magnetic compass to hold a course at sea.", "note_ro": "Și piloții portughezi de pe ruta Capului s-au bazat pe busola magnetică pentru a ține drumul pe mare." },
+   { "id": "cai-lun-paper", "rel": "related", "note": "Paper and the compass were among the Song technologies that later spread far beyond China.", "note_ro": "Hârtia și busola s-au numărat printre tehnologiile dinastiei Song care s-au răspândit mai târziu mult dincolo de China." },
+   { "id": "faraday", "rel": "related", "note": "Faraday later explained the magnetism that makes a compass needle turn.", "note_ro": "Faraday a explicat mai târziu magnetismul care face acul busolei să se rotească." }
+  ],
+  "sources": [
+   { "publisher": "Wikipedia", "title": "History of the compass", "url": "https://en.wikipedia.org/wiki/History_of_the_compass" },
+   { "publisher": "Britannica Kids", "title": "Navigation: the magnetic compass", "url": "https://kids.britannica.com/scholars/article/navigation/108753" }
+  ],
+  "art": "south-needle",
+  "lenses": ["silk"],
+  "i18n": { "ro": {
+   "title": "Navigatorii chinezi se orientează după acul magnetic",
+   "short": "Busola magnetică",
+   "label": "c. 1111–1117",
+   "summary": "Scriitori din epoca Song descriu un ac magnetizat folosit pe mare. Însemnările de la Pingzhou ale lui Zhu Yu, scrise pe la 1111–1117, spun că piloții privesc acul care arată sudul pe vreme întunecată, după ce noaptea se ghidează după stele, iar ziua după soare.",
+   "clue": "Când norii ascund cerul, pilotul unei corăbii urmărește un ac care se oprește arătând spre sud.",
+   "significance": "Busola de marină a permis corăbiilor să țină un drum fără să vadă țărmul. Folosirea chineză este consemnată pe la 1100; mențiunile europene și islamice urmează la sfârșitul secolului al XII-lea și în secolul al XIII-lea.",
+   "tags": ["navigație", "dinastia Song", "magnetit"]
+  } }
+ },
+ {
+  "id": "forbidden-city",
+  "title": "The Forbidden City is completed in Beijing",
+  "short": "Forbidden City",
+  "icon": "🏯",
+  "date": { "year": 1420 },
+  "label": "1406–1420",
+  "domains": ["art", "wars"],
+  "places": ["CN"],
+  "scope": "national",
+  "topics": ["culture", "states"],
+  "tags": ["Ming dynasty", "Beijing", "palace"],
+  "summary": "The Yongle emperor moves the Ming capital to Beijing and builds a vast palace city on a north–south axis. UNESCO records construction from 1406 to 1420; the complex remained the seat of imperial power until 1911.",
+  "clue": "A new capital rises around a walled palace that ordinary people may not enter.",
+  "significance": "It is the largest surviving palace complex of imperial China and a model of hierarchical timber architecture. It is now the Palace Museum.",
+  "connections": [
+   { "id": "zheng-he", "rel": "related", "note": "The same Yongle reign that built the palace also launched Zheng He's ocean voyages.", "note_ro": "Aceeași domnie Yongle care a construit palatul a lansat și călătoriile oceanice ale lui Zheng He." },
+   { "id": "qin-unification", "rel": "related", "note": "The palace continued a long Chinese tradition of a single imperial centre ruling a unified realm.", "note_ro": "Palatul a continuat o lungă tradiție chineză a unui singur centru imperial care conduce un ținut unificat." },
+   { "id": "taj-mahal", "rel": "related", "note": "Both are imperial monuments of early modern Asia, one a palace city, one a tomb.", "note_ro": "Ambele sunt monumente imperiale ale Asiei premoderne, unul un oraș-palat, celălalt un mormânt." }
+  ],
+  "sources": [
+   { "publisher": "UNESCO World Heritage Centre", "title": "Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang", "url": "https://whc.unesco.org/en/list/439" },
+   { "publisher": "Wikipedia", "title": "Forbidden City", "url": "https://en.wikipedia.org/wiki/Forbidden_City" }
+  ],
+  "art": "forbidden-gate",
+  "i18n": { "ro": {
+   "title": "Orașul Interzis este terminat la Beijing",
+   "short": "Orașul Interzis",
+   "label": "1406–1420",
+   "summary": "Împăratul Yongle mută capitala Ming la Beijing și construiește un vast oraș-palat pe o axă nord–sud. UNESCO consemnează construcția între 1406 și 1420; complexul a rămas sediul puterii imperiale până în 1911.",
+   "clue": "O capitală nouă se ridică în jurul unui palat împrejmuit, în care oamenii de rând nu pot intra.",
+   "significance": "Este cel mai mare complex palatin păstrat al Chinei imperiale și un model de arhitectură ierarhică din lemn. Astăzi este Muzeul Palatului.",
+   "tags": ["dinastia Ming", "Beijing", "palat"]
+  } }
+ },
+ {
+  "id": "journey-to-the-west",
+  "title": "Journey to the West is printed",
+  "short": "Journey to the West",
+  "icon": "🐒",
+  "date": { "year": 1592 },
+  "label": "1592 (earliest surviving print)",
+  "domains": ["languages"],
+  "places": ["CN"],
+  "scope": "continental",
+  "topics": ["writing", "culture", "religion"],
+  "tags": ["Wu Cheng'en", "Xuanzang", "Ming novel"],
+  "summary": "A hundred-chapter novel retells the Tang monk Xuanzang's pilgrimage to India as a comic quest, with the Monkey King, Pigsy and Sandy as his companions. The earliest surviving printed edition appeared in Nanjing in 1592; authorship is traditionally given to Wu Cheng'en.",
+  "clue": "A monk travels west for scriptures, guarded by a magical monkey born from a stone.",
+  "significance": "It became one of the most popular works of Chinese fiction and carried Xuanzang's historical journey into folklore across East Asia.",
+  "connections": [
+   { "id": "xuanzang", "rel": "caused_by", "note": "The novel embroidered the real seventh-century pilgrimage of the monk Xuanzang.", "note_ro": "Romanul a brodat pe pelerinajul real din secolul al VII-lea al călugărului Xuanzang." },
+   { "id": "diamond-sutra", "rel": "related", "note": "Both belong to the Chinese Buddhist world of scriptures, printing and pilgrimage.", "note_ro": "Ambele țin de lumea budistă chineză a scripturilor, tiparului și pelerinajului." },
+   { "id": "don-quixote", "rel": "related", "note": "Two comic masterpieces of the same era turn a journey into satire and adventure.", "note_ro": "Două capodopere comice din aceeași epocă transformă o călătorie în satiră și aventură." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Journey to the West", "url": "https://www.britannica.com/topic/Journey-to-the-West" },
+   { "publisher": "Wikipedia", "title": "Journey to the West", "url": "https://en.wikipedia.org/wiki/Journey_to_the_West" }
+  ],
+  "art": "monkey-staff",
+  "i18n": { "ro": {
+   "title": "Călătorie spre Vest este tipărită",
+   "short": "Călătorie spre Vest",
+   "label": "1592 (cea mai veche tipăritură păstrată)",
+   "summary": "Un roman în o sută de capitole repovestește pelerinajul călugărului Xuanzang din epoca Tang spre India ca pe o căutare comică, cu Regele Maimuță, Zhu Bajie și Sha Wujing drept însoțitori. Cea mai veche ediție tipărită păstrată a apărut la Nanjing în 1592; paternitatea îi este atribuită în mod tradițional lui Wu Cheng'en.",
+   "clue": "Un călugăr călătorește spre vest după scripturi, păzit de o maimuță magică născută dintr-o piatră.",
+   "significance": "A devenit una dintre cele mai populare opere ale ficțiunii chineze și a dus călătoria istorică a lui Xuanzang în folclorul Asiei de Est.",
+   "tags": ["Wu Cheng'en", "Xuanzang", "roman Ming"]
+  } }
+ },
+ {
+  "id": "mona-lisa",
+  "title": "Leonardo begins the Mona Lisa",
+  "short": "Mona Lisa",
+  "icon": "🖼️",
+  "date": { "year": 1503 },
+  "label": "c. 1503–1519",
+  "domains": ["art"],
+  "places": ["IT", "FR"],
+  "scope": "global",
+  "topics": ["culture"],
+  "tags": ["Leonardo", "portrait", "Louvre"],
+  "summary": "In Florence, Leonardo da Vinci begins a half-length portrait of a seated woman, traditionally identified as Lisa Gherardini. He works on the poplar panel for years, using thin oil glazes and soft transitions of light called sfumato.",
+  "clue": "A painter in Florence starts a portrait whose faint smile is still argued over five centuries later.",
+  "significance": "The three-quarter pose and the union of sitter and landscape set a model for later portraiture. The painting has hung in the Louvre since the early 19th century.",
+  "connections": [
+   { "id": "sistine-chapel", "rel": "related", "note": "Leonardo and Michelangelo worked in the same years of the Italian High Renaissance.", "note_ro": "Leonardo și Michelangelo au lucrat în aceiași ani ai Renașterii italiene depline." },
+   { "id": "gutenberg", "rel": "related", "note": "Print spread images and texts; Leonardo's fame later grew through copies, theft and mass tourism.", "note_ro": "Tiparul a răspândit imagini și texte; faima lui Leonardo a crescut mai târziu prin copii, furt și turism de masă." },
+   { "id": "french-revolution", "rel": "related", "note": "The royal collection that held the portrait became national property in the Revolution and later entered the Louvre.", "note_ro": "Colecția regală care păstra portretul a devenit proprietate națională în timpul Revoluției și a intrat apoi la Luvru." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Mona Lisa", "url": "https://www.britannica.com/topic/Mona-Lisa-painting" },
+   { "publisher": "Wikipedia", "title": "Mona Lisa", "url": "https://en.wikipedia.org/wiki/Mona_Lisa" }
+  ],
+  "art": "mona-smile",
+  "i18n": { "ro": {
+   "title": "Leonardo începe Mona Lisa",
+   "short": "Mona Lisa",
+   "label": "c. 1503–1519",
+   "summary": "La Florența, Leonardo da Vinci începe portretul până la brâu al unei femei așezate, identificată în mod tradițional cu Lisa Gherardini. Lucrează ani la rând pe panoul de plop, folosind glasiuri subțiri de ulei și treceri moi de lumină numite sfumato.",
+   "clue": "Un pictor din Florența începe un portret al cărui zâmbet abia schițat este încă discutat după cinci secole.",
+   "significance": "Poza de trei sferturi și unirea modelului cu peisajul au devenit un model pentru portretistica de mai târziu. Tabloul se află la Luvru de la începutul secolului al XIX-lea.",
+   "tags": ["Leonardo", "portret", "Luvru"]
+  } }
+ },
+ {
+  "id": "king-james-bible",
+  "title": "The King James Bible is published",
+  "short": "King James Bible",
+  "icon": "📖",
+  "date": { "year": 1611 },
+  "label": "1611",
+  "domains": ["languages", "philosophy"],
+  "places": ["GB"],
+  "scope": "global",
+  "topics": ["writing", "religion"],
+  "tags": ["Bible", "English", "James I"],
+  "summary": "Scholars commissioned by King James I publish a new English Bible. About 47 translators, working in companies at Westminster, Oxford and Cambridge, produce a version that becomes the standard English Bible from the mid-17th to the early 20th century.",
+  "clue": "A king orders a new English Bible, and its phrasing enters everyday speech for centuries.",
+  "significance": "It shaped English literary style and Protestant worship. Later translations revised it, but many churches still use it.",
+  "connections": [
+   { "id": "reformation", "rel": "caused_by", "note": "The demand for an English Bible grew from the Reformation argument that scripture should be widely readable.", "note_ro": "Cererea pentru o Biblie engleză a crescut din argumentul Reformei că Scriptura trebuie să poată fi citită pe scară largă." },
+   { "id": "gutenberg", "rel": "caused_by", "note": "Print made a large authorised Bible cheap enough to place in churches across the kingdom.", "note_ro": "Tiparul a făcut o Biblie mare, autorizată, destul de ieftină încât să fie așezată în bisericile din tot regatul." },
+   { "id": "shakespeare", "rel": "related", "note": "The First Folio and the King James Bible appeared within a dozen years and both shaped modern English.", "note_ro": "Primul Folio și Biblia regelui Iacob au apărut la mai puțin de doisprezece ani distanță și au modelat amândouă engleza modernă." },
+   { "id": "jesus-crucifixion", "rel": "related", "note": "The New Testament of this Bible retells the life and death of Jesus in English.", "note_ro": "Noul Testament al acestei Biblii repovestește în engleză viața și moartea lui Iisus." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "King James Version", "url": "https://www.britannica.com/topic/King-James-Version" },
+   { "publisher": "Wikipedia", "title": "King James Version", "url": "https://en.wikipedia.org/wiki/King_James_Version" }
+  ],
+  "art": "kjv-bible",
+  "i18n": { "ro": {
+   "title": "Este publicată Biblia regelui Iacob",
+   "short": "Biblia regelui Iacob",
+   "label": "1611",
+   "summary": "Cărturari însărcinați de regele Iacob I publică o nouă Biblie engleză. Circa 47 de traducători, lucrând în comisii la Westminster, Oxford și Cambridge, realizează o versiune care devine Biblia engleză standard de la mijlocul secolului al XVII-lea până la începutul secolului al XX-lea.",
+   "clue": "Un rege poruncește o nouă Biblie engleză, iar formulările ei intră în vorbirea de zi cu zi timp de secole.",
+   "significance": "A modelat stilul literar englez și cultul protestant. Traduceri ulterioare au revizuit-o, dar multe biserici o folosesc încă.",
+   "tags": ["Biblie", "engleză", "Iacob I"]
+  } }
+ },
+ {
+  "id": "kepler-laws",
+  "title": "Kepler publishes the first two laws of planetary motion",
+  "short": "Kepler's laws",
+  "icon": "🪐",
+  "date": { "year": 1609 },
+  "label": "1609 (Astronomia nova)",
+  "domains": ["science"],
+  "places": ["DE", "CZ"],
+  "scope": "global",
+  "topics": ["astronomy", "mathematics", "discovery"],
+  "tags": ["ellipse", "Mars", "Copernicus"],
+  "summary": "Using Tycho Brahe's observations, Johannes Kepler shows that Mars moves in an ellipse with the Sun at one focus, and that a line from the Sun to the planet sweeps equal areas in equal times. He publishes the results in Astronomia nova.",
+  "clue": "A mathematician finds that planets do not travel in perfect circles, but in stretched ovals.",
+  "significance": "The laws replaced circular orbits with ellipses and gave Newton the pattern his gravity later explained. Kepler stated the third law in 1619.",
+  "connections": [
+   { "id": "copernicus", "rel": "caused_by", "note": "Kepler accepted Copernicus's Sun-centred system and then corrected its circular orbits.", "note_ro": "Kepler a acceptat sistemul heliocentric al lui Copernic și apoi i-a corectat orbitele circulare." },
+   { "id": "galileo", "rel": "related", "note": "In the same year Galileo turned a telescope to the sky, while Kepler published the elliptical orbit of Mars.", "note_ro": "În același an, Galilei a îndreptat un telescop spre cer, iar Kepler a publicat orbita eliptică a lui Marte." },
+   { "id": "principia", "rel": "led_to", "note": "Newton derived Kepler's laws from universal gravitation.", "note_ro": "Newton a dedus legile lui Kepler din gravitația universală." },
+   { "id": "ibn-al-haytham", "rel": "related", "note": "Kepler also wrote on optics, building on the tradition of Ibn al-Haytham.", "note_ro": "Kepler a scris și despre optică, continuând tradiția lui Ibn al-Haytham." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Johannes Kepler", "url": "https://www.britannica.com/biography/Johannes-Kepler" },
+   { "publisher": "Wikipedia", "title": "Johannes Kepler", "url": "https://en.wikipedia.org/wiki/Johannes_Kepler" }
+  ],
+  "art": "kepler-ellipse",
+  "i18n": { "ro": {
+   "title": "Kepler publică primele două legi ale mișcării planetelor",
+   "short": "Legile lui Kepler",
+   "label": "1609 (Astronomia nova)",
+   "summary": "Folosind observațiile lui Tycho Brahe, Johannes Kepler arată că Marte se mișcă pe o elipsă cu Soarele într-un focar și că linia de la Soare la planetă mătură arii egale în timpuri egale. Publică rezultatele în Astronomia nova.",
+   "clue": "Un matematician află că planetele nu călătoresc pe cercuri perfecte, ci pe ovaluri alungite.",
+   "significance": "Legile au înlocuit orbitele circulare cu elipse și i-au dat lui Newton tiparul pe care gravitația sa l-a explicat mai târziu. Kepler a enunțat a treia lege în 1619.",
+   "tags": ["elipsă", "Marte", "Copernic"]
+  } }
+ },
+ {
+  "id": "locke-treatises",
+  "title": "Locke publishes Two Treatises of Government",
+  "short": "Locke's Treatises",
+  "icon": "⚖️",
+  "date": { "year": 1689 },
+  "label": "1689",
+  "domains": ["philosophy"],
+  "places": ["GB"],
+  "scope": "global",
+  "topics": ["rights", "states", "writing"],
+  "tags": ["social contract", "natural rights", "Glorious Revolution"],
+  "summary": "John Locke publishes Two Treatises of Government. He rejects the divine right of kings and argues that people leave a state of nature by consent, creating a government bound to protect life, liberty and property.",
+  "clue": "A philosopher says rulers hold power on trust, and that a people may resist a government that breaks that trust.",
+  "significance": "The book justified the Glorious Revolution and later informed the American Declaration of Independence and French revolutionary claims of rights.",
+  "connections": [
+   { "id": "magna-carta", "rel": "related", "note": "Both limited royal power by law, though Locke grounded that limit in consent and natural rights.", "note_ro": "Ambele au limitat puterea regală prin lege, deși Locke a întemeiat acea limită pe consimțământ și drepturi naturale." },
+   { "id": "us-declaration", "rel": "led_to", "note": "Jefferson's Declaration echoed Locke's language of natural rights and the right to resist tyranny.", "note_ro": "Declarația lui Jefferson a reluat limbajul lui Locke despre drepturile naturale și dreptul de a rezista tiraniei." },
+   { "id": "french-revolution", "rel": "related", "note": "French revolutionaries also drew on the idea that government rests on the rights of citizens.", "note_ro": "Și revoluționarii francezi s-au sprijinit pe ideea că guvernarea se întemeiază pe drepturile cetățenilor." },
+   { "id": "encyclopedie", "rel": "related", "note": "Enlightenment writers treated Locke as a founder of liberal political thought.", "note_ro": "Scriitorii iluminismului l-au tratat pe Locke ca pe un întemeietor al gândirii politice liberale." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Two Treatises of Government", "url": "https://www.britannica.com/topic/Two-Treatises-of-Government" },
+   { "publisher": "Wikipedia", "title": "Two Treatises of Government", "url": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government" }
+  ],
+  "art": "locke-contract",
+  "i18n": { "ro": {
+   "title": "Locke publică Două tratate despre guvernare",
+   "short": "Tratatele lui Locke",
+   "label": "1689",
+   "summary": "John Locke publică Două tratate despre guvernare. Respinge dreptul divin al regilor și susține că oamenii ies din starea naturală prin consimțământ, creând o guvernare obligată să apere viața, libertatea și proprietatea.",
+   "clue": "Un filosof spune că guvernanții dețin puterea în încredere și că un popor se poate împotrivi unei guvernări care încalcă acea încredere.",
+   "significance": "Cartea a justificat Revoluția Glorioasă și a influențat mai târziu Declarația de independență americană și revendicările revoluționare franceze privind drepturile.",
+   "tags": ["contract social", "drepturi naturale", "Revoluția Glorioasă"]
+  } }
+ },
+ {
+  "id": "kant-critique",
+  "title": "Kant publishes the Critique of Pure Reason",
+  "short": "Kant",
+  "icon": "🧠",
+  "date": { "year": 1781 },
+  "label": "1781",
+  "domains": ["philosophy"],
+  "places": ["DE"],
+  "scope": "global",
+  "topics": ["writing", "discovery"],
+  "tags": ["Enlightenment", "Königsberg", "epistemology"],
+  "summary": "Immanuel Kant publishes the Critique of Pure Reason in Königsberg. He argues that the mind supplies forms such as space, time and causality, so that knowledge joins experience with the structures of understanding.",
+  "clue": "A professor who rarely leaves his home town asks what the human mind itself contributes to every experience.",
+  "significance": "The book tried to reconcile rationalism and empiricism and reshaped later European philosophy. Kant followed it with the Critique of Practical Reason in 1788.",
+  "connections": [
+   { "id": "principia", "rel": "related", "note": "Kant took Newtonian science as a model of secure knowledge and asked how such knowledge is possible.", "note_ro": "Kant a luat știința newtoniană ca model de cunoaștere sigură și s-a întrebat cum este posibilă o asemenea cunoaștere." },
+   { "id": "encyclopedie", "rel": "related", "note": "Both belong to the Enlightenment project of testing inherited claims by reason.", "note_ro": "Ambele țin de proiectul iluminist de a pune la încercarea rațiunii afirmațiile moștenite." },
+   { "id": "french-revolution", "rel": "related", "note": "Kant welcomed the Revolution's claim that a people may give itself a constitution, while rejecting revolutionary violence.", "note_ro": "Kant a salutat pretenția Revoluției că un popor își poate da singur o constituție, respingând însă violența revoluționară." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Immanuel Kant", "url": "https://www.britannica.com/biography/Immanuel-Kant" },
+   { "publisher": "Stanford Encyclopedia of Philosophy", "title": "Immanuel Kant", "url": "https://plato.stanford.edu/entries/kant/" }
+  ],
+  "art": "kant-critique",
+  "i18n": { "ro": {
+   "title": "Kant publică Critica rațiunii pure",
+   "short": "Kant",
+   "label": "1781",
+   "summary": "Immanuel Kant publică Critica rațiunii pure la Königsberg. Susține că mintea furnizează forme precum spațiul, timpul și cauzalitatea, astfel încât cunoașterea unește experiența cu structurile intelectului.",
+   "clue": "Un profesor care rareori își părăsește orașul natal se întreabă ce aduce mintea omenească însăși în fiecare experiență.",
+   "significance": "Cartea a încercat să împace raționalismul și empirismul și a remodelat filosofia europeană de mai târziu. Kant a urmat-o cu Critica rațiunii practice în 1788.",
+   "tags": ["Iluminism", "Königsberg", "teoria cunoașterii"]
+  } }
+ },
+ {
+  "id": "little-ice-age",
+  "title": "The Little Ice Age cools the North Atlantic world",
+  "short": "Little Ice Age",
+  "icon": "❄️",
+  "date": { "year": 1300 },
+  "end": { "year": 1850 },
+  "label": "c. 1300–1850",
+  "domains": ["geography"],
+  "places": ["europe", "global"],
+  "scope": "planetary",
+  "topics": ["earth", "farming"],
+  "tags": ["climate", "glaciers", "famine"],
+  "summary": "From the early 14th century to the mid-19th, mountain glaciers advance in the Alps, New Zealand, Alaska and the southern Andes. Northern Hemisphere averages fall by about 0.6 °C, with cold winters, failed harvests and longer sea ice around Iceland and Greenland.",
+  "clue": "For centuries, alpine glaciers push into farms and villages, and northern harbours freeze for longer each year.",
+  "significance": "It was not a true ice age, but a cooler, more variable climate that stressed farming societies. Causes likely include volcanic eruptions, solar minima and shifts in Atlantic circulation.",
+  "connections": [
+   { "id": "black-death", "rel": "related", "note": "Cooler, wetter decades and harvest failures formed the backdrop to the 14th-century plague.", "note_ro": "Deceniile mai reci și mai umede și recoltele compromise au format fundalul ciumei din secolul al XIV-lea." },
+   { "id": "tambora", "rel": "related", "note": "Tambora's 1815 eruption deepened the cold near the end of the Little Ice Age.", "note_ro": "Erupția Tamborei din 1815 a adâncit frigul spre sfârșitul Micii Epoci Glaciare." },
+   { "id": "norse-vinland", "rel": "related", "note": "Worsening North Atlantic ice later cut Greenland's Norse colonies off from Europe.", "note_ro": "Gheața tot mai grea din Atlanticul de Nord a tăiat mai târziu coloniile nordice din Groenlanda de Europa." },
+   { "id": "keeling-curve", "rel": "related", "note": "Modern warming followed the end of this cooler interval and is tracked by rising CO₂.", "note_ro": "Încălzirea modernă a urmat sfârșitului acestui interval mai rece și este urmărită prin creșterea CO₂." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Little Ice Age", "url": "https://www.britannica.com/science/Little-Ice-Age" },
+   { "publisher": "Wikipedia", "title": "Little Ice Age", "url": "https://en.wikipedia.org/wiki/Little_Ice_Age" }
+  ],
+  "art": "little-ice",
+  "i18n": { "ro": {
+   "title": "Mica Epocă Glaciară răcește lumea Atlanticului de Nord",
+   "short": "Mica Epocă Glaciară",
+   "label": "c. 1300–1850",
+   "summary": "De la începutul secolului al XIV-lea până la mijlocul secolului al XIX-lea, ghețarii montani înaintează în Alpi, Noua Zeelandă, Alaska și Anzii sudici. Mediile emisferei nordice scad cu circa 0,6 °C, cu ierni reci, recolte compromise și gheață marină mai îndelungată în jurul Islandei și Groenlandei.",
+   "clue": "Timp de secole, ghețarii alpini împing în ferme și sate, iar porturile nordice îngheață tot mai mult în fiecare an.",
+   "significance": "Nu a fost o eră glaciară propriu-zisă, ci o climă mai rece și mai variabilă, care a pus la încercare societățile agricole. Cauzele includ probabil erupții vulcanice, minime solare și schimbări ale circulației atlantice.",
+   "tags": ["climă", "ghețari", "foamete"]
+  } }
+ },
+ {
+  "id": "lewis-clark",
+  "title": "Lewis and Clark cross the continent",
+  "short": "Lewis and Clark",
+  "icon": "🛶",
+  "date": { "year": 1804 },
+  "end": { "year": 1806 },
+  "label": "1804–1806",
+  "domains": ["geography", "science"],
+  "places": ["US"],
+  "scope": "continental",
+  "topics": ["exploration", "biology", "states"],
+  "tags": ["Louisiana Purchase", "Missouri", "Sacagawea"],
+  "summary": "Meriwether Lewis and William Clark lead the Corps of Discovery up the Missouri, across the Rockies and down the Columbia to the Pacific, then back to St. Louis. Jefferson had sent them to map the Louisiana Purchase and seek a water route west.",
+  "clue": "A small American party poles up the Missouri, crosses snowy mountains and reaches the Pacific.",
+  "significance": "They mapped a route across the continent, described plants, animals and Native nations, and strengthened US claims in the Pacific Northwest. Sacagawea joined as interpreter.",
+  "connections": [
+   { "id": "us-declaration", "rel": "caused_by", "note": "The young republic that declared independence in 1776 later bought Louisiana and sent the expedition.", "note_ro": "Tânăra republică ce și-a declarat independența în 1776 a cumpărat mai târziu Louisiana și a trimis expediția." },
+   { "id": "cook-endeavour", "rel": "related", "note": "Like Cook, the captains were ordered to chart coasts, peoples and natural history.", "note_ro": "Ca și Cook, căpitanii au primit ordin să cartografieze coaste, popoare și istorie naturală." },
+   { "id": "haitian-revolution", "rel": "related", "note": "Napoleon sold Louisiana after the Haitian Revolution wrecked his American plans, opening the land the expedition explored.", "note_ro": "Napoleon a vândut Louisiana după ce Revoluția Haitiană i-a ruinat planurile americane, deschizând ținutul pe care l-a explorat expediția." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Lewis and Clark Expedition", "url": "https://www.britannica.com/event/Lewis-and-Clark-Expedition" },
+   { "publisher": "Wikipedia", "title": "Lewis and Clark Expedition", "url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition" }
+  ],
+  "art": "corps-canoe",
+  "i18n": { "ro": {
+   "title": "Lewis și Clark traversează continentul",
+   "short": "Lewis și Clark",
+   "label": "1804–1806",
+   "summary": "Meriwether Lewis și William Clark conduc Corpul Descoperirii pe Missouri, peste Munții Stâncoși și pe Columbia până la Pacific, apoi înapoi la St. Louis. Jefferson îi trimisese să cartografieze Achiziția Louisianei și să caute o cale pe apă spre vest.",
+   "clue": "Un mic grup american urcă pe Missouri, trece munți înzăpeziți și ajunge la Pacific.",
+   "significance": "Au cartografiat o rută peste continent, au descris plante, animale și națiuni indigene și au întărit pretențiile SUA în nord-vestul Pacificului. Sacagawea li s-a alăturat ca interpretă.",
+   "tags": ["Achiziția Louisianei", "Missouri", "Sacagawea"]
+  } }
+ },
+ {
+  "id": "waterloo",
+  "title": "Napoleon is defeated at Waterloo",
+  "short": "Waterloo",
+  "icon": "🎖️",
+  "date": { "year": 1815 },
+  "label": "18 June 1815",
+  "domains": ["wars"],
+  "places": ["BE", "FR", "GB"],
+  "scope": "continental",
+  "topics": ["states"],
+  "tags": ["Napoleon", "Wellington", "Blücher"],
+  "summary": "South of Brussels, Wellington's allied army holds against Napoleon until Prussian forces under Blücher arrive. The French army breaks, and Napoleon abdicates four days later and is exiled to St Helena.",
+  "clue": "An emperor who escaped from Elba meets his last battle on a Belgian ridge.",
+  "significance": "Waterloo ended the Napoleonic Wars and the Hundred Days. The Congress of Vienna settlement then framed European diplomacy for decades.",
+  "connections": [
+   { "id": "french-revolution", "rel": "caused_by", "note": "Napoleon's career, and the wars that ended at Waterloo, grew out of the Revolution.", "note_ro": "Cariera lui Napoleon și războaiele încheiate la Waterloo au crescut din Revoluție." },
+   { "id": "congress-vienna", "rel": "related", "note": "The Congress of Vienna had already begun remaking Europe when Napoleon returned and was beaten.", "note_ro": "Congresul de la Viena începuse deja să refacă Europa când Napoleon s-a întors și a fost învins." },
+   { "id": "napoleonic-code", "rel": "related", "note": "Even after Waterloo, the civil code Napoleon issued remained in force in France and beyond.", "note_ro": "Chiar și după Waterloo, codul civil emis de Napoleon a rămas în vigoare în Franța și dincolo de ea." },
+   { "id": "war-and-peace", "rel": "related", "note": "Tolstoy's novel follows Russian society through the Napoleonic wars that ended at Waterloo.", "note_ro": "Romanul lui Tolstoi urmărește societatea rusă de-a lungul războaielor napoleoniene încheiate la Waterloo." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Battle of Waterloo", "url": "https://www.britannica.com/event/Battle-of-Waterloo" },
+   { "publisher": "Wikipedia", "title": "Battle of Waterloo", "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo" }
+  ],
+  "art": "waterloo-bicorne",
+  "i18n": { "ro": {
+   "title": "Napoleon este învins la Waterloo",
+   "short": "Waterloo",
+   "label": "18 iunie 1815",
+   "summary": "La sud de Bruxelles, armata aliată a lui Wellington rezistă în fața lui Napoleon până sosesc forțele prusace ale lui Blücher. Armata franceză se rupe, iar Napoleon abdică patru zile mai târziu și este exilat pe Sfânta Elena.",
+   "clue": "Un împărat scăpat din Elba își întâlnește ultima bătălie pe o creastă belgiană.",
+   "significance": "Waterloo a încheiat războaiele napoleoniene și Cele o sută de zile. Așezământul Congresului de la Viena a modelat apoi diplomația europeană timp de decenii.",
+   "tags": ["Napoleon", "Wellington", "Blücher"]
+  } }
+ },
+ {
+  "id": "war-and-peace",
+  "title": "Tolstoy finishes War and Peace",
+  "short": "War and Peace",
+  "icon": "📚",
+  "date": { "year": 1869 },
+  "label": "1865–1869",
+  "domains": ["languages"],
+  "places": ["RU"],
+  "scope": "global",
+  "topics": ["writing", "culture"],
+  "tags": ["Tolstoy", "Napoleon", "novel"],
+  "summary": "Leo Tolstoy completes War and Peace, a novel of Russian families during the Napoleonic wars, centred on the invasion of 1812. It mixes fictional lives, battle narrative and essays on how history works.",
+  "clue": "A Russian novelist follows princes, soldiers and families through the year Napoleon marched on Moscow.",
+  "significance": "It is widely ranked among the greatest novels. Tolstoy argued that ordinary people and chance, not only great men, shape events.",
+  "connections": [
+   { "id": "waterloo", "rel": "related", "note": "The novel's world is the Napoleonic age that ended at Waterloo, though its climax is the 1812 campaign.", "note_ro": "Lumea romanului este epoca napoleoniană încheiată la Waterloo, deși punctul culminant este campania din 1812." },
+   { "id": "don-quixote", "rel": "related", "note": "Both are long novels that remade what fiction could hold, one comic, one historical.", "note_ro": "Ambele sunt romane lungi care au schimbat ce poate cuprinde ficțiunea, unul comic, celălalt istoric." },
+   { "id": "russian-revolution", "rel": "related", "note": "The aristocratic Russia Tolstoy described was later swept away by war and revolution.", "note_ro": "Rusia aristocratică descrisă de Tolstoi a fost măturată mai târziu de război și revoluție." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "War and Peace", "url": "https://www.britannica.com/topic/War-and-Peace" },
+   { "publisher": "Wikipedia", "title": "War and Peace", "url": "https://en.wikipedia.org/wiki/War_and_Peace" }
+  ],
+  "art": "war-peace-book",
+  "i18n": { "ro": {
+   "title": "Tolstoi termină Război și pace",
+   "short": "Război și pace",
+   "label": "1865–1869",
+   "summary": "Lev Tolstoi termină Război și pace, un roman al familiilor rusești din timpul războaielor napoleoniene, centrat pe invazia din 1812. Amestecă vieți fictive, narațiune de luptă și eseuri despre felul în care funcționează istoria.",
+   "clue": "Un romancier rus urmărește prinți, soldați și familii în anul în care Napoleon a mărșăluit spre Moscova.",
+   "significance": "Este socotit pe scară largă printre cele mai mari romane. Tolstoi a susținut că oamenii obișnuiți și întâmplarea, nu doar oamenii mari, modelează evenimentele.",
+   "tags": ["Tolstoi", "Napoleon", "roman"]
+  } }
+ },
+ {
+  "id": "maxwell-equations",
+  "title": "Maxwell unifies electricity, magnetism and light",
+  "short": "Maxwell's equations",
+  "icon": "📡",
+  "date": { "year": 1865 },
+  "label": "1865",
+  "domains": ["science"],
+  "places": ["GB"],
+  "scope": "global",
+  "topics": ["physics", "discovery", "mathematics"],
+  "tags": ["electromagnetism", "light", "fields"],
+  "summary": "James Clerk Maxwell publishes a dynamical theory of the electromagnetic field. His equations show that changing electric and magnetic fields travel as waves at the speed of light, so light itself is an electromagnetic wave.",
+  "clue": "A Scottish physicist writes equations in which light is a wave of electricity and magnetism.",
+  "significance": "The theory joined three phenomena and opened the way to radio, relativity and much of modern physics. Hertz later produced radio waves that confirmed it.",
+  "connections": [
+   { "id": "faraday", "rel": "caused_by", "note": "Maxwell gave mathematical form to Faraday's lines of force and electromagnetic induction.", "note_ro": "Maxwell a dat formă matematică liniilor de forță și inducției electromagnetice ale lui Faraday." },
+   { "id": "radio-broadcasting", "rel": "led_to", "note": "Radio broadcasting uses the electromagnetic waves Maxwell's theory predicted.", "note_ro": "Radiodifuziunea folosește undele electromagnetice pe care le prezisese teoria lui Maxwell." },
+   { "id": "general-relativity", "rel": "related", "note": "Einstein's special relativity grew from the fact that Maxwell's light speed is the same for every observer.", "note_ro": "Relativitatea restrânsă a lui Einstein a pornit de la faptul că viteza luminii din teoria lui Maxwell este aceeași pentru orice observator." },
+   { "id": "electric-light", "rel": "related", "note": "Electric lighting and power engineering rest on the electromagnetic science Maxwell unified.", "note_ro": "Iluminatul electric și ingineria energetică se sprijină pe știința electromagnetică pe care Maxwell a unificat-o." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "James Clerk Maxwell", "url": "https://www.britannica.com/biography/James-Clerk-Maxwell" },
+   { "publisher": "Wikipedia", "title": "James Clerk Maxwell", "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell" }
+  ],
+  "art": "maxwell-wave",
+  "i18n": { "ro": {
+   "title": "Maxwell unifică electricitatea, magnetismul și lumina",
+   "short": "Ecuațiile lui Maxwell",
+   "label": "1865",
+   "summary": "James Clerk Maxwell publică o teorie dinamică a câmpului electromagnetic. Ecuațiile sale arată că schimbările câmpurilor electric și magnetic călătoresc ca unde cu viteza luminii, astfel încât lumina însăși este o undă electromagnetică.",
+   "clue": "Un fizician scoțian scrie ecuații în care lumina este o undă de electricitate și magnetism.",
+   "significance": "Teoria a unit trei fenomene și a deschis drumul radioului, relativității și unei mari părți din fizica modernă. Hertz a produs mai târziu unde radio care au confirmat-o.",
+   "tags": ["electromagnetism", "lumină", "câmpuri"]
+  } }
+ },
+ {
+  "id": "krakatoa",
+  "title": "Krakatoa erupts in the Sunda Strait",
+  "short": "Krakatoa 1883",
+  "icon": "🌋",
+  "date": { "year": 1883 },
+  "label": "26–27 August 1883",
+  "domains": ["geography"],
+  "places": ["ID"],
+  "scope": "global",
+  "topics": ["earth"],
+  "tags": ["volcano", "tsunami", "Indonesia"],
+  "summary": "The volcano Krakatoa, between Java and Sumatra, explodes in a series of blasts that destroy much of the island. Tsunamis kill more than 36,000 people on nearby coasts, and fine ash circles the Earth, colouring sunsets for months.",
+  "clue": "An island volcano blows itself apart, and the sea rises against towns on two neighbouring coasts.",
+  "significance": "It was one of the deadliest eruptions in recorded history and an early case of a disaster followed by telegraph around the world. A new cone, Anak Krakatau, later grew in the caldera.",
+  "connections": [
+   { "id": "tambora", "rel": "related", "note": "Tambora in 1815 was the larger climate shock; Krakatoa became the more famous explosion.", "note_ro": "Tambora din 1815 a fost șocul climatic mai mare; Krakatoa a devenit explozia mai faimoasă." },
+   { "id": "plate-tectonics", "rel": "related", "note": "Krakatoa sits on the Sunda arc, where one plate sinks beneath another.", "note_ro": "Krakatoa se află pe arcul Sondei, unde o placă se scufundă sub alta." },
+   { "id": "telegraph", "rel": "related", "note": "News of the eruption travelled by telegraph, showing how quickly a distant disaster could be known.", "note_ro": "Vestea erupției a călătorit prin telegraf, arătând cât de repede putea fi cunoscut un dezastru îndepărtat." },
+   { "id": "tsunami-2004", "rel": "related", "note": "Both disasters struck Indian Ocean coasts, one from a volcano, one from a giant earthquake.", "note_ro": "Ambele dezastre au lovit coastele Oceanului Indian, unul de la un vulcan, celălalt de la un cutremur uriaș." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Krakatoa", "url": "https://www.britannica.com/place/Krakatoa" },
+   { "publisher": "Wikipedia", "title": "1883 eruption of Krakatoa", "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa" }
+  ],
+  "art": "krakatoa-cone",
+  "i18n": { "ro": {
+   "title": "Krakatoa erupe în strâmtoarea Sondei",
+   "short": "Krakatoa 1883",
+   "label": "26–27 august 1883",
+   "summary": "Vulcanul Krakatoa, între Java și Sumatra, explodează într-o serie de detunături care distrug mare parte din insulă. Tsunamiurile ucid peste 36.000 de oameni pe coastele apropiate, iar cenușa fină înconjoară Pământul, colorând apusurile luni la rând.",
+   "clue": "Un vulcan insular se spulberă, iar marea se ridică împotriva orașelor de pe două coaste vecine.",
+   "significance": "A fost una dintre cele mai mortale erupții din istoria consemnată și un caz timpuriu de dezastru urmărit prin telegraf în toată lumea. Un con nou, Anak Krakatau, a crescut mai târziu în calderă.",
+   "tags": ["vulcan", "tsunami", "Indonezia"]
+  } }
+ },
+ {
+  "id": "eiffel-tower",
+  "title": "The Eiffel Tower opens in Paris",
+  "short": "Eiffel Tower",
+  "icon": "🗼",
+  "date": { "year": 1889 },
+  "label": "1889",
+  "domains": ["art", "science"],
+  "places": ["FR"],
+  "scope": "global",
+  "topics": ["culture", "technology"],
+  "tags": ["Gustave Eiffel", "iron", "World's Fair"],
+  "summary": "For the 1889 World's Fair, marking a century since the French Revolution, Gustave Eiffel's company finishes a wrought-iron tower on the Champ de Mars. It stands 300 metres high and was the tallest structure in the world until 1930.",
+  "clue": "An iron lattice tower, mocked by artists while it rose, becomes the sign of a city.",
+  "significance": "It showed what industrial iron construction could do and became a global icon of Paris. It was listed as a historic monument in 1964.",
+  "connections": [
+   { "id": "french-revolution", "rel": "related", "note": "The 1889 fair that commissioned the tower marked the Revolution's centenary.", "note_ro": "Târgul din 1889 care a comandat turnul a marcat centenarul Revoluției." },
+   { "id": "steam-engine", "rel": "related", "note": "The industrial age of iron, steam and machine tools made a tower of this size possible.", "note_ro": "Epoca industrială a fierului, aburului și mașinilor-unelte a făcut posibil un turn de această mărime." },
+   { "id": "bauhaus", "rel": "related", "note": "Later modernists treated exposed structure, as in the tower, as a source of form.", "note_ro": "Moderniștii de mai târziu au tratat structura lăsată la vedere, ca la turn, ca pe o sursă de formă." }
+  ],
+  "sources": [
+   { "publisher": "Official Eiffel Tower site", "title": "Origins and construction of the Eiffel Tower", "url": "https://www.toureiffel.paris/en/the-monument/history" },
+   { "publisher": "Wikipedia", "title": "Eiffel Tower", "url": "https://en.wikipedia.org/wiki/Eiffel_Tower" }
+  ],
+  "art": "eiffel-lattice",
+  "i18n": { "ro": {
+   "title": "Turnul Eiffel se deschide la Paris",
+   "short": "Turnul Eiffel",
+   "label": "1889",
+   "summary": "Pentru Expoziția Universală din 1889, care marca un secol de la Revoluția Franceză, compania lui Gustave Eiffel termină un turn de fier forjat pe Champ de Mars. Are 300 de metri și a fost cea mai înaltă construcție din lume până în 1930.",
+   "clue": "Un turn de zăbrele de fier, batjocorit de artiști cât s-a înălțat, devine semnul unui oraș.",
+   "significance": "A arătat ce poate face construcția industrială din fier și a devenit o emblemă mondială a Parisului. A fost clasat monument istoric în 1964.",
+   "tags": ["Gustave Eiffel", "fier", "Expoziție Universală"]
+  } }
+ },
+ {
+  "id": "amundsen-south-pole",
+  "title": "Amundsen reaches the South Pole",
+  "short": "South Pole",
+  "icon": "🚩",
+  "date": { "year": 1911 },
+  "label": "14 December 1911",
+  "domains": ["geography"],
+  "places": ["NO"],
+  "scope": "global",
+  "topics": ["exploration"],
+  "tags": ["Antarctica", "Amundsen", "Scott"],
+  "summary": "Roald Amundsen and four companions reach the South Pole after leaving the Bay of Whales with dog sledges. They return safely. Robert Falcon Scott's party arrives a month later and dies on the way back.",
+  "clue": "A Norwegian team plants a flag at the bottom of the world and walks home.",
+  "significance": "It completed the race to the last unreached pole on Earth and showed the value of careful polar planning, dogs and depots.",
+  "connections": [
+   { "id": "racovita-belgica", "rel": "related", "note": "Amundsen had wintered in Antarctic ice as mate on the Belgica, the expedition Racoviță joined.", "note_ro": "Amundsen iernase în gheața antarctică, ca secund pe Belgica, expediția la care a participat Racoviță." },
+   { "id": "cook-endeavour", "rel": "related", "note": "Cook had charted southern seas; Amundsen's generation reached the polar plateau itself.", "note_ro": "Cook cartografiase mările sudice; generația lui Amundsen a ajuns pe platoul polar însuși." },
+   { "id": "everest-1953", "rel": "related", "note": "After the poles, the highest mountain became the next great goal of exploration.", "note_ro": "După poli, cel mai înalt munte a devenit următorul mare țel al explorării." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Roald Amundsen", "url": "https://www.britannica.com/biography/Roald-Amundsen" },
+   { "publisher": "Wikipedia", "title": "Roald Amundsen", "url": "https://en.wikipedia.org/wiki/Roald_Amundsen" }
+  ],
+  "art": "south-pole-flag",
+  "i18n": { "ro": {
+   "title": "Amundsen ajunge la Polul Sud",
+   "short": "Polul Sud",
+   "label": "14 decembrie 1911",
+   "summary": "Roald Amundsen și patru însoțitori ajung la Polul Sud după ce au plecat din Golful Balenelor cu sănii trase de câini. Se întorc teferi. Grupul lui Robert Falcon Scott sosește o lună mai târziu și moare pe drumul de întoarcere.",
+   "clue": "O echipă norvegiană înfige un steag la capătul de jos al lumii și se întoarce pe jos.",
+   "significance": "A încheiat cursa spre ultimul pol neatins de pe Pământ și a arătat valoarea planificării polare atente, a câinilor și a depozitelor de hrană.",
+   "tags": ["Antarctica", "Amundsen", "Scott"]
+  } }
+ },
+ {
+  "id": "armenian-genocide",
+  "title": "The Armenian genocide",
+  "short": "Armenian genocide",
+  "icon": "🕯️",
+  "date": { "year": 1915 },
+  "end": { "year": 1916 },
+  "label": "1915–1916",
+  "domains": ["wars", "philosophy"],
+  "places": ["TR", "AM"],
+  "scope": "regional",
+  "topics": ["rights", "states"],
+  "tags": ["Ottoman Empire", "deportation", "genocide"],
+  "summary": "During the First World War, the Ottoman government deports Armenians from Anatolia. Massacres, starvation and death marches kill hundreds of thousands; the US Holocaust Memorial Museum estimates at least 664,000 and possibly as many as 1.2 million dead.",
+  "clue": "A wartime government empties Armenian towns and sends the people on marches into the desert.",
+  "significance": "It destroyed a historic Armenian homeland in Anatolia. Raphael Lemkin later cited it when he argued for a law against genocide.",
+  "connections": [
+   { "id": "ww1", "rel": "caused_by", "note": "The Ottoman wartime regime used the war as cover for deportations that began in 1915.", "note_ro": "Regimul otoman din timpul războiului a folosit războiul ca paravan pentru deportările începute în 1915." },
+   { "id": "holocaust", "rel": "related", "note": "The later Nazi genocide of Europe's Jews followed a pattern of wartime mass murder of a people.", "note_ro": "Genocidul nazist de mai târziu împotriva evreilor Europei a urmat un tipar de ucidere în masă a unui popor în timp de război." },
+   { "id": "udhr", "rel": "led_to", "note": "The destruction of the Armenians was among the crimes that pushed the postwar world toward universal rights and a genocide convention.", "note_ro": "Distrugerea armenilor s-a numărat printre crimele care au împins lumea de după război spre drepturi universale și o convenție împotriva genocidului." },
+   { "id": "constantinople", "rel": "related", "note": "The Ottoman state that took Constantinople in 1453 ruled the Armenian communities later destroyed.", "note_ro": "Statul otoman care a luat Constantinopolul în 1453 a stăpânit comunitățile armene distruse mai târziu." }
+  ],
+  "sources": [
+   { "publisher": "United States Holocaust Memorial Museum", "title": "The Armenian Genocide (1915–16): Overview", "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview" },
+   { "publisher": "Wikipedia", "title": "Armenian genocide", "url": "https://en.wikipedia.org/wiki/Armenian_genocide" }
+  ],
+  "art": "armenian-path",
+  "i18n": { "ro": {
+   "title": "Genocidul armean",
+   "short": "Genocidul armean",
+   "label": "1915–1916",
+   "summary": "În timpul Primului Război Mondial, guvernul otoman îi deportează pe armeni din Anatolia. Masacrele, foametea și marșurile morții ucid sute de mii; Muzeul Memorial al Holocaustului din SUA estimează cel puțin 664.000 și posibil până la 1,2 milioane de morți.",
+   "clue": "Un guvern din vreme de război golește orașele armenești și trimite oamenii în marșuri spre deșert.",
+   "significance": "A distrus o patrie armeană istorică din Anatolia. Raphael Lemkin l-a invocat mai târziu când a pledat pentru o lege împotriva genocidului.",
+   "tags": ["Imperiul Otoman", "deportare", "genocid"]
+  } }
+ },
+ {
+  "id": "jazz-recording",
+  "title": "The first jazz record is issued",
+  "short": "First jazz record",
+  "icon": "🎺",
+  "date": { "year": 1917 },
+  "label": "1917",
+  "domains": ["art"],
+  "places": ["US"],
+  "scope": "global",
+  "topics": ["culture", "technology"],
+  "tags": ["jazz", "New Orleans", "recording"],
+  "summary": "The Original Dixieland Jass Band records Livery Stable Blues in New York, the first jazz record issued. Jazz had grown in African American communities from blues, ragtime and West African rhythm; recording carried it to a mass audience.",
+  "clue": "A New Orleans band cuts a record in New York, and a new music starts to travel by disc.",
+  "significance": "Jazz became a global art of improvisation and swing. Louis Armstrong and later Duke Ellington carried it far beyond its first recordings.",
+  "connections": [
+   { "id": "atlantic-slave-trade", "rel": "caused_by", "note": "Jazz grew from musical traditions carried by enslaved Africans to the American South.", "note_ro": "Jazzul a crescut din tradiții muzicale duse de africanii înrobiți în sudul american." },
+   { "id": "cinema", "rel": "related", "note": "Recorded sound and moving pictures both turned popular entertainment into a mass industry in the same decades.", "note_ro": "Sunetul înregistrat și imaginile în mișcare au transformat amândouă divertismentul popular într-o industrie de masă în aceleași decenii." },
+   { "id": "radio-broadcasting", "rel": "led_to", "note": "Radio soon carried jazz far beyond the people who could buy records.", "note_ro": "Radioul a dus curând jazzul mult dincolo de cei care puteau cumpăra discuri." },
+   { "id": "march-on-washington", "rel": "related", "note": "Jazz remained a central African American art through the civil-rights decades.", "note_ro": "Jazzul a rămas o artă afro-americană centrală de-a lungul deceniilor drepturilor civile." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Jazz", "url": "https://www.britannica.com/art/jazz" },
+   { "publisher": "Wikipedia", "title": "Original Dixieland Jass Band", "url": "https://en.wikipedia.org/wiki/Original_Dixieland_Jass_Band" }
+  ],
+  "art": "jazz-horn",
+  "i18n": { "ro": {
+   "title": "Este lansat primul disc de jazz",
+   "short": "Primul disc de jazz",
+   "label": "1917",
+   "summary": "Original Dixieland Jass Band înregistrează Livery Stable Blues la New York, primul disc de jazz lansat. Jazzul crescuse în comunitățile afro-americane din blues, ragtime și ritm vest-african; înregistrarea l-a dus spre un public de masă.",
+   "clue": "O formație din New Orleans gravează un disc la New York, iar o muzică nouă începe să călătorească pe disc.",
+   "significance": "Jazzul a devenit o artă mondială a improvizației și a swingului. Louis Armstrong și mai târziu Duke Ellington l-au dus mult dincolo de primele înregistrări.",
+   "tags": ["jazz", "New Orleans", "înregistrare"]
+  } }
+ },
+ {
+  "id": "hubble-expansion",
+  "title": "Hubble finds that the universe is expanding",
+  "short": "Expanding universe",
+  "icon": "🌌",
+  "date": { "year": 1929 },
+  "label": "1929",
+  "domains": ["science"],
+  "places": ["US"],
+  "scope": "cosmic",
+  "topics": ["astronomy", "discovery", "physics"],
+  "tags": ["galaxies", "redshift", "Mount Wilson"],
+  "summary": "At Mount Wilson, Edwin Hubble compares galaxy distances with redshifts measured by Vesto Slipher and Milton Humason. He finds that more distant galaxies recede faster, a relation now called Hubble's law, evidence that the universe is expanding.",
+  "clue": "The farther a galaxy lies, the faster its light is stretched toward the red.",
+  "significance": "The result turned the Milky Way into one galaxy among many and supported the idea of a universe with a history. Hubble's own distance scale was later revised, but the expansion stood.",
+  "connections": [
+   { "id": "big-bang", "rel": "related", "note": "An expanding universe points back to a hotter, denser past, the setting of Big Bang cosmology.", "note_ro": "Un univers în expansiune trimite înapoi la un trecut mai fierbinte și mai dens, cadrul cosmologiei Big Bang." },
+   { "id": "general-relativity", "rel": "caused_by", "note": "Einstein's equations allowed expanding models; Hubble supplied the observational relation.", "note_ro": "Ecuațiile lui Einstein permiteau modele în expansiune; Hubble a furnizat relația observațională." },
+   { "id": "galileo", "rel": "related", "note": "From Galileo's telescope to Mount Wilson's 100-inch reflector, instruments kept enlarging the known cosmos.", "note_ro": "De la telescopul lui Galilei la reflectorul de 100 de țoli de pe Mount Wilson, instrumentele au tot lărgit cosmosul cunoscut." },
+   { "id": "jwst", "rel": "related", "note": "Later space telescopes measured the expansion more precisely and looked back toward the early universe.", "note_ro": "Telescoapele spațiale de mai târziu au măsurat expansiunea mai precis și au privit înapoi spre universul timpuriu." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Edwin Hubble", "url": "https://www.britannica.com/biography/Edwin-Hubble" },
+   { "publisher": "Wikipedia", "title": "Edwin Hubble", "url": "https://en.wikipedia.org/wiki/Edwin_Hubble" }
+  ],
+  "art": "hubble-galaxy",
+  "i18n": { "ro": {
+   "title": "Hubble descoperă că universul se extinde",
+   "short": "Univers în expansiune",
+   "label": "1929",
+   "summary": "Pe Mount Wilson, Edwin Hubble compară distanțele galaxiilor cu deplasările spre roșu măsurate de Vesto Slipher și Milton Humason. Află că galaxiile mai îndepărtate se îndepărtează mai repede, o relație numită azi legea lui Hubble, dovadă că universul se extinde.",
+   "clue": "Cu cât o galaxie este mai departe, cu atât lumina ei este mai întinsă spre roșu.",
+   "significance": "Rezultatul a făcut din Calea Lactee o galaxie printre multe altele și a sprijinit ideea unui univers cu istorie. Scara de distanțe a lui Hubble a fost revizuită mai târziu, dar expansiunea a rămas.",
+   "tags": ["galaxii", "deplasare spre roșu", "Mount Wilson"]
+  } }
+ },
+ {
+  "id": "salt-march",
+  "title": "Gandhi leads the Salt March",
+  "short": "Salt March",
+  "icon": "🧂",
+  "date": { "year": 1930 },
+  "label": "12 March – 6 April 1930",
+  "domains": ["philosophy", "wars"],
+  "places": ["IN"],
+  "scope": "national",
+  "topics": ["rights", "states"],
+  "tags": ["Gandhi", "satyagraha", "Dandi"],
+  "summary": "Mohandas Gandhi walks about 240 miles from Sabarmati Ashram to Dandi on the Gujarat coast. On 6 April he picks up salt from the shore, breaking the British salt monopoly. The act opens a wider campaign of civil disobedience.",
+  "clue": "A thin man in a white shawl walks to the sea and lifts a handful of salt in defiance of the tax.",
+  "significance": "The march made nonviolent resistance famous worldwide and became a landmark of the Indian independence movement. About 60,000 people were jailed that year.",
+  "connections": [
+   { "id": "indian-independence", "rel": "led_to", "note": "The Salt Satyagraha was a decisive campaign on the road to independence in 1947.", "note_ro": "Satyagraha sării a fost o campanie decisivă pe drumul spre independența din 1947." },
+   { "id": "march-on-washington", "rel": "related", "note": "Martin Luther King Jr. later drew on Gandhi's method of nonviolent civil disobedience.", "note_ro": "Martin Luther King Jr. s-a inspirat mai târziu din metoda lui Gandhi de nesupunere civică nonviolentă." },
+   { "id": "indian-uprising-1857", "rel": "related", "note": "The 1857 uprising was armed revolt; Gandhi later chose mass nonviolence against the same empire.", "note_ro": "Răscoala din 1857 a fost o revoltă armată; Gandhi a ales mai târziu nonviolența de masă împotriva aceluiași imperiu." },
+   { "id": "bengali-language-1952", "rel": "related", "note": "Both used public protest to defend a people's right to live by its own language and livelihood.", "note_ro": "Ambele au folosit protestul public pentru a apăra dreptul unui popor de a trăi după limba și traiul său." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Salt March", "url": "https://www.britannica.com/event/Salt-March" },
+   { "publisher": "Wikipedia", "title": "Salt March", "url": "https://en.wikipedia.org/wiki/Salt_March" }
+  ],
+  "art": "salt-handful",
+  "i18n": { "ro": {
+   "title": "Gandhi conduce Marșul Sării",
+   "short": "Marșul Sării",
+   "label": "12 martie – 6 aprilie 1930",
+   "summary": "Mohandas Gandhi merge pe jos circa 240 de mile de la ashramul Sabarmati la Dandi, pe coasta Gujaratului. La 6 aprilie ridică sare de pe țărm, încălcând monopolul britanic al sării. Gestul deschide o campanie mai largă de nesupunere civică.",
+   "clue": "Un bărbat slab, într-un șal alb, merge până la mare și ridică un pumn de sare, sfidând taxa.",
+   "significance": "Marșul a făcut faimoasă în lume rezistența nonviolentă și a devenit un reper al mișcării pentru independența Indiei. Circa 60.000 de oameni au fost închiși în acel an.",
+   "tags": ["Gandhi", "satyagraha", "Dandi"]
+  } }
+ },
+ {
+  "id": "nuremberg-trials",
+  "title": "Nazi leaders are tried at Nuremberg",
+  "short": "Nuremberg trials",
+  "icon": "⚖️",
+  "date": { "year": 1945 },
+  "end": { "year": 1946 },
+  "label": "20 November 1945 – 1 October 1946",
+  "domains": ["wars", "philosophy"],
+  "places": ["DE"],
+  "scope": "global",
+  "topics": ["rights", "states"],
+  "tags": ["war crimes", "Holocaust", "international law"],
+  "summary": "An International Military Tribunal of the United States, Britain, the Soviet Union and France tries major Nazi leaders at Nuremberg. The charges are crimes against peace, war crimes and crimes against humanity. Twelve defendants are sentenced to death.",
+  "clue": "After a world war, surviving leaders of the defeated regime sit in a dock and hear their own documents read back.",
+  "significance": "The trials established that individuals, not only states, can be guilty of crimes under international law. They became a model for later war-crimes courts.",
+  "connections": [
+   { "id": "ww2", "rel": "caused_by", "note": "The trials judged crimes committed by the Nazi leadership during the Second World War.", "note_ro": "Procesele au judecat crimele comise de conducerea nazistă în timpul celui de-al Doilea Război Mondial." },
+   { "id": "holocaust", "rel": "related", "note": "Evidence of the murder of Europe's Jews was presented at Nuremberg, though the Holocaust was not the sole charge.", "note_ro": "Dovezile despre uciderea evreilor Europei au fost prezentate la Nürnberg, deși Holocaustul nu a fost singura acuzație." },
+   { "id": "united-nations", "rel": "related", "note": "The new United Nations and the Nuremberg tribunal both grew from the Allied effort to rebuild a legal order after the war.", "note_ro": "Noua Organizație a Națiunilor Unite și tribunalul de la Nürnberg au crescut amândouă din efortul Aliaților de a reclădi o ordine juridică după război." },
+   { "id": "geneva-conventions", "rel": "led_to", "note": "The 1949 Geneva Conventions strengthened the laws of war that Nuremberg had applied.", "note_ro": "Convențiile de la Geneva din 1949 au întărit legile războiului pe care Nürnberg le aplicase." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Nuremberg trials", "url": "https://www.britannica.com/event/Nurnberg-trials" },
+   { "publisher": "United States Holocaust Memorial Museum", "title": "International Military Tribunal at Nuremberg", "url": "https://encyclopedia.ushmm.org/content/en/article/international-military-tribunal-at-nuremberg" }
+  ],
+  "art": "nuremberg-dock",
+  "i18n": { "ro": {
+   "title": "Conducătorii naziști sunt judecați la Nürnberg",
+   "short": "Procesele de la Nürnberg",
+   "label": "20 noiembrie 1945 – 1 octombrie 1946",
+   "summary": "Un Tribunal Militar Internațional al Statelor Unite, Marii Britanii, Uniunii Sovietice și Franței îi judecă la Nürnberg pe principalii conducători naziști. Acuzațiile sunt crime împotriva păcii, crime de război și crime împotriva umanității. Doisprezece inculpați sunt condamnați la moarte.",
+   "clue": "După un război mondial, conducătorii supraviețuitori ai regimului învins stau în boxă și își aud propriile documente citite.",
+   "significance": "Procesele au stabilit că indivizii, nu doar statele, pot fi vinovați de crime potrivit dreptului internațional. Au devenit un model pentru tribunalele de crime de război de mai târziu.",
+   "tags": ["crime de război", "Holocaust", "drept internațional"]
+  } }
+ },
+ {
+  "id": "geneva-conventions",
+  "title": "The Geneva Conventions of 1949",
+  "short": "Geneva Conventions",
+  "icon": "➕",
+  "date": { "year": 1949 },
+  "label": "12 August 1949",
+  "domains": ["philosophy", "wars"],
+  "places": ["CH"],
+  "scope": "global",
+  "topics": ["rights", "states"],
+  "tags": ["humanitarian law", "Red Cross", "civilians"],
+  "summary": "States adopt four Geneva Conventions protecting wounded and sick soldiers on land and at sea, prisoners of war, and civilians in wartime. The treaties update earlier Geneva rules after the atrocities of the Second World War.",
+  "clue": "After a war of camps and bombed cities, nations write rules for people who can no longer fight and for those who never did.",
+  "significance": "They are among the most widely ratified treaties and form the core of international humanitarian law. Grave breaches must be prosecuted.",
+  "connections": [
+   { "id": "nuremberg-trials", "rel": "caused_by", "note": "The postwar trials and the Conventions both answered the same wartime crimes.", "note_ro": "Procesele de după război și Convențiile au răspuns amândouă acelorași crime din timpul războiului." },
+   { "id": "udhr", "rel": "related", "note": "The Universal Declaration and the Conventions, a year apart, both set limits on how states may treat people.", "note_ro": "Declarația Universală și Convențiile, la un an distanță, au pus amândouă limite felului în care statele pot trata oamenii." },
+   { "id": "ww2", "rel": "caused_by", "note": "The 1949 texts were written because earlier rules had failed to protect prisoners and civilians.", "note_ro": "Textele din 1949 au fost scrise pentru că regulile mai vechi nu reușiseră să-i protejeze pe prizonieri și pe civili." },
+   { "id": "holocaust", "rel": "related", "note": "The Conventions answered the wartime failure to protect civilians and prisoners, including the victims of the Holocaust.", "note_ro": "Convențiile au răspuns eșecului din timpul războiului de a-i proteja pe civili și pe prizonieri, inclusiv pe victimele Holocaustului." }
+  ],
+  "sources": [
+   { "publisher": "International Committee of the Red Cross", "title": "The Geneva Conventions and their Commentaries", "url": "https://www.icrc.org/en/document/geneva-conventions-1949-additional-protocols" },
+   { "publisher": "Wikipedia", "title": "Geneva Conventions", "url": "https://en.wikipedia.org/wiki/Geneva_Conventions" }
+  ],
+  "art": "geneva-cross",
+  "i18n": { "ro": {
+   "title": "Convențiile de la Geneva din 1949",
+   "short": "Convențiile de la Geneva",
+   "label": "12 august 1949",
+   "summary": "Statele adoptă patru Convenții de la Geneva care îi protejează pe soldații răniți și bolnavi pe uscat și pe mare, pe prizonierii de război și pe civili în vreme de război. Tratatele actualizează regulile mai vechi de la Geneva după atrocitățile celui de-al Doilea Război Mondial.",
+   "clue": "După un război al lagărelor și al orașelor bombardate, națiunile scriu reguli pentru oamenii care nu mai pot lupta și pentru cei care n-au luptat niciodată.",
+   "significance": "Sunt printre cele mai larg ratificate tratate și formează miezul dreptului internațional umanitar. Încălcările grave trebuie urmărite penal.",
+   "tags": ["drept umanitar", "Crucea Roșie", "civili"]
+  } }
+ },
+ {
+  "id": "korean-war",
+  "title": "The Korean War",
+  "short": "Korean War",
+  "icon": "🪖",
+  "date": { "year": 1950 },
+  "end": { "year": 1953 },
+  "label": "1950–1953",
+  "domains": ["wars"],
+  "places": ["KR", "KP", "US", "CN"],
+  "scope": "global",
+  "topics": ["states"],
+  "tags": ["Cold War", "United Nations", "38th parallel"],
+  "summary": "On 25 June 1950 North Korea invades the South. A United Nations force led by the United States fights back, China enters the war, and an armistice on 27 July 1953 leaves the peninsula divided near the 38th parallel.",
+  "clue": "A divided peninsula becomes the first hot war of the Cold War, and ends where it began.",
+  "significance": "At least 2.5 million people died. The war militarised the Cold War in Asia and left two Korean states that still face each other across a demilitarised zone.",
+  "connections": [
+   { "id": "ww2", "rel": "caused_by", "note": "Korea, annexed by Japan, was split by US and Soviet occupation after Japan's defeat.", "note_ro": "Coreea, anexată de Japonia, a fost împărțită prin ocupația americană și sovietică după înfrângerea Japoniei." },
+   { "id": "prc-1949", "rel": "related", "note": "The new People's Republic of China entered the war in late 1950 and fought UN forces to a standstill.", "note_ro": "Noua Republică Populară Chineză a intrat în război la sfârșitul lui 1950 și a oprit forțele ONU." },
+   { "id": "united-nations", "rel": "related", "note": "The Security Council authorised a UN force because the Soviet delegate was boycotting the Council.", "note_ro": "Consiliul de Securitate a autorizat o forță ONU pentru că delegatul sovietic boicota Consiliul." },
+   { "id": "cuban-missile-crisis", "rel": "related", "note": "Korea and Cuba were the two moments when Cold War rivalry came closest to wider war.", "note_ro": "Coreea și Cuba au fost cele două momente în care rivalitatea Războiului Rece s-a apropiat cel mai mult de un război mai larg." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Korean War", "url": "https://www.britannica.com/event/Korean-War" },
+   { "publisher": "Wikipedia", "title": "Korean War", "url": "https://en.wikipedia.org/wiki/Korean_War" }
+  ],
+  "art": "korea-parallel",
+  "i18n": { "ro": {
+   "title": "Războiul din Coreea",
+   "short": "Războiul din Coreea",
+   "label": "1950–1953",
+   "summary": "La 25 iunie 1950, Coreea de Nord invadează Sudul. O forță a Națiunilor Unite condusă de Statele Unite ripostează, China intră în război, iar un armistițiu din 27 iulie 1953 lasă peninsula împărțită lângă paralela 38.",
+   "clue": "O peninsulă împărțită devine primul război fierbinte al Războiului Rece și se încheie acolo unde a început.",
+   "significance": "Au murit cel puțin 2,5 milioane de oameni. Războiul a militarizat Războiul Rece în Asia și a lăsat două state coreene care se înfruntă încă de o parte și de alta a unei zone demilitarizate.",
+   "tags": ["Războiul Rece", "Națiunile Unite", "paralela 38"]
+  } }
+ },
+ {
+  "id": "linear-b",
+  "title": "Michael Ventris deciphers Linear B",
+  "short": "Linear B read",
+  "icon": "🔤",
+  "date": { "year": 1952 },
+  "label": "1952",
+  "domains": ["languages", "science"],
+  "places": ["GB", "GR"],
+  "scope": "global",
+  "topics": ["writing", "discovery"],
+  "tags": ["Mycenaean", "Ventris", "Knossos"],
+  "summary": "English architect Michael Ventris shows that Linear B, the script on clay tablets from Knossos, Pylos and other Mycenaean sites, writes an early form of Greek. Alice Kober's earlier analysis of the signs had prepared the breakthrough.",
+  "clue": "Clay tablets baked in palace fires turn out to be lists of sheep, oil and chariots, written in Greek.",
+  "significance": "The decipherment pushed the written history of Greek back about five centuries and opened Mycenaean administration, religion and economy to direct reading. Linear A remains undeciphered.",
+  "connections": [
+   { "id": "rosetta", "rel": "related", "note": "Champollion's reading of hieroglyphs was the earlier model of a famous decipherment.", "note_ro": "Citirea hieroglifelor de către Champollion a fost modelul mai vechi al unei descifrări celebre." },
+   { "id": "homer", "rel": "related", "note": "Linear B showed that Greek was already written centuries before the Homeric poems were set down.", "note_ro": "Lineara B a arătat că greaca era deja scrisă cu secole înainte ca poemele homerice să fie așternute." },
+   { "id": "bronze-age-collapse", "rel": "related", "note": "Linear B disappeared with the Mycenaean palaces in the Late Bronze Age collapse.", "note_ro": "Lineara B a dispărut odată cu palatele miceniene, în colapsul de la sfârșitul epocii bronzului." },
+   { "id": "phoenician-alphabet", "rel": "related", "note": "After the collapse, Greeks later borrowed a new alphabet from Phoenician traders.", "note_ro": "După colaps, grecii au împrumutat mai târziu un alfabet nou de la negustorii fenicieni." }
+  ],
+  "sources": [
+   { "publisher": "World History Encyclopedia", "title": "Linear B Script", "url": "https://www.worldhistory.org/Linear_B_Script/" },
+   { "publisher": "Wikipedia", "title": "Linear B", "url": "https://en.wikipedia.org/wiki/Linear_B" }
+  ],
+  "art": "linear-b-tablet",
+  "i18n": { "ro": {
+   "title": "Michael Ventris descifrează Lineara B",
+   "short": "Lineara B citită",
+   "label": "1952",
+   "summary": "Arhitectul englez Michael Ventris arată că Lineara B, scrierea de pe tăblițele de lut de la Knossos, Pylos și alte situri miceniene, notează o formă timpurie a grecei. Analiza anterioară a semnelor, făcută de Alice Kober, pregătise descoperirea.",
+   "clue": "Tăblițe de lut coapte în focurile palatelor se dovedesc a fi liste de oi, ulei și care de luptă, scrise în greacă.",
+   "significance": "Descifrarea a împins istoria scrisă a grecei cu circa cinci secole înapoi și a deschis administrația, religia și economia miceniene lecturii directe. Lineara A rămâne nedescifrată.",
+   "tags": ["micenian", "Ventris", "Knossos"]
+  } }
+ },
+ {
+  "id": "everest-1953",
+  "title": "Hillary and Tenzing summit Everest",
+  "short": "Everest 1953",
+  "icon": "🏔️",
+  "date": { "year": 1953 },
+  "label": "29 May 1953",
+  "domains": ["geography"],
+  "places": ["NP", "CN"],
+  "scope": "global",
+  "topics": ["exploration"],
+  "tags": ["Himalaya", "Hillary", "Tenzing Norgay"],
+  "summary": "Edmund Hillary of New Zealand and Tenzing Norgay, a Sherpa climber, reach the summit of Mount Everest, 8,849 metres, on the Nepal–Tibet border. They spend about fifteen minutes on top before descending.",
+  "clue": "Two climbers stand on the highest point of Earth, where the air holds only a third of the oxygen at sea level.",
+  "significance": "It was the first confirmed ascent of Everest. The news reached London on the morning of Queen Elizabeth II's coronation.",
+  "connections": [
+   { "id": "amundsen-south-pole", "rel": "related", "note": "After the poles, Everest was the next great unclimbed goal of exploration.", "note_ro": "După poli, Everestul a fost următorul mare țel necucerit al explorării." },
+   { "id": "plate-tectonics", "rel": "related", "note": "Everest is still rising slowly as India continues to push into Asia.", "note_ro": "Everestul încă se înalță încet, pe măsură ce India continuă să împingă în Asia." },
+   { "id": "indian-independence", "rel": "related", "note": "The climb took place in newly independent Nepal and India, after the end of British rule.", "note_ro": "Urcușul a avut loc în Nepalul și India abia independente, după sfârșitul stăpânirii britanice." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Mount Everest", "url": "https://www.britannica.com/place/Mount-Everest" },
+   { "publisher": "Wikipedia", "title": "1953 British Mount Everest expedition", "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition" }
+  ],
+  "art": "everest-peak",
+  "i18n": { "ro": {
+   "title": "Hillary și Tenzing ajung pe Everest",
+   "short": "Everest 1953",
+   "label": "29 mai 1953",
+   "summary": "Edmund Hillary din Noua Zeelandă și Tenzing Norgay, alpinist șerpaș, ajung pe vârful Everest, la 8.849 de metri, pe granița Nepal–Tibet. Stau circa cincisprezece minute pe vârf înainte de a coborî.",
+   "clue": "Doi alpiniști stau pe cel mai înalt punct al Pământului, unde aerul are doar o treime din oxigenul de la nivelul mării.",
+   "significance": "A fost prima ascensiune confirmată a Everestului. Vestea a ajuns la Londra în dimineața încoronării reginei Elisabeta a II-a.",
+   "tags": ["Himalaya", "Hillary", "Tenzing Norgay"]
+  } }
+ },
+ {
+  "id": "arpanet",
+  "title": "ARPANET sends its first message",
+  "short": "ARPANET",
+  "icon": "🖥️",
+  "date": { "year": 1969 },
+  "label": "29 October 1969",
+  "domains": ["science"],
+  "places": ["US"],
+  "scope": "global",
+  "topics": ["computing", "technology"],
+  "tags": ["packet switching", "internet", "UCLA"],
+  "summary": "A student at UCLA tries to log in to a computer at the Stanford Research Institute over ARPANET, a US Defense Department research network. The system crashes after two letters, but the link soon works. Packet switching lets messages travel as separate pieces and be reassembled.",
+  "clue": "Two university computers exchange the letters L and O, and a new kind of network is born.",
+  "significance": "ARPANET was the forerunner of the Internet. TCP/IP, first tested on it in the 1970s, still carries Internet traffic.",
+  "connections": [
+   { "id": "transistor", "rel": "caused_by", "note": "Transistor computers made the network's interface machines and hosts possible.", "note_ro": "Calculatoarele cu tranzistori au făcut posibile mașinile de interfață și gazdele rețelei." },
+   { "id": "www", "rel": "led_to", "note": "The World Wide Web later ran on the internet that grew out of ARPANET.", "note_ro": "World Wide Web a rulat mai târziu pe internetul care a crescut din ARPANET." },
+   { "id": "sputnik", "rel": "related", "note": "Sputnik's shock helped create ARPA, the agency that later funded the network.", "note_ro": "Șocul Sputnik a ajutat la crearea ARPA, agenția care a finanțat mai târziu rețeaua." },
+   { "id": "telegraph", "rel": "related", "note": "Like the telegraph, ARPANET turned long-distance communication into a shared technical network.", "note_ro": "Ca telegraful, ARPANET a transformat comunicarea la distanță într-o rețea tehnică comună." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "ARPANET", "url": "https://www.britannica.com/topic/ARPANET" },
+   { "publisher": "Wikipedia", "title": "ARPANET", "url": "https://en.wikipedia.org/wiki/ARPANET" }
+  ],
+  "art": "arpanet-nodes",
+  "i18n": { "ro": {
+   "title": "ARPANET trimite primul mesaj",
+   "short": "ARPANET",
+   "label": "29 octombrie 1969",
+   "summary": "Un student de la UCLA încearcă să se conecteze la un calculator de la Stanford Research Institute prin ARPANET, o rețea de cercetare a Departamentului Apărării al SUA. Sistemul se blochează după două litere, dar legătura funcționează curând. Comutarea de pachete lasă mesajele să călătorească în bucăți separate și să fie reasamblate.",
+   "clue": "Două calculatoare universitare schimbă literele L și O, și se naște un nou fel de rețea.",
+   "significance": "ARPANET a fost precursorul internetului. TCP/IP, testat întâi pe ea în anii 1970, poartă încă traficul internetului.",
+   "tags": ["comutare de pachete", "internet", "UCLA"]
+  } }
+ },
+ {
+  "id": "fall-of-saigon",
+  "title": "Saigon falls and the Vietnam War ends",
+  "short": "Fall of Saigon",
+  "icon": "🚁",
+  "date": { "year": 1975 },
+  "label": "30 April 1975",
+  "domains": ["wars"],
+  "places": ["VN", "US"],
+  "scope": "global",
+  "topics": ["states", "rights"],
+  "tags": ["Vietnam War", "reunification", "evacuation"],
+  "summary": "North Vietnamese tanks enter Saigon and break through the gates of the presidential palace. South Vietnam surrenders, ending the Vietnam War. US helicopters evacuate thousands from rooftops in Operation Frequent Wind.",
+  "clue": "A tank crashes through a palace gate, and helicopters lift people from a city roof to ships offshore.",
+  "significance": "The war ended with Vietnam reunified under communist rule. Hundreds of thousands of refugees later fled by sea.",
+  "connections": [
+   { "id": "dien-bien-phu", "rel": "caused_by", "note": "France's defeat in 1954 opened the partition and the later American war that ended in Saigon.", "note_ro": "Înfrângerea Franței din 1954 a deschis împărțirea și războiul american de mai târziu, încheiat la Saigon." },
+   { "id": "korean-war", "rel": "related", "note": "Both were Asian Cold War wars fought after 1945; Korea stayed divided, Vietnam was reunified.", "note_ro": "Ambele au fost războaie asiatice ale Războiului Rece după 1945; Coreea a rămas împărțită, Vietnamul a fost reunificat." },
+   { "id": "bandung-1955", "rel": "related", "note": "Bandung had proclaimed Asian and African independence; Saigon closed a long anti-colonial war.", "note_ro": "Bandung proclamase independența Asiei și Africii; Saigonul a închis un lung război anticolonial." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Fall of Saigon", "url": "https://www.britannica.com/event/Fall-of-Saigon" },
+   { "publisher": "Wikipedia", "title": "Fall of Saigon", "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon" }
+  ],
+  "art": "saigon-gate",
+  "i18n": { "ro": {
+   "title": "Saigonul cade și Războiul din Vietnam se încheie",
+   "short": "Căderea Saigonului",
+   "label": "30 aprilie 1975",
+   "summary": "Tancuri nord-vietnameze intră în Saigon și sparg porțile palatului prezidențial. Vietnamul de Sud capitulează, încheind Războiul din Vietnam. Elicoptere americane evacuează mii de oameni de pe acoperișuri în Operațiunea Frequent Wind.",
+   "clue": "Un tanc sparge poarta unui palat, iar elicopterele ridică oameni de pe un acoperiș al orașului spre navele din larg.",
+   "significance": "Războiul s-a încheiat cu Vietnamul reunificat sub conducere comunistă. Sute de mii de refugiați au fugit mai târziu pe mare.",
+   "tags": ["Războiul din Vietnam", "reunificare", "evacuare"]
+  } }
+ },
+ {
+  "id": "tsunami-2004",
+  "title": "The Indian Ocean tsunami",
+  "short": "2004 tsunami",
+  "icon": "🌊",
+  "date": { "year": 2004 },
+  "label": "26 December 2004",
+  "domains": ["geography"],
+  "places": ["ID", "LK", "IN", "TH"],
+  "scope": "global",
+  "topics": ["earth"],
+  "tags": ["earthquake", "Sumatra", "disaster"],
+  "summary": "A magnitude 9.1 earthquake off Sumatra sends a tsunami across the Indian Ocean. Waves strike Indonesia, Sri Lanka, India, Thailand and coasts as far as East Africa. About 228,000 people are killed.",
+  "clue": "The sea draws back from a holiday beach, then returns as a wall of water.",
+  "significance": "It was one of the deadliest natural disasters in recorded history. The Indian Ocean had no working tsunami warning system; one was built afterward.",
+  "connections": [
+   { "id": "krakatoa", "rel": "related", "note": "Both disasters struck Indian Ocean coasts, one from a volcano, one from a giant undersea earthquake.", "note_ro": "Ambele dezastre au lovit coastele Oceanului Indian, unul de la un vulcan, celălalt de la un cutremur submarin uriaș." },
+   { "id": "plate-tectonics", "rel": "caused_by", "note": "The quake happened where the Indian-Australian plate sinks beneath the Sunda margin.", "note_ro": "Cutremurul s-a produs acolo unde placa indo-australiană se scufundă sub marginea Sondei." },
+   { "id": "lisbon-earthquake", "rel": "related", "note": "Lisbon in 1755 and the Indian Ocean in 2004 both showed how a quake and the sea together can destroy coastal cities.", "note_ro": "Lisabona din 1755 și Oceanul Indian din 2004 au arătat amândouă cum un cutremur și marea împreună pot distruge orașe de coastă." },
+   { "id": "covid-19", "rel": "related", "note": "Both became global emergencies that tested warning systems, aid and public trust.", "note_ro": "Ambele au devenit urgențe globale care au pus la încercare sistemele de avertizare, ajutorul și încrederea publică." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Indian Ocean tsunami of 2004", "url": "https://www.britannica.com/event/Indian-Ocean-tsunami-of-2004" },
+   { "publisher": "Wikipedia", "title": "2004 Indian Ocean earthquake and tsunami", "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami" }
+  ],
+  "art": "tsunami-wave",
+  "i18n": { "ro": {
+   "title": "Tsunamiul din Oceanul Indian",
+   "short": "Tsunamiul din 2004",
+   "label": "26 decembrie 2004",
+   "summary": "Un cutremur de magnitudine 9,1 în largul Sumatrei trimite un tsunami peste Oceanul Indian. Valurile lovesc Indonezia, Sri Lanka, India, Thailanda și coaste până în Africa de Est. Mor circa 228.000 de oameni.",
+   "clue": "Marea se retrage de pe o plajă de vacanță, apoi se întoarce ca un zid de apă.",
+   "significance": "A fost unul dintre cele mai mortale dezastre naturale din istoria consemnată. Oceanul Indian nu avea un sistem funcțional de avertizare la tsunami; unul a fost construit după aceea.",
+   "tags": ["cutremur", "Sumatra", "dezastru"]
+  } }
+ },
+ {
+  "id": "wikipedia",
+  "title": "Wikipedia is launched",
+  "short": "Wikipedia",
+  "icon": "🌐",
+  "date": { "year": 2001 },
+  "label": "15 January 2001",
+  "domains": ["languages", "science"],
+  "places": ["US", "global"],
+  "scope": "global",
+  "topics": ["writing", "computing"],
+  "tags": ["encyclopedia", "wiki", "open knowledge"],
+  "summary": "Jimmy Wales and Larry Sanger launch Wikipedia, a free encyclopedia that anyone can edit. It grows from a side project of the expert-reviewed Nupedia into one of the most visited sites on the internet, in hundreds of languages.",
+  "clue": "An encyclopedia appears online with no paid staff of authors, and readers become the writers.",
+  "significance": "It changed how people look up facts and raised lasting questions about accuracy, vandalism and who gets to write history. The nonprofit Wikimedia Foundation oversees it.",
+  "connections": [
+   { "id": "www", "rel": "caused_by", "note": "Wikipedia depends on the World Wide Web and on wiki software that lets many people edit one page.", "note_ro": "Wikipedia depinde de World Wide Web și de software-ul wiki care le permite multor oameni să editeze aceeași pagină." },
+   { "id": "encyclopedie", "rel": "related", "note": "Both tried to gather useful knowledge for a wide public, one in print, one online.", "note_ro": "Ambele au încercat să adune cunoaștere folositoare pentru un public larg, una pe hârtie, cealaltă online." },
+   { "id": "gutenberg", "rel": "related", "note": "Print made books cheap; Wikipedia made a continually revised encyclopedia free to read.", "note_ro": "Tiparul a ieftinit cărțile; Wikipedia a făcut gratuită o enciclopedie revizuită neîncetat." },
+   { "id": "library-alexandria", "rel": "related", "note": "Both are attempts to collect the world's knowledge in one place, under very different rules.", "note_ro": "Ambele sunt încercări de a aduna cunoașterea lumii într-un singur loc, după reguli foarte diferite." }
+  ],
+  "sources": [
+   { "publisher": "Britannica", "title": "Wikipedia", "url": "https://www.britannica.com/topic/Wikipedia" },
+   { "publisher": "Wikipedia", "title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wikipedia" }
+  ],
+  "art": "wiki-globe",
+  "i18n": { "ro": {
+   "title": "Este lansată Wikipedia",
+   "short": "Wikipedia",
+   "label": "15 ianuarie 2001",
+   "summary": "Jimmy Wales și Larry Sanger lansează Wikipedia, o enciclopedie gratuită pe care oricine o poate edita. Crește dintr-un proiect secundar al Nupediei, revizuită de experți, până devine unul dintre cele mai vizitate situri de pe internet, în sute de limbi.",
+   "clue": "O enciclopedie apare online fără un corp plătit de autori, iar cititorii devin scriitorii.",
+   "significance": "A schimbat felul în care oamenii caută fapte și a ridicat întrebări durabile despre acuratețe, vandalism și cine are voie să scrie istoria. Fundația nonprofit Wikimedia o supraveghează.",
+   "tags": ["enciclopedie", "wiki", "cunoaștere deschisă"]
+  } }
+ }
+]
