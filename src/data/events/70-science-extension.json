@@ -1,1 +1,35 @@
-PLACEHOLDER_EVENTS
+[
+  {
+    "id": "crispr-cas9",
+    "title": "CRISPR-Cas9 genome editing",
+    "short": "CRISPR",
+    "icon": "🧬",
+    "date": { "year": 2012 },
+    "label": "2012",
+    "domains": ["science"],
+    "places": ["global"],
+    "scope": "global",
+    "topics": ["biology", "medicine"],
+    "tags": ["genetics", "biotechnology", "nobel"],
+    "summary": "Jennifer Doudna and Emmanuelle Charpentier adapt the bacterial CRISPR-Cas9 system into a precise, programmable tool for editing DNA in living cells.",
+    "clue": "A bacterial immune system was turned into a pair of molecular scissors that can rewrite genes.",
+    "significance": "Made targeted genome editing fast, cheap and accessible, accelerating research and opening gene therapies. Awarded the 2020 Nobel Prize in Chemistry.",
+    "art": "dna",
+    "connections": [
+      { "id": "human-genome", "rel": "caused_by", "note": "Built on the knowledge of DNA sequence and earlier gene-editing attempts.", "note_ro": "S-a bazat pe cunoașterea secvenței ADN și pe încercările anterioare de editare genică." }
+    ],
+    "sources": [
+      { "publisher": "Nature", "title": "A programmable dual-RNA-guided DNA endonuclease", "url": "https://www.nature.com/articles/nature11247" },
+      { "publisher": "Nobel Prize", "title": "The Nobel Prize in Chemistry 2020", "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/" }
+    ],
+    "i18n": {
+      "ro": {
+        "title": "Editarea genomului CRISPR-Cas9",
+        "short": "CRISPR",
+        "summary": "Jennifer Doudna și Emmanuelle Charpentier transformă sistemul bacterian CRISPR-Cas9 într-un instrument precis și programabil pentru editarea ADN-ului în celule vii.",
+        "clue": "Un sistem imunitar bacterian a fost transformat în foarfece moleculare care pot rescrie gene.",
+        "significance": "A făcut editarea țintită a genomului rapidă, ieftină și accesibilă, accelerând cercetarea și deschizând terapii genice. Premiul Nobel pentru Chimie 2020."
+      }
+    }
+  }
+]
