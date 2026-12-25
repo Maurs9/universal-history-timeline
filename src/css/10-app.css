@@ -259,6 +259,9 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .peek{position:absolute;z-index:45;width:300px;max-height:min(320px,calc(100% - 16px));display:grid;grid-template-rows:auto minmax(0,1fr);padding:6px;
   background:var(--surface);border-radius:var(--r-m);box-shadow:var(--shadow-lg);cursor:default;transform-origin:var(--po,50% 100%);animation:peek-in 260ms var(--e-pop)}
 @keyframes peek-in{from{opacity:0;scale:.6}}
+.peek.out{pointer-events:none;animation:peek-out 140ms var(--e-in) forwards}
+.peek.out li{animation:none}
+@keyframes peek-out{to{opacity:0;scale:.9}}
 .peek-head{display:flex;align-items:center;gap:8px;padding:6px 8px 8px;font-size:14px}
 .peek-head b{font-weight:600}
 .peek-head .link{margin-left:auto}
