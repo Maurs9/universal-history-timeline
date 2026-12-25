@@ -71,6 +71,30 @@ railEl.addEventListener('click', ev => {
   else return;
   filterMotion(); savePrefs(); invalidate('filter');
 });
+// on a narrow screen a leftward swipe pushes the drawer back out; up and down still scrolls it
+let swipe = null;
+railEl.addEventListener('pointerdown', ev => {
+  swipe = ev.pointerType === 'touch' && ev.isPrimary && railEl.classList.contains('open') && matchMedia('(max-width:900px)').matches
+    ? { x: ev.clientX, y: ev.clientY, t: ev.timeStamp, on: false } : null;
+});
+railEl.addEventListener('pointermove', ev => {
+  if (!swipe) return;
+  const dx = ev.clientX - swipe.x;
+  if (!swipe.on) {
+    if (Math.abs(dx) < 10) return;
+    if (dx > 0 || Math.abs(ev.clientY - swipe.y) > -dx) { swipe = null; return; }
+    swipe.on = true; railEl.setPointerCapture(ev.pointerId); railEl.style.transition = 'none';
+  }
+  railEl.style.translate = `${Math.min(0, dx)}px 0`;
+});
+function endSwipe(ev) {
+  const s = swipe; swipe = null; if (!s?.on) return;
+  railEl.style.transition = railEl.style.translate = '';
+  const dx = ev.clientX - s.x;
+  if (ev.type === 'pointerup' && (dx < -railEl.offsetWidth / 3 || dx < -40 && -dx / (ev.timeStamp - s.t) > .5)) setRail(false);
+}
+railEl.addEventListener('pointerup', endSwipe);
+railEl.addEventListener('pointercancel', endSwipe);
 railEl.addEventListener('keydown', ev => {
   const r = ev.target.closest('[role=radio]'); if (!r || (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft' && ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp')) return;
   const all = $$('[role=radio]', r.parentElement), i = all.indexOf(r), n = all[(i + (ev.key === 'ArrowRight' || ev.key === 'ArrowDown' ? 1 : -1) + all.length) % all.length];

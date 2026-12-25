@@ -1,5 +1,21 @@
 /* ================= filter rail ================= */
 const railEl = $('#rail');
+// the rail is patched in place, not replaced: the nodes survive a click, so switches, chevrons and chips
+// can move to their new state and an open country list doesn't replay its entrance
+function patchKids(a, b) {
+  const old = [...a.childNodes], next = [...b.childNodes];
+  next.forEach((n, i) => {
+    const o = old[i];
+    if (!o) return a.appendChild(n);
+    if (o.nodeName !== n.nodeName || o.dataset?.fk !== n.dataset?.fk) return o.replaceWith(n);
+    if (o.isEqualNode(n)) return;
+    if (o.nodeType !== 1) { o.nodeValue = n.nodeValue; return; }
+    for (const { name } of [...o.attributes]) if (!n.hasAttribute(name)) o.removeAttribute(name);
+    for (const { name, value } of [...n.attributes]) if (o.getAttribute(name) !== value) o.setAttribute(name, value);
+    patchKids(o, n);
+  });
+  old.slice(next.length).forEach(o => o.remove());
+}
 function renderRail() {
   const now = Date.now(), f = state.f;
   const fk = railEl.contains(document.activeElement) ? document.activeElement.dataset.fk : null, top = railEl.scrollTop;
@@ -40,7 +56,8 @@ function renderRail() {
     `<small>${t('pathSteps', { n: p.steps.length })}</small></span></button>`).join('');
   const STAT = [['all', t('stAll'), ''], ['due', t('stDue'), 'var(--bad)'], ['new', t('stNew'), ''], ['difficult', t('gDifficult'), 'var(--bad)'], ['review', t('gReview'), 'var(--warn)'], ['mastered', t('gMastered'), 'var(--ok)']];
   const stats = STAT.map(([k, l, c]) => `<button class="chip" role="radio" data-fk="st-${k}" data-status="${k}" aria-checked="${f.status === k}"${stc[k] ? '' : ' data-empty'}>${c ? `<span class="dot" style="--dc:${c}"></span>` : ''}${l} <span class="n">${stc[k]}</span></button>`).join('');
-  railEl.innerHTML = `<div class="rail-head"><h2>${t('filtersBtn')}</h2><button class="link" data-act="clear-filters" data-fk="clear">${t('reset')}</button>` +
+  const fresh = document.createElement('div');
+  fresh.innerHTML = `<div class="rail-head"><h2>${t('filtersBtn')}</h2><button class="link" data-act="clear-filters" data-fk="clear">${t('reset')}</button>` +
     `<button class="btn sm" data-act="close-rail" aria-label="${t('closeFilters')}">${t('done')}</button></div>` +
     `<section class="facet"><h3>${t('fDomains')} <span>${t('fDomainsSub')}</span></h3><ul class="dom-list">${doms}</ul></section>` +
     (PATHS.length ? `<section class="facet"><h3>${t('fPaths')} <span>${t('fPathsSub')}</span></h3><div class="path-list">${paths}</div></section>` : '') +
@@ -56,15 +73,23 @@ function renderRail() {
     `<dt><span class="mark" data-s="difficult"></span></dt><dd>${t('legendBad')}</dd>` +
     `<dt><span class="stack" style="position:static;--c:var(--science)"><i></i><i></i><i></i></span></dt><dd>${t('legendTally')}</dd>` +
     `</dl></section>`;
+  patchKids(railEl, fresh);
   railEl.scrollTop = top;
   if (fk) railEl.querySelector(`[data-fk="${CSS.escape(fk)}"]`)?.focus();
 }
 
 /* ================= list view ================= */
-let ixEnterT = 0;
+// ids listed at the last render (null when the list is being entered), and those that have just joined it
+let ixSeen = null, ixFresh = new Set(), ixFreshN = 0;
 function renderIndex() {
-  const el = $('#index');
-  if (motionOK()) { el.classList.add('entering'); clearTimeout(ixEnterT); ixEnterT = setTimeout(() => el.classList.remove('entering'), 800); }
+  const el = $('#index'), was = ixSeen, keep = new Set(filtered.map(e => e.id));
+  ixSeen = keep; ixFresh = new Set(was ? [...keep].filter(id => !was.has(id)) : []); ixFreshN = 0;
+  // the first row in view that stays listed holds its place through the rebuild
+  let anchor = null; const prevN = {};
+  if (was && el.scrollTop > 40) {
+    const top = el.getBoundingClientRect().top, row = $$('.ix-row', el).find(r => keep.has(r.dataset.open) && r.getBoundingClientRect().bottom > top + 50);
+    if (row) { anchor = { e: byId.get(row.dataset.open), y: row.getBoundingClientRect().top - top }; $$('.ix-list', el).forEach(o => prevN[o.dataset.era] = +o.dataset.n); }
+  }
   if (!filtered.length) { el.innerHTML = `<div class="index-empty">${picto('telescope')}<p>${t('noMatchList')}</p><button class="btn primary" data-act="clear-filters">${t('resetFilters')}</button></div>`; return; }
   const groups = new Map();
   for (const e of filtered) { if (!groups.has(e._era)) groups.set(e._era, []); groups.get(e._era).push(e); }
@@ -76,22 +101,29 @@ function renderIndex() {
   ixObserver = new IntersectionObserver(entries => entries.forEach(en => { if (en.isIntersecting) ixPage(en.target.dataset.era); }), { root: el, rootMargin: '900px 0px' });
   $$('.ix-more', el).forEach(m => ixObserver.observe(m));
   let k = 0;
-  for (const er of ERAS) if (groups.has(er.key) && k < 40) k += ixPage(er.key, 40 - k, true);
+  for (const er of ERAS) {
+    if (!groups.has(er.key)) continue;
+    const want = Math.max(40 - k, prevN[er.key] || 0, anchor?.e._era === er.key ? groups.get(er.key).indexOf(anchor.e) + 12 : 0);
+    if (want > 0) k += ixPage(er.key, want);
+  }
+  ixFresh.clear();
+  const row = anchor && el.querySelector(`[data-open="${CSS.escape(anchor.e.id)}"]`);
+  if (row) el.scrollTop += row.getBoundingClientRect().top - el.getBoundingClientRect().top - anchor.y;
 }
 let ixGroups = new Map(), ixObserver = null;
-function ixRow(e, k, now) {
+function ixRow(e, now) {
   const st = statusOf(e, now), d0 = DOMAIN[e.domains[0]];
   const pl = e.places.slice(0, 3).map(p => (placeIcon(p) ? placeIcon(p) + ' ' : '') + placeLabel(p, e)).join(', ') + (e.places.length > 3 ? ' …' : '');
-  return `<li${k >= 0 ? ` style="--k:${k}"` : ''}><button class="ix-row" data-open="${esc(e.id)}" aria-label="${esc(cardLabel(e, st))}" style="--c:var(--${d0.cv})">` +
+  return `<li${ixFresh.has(e.id) ? ` class="in" style="--k:${Math.min(ixFreshN++, 12)}"` : ''}><button class="ix-row" data-open="${esc(e.id)}" aria-label="${esc(cardLabel(e, st))}" style="--c:var(--${d0.cv})">` +
     `<span class="ix-sym">${picto(artOf(e))}</span><span class="ix-date">${hidesDate() ? '· · · ·' : esc(fmtSpan(e))}</span>` +
     `<span class="ix-title">${hidesTitle() ? t('hiddenCard') : esc(e.title)}</span><span class="ix-places">${esc(pl)}</span>${markHTML(st) || '<span></span>'}</button></li>`;
 }
 // append the next page of an era's rows; returns how many were added
-function ixPage(era, size = 150, first = false) {
+function ixPage(era, size = 150) {
   const ol = $(`#ix-${era} .ix-list`), items = ixGroups.get(era); if (!ol || !items) return 0;
   const from = +ol.dataset.n, to = Math.min(items.length, from + size), now = Date.now();
   if (from >= to) return 0;
-  ol.insertAdjacentHTML('beforeend', items.slice(from, to).map((e, i) => ixRow(e, first ? from + i : -1, now)).join(''));
+  ol.insertAdjacentHTML('beforeend', items.slice(from, to).map(e => ixRow(e, now)).join(''));
   ol.dataset.n = to;
   if (to >= items.length) { const m = $(`#ix-${era} .ix-more`); ixObserver?.unobserve(m); m.remove(); }
   return to - from;

@@ -5,7 +5,7 @@
 const MAPDATA = /*@map*/;
 const mapEl = $('#map'), mapStage = $('#mapStage'), mapSvg = $('#mapSvg'), mapLand = $('#mapLand'), pinsEl = $('#pins'), trayEl = $('#mapTray'), mapTip = $('#mapTip');
 const REGIONS = ['world', 'europe', 'africa', 'asia', 'americas', 'oceania'];
-const MAPG = { vb: null, region: null, anim: 0, grid: -1, landKey: '' };
+const MAPG = { vb: null, region: null, anim: 0, flight: null, grid: -1, landKey: '' };
 // decode "xxyy" base-36 pairs once per grid, when first drawn, into one path per country
 const landPaths = [];
 const landPathsFor = i => landPaths[i] ||= (g => Object.fromEntries(Object.entries(g.dots).map(([code, s]) => {
@@ -81,11 +81,14 @@ function renderPins(pop) {
     placed.push({ ...p, places: [...p.places], ev: new Set(p.ev), sx, sy });
   }
   placed.sort((a, b) => a.sx - b.sx);
+  // after a flight every pin pops in; otherwise only the places that were not pinned before
+  const had = new Set($$('.pin', pinsEl).flatMap(b => b.dataset.places.split('.')));
   let k = 0;
   pinsEl.innerHTML = placed.map(p => {
     const evs = [...p.ev], top = topEvent(evs), n = evs.length, d0 = DOMAIN[top.domains[0]];
     const label = `${placeOf(p.places)}: ${t('nEvents', { n })}`;
-    return `<button class="pin${pop ? ' pop' : ''}" style="left:${p.sx.toFixed(1)}px;top:${p.sy.toFixed(1)}px;--c:var(--${d0.cv});--k:${k++}" data-places="${esc(p.places.join('.'))}" ` +
+    const isNew = pop || !p.places.some(c => had.has(c));
+    return `<button class="pin${isNew ? ' pop' : ''}" style="left:${p.sx.toFixed(1)}px;top:${p.sy.toFixed(1)}px;--c:var(--${d0.cv});--k:${isNew ? k++ : 0}" data-places="${esc(p.places.join('.'))}" ` +
       `data-ids="${esc(evs.map(e => e.id).join(' '))}" aria-label="${esc(label)}"><span class="ps">${picto(artOf(top))}</span>${n > 1 ? `<span class="pn">${n}</span>` : ''}</button>`;
   }).join('');
   const order = ['global', 'europe', 'asia', 'africa', 'americas', 'oceania', 'elsewhere'];
@@ -105,11 +108,15 @@ function renderMap() {
   const v = state.view;
   const ya = Math.max(yOf(v.u0, v.mode), NOW - 13.8e9), yb = yOf(v.u1, v.mode);
   $('#mapRange').textContent = state.mapAll || ya <= NOW - 13.7e9 && yb >= NOW - 1 ? t('mapAllTime') : t('mapRange', { a: fmtYear(ya), b: yb >= NOW - 1 ? t('todayLc') : fmtYear(yb) });
+  // a redraw for the same destination (a filter, the status line) leaves a running flight to finish
+  const goal = target.join();
+  if (MAPG.flight === goal) return;
   const from = MAPG.vb, moving = from && MAPG.region !== region && motionOK();
   MAPG.region = region;
-  cancelAnimationFrame(MAPG.anim);
-  if (!moving) { setViewBox(target); renderPins(!from); return; }
+  cancelAnimationFrame(MAPG.anim); MAPG.flight = null;
+  if (!moving) { pinsEl.classList.remove('moving'); setViewBox(target); renderPins(!from); return; }
   // fly between regions: pins step aside, the land zooms, then pins pop back in
+  MAPG.flight = goal; mapTip.hidden = true;
   pinsEl.classList.add('moving');
   const t0 = performance.now(), dur = 620, active = new Set(mapBuckets().pins.keys());
   const step = now => {
@@ -119,7 +126,7 @@ function renderMap() {
     const cx = lerp(from[0] + from[2] / 2, target[0] + target[2] / 2, e), cy = lerp(from[1] + from[3] / 2, target[1] + target[3] / 2, e);
     setViewBox([cx - w / 2, cy - h / 2, w, h]); drawLand(active);
     if (p < 1) MAPG.anim = requestAnimationFrame(step);
-    else { pinsEl.classList.remove('moving'); renderPins(true); invalidate('status'); }
+    else { MAPG.flight = null; pinsEl.classList.remove('moving'); renderPins(true); invalidate('status'); }
   };
   MAPG.anim = requestAnimationFrame(step);
 }
