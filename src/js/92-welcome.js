@@ -41,7 +41,8 @@ function aroundToday(n = 3) {
   return out.sort((a, b) => Math.abs(a.off) - Math.abs(b.off) || b.off - a.off).slice(0, n);
 }
 
-let welcomeEl = null, welcomeFrom = null;
+let welcomeEl = null, welcomeFrom = null, welcomeOut = 0;
+const welcomeShown = () => !!welcomeEl && !welcomeEl.hidden && !welcomeOut;
 function welcomeHTML(open) {
   const row = (k, art, title, sub, panel) => `<li><button class="wc-row" data-wc="${k}"${panel !== null ? ` aria-expanded="${open === k}" aria-controls="wc-${k}"` : ''}>` +
     `<span class="wc-sym" aria-hidden="true">${picto(art)}</span><span class="wc-t"><b>${title}</b><small>${sub}</small></span></button>` +
@@ -68,14 +69,19 @@ function openWelcome(from = null) {
     welcomeEl.addEventListener('click', onWelcome);
     welcomeEl.addEventListener('keydown', ev => { if (ev.key === 'Escape') { ev.preventDefault(); ev.stopPropagation(); closeWelcome(); } });
   }
+  clearTimeout(welcomeOut); welcomeOut = 0; welcomeEl.inert = false; welcomeEl.classList.remove('out');
   welcomeEl._lang = LANG; welcomeEl.innerHTML = welcomeHTML(''); welcomeEl.hidden = false;
   if (from) welcomeEl.querySelector('.wc-row')?.focus();
 }
 function closeWelcome(refocus = true) {
-  if (!welcomeEl || welcomeEl.hidden) return;
+  if (!welcomeShown()) return;
   const had = welcomeEl.contains(document.activeElement);
-  welcomeEl.hidden = true; store.set('welcome', 'done');
+  store.set('welcome', 'done');
   if (refocus && had) (welcomeFrom || drawerEl).focus({ preventScroll: true });
+  if (!motionOK()) { welcomeEl.hidden = true; return; }
+  // it leaves the way it came; inert meanwhile, so a second tap goes to the chart
+  welcomeEl.inert = true; welcomeEl.classList.add('out');
+  welcomeOut = setTimeout(() => { welcomeOut = 0; welcomeEl.hidden = true; }, 180);
 }
 function onWelcome(ev) {
   const b = ev.target.closest('button'); if (!b) return;
@@ -94,7 +100,7 @@ function onWelcome(ev) {
 }
 // opening any event means the visitor has found a way in; a language switch re-letters the card
 document.addEventListener('click', ev => {
-  if (!welcomeEl || welcomeEl.hidden) return;
+  if (!welcomeShown()) return;
   if (ev.target.closest('.ev, .stack, .pin, .path-card, #reviewBtn, #learnBtn, #studyBtn, [data-act=study]')) closeWelcome(false);
   else if (ev.target.closest('[data-lang-set]') && welcomeEl._lang !== LANG) openWelcome(welcomeFrom);
 });
