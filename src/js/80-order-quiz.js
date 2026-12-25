@@ -31,17 +31,28 @@ function openOrder(src, from) {
   const pick = ordPick(pool, 5);
   if (pick.length < 3) { toast(t('ordNone')); return; }
   Object.assign(ord, { ids: ordShuffle(pick).map(e => e.id), src, checked: false, from: from || '' });
+  ordList.textContent = '';
   renderOrder();
   if (!ordEl.open) ordEl.showModal();
   ordList.querySelector('.ord-item')?.focus();
 }
-function renderOrder(focusId, focusSel) {
+const ordTops = () => new Map([...ordList.children].map(li => [li.dataset.id, li.getBoundingClientRect().top]));
+// rows slide from where they were to where they are now; a press during a slide picks up mid-way
+function ordFlip(was) {
+  if (!motionOK()) return;
+  const moves = [...ordList.children].map(li => { li.getAnimations().forEach(a => a.id === 'flip' && a.cancel()); return [li, (was.get(li.dataset.id) ?? NaN) - li.getBoundingClientRect().top]; });
+  for (const [li, d] of moves) if (Math.abs(d) > 1) li.animate([{ translate: `0 ${d}px` }, { translate: '0 0' }], { id: 'flip', duration: 250, easing: 'cubic-bezier(.2,0,0,1)' });
+}
+// calm: everything but the moment of checking redraws without replaying the marks
+function renderOrder(focusId, focusSel, calm = true) {
+  const was = ordTops();
+  ordList.classList.toggle('calm', calm);
   ordSub.textContent = ord.from;
   const sorted = ord.ids.slice().sort((a, b) => byId.get(a).y - byId.get(b).y);
   ordList.innerHTML = ord.ids.map((id, i) => {
     const e = byId.get(id), d = DOMAIN[e.domains[0]], ok = sorted[i] === id;
     const state = ord.checked ? (ok ? ' ok' : ' bad') : '';
-    return `<li class="ord-item${state}" draggable="${!ord.checked}" data-id="${id}" tabindex="-1" style="--c:var(--${d.cv})">` +
+    return `<li class="ord-item${state}" draggable="${!ord.checked}" data-id="${id}" tabindex="-1" style="--c:var(--${d.cv});--i:${i}">` +
       `<span class="ord-n" aria-hidden="true">${i + 1}</span><span class="ord-sym">${picto(e.art || DOMAIN_ART[e.domains[0]])}</span>` +
       `<span class="ord-t">${ord.checked ? `<button class="link" data-ord-open="${id}">${esc(e.title)}</button>` : `<b>${esc(e.title)}</b>`}` +
       `${ord.checked ? `<small>${esc(longDate(e))}${ok ? '' : ` · ${esc(t('ordShould', { n: sorted.indexOf(id) + 1 }))}`}</small>` : ''}</span>` +
@@ -53,8 +64,9 @@ function renderOrder(focusId, focusSel) {
     const n = ord.ids.filter((id, i) => sorted[i] === id).length;
     ordStatus.textContent = n === ord.ids.length ? t('ordPerfect') : t('ordScore', { n, m: ord.ids.length });
     ordGo.textContent = t('ordAgain');
-    if (n === ord.ids.length) burst(ordStatus, 'var(--ok)');
+    if (n === ord.ids.length && !calm) burst(ordStatus, 'var(--ok)');
   } else { ordStatus.textContent = ''; ordGo.textContent = t('ordCheck'); }
+  ordFlip(was);
   if (focusId) ordList.querySelector(`[data-id="${focusId}"] ${focusSel || ''}`)?.focus();
 }
 function ordMove(id, d) {
@@ -62,10 +74,12 @@ function ordMove(id, d) {
   [ord.ids[i], ord.ids[j]] = [ord.ids[j], ord.ids[i]];
   const btn = j === 0 ? '[data-ord-move="1"]' : j === ord.ids.length - 1 ? '[data-ord-move="-1"]' : `[data-ord-move="${d}"]`;
   renderOrder(id, btn);
+  // the row that was moved passes over the one it swaps with
+  ordList.querySelector(`[data-id="${id}"]`).style.cssText += ';position:relative;z-index:1';
 }
 ordGo.addEventListener('click', () => {
   if (!ord.checked) {
-    ord.checked = true; renderOrder();
+    ord.checked = true; renderOrder(null, null, false);
     const sorted = ord.ids.slice().sort((a, b) => byId.get(a).y - byId.get(b).y);
     ord.ids.forEach((id, i) => logActivity('order', id, sorted[i] === id));
     return;
@@ -83,12 +97,14 @@ let ordDrag = null;
 ordList.addEventListener('dragstart', ev => { const li = ev.target.closest('.ord-item'); if (!li || ord.checked) return; ordDrag = li.dataset.id; li.classList.add('dragging'); ev.dataTransfer.effectAllowed = 'move'; ev.dataTransfer.setData('text/plain', ordDrag); });
 ordList.addEventListener('dragover', ev => {
   if (!ordDrag) return; ev.preventDefault();
-  const li = ev.target.closest('.ord-item'); if (!li || li.dataset.id === ordDrag) return;
+  const li = ev.target.closest('.ord-item'); if (!li || li.dataset.id === ordDrag || li.getAnimations().length) return;
   const r = li.getBoundingClientRect(), after = ev.clientY > r.top + r.height / 2;
   const dragEl = ordList.querySelector(`[data-id="${ordDrag}"]`); if (!dragEl) return;
   const ref = after ? li.nextElementSibling : li;
   if (dragEl !== ref && dragEl.nextElementSibling !== ref) {
+    const was = ordTops();
     ordList.insertBefore(dragEl, ref);
+    ordFlip(was);
     const els = [...ordList.children];
     ord.ids = els.map(el => el.dataset.id);
     els.forEach((el, i) => {
