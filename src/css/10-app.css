@@ -368,7 +368,8 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .legend dt{display:flex;gap:4px;align-items:center}
 .legend dd{margin:0;color:var(--ink-2)}
 .legend .mark{position:relative;top:auto;left:auto;display:inline-block;border-color:var(--surface-2)}
-.scrim{position:fixed;inset:0;background:var(--scrim);z-index:50;animation:fade var(--t2) var(--e-out)}
+.scrim{position:fixed;inset:0;background:var(--scrim);z-index:50;transition:opacity var(--t2) var(--e-out),visibility 0s}
+.scrim[hidden]{display:block!important;opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--t2) var(--e-in),visibility 0s var(--t2)}
 @keyframes fade{from{opacity:0}}
 
 /* ---------- list view ---------- */
@@ -388,7 +389,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .ix-places{font-size:14px;color:var(--ink-3);white-space:nowrap}
 .ix-row .mark{position:relative;top:auto;left:auto;display:block;border-color:var(--surface)}
 /* entrance only right after a render: groups use content-visibility, which would otherwise replay it on every scroll */
-.index.entering .ix-list li{animation:rise var(--t2) var(--e-out) backwards;animation-delay:calc(min(var(--k,0),12) * 30ms)}
+.index .ix-list li.in{animation:rise var(--t2) var(--e-out) backwards;animation-delay:calc(var(--k,0) * 30ms)}
 .index-empty{max-width:420px;margin:60px auto;text-align:center;color:var(--ink-2)}
 
 /* ---------- detail sheet ---------- */

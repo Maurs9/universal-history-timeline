@@ -131,14 +131,20 @@ function toggleStudy(on = !state.study.on) {
   if (motionOK()) popUntil = performance.now() + 600;
   toast(t(on ? 'studyOn' : 'studyOff'));
 }
+const VIEW_ORDER = ['drawer', 'index', 'map'];
 function showLayout() {
   const l = state.layout;
   $('#drawer').hidden = l !== 'drawer'; $('#index').hidden = l !== 'index'; mapEl.hidden = l !== 'map'; $('#zoomSeg').hidden = l !== 'drawer';
 }
 function setLayout(l) {
   if (state.layout === l) return;
+  const side = Math.sign(VIEW_ORDER.indexOf(l) - VIEW_ORDER.indexOf(state.layout));
   if (l !== 'drawer' && typeof stopTour === 'function') stopTour();
   closePeek(); state.layout = l; showLayout();
+  // the new view slides in from the side its segment sits on; it takes input from the first frame
+  if (motionOK()) (l === 'drawer' ? drawerEl : l === 'index' ? $('#index') : mapEl)
+    .animate([{ opacity: 0, translate: `${side * 16}px 0` }, { opacity: 1, translate: '0 0' }], { duration: 220, easing: 'cubic-bezier(.2,0,0,1)' });
+  if (l === 'index') ixSeen = null;
   if (l === 'map') invalidate('map');
   if (l === 'drawer' && motionOK()) popUntil = performance.now() + 900;
   savePrefs(); invalidate('measure', 'chrome', 'index', 'status');
@@ -258,7 +264,9 @@ function moveSuggest(d) {
 }
 qEl.addEventListener('input', () => runSearch(qEl.value));
 qEl.addEventListener('focus', () => { warmSearch(); renderSuggest(); });
-qEl.addEventListener('blur', () => setTimeout(() => { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); }, 120));
+function closeSuggest() { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); qEl.removeAttribute('aria-activedescendant'); }
+// focus that comes straight back keeps the list
+qEl.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== qEl) closeSuggest(); }, 120));
 qEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { ev.preventDefault(); moveSuggest(1); }
   else if (ev.key === 'ArrowUp') { ev.preventDefault(); moveSuggest(-1); }
@@ -269,7 +277,7 @@ qEl.addEventListener('keydown', ev => {
     else if (sugList[sugIdx]) { sugEl.hidden = true; openCard(sugList[sugIdx].id); }
     else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters();
   }
-  else if (ev.key === 'Escape') { if (!sugEl.hidden) sugEl.hidden = true; else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
+  else if (ev.key === 'Escape') { if (!sugEl.hidden) closeSuggest(); else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
 });
 function runSearch(q) { qEl.value = state.f.q = q; computeFiltered(); invalidate('filtered'); renderSuggest(); syncHash(); }
 sugEl.addEventListener('mousedown', ev => {

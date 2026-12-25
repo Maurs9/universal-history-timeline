@@ -1,7 +1,7 @@
 /* ================= narrow and short screens, 200% zoom ================= */
 @media (max-width:900px){
   /* a closed drawer is out of the tab order, not just off screen */
-  .rail{visibility:hidden;transition:translate var(--t3) var(--e-out),visibility 0s var(--t3)}
+  .rail{visibility:hidden;touch-action:pan-y pinch-zoom;transition:translate var(--t2) var(--e-in),visibility 0s var(--t2)}
   .rail.open{visibility:visible;transition:translate var(--t3) var(--e-out)}
 }
 /* when the window is too short for chart and controls together, scroll rather than crush the chart */
