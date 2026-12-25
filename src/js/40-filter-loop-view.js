@@ -29,7 +29,7 @@ const dueCount = () => { const now = Date.now(); let n = 0; for (const id in pro
 const activeFilterCount = () => (DOMAINS.length - state.f.domains.size) + state.f.places.size + state.f.scopes.size + state.f.topics.size + LENS_KEYS.reduce((n, k) => n + state.f[k].size, 0) + (state.f.status !== 'all' ? 1 : 0);
 
 /* ================= render loop ================= */
-const DIRTY = {}; let raf = 0, inFrame = false;
+const DIRTY = {}; let raf = 0, inFrame = false, chromeAt = 0;
 function invalidate(...keys) { keys.forEach(k => DIRTY[k] = true); if (!raf && !inFrame) raf = requestAnimationFrame(frame); }
 function frame(now) {
   raf = 0; inFrame = true;
@@ -54,8 +54,11 @@ function frameBody(now) {
   if (DIRTY.rail) { renderRail(); DIRTY.rail = false; }
   if (DIRTY.index) { if (state.layout === 'index') renderIndex(); DIRTY.index = false; }
   if (DIRTY.map) { if (state.layout === 'map') { renderMap(); DIRTY.status = 1; } DIRTY.map = false; }
-  if (DIRTY.chrome) { renderChrome(); DIRTY.chrome = false; }
-  if (DIRTY.status) { renderStatus(); DIRTY.status = false; }
+  // the toolbar and status line cost a layout each, so while the chart is moving they follow ten times a second
+  if ((!anim && !drag?.moved) || now - chromeAt >= 100) {
+    if (DIRTY.chrome) { renderChrome(); DIRTY.chrome = false; chromeAt = now; }
+    if (DIRTY.status) { renderStatus(); DIRTY.status = false; chromeAt = now; }
+  }
 }
 
 /* ================= view ================= */
@@ -72,22 +75,41 @@ function clampView(v) {
 }
 const xOfU = (u, v) => GEO.padL + (u - v.u0) / (v.u1 - v.u0) * innerW();
 const uOfX = (x, v = state.view) => v.u0 + (x - GEO.padL) / innerW() * (v.u1 - v.u0);
+// a morph runs from a view, or from an earlier morph that was interrupted, so switching back mid-way never jumps
+const mixX = (m, at) => m.t === undefined ? xOfU(at(m.mode), m) : lerp(mixX(m.a, at), mixX(m.b, at), m.t);
 function px(y) {
-  if (morph) return lerp(xOfU(uOf(y, morph.a.mode), morph.a), xOfU(uOf(y, morph.b.mode), morph.b), morph.t);
+  if (morph) return mixX(morph, mode => uOf(y, mode));
   return xOfU(uOf(y, state.view.mode), state.view);
 }
 function pxE(e) {
-  if (morph) return lerp(xOfU(e._u[morph.a.mode], morph.a), xOfU(e._u[morph.b.mode], morph.b), morph.t);
+  if (morph) return mixX(morph, mode => e._u[mode]);
   return xOfU(e._u[state.view.mode], state.view);
 }
-function setView(v, animate = true, pop = false) {
+function setView(v, animate = true, pop = false, dur = 0) {
   v = clampView(v);
   if (!animate || !motionOK() || !GEO.w || state.layout !== 'drawer') { anim = null; morph = null; state.view = v; if (pop) popUntil = performance.now() + 700; viewChanged(true); return; }
-  anim = { a: { ...state.view }, b: v, t0: performance.now(), dur: v.mode !== state.view.mode ? 760 : 560, pop };
+  anim = { a: morph || { ...state.view }, b: v, t0: performance.now(), dur: dur || (morph || v.mode !== state.view.mode ? 760 : 560), pop };
   if (pop) popUntil = anim.t0 + anim.dur + 500;
   invalidate('cards');
 }
+// a released drag coasts on and slows down; anything that sets the view stops it
+const GLIDE = 200;
+function glide(vx) {
+  if (!motionOK() || Math.abs(vx) < .25) return;
+  anim = { glide: true, vx: clamp(vx, -3, 3), a: { ...state.view }, t0: performance.now() };
+  invalidate('cards');
+}
+function stepGlide(now) {
+  const { a, vx } = anim, dt = Math.max(0, now - anim.t0), decay = Math.exp(-dt / GLIDE);
+  const du = -vx * GLIDE * (1 - decay) / innerW() * (a.u1 - a.u0), v = clampView({ mode: a.mode, u0: a.u0 + du, u1: a.u1 + du });
+  state.view = v; morph = null;
+  // over when it has all but stopped, or has run into the end of time
+  const done = Math.abs(vx) * decay < .03 || Math.abs(v.u0 - a.u0 - du) > (a.u1 - a.u0) * 1e-6;
+  if (done) anim = null;
+  viewChanged(done);
+}
 function stepAnim(now) {
+  if (anim.glide) return stepGlide(now);
   const { a, b } = anim; const p = clamp((now - anim.t0) / anim.dur, 0, 1);
   if (a.mode === b.mode) {
     // zoom about the fixed point both views share, so the destination never slides out of sight mid-flight
@@ -102,12 +124,19 @@ function stepAnim(now) {
   if (done) { if (anim.pop) popUntil = performance.now() + 700; anim = null; morph = null; state.view = b; }
   viewChanged(done);
 }
-function viewChanged(final) { closePeek(); invalidate('cards', 'canvas', 'mini', 'chrome', 'status'); if (final) { savePrefs(); invalidate('map'); } }
+function viewChanged(final) {
+  closePeek(); tipEl.hidden = true;
+  // tiles must keep up with the canvas, so a filter's settle ends as soon as the chart moves
+  if (settleUntil) { settleUntil = 0; cardsEl.classList.remove('settle'); }
+  invalidate('cards', 'canvas', 'mini', 'chrome', 'status'); if (final) { savePrefs(); invalidate('map'); }
+}
+// animate may be a duration in ms
 function zoomAt(x, factor, animate = false) {
-  const v = state.view, S = SCALES[v.mode];
+  // a second step taken while the first is still running adds to where that one is heading
+  const v = animate && anim?.b?.mode === state.view.mode ? anim.b : state.view, S = SCALES[v.mode];
   const span = clamp((v.u1 - v.u0) * factor, S.minSpan, S.max - S.min);
   const u = uOfX(x, v), r = (x - GEO.padL) / innerW();
-  setView({ mode: v.mode, u0: u - r * span, u1: u - r * span + span }, animate);
+  setView({ mode: v.mode, u0: u - r * span, u1: u - r * span + span }, !!animate, false, +animate > 1 ? animate : 0);
 }
 function panPx(dx) { const v = state.view, du = -dx / innerW() * (v.u1 - v.u0); setView({ mode: v.mode, u0: v.u0 + du, u1: v.u1 + du }, false); }
 const PRESETS = {

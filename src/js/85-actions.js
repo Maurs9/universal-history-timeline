@@ -6,6 +6,7 @@ let peekFrom = null, peekList = [];
 function openPeek(btn) {
   const host = btn.closest('.mapview') ? mapEl : drawerEl, onMap = host === mapEl;
   if (peekEl.parentElement !== host) host.appendChild(peekEl);
+  closePeek();
   peekList = (btn._ids || btn.dataset.ids.split(' ')).map(id => byId.get(id)).filter(Boolean).sort((a, b) => a.y - b.y);
   const spread = !onMap && peekList[peekList.length - 1].y - peekList[0].y > 0;
   const head = btn.dataset.places ? `${esc(placeOf(btn.dataset.places.split('.')))} · ${t('nEvents', { n: peekList.length })}`
@@ -13,7 +14,6 @@ function openPeek(btn) {
   peekEl.innerHTML = `<div class="peek-head"><b>${head}</b>${spread ? `<button class="link" data-peek-zoom>${t('zIn')}</button>` : ''}</div><ul>` +
     peekList.map((e, k) => `<li style="--k:${k}"><button class="peek-item" data-open="${esc(e.id)}" style="--c:var(--${DOMAIN[e.domains[0]].cv})"><span class="ps">${picto(artOf(e))}</span>` +
       `<span class="pt">${hidesTitle() ? t('hiddenCard') : esc(e.title)}</span><span class="pd">${hidesDate() ? '· · · ·' : esc(fmtSpan(e))}</span></button></li>`).join('') + '</ul>';
-  if (peekFrom) peekFrom.setAttribute('aria-expanded', 'false');
   peekFrom = btn; btn.setAttribute('aria-expanded', 'true');
   peekEl.hidden = false;
   const r = btn.getBoundingClientRect(), d = host.getBoundingClientRect(), pw = peekEl.offsetWidth, ph = peekEl.offsetHeight, cx = r.left + r.width / 2 - d.left;
@@ -26,8 +26,17 @@ function openPeek(btn) {
   peekEl.style.setProperty('--po', `${Math.round(cx - left)}px ${below ? 0 : ph}px`);
   peekEl.querySelector('.peek-item')?.focus({ preventScroll: true });
 }
+// the closed panel is gone at once; an inert copy of it fades where it stood
+function fadePeek() {
+  if (!motionOK()) return;
+  const ghost = peekEl.cloneNode(true), top = peekEl.querySelector('ul')?.scrollTop;
+  ghost.removeAttribute('id'); ghost.removeAttribute('role'); ghost.inert = true; ghost.setAttribute('aria-hidden', 'true'); ghost.classList.add('out');
+  peekEl.after(ghost); if (top) ghost.querySelector('ul').scrollTop = top;
+  setTimeout(() => ghost.remove(), 160);
+}
 function closePeek(refocus = false) {
   if (peekEl.hidden) return;
+  fadePeek();
   peekEl.hidden = true; peekEl.innerHTML = '';
   const from = peekFrom; peekFrom = null;
   if (from) { from.setAttribute('aria-expanded', 'false'); if (refocus && from.isConnected) from.focus({ preventScroll: true }); }
