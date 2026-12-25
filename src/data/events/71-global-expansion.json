@@ -1122,8 +1122,8 @@
    {
     "id": "tang-dynasty",
     "rel": "related",
-    "note": "Later dynasties, including the Tang, inherited and rebuilt the northern frontier system first joined under Qin.",
-    "note_ro": "Dinastiile următoare, inclusiv Tang, au moștenit și au refăcut sistemul de frontieră nordică unit prima dată sub Qin."
+    "note": "Unlike the Qin, the Tang undertook no major wall-building on the northern frontier.",
+    "note_ro": "Spre deosebire de Qin, dinastia Tang nu a întreprins lucrări importante la zidurile de la frontiera nordică."
    }
   ],
   "sources": [
@@ -3667,7 +3667,7 @@
   ],
   "summary": "On the shore of Lake Mungo, a now-dry lake in the Willandra Lakes of western New South Wales, people cremated a young woman, crushed her burnt bones and buried them in a shallow hole. Nearby, a man was later laid to rest sprinkled with red ochre brought from hundreds of kilometres away. The geologist Jim Bowler found Mungo Lady in 1968 and Mungo Man in 1974.",
   "clue": "Burnt bones are gathered and buried with care beside a lake that will one day dry up, and a man's body is dusted with red ochre carried from far away.",
-  "significance": "Mungo Lady is the oldest known evidence of cremation and of ceremonial burial. The finds showed that Australia's human history reaches back tens of thousands of years and that its people already practised complex rituals.",
+  "significance": "Mungo Lady is one of the oldest known cremations in the world. The finds showed that Australia's human history reaches back tens of thousands of years and that its people already practised complex rituals.",
   "connections": [
    {
     "id": "sahul",
@@ -3714,7 +3714,7 @@
     "label": "acum c. 42.000 de ani",
     "summary": "Pe malul Lacului Mungo, un lac azi secat din regiunea lacurilor Willandra din vestul Noii Galii de Sud, oamenii au incinerat o femeie tânără, i-au zdrobit oasele arse și le-au îngropat într-o groapă puțin adâncă. În apropiere, un bărbat a fost așezat mai târziu în mormânt, presărat cu ocru roșu adus de la sute de kilometri distanță. Geologul Jim Bowler a descoperit-o pe „Doamna de la Mungo” în 1968 și pe „Bărbatul de la Mungo” în 1974.",
     "clue": "Oase arse sunt adunate și îngropate cu grijă lângă un lac care într-o zi se va seca, iar trupul unui bărbat este presărat cu ocru roșu adus de departe.",
-    "significance": "„Doamna de la Mungo” este cea mai veche dovadă cunoscută de incinerare și de înmormântare ceremonială. Descoperirile au arătat că istoria umană a Australiei se întinde pe zeci de mii de ani și că oamenii ei practicau deja ritualuri complexe.",
+    "significance": "„Doamna de la Mungo” este una dintre cele mai vechi incinerări cunoscute din lume. Descoperirile au arătat că istoria umană a Australiei se întinde pe zeci de mii de ani și că oamenii ei practicau deja ritualuri complexe.",
     "tags": [
      "Doamna de la Mungo",
      "incinerare",
@@ -4639,8 +4639,8 @@
    {
     "id": "caral",
     "rel": "related",
-    "note": "Caral's people farmed cotton and squash in coastal Peru; Andean farmers later domesticated the potato in the highlands.",
-    "note_ro": "Locuitorii din Caral cultivau bumbac și dovleac pe coasta peruană; agricultorii andini au domesticit mai târziu cartoful în munți."
+    "note": "Highland farmers had domesticated the potato thousands of years before Caral's people grew cotton and squash near the coast of Peru.",
+    "note_ro": "Agricultorii din munți domesticiseră cartoful cu mii de ani înainte ca locuitorii din Caral să cultive bumbac și dovleac aproape de coasta Peruului."
    },
    {
     "id": "farming-many-cradles",
@@ -7937,8 +7937,8 @@
    {
     "id": "phoenician-alphabet",
     "rel": "related",
-    "note": "Unicode encodes the Phoenician alphabet and hundreds of other scripts in a single standard.",
-    "note_ro": "Unicode codifică alfabetul fenician și sute de alte scrieri într-un singur standard."
+    "note": "Unicode now encodes the Phoenician alphabet and more than 150 other scripts in a single standard.",
+    "note_ro": "Unicode codifică astăzi alfabetul fenician și peste 150 de alte scrieri într-un singur standard."
    }
   ],
   "sources": [
@@ -10273,12 +10273,6 @@
     "rel": "related",
     "note": "Japan's attack brought the United States fully into the war in December 1941; within a year Stalingrad became the turning point on the Eastern Front.",
     "note_ro": "Atacul japonez a adus Statele Unite pe deplin în război în decembrie 1941; în mai puțin de un an, Stalingradul a devenit punctul de cotitură de pe Frontul de Est."
-   },
-   {
-    "id": "treaty-of-versailles",
-    "rel": "related",
-    "note": "The Versailles settlement left Japan among the victors and Germany resentful; both outcomes belonged to the road that led to the war opened for America at Pearl Harbor.",
-    "note_ro": "Pacea de la Versailles a lăsat Japonia printre învingători și Germania resentimentară; ambele urmări țin de drumul spre războiul pe care America l-a început la Pearl Harbor."
    }
   ],
   "sources": [

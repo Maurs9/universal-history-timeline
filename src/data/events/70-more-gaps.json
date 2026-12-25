@@ -303,7 +303,7 @@
   "connections": [
    { "id": "zheng-he", "rel": "led_to", "note": "Ming treasure fleets later crossed the Indian Ocean with compasses among their navigational tools.", "note_ro": "Flotele de comori ale dinastiei Ming au traversat mai târziu Oceanul Indian având busole printre instrumentele de navigație." },
    { "id": "vasco-da-gama", "rel": "related", "note": "Portuguese pilots on the Cape route also depended on the magnetic compass to hold a course at sea.", "note_ro": "Și piloții portughezi de pe ruta Capului s-au bazat pe busola magnetică pentru a ține drumul pe mare." },
-   { "id": "cai-lun-paper", "rel": "related", "note": "Paper and the compass were among the Song technologies that later spread far beyond China.", "note_ro": "Hârtia și busola s-au numărat printre tehnologiile dinastiei Song care s-au răspândit mai târziu mult dincolo de China." },
+   { "id": "cai-lun-paper", "rel": "related", "note": "Paper, from the Han era, and the mariner's compass, from the Song, were both Chinese technologies that later spread far beyond China.", "note_ro": "Hârtia, din epoca Han, și busola marinărească, din epoca Song, au fost tehnologii chineze care s-au răspândit mai târziu mult dincolo de China." },
    { "id": "faraday", "rel": "related", "note": "Faraday later explained the magnetism that makes a compass needle turn.", "note_ro": "Faraday a explicat mai târziu magnetismul care face acul busolei să se rotească." }
   ],
   "sources": [
@@ -943,7 +943,7 @@
   "tags": ["galaxies", "redshift", "Mount Wilson"],
   "summary": "At Mount Wilson, Edwin Hubble compares galaxy distances with redshifts measured by Vesto Slipher and Milton Humason. He finds that more distant galaxies recede faster, a relation now called Hubble's law, evidence that the universe is expanding.",
   "clue": "The farther a galaxy lies, the faster its light is stretched toward the red.",
-  "significance": "The result turned the Milky Way into one galaxy among many and supported the idea of a universe with a history. Hubble's own distance scale was later revised, but the expansion stood.",
+  "significance": "Hubble had already shown that other galaxies lie beyond the Milky Way; this result supported the idea of a universe with a history. Hubble's own distance scale was later revised, but the expansion stood.",
   "connections": [
    { "id": "big-bang", "rel": "related", "note": "An expanding universe points back to a hotter, denser past, the setting of Big Bang cosmology.", "note_ro": "Un univers în expansiune trimite înapoi la un trecut mai fierbinte și mai dens, cadrul cosmologiei Big Bang." },
    { "id": "general-relativity", "rel": "caused_by", "note": "Einstein's equations allowed expanding models; Hubble supplied the observational relation.", "note_ro": "Ecuațiile lui Einstein permiteau modele în expansiune; Hubble a furnizat relația observațională." },
@@ -961,7 +961,7 @@
    "label": "1929",
    "summary": "Pe Mount Wilson, Edwin Hubble compară distanțele galaxiilor cu deplasările spre roșu măsurate de Vesto Slipher și Milton Humason. Află că galaxiile mai îndepărtate se îndepărtează mai repede, o relație numită azi legea lui Hubble, dovadă că universul se extinde.",
    "clue": "Cu cât o galaxie este mai departe, cu atât lumina ei este mai întinsă spre roșu.",
-   "significance": "Rezultatul a făcut din Calea Lactee o galaxie printre multe altele și a sprijinit ideea unui univers cu istorie. Scara de distanțe a lui Hubble a fost revizuită mai târziu, dar expansiunea a rămas.",
+   "significance": "Hubble arătase deja că există alte galaxii dincolo de Calea Lactee; acest rezultat a sprijinit ideea unui univers cu istorie. Scara de distanțe a lui Hubble a fost revizuită mai târziu, dar expansiunea a rămas.",
    "tags": ["galaxii", "deplasare spre roșu", "Mount Wilson"]
   } }
  },
@@ -1165,7 +1165,7 @@
   "connections": [
    { "id": "amundsen-south-pole", "rel": "related", "note": "After the poles, Everest was the next great unclimbed goal of exploration.", "note_ro": "După poli, Everestul a fost următorul mare țel necucerit al explorării." },
    { "id": "plate-tectonics", "rel": "related", "note": "Everest is still rising slowly as India continues to push into Asia.", "note_ro": "Everestul încă se înalță încet, pe măsură ce India continuă să împingă în Asia." },
-   { "id": "indian-independence", "rel": "related", "note": "The climb took place in newly independent Nepal and India, after the end of British rule.", "note_ro": "Urcușul a avut loc în Nepalul și India abia independente, după sfârșitul stăpânirii britanice." }
+   { "id": "indian-independence", "rel": "related", "note": "After Indian independence in 1947, the British-led expedition approached Everest through Nepal, which had never been a British colony and had only recently opened to foreign climbers.", "note_ro": "După independența Indiei din 1947, expediția condusă de britanici a ajuns la Everest prin Nepal, care nu fusese niciodată colonie britanică și abia se deschisese alpiniștilor străini." }
   ],
   "sources": [
    { "publisher": "Britannica", "title": "Mount Everest", "url": "https://www.britannica.com/place/Mount-Everest" },
