@@ -27,7 +27,7 @@
 .hub-new{list-style:none;margin:8px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
 .hub .hub-new li{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:10px;padding:6px 10px 6px 6px;border-radius:var(--r-m);background:var(--surface);line-height:1.2;animation:rise var(--t2) var(--e-out) backwards}
 .hub-sym{width:40px;height:40px;color:var(--c)}
-.hub-new li:hover .pg [class*="a-"]{animation-play-state:running}
+.hub-new li:hover .pg [class*="a-"]{animation-name:var(--an)}
 .hub-new b{display:block;font-size:14px;font-weight:600}
 .hub-new small{display:block;font-size:12px;color:var(--ink-3)}
 .hub-per{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;font-size:14px;color:var(--ink-3)}
@@ -51,7 +51,7 @@
 .hub-card[aria-disabled=true]{cursor:not-allowed;border-style:dashed;background:var(--surface)}
 .hub-card[aria-disabled=true]:active{scale:1}
 .hub-card[aria-disabled=true] .hub-art{opacity:.45}
-.hub-card:hover .pg [class*="a-"],.hub-card:focus-visible .pg [class*="a-"],.hub-paths li:hover .pg [class*="a-"]{animation-play-state:running}
+.hub-card:hover .pg [class*="a-"],.hub-card:focus-visible .pg [class*="a-"],.hub-paths li:hover .pg [class*="a-"]{animation-name:var(--an)}
 .hub-card b{display:block;font-weight:600}
 .hub-card small{display:block;font-size:14px;color:var(--ink-2)}
 .hub-card em{display:block;margin-top:4px;font-style:normal;font-size:14px;color:var(--ink-3)}
