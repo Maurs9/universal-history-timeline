@@ -556,8 +556,6 @@ button.tag:active{scale:.96}
 .note-in:focus{border-color:var(--focus);outline:0;box-shadow:0 0 0 4px color-mix(in oklab,var(--focus) 18%,transparent)}
 .note-saved{display:block;margin-top:4px;font-size:12px;color:var(--ink-3);min-height:16px}
 .path-note{margin:0 0 14px;padding:14px 16px;border-radius:var(--r-l);background:color-mix(in oklab,var(--philosophy) 9%,var(--surface));border:1px solid color-mix(in oklab,var(--philosophy) 22%,var(--surface))}
-/* a step sliding in must not flash a sideways scrollbar */
-.pull-scroll:has(.path-note){overflow-x:hidden}
 .pn-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
 .pn-sym{width:34px;height:34px;color:var(--philosophy)}
 .pn-head b{display:block;font-size:14px;font-weight:600}

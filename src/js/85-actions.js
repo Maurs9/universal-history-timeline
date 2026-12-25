@@ -79,9 +79,6 @@ document.addEventListener('close', ev => {
   if (!ev.target.contains(host)) return;
   host.firstElementChild?.classList.add('still'); toastHome().appendChild(host);
 }, true);
-// the sheet's hero pauses its loops once scrolled out of view
-const heroSeen = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('offscreen', !e.isIntersecting)));
-new MutationObserver(() => { heroSeen.disconnect(); const s = $('.scene', pullBody); if (s) heroSeen.observe(s); }).observe(pullBody, { childList: true });
 function download(name, obj) {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' }));

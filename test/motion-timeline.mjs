@@ -25,9 +25,7 @@ check('a touch stops it', await t('anim === null && drag.caught'));
 await page.evaluate(() => window.dispatchEvent(new PointerEvent('pointerup', { pointerId: 8 })));
 
 await jump('modern'); await t(`setMode('log')`); await wait(250);
-const before = await t(`(window.__id = placed[placed.length - 1].e.id, pxE(byId.get(__id)))`);
-await t(`setMode('lin')`);
-check('switching the scale back mid-morph does not jump', Math.abs(await t('pxE(byId.get(__id))') - before) < 2);
+check('switching the scale back mid-morph does not jump', await t(`{ const e = placed[placed.length - 1].e, was = pxE(e); setMode('lin'); Math.abs(pxE(e) - was) < 2 }`));
 await still();
 
 await jump('modern');

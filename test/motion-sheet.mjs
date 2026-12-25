@@ -18,11 +18,9 @@ await ended();
 await p.keyboard.press('Escape'); await shut();
 
 // closed while opening, it turns back from where it is instead of jumping to full size
-await t(`openCard('${id}')`);
-await p.evaluate(() => document.querySelector('#pull').getAnimations().forEach(a => { a.pause(); a.currentTime = 60; }));
+await t(`openCard('${id}'); pullEl.getAnimations().forEach(a => { a.pause(); a.currentTime = 60; })`);
 const before = await radius();
-await t('closePull()');
-await p.evaluate(() => document.querySelector('#pull').getAnimations().forEach(a => { a.pause(); a.currentTime = 0; }));
+await t('closePull(); pullEl.getAnimations().forEach(a => { a.pause(); a.currentTime = 0; })');
 check('closing starts from the current radius', Math.abs(await radius() - before) < 2, `${before} then ${await radius()}`);
 await p.evaluate(() => document.querySelector('#pull').getAnimations().forEach(a => a.play()));
 await shut();

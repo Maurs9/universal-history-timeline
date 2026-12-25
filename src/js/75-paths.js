@@ -34,18 +34,10 @@ function pathStep(d) {
   const i = pull.path.i + d;
   if (i >= pt.steps.length) { pathSeen(pt.id, pt.steps.length - 1, true); const title = LANG === 'ro' ? pt.title_ro : pt.title; closePull(); toast(t('pathDone', { x: title })); return; }
   if (i < 0) return;
-  const n = pt.steps.length, was = pull.path.i;
   pull.path.i = i; pull.trail = [];
   pathSeen(pt.id, i);
   openCard(pt.steps[i].id, { push: false, dir: d });
   pullBody.scrollTop = 0;
-  if (!motionOK()) return;
-  // the next step comes in from ahead and the line grows from where it was (the bar is redrawn, so a transition can't)
-  const timing = { duration: 250, easing: 'cubic-bezier(.2,0,0,1)' };
-  // one directional move in place of the section-by-section rise, which would hide it
-  pullBody.firstElementChild?.classList.remove('reveal-in');
-  pullBody.firstElementChild?.animate([{ opacity: 0, translate: `${d * 24}px 0` }, { opacity: 1, translate: '0 0' }], timing);
-  $('.progress.path i', pullBar)?.animate([{ transform: `scaleX(${(was + 1) / n})` }, { transform: `scaleX(${(i + 1) / n})` }], { ...timing, duration: 400 });
 }
 function renderSummary() {
   const s = pull.session; if (!s) return;

@@ -56,7 +56,7 @@ const press = async (page, sel) => {
 
   await t('startPath(PATHS[0].id)'); await wait(600);
   await page.click('[data-act=path-next]');
-  check('path: the next step slides in and the line grows', await t('pullBody.firstElementChild.getAnimations().length > 0 && $(".progress.path i", pullBar).getAnimations().length > 0'));
+  check('path: the next step slides in and the line grows', await t('!!pullBody.querySelector(".reveal-in.step.go-r") && $(".progress.path i", pullBar).getAnimations().length > 0'));
   same('no errors', errors, []);
   await context.close();
 }

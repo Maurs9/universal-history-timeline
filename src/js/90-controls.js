@@ -291,6 +291,7 @@ pullEl.addEventListener('input', ev => {
   }
 });
 pullEl.addEventListener('close', () => {
+  if (pullEl.open) return; // reported late: the sheet has already opened again
   clearTimeout(pull.advT); clearTimeout(pull.closeT); flight?.cancel();
   pullEl.classList.remove('opening', 'closing');
   const s = pull.session;
