@@ -94,11 +94,11 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;
   background:var(--surface);font-weight:500;font-size:16px;white-space:nowrap;
   transition:background var(--t1) var(--e-out),border-color var(--t1) var(--e-out),scale var(--t1) var(--e-pop),box-shadow var(--t1)}
-.btn:hover{border-color:var(--ink-3)}
+@media (hover:hover){.btn:hover{border-color:var(--ink-3)}}
 .btn:active{scale:.96}
 .btn .ico{width:20px;height:20px;flex:none}
 .btn.primary{background:var(--ink);color:var(--surface);border-color:var(--ink)}
-.btn.primary:hover{background:color-mix(in oklab,var(--ink) 86%,var(--surface))}
+@media (hover:hover){.btn.primary:hover{background:color-mix(in oklab,var(--ink) 86%,var(--surface))}}
 .btn.sm{height:34px;padding:0 12px;font-size:14px}
 .btn.icon{width:40px;padding:0}
 .btn[aria-pressed=true]{background:color-mix(in oklab,var(--philosophy) 14%,var(--surface));border-color:var(--philosophy);color:var(--ink)}
@@ -108,8 +108,9 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .link:hover{color:var(--ink);text-decoration-color:currentColor}
 .seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--line-2)}
 .seg button{height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font-weight:500;font-size:14px;white-space:nowrap;
-  transition:background var(--t1) var(--e-out),color var(--t1),box-shadow var(--t1)}
-.seg button:hover{color:var(--ink)}
+  transition:background var(--t1) var(--e-out),color var(--t1),box-shadow var(--t1),scale var(--t1) var(--e-pop)}
+.seg button:active{scale:.95}
+@media (hover:hover){.seg button:hover{color:var(--ink)}}
 .seg button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(22,24,29,.14)}
 
 /* ---------- header ---------- */
@@ -125,7 +126,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .search input{width:100%;height:42px;padding:0 44px 0 42px;border:1px solid var(--line);border-radius:999px;background:var(--surface-2);font-size:16px;
   transition:border-color var(--t1),background var(--t1),box-shadow var(--t1)}
 .search input:hover{border-color:var(--ink-3)}
-.search input:focus{background:var(--surface);border-color:var(--focus);box-shadow:0 0 0 4px color-mix(in oklab,var(--focus) 18%,transparent);outline:0}
+.search input:focus{background:var(--surface);border-color:var(--focus);box-shadow:0 0 0 4px color-mix(in oklab,var(--focus) 18%,transparent);outline:2px solid transparent}
 .search input::placeholder{color:var(--ink-3);opacity:1}
 .search>svg{position:absolute;left:15px;top:12px;width:18px;height:18px;color:var(--ink-3);pointer-events:none}
 .search>kbd{position:absolute;right:12px;top:11px}
@@ -147,6 +148,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
   box-shadow:var(--shadow-lg);z-index:30;transform-origin:top right;animation:menu-in var(--t2) var(--e-out)}
 .menu button{display:flex;width:100%;align-items:center;gap:10px;padding:9px 12px;border:0;background:none;border-radius:var(--r-s);text-align:left;font-size:16px}
 .menu button:hover,.menu button:focus-visible{background:var(--surface-2)}
+.menu button:active{background:var(--line-2)}
 .menu button[aria-checked=true]::after{content:"";width:8px;height:8px;margin-left:auto;border-radius:50%;background:var(--ok)}
 .menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
 .menu .m-label{padding:8px 12px 2px;font-size:14px;color:var(--ink-3)}
@@ -173,7 +175,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .eras::-webkit-scrollbar{display:none}
 .era-chip{flex:none;height:32px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink-2);font-size:14px;font-weight:500;
   transition:background var(--t1),color var(--t1),border-color var(--t1),scale var(--t1) var(--e-pop)}
-.era-chip:hover{color:var(--ink);border-color:var(--ink-3)}
+@media (hover:hover){.era-chip:hover{color:var(--ink);border-color:var(--ink-3)}}
 .era-chip:active{scale:.95}
 .era-chip[aria-current=true]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
 
@@ -320,7 +322,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);
   font-size:14px;font-weight:500;white-space:nowrap;transition:background var(--t1),border-color var(--t1),color var(--t1),scale var(--t1) var(--e-pop)}
-.chip:hover{border-color:var(--ink-3)}
+@media (hover:hover){.chip:hover{border-color:var(--ink-3)}}
 .chip:active{scale:.95}
 .chip[aria-pressed=true],.chip[aria-checked=true]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .chip[aria-pressed=true] .n,.chip[aria-checked=true] .n{color:inherit;opacity:.7}
@@ -789,6 +791,6 @@ button.tag:active{scale:.96}
   button.tag::after,.during button::after{content:"";position:absolute;inset:-7px 0}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  *,*::before,*::after,::backdrop{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:0s!important;transition-delay:0s!important;scroll-behavior:auto!important}
   .pg [class*="a-"],.motes i,.today::after,.mark[data-s=due]{animation:none!important}
 }

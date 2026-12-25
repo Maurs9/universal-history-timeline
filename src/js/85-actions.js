@@ -49,9 +49,12 @@ document.addEventListener('pointerdown', ev => { if (!peekEl.hidden && !ev.targe
 /* ================= small helpers ================= */
 let toastT = 0;
 function toast(msg) {
-  const host = $('#toastHost'), parent = document.querySelector('dialog[open]') || document.body;
-  if (host.parentElement !== parent) parent.appendChild(host);
-  host.innerHTML = `<div class="toast" role="status">${esc(msg)}</div>`;
+  const host = $('#toastHost'), parent = toastHome();
+  if (host.parentElement !== parent) { parent.appendChild(host); host.innerHTML = ''; }
+  // a toast already on screen changes its words and nods, rather than blinking out to slide in again
+  const up = host.firstElementChild;
+  if (up && !up.classList.contains('out')) { up.textContent = msg; if (motionOK()) up.animate([{ scale: .96 }, { scale: 1 }], { duration: 200, easing: 'ease-out' }); }
+  else host.innerHTML = `<div class="toast" role="status">${esc(msg)}</div>`;
   clearTimeout(toastT);
   toastT = setTimeout(() => {
     const t = host.firstElementChild; if (!t) return;
@@ -59,6 +62,17 @@ function toast(msg) {
     t.classList.add('out'); toastT = setTimeout(() => { host.innerHTML = ''; }, 210);
   }, 4200);
 }
+// the last open dialog is the one on top
+const toastHome = () => $$('dialog[open]').pop() || document.body;
+// a dialog that closes must not take a live message with it
+document.addEventListener('close', ev => {
+  const host = $('#toastHost');
+  if (!ev.target.contains(host)) return;
+  host.firstElementChild?.classList.add('still'); toastHome().appendChild(host);
+}, true);
+// the sheet's hero pauses its loops once scrolled out of view
+const heroSeen = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('offscreen', !e.isIntersecting)));
+new MutationObserver(() => { heroSeen.disconnect(); const s = $('.scene', pullBody); if (s) heroSeen.observe(s); }).observe(pullBody, { childList: true });
 function download(name, obj) {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' }));
@@ -117,6 +131,8 @@ function filterMotion() {
   cardsEl.classList.add('settle'); clearTimeout(settleT); settleT = setTimeout(() => cardsEl.classList.remove('settle'), 440);
 }
 function applyTheme() {
+  const root = document.documentElement.classList;
+  root.add('theme-swap'); requestAnimationFrame(() => requestAnimationFrame(() => root.remove('theme-swap')));
   document.documentElement.dataset.theme = state.theme === 'auto' ? (mqDark.matches ? 'dark' : 'light') : state.theme;
   readColors(); invalidate('canvas', 'mini', 'chrome', 'rail');
 }
@@ -149,7 +165,7 @@ function setRail(open) {
   $('#main').inert = $('.top').inert = $('.skip').inert = open && matchMedia('(max-width:900px)').matches;
   if (open) railEl.querySelector('button')?.focus(); else if (matchMedia('(max-width:900px)').matches) $('#filtersBtn').focus();
 }
-function setMenu(open) { menuEl.hidden = !open; moreBtn.setAttribute('aria-expanded', String(open)); if (open) menuEl.querySelector('button')?.focus(); }
+function setMenu(open) { menuEl.hidden = !open; menuEl.inert = !open; moreBtn.setAttribute('aria-expanded', String(open)); if (open) menuEl.querySelector('button')?.focus(); }
 function doAct(act) {
   switch (act) {
     case 'import': $('#file').click(); break;
@@ -258,7 +274,7 @@ function moveSuggest(d) {
 }
 qEl.addEventListener('input', () => runSearch(qEl.value));
 qEl.addEventListener('focus', () => { warmSearch(); renderSuggest(); });
-qEl.addEventListener('blur', () => setTimeout(() => { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); }, 120));
+qEl.addEventListener('blur', () => setTimeout(() => { if (document.activeElement === qEl) return; sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); }, 120));
 qEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { ev.preventDefault(); moveSuggest(1); }
   else if (ev.key === 'ArrowUp') { ev.preventDefault(); moveSuggest(-1); }
