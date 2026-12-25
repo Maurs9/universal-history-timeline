@@ -176,7 +176,7 @@ function exAxisHTML(q, e) {
     truth = [before, after].map(x => x && x.y >= A.y(0) && x.y <= A.y(1) ? `<span class="ex-anchor" style="left:${pct(x.y)}"></span>` : '').join('') +
       (e.y2 != null ? `<span class="ex-span" style="left:${pct(e.y)};width:${((A.p(e.y2) - A.p(e.y)) * 100).toFixed(2)}%"></span>` : '') +
       `<span class="ex-mark truth" style="left:${pct(e.y)}"></span>` +
-      (tgt != null ? `<span class="ex-gap" style="left:${pct(Math.min(q.v, tgt))};width:${(Math.abs(A.p(q.v) - A.p(tgt)) * 100).toFixed(2)}%"></span>` : '');
+      (tgt != null ? `<span class="ex-gap" style="transform-origin:${q.v < tgt ? 'left' : 'right'};left:${pct(Math.min(q.v, tgt))};width:${(Math.abs(A.p(q.v) - A.p(tgt)) * 100).toFixed(2)}%"></span>` : '');
   }
   const slider = q.done ? `role="img" aria-label="${esc(`${t('exYours')}: ${exWhen(name, q.v)}. ${t('exActual')}: ${longDate(e)}`)}"`
     : `role="slider" tabindex="0" aria-label="${esc(t('exSlider'))}" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="${q.v == null ? 500 : Math.round(A.p(q.v) * 1000)}" aria-valuetext="${esc(q.v == null ? t('exNotPlaced') : exWhen(name, q.v))}"`;
