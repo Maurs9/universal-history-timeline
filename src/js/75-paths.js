@@ -36,7 +36,7 @@ function pathStep(d) {
   if (i < 0) return;
   pull.path.i = i; pull.trail = [];
   pathSeen(pt.id, i);
-  openCard(pt.steps[i].id, { push: false });
+  openCard(pt.steps[i].id, { push: false, dir: d });
   pullBody.scrollTop = 0;
 }
 function renderSummary() {

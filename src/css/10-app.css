@@ -413,18 +413,24 @@ dialog::backdrop{background:var(--scrim)}
 .pull.opening{animation:aperture 480ms var(--e-out)}
 .pull.closing{animation:aperture-out 300ms var(--e-in) forwards}
 .pull.opening::backdrop{animation:fade 300ms var(--e-out)}
-.pull.closing::backdrop{animation:fade 300ms var(--e-in) reverse forwards}
+.pull.closing::backdrop{animation:scrim-out 300ms var(--e-in) forwards}
+@keyframes scrim-out{to{opacity:0}}
 @keyframes aperture{from{clip-path:circle(22px at var(--ox,50%) var(--oy,50%))}to{clip-path:circle(var(--or,150%) at var(--ox,50%) var(--oy,50%))}}
 @keyframes aperture-out{from{clip-path:circle(var(--or,150%) at var(--ox,50%) var(--oy,50%))}to{clip-path:circle(22px at var(--ox,50%) var(--oy,50%))}}
 .pull-bar{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line-2)}
 .pull-bar .session{font-size:16px;font-weight:600}
 .pull-bar .progress{flex:1;max-width:240px;height:8px;border-radius:999px;background:var(--line-2);overflow:hidden}
-.pull-bar .progress i{display:block;width:100%;height:100%;border-radius:999px;background:var(--philosophy);transform-origin:left;transition:transform var(--t3) var(--e-out)}
+.pull-bar .progress i{display:block;width:100%;height:100%;border-radius:999px;background:var(--philosophy);transform-origin:left}
 .pull-bar .close{margin-left:auto}
 .pull-bar [data-act=copy-link]{margin-left:auto}.pull-bar [data-act=copy-link]+.close{margin-left:0}
-.pull-scroll{overflow:auto;padding:20px 24px 56px;scrollbar-width:thin}
+.pull-scroll{overflow:hidden auto;padding:20px 24px 56px;scrollbar-width:thin}
 .reveal-in>*{animation:rise 360ms var(--e-out) backwards;animation-delay:calc(var(--k,0) * 50ms + 140ms)}
-.calm .scene-art,.calm .cs,.calm .guess-result{animation:none}
+/* moving on inside an open sheet: no wait for the aperture, and a side to come from */
+.reveal-in.step>*{animation-duration:280ms;animation-delay:calc(var(--k,0) * 30ms)}
+.reveal-in.go-r>*{animation-name:in-r}.reveal-in.go-l>*{animation-name:in-l}
+@keyframes in-r{from{opacity:0;translate:28px 0}}
+@keyframes in-l{from{opacity:0;translate:-28px 0}}
+.calm .scene-art,.calm .cs,.calm .guess-result,.turn .scene-art{animation:none}
 .hero{position:relative;border-radius:var(--r-l);overflow:hidden;background:color-mix(in oklab,var(--c) 13%,var(--surface))}
 .scene{position:relative;height:210px;overflow:hidden}
 .scene[data-hab=space]{background:radial-gradient(120% 90% at 50% 100%,color-mix(in oklab,var(--c) 45%,var(--night)),var(--night))}
@@ -442,6 +448,7 @@ dialog::backdrop{background:var(--scrim)}
 .scene[data-hab=sea] .motes i{background:transparent;border:1.5px solid color-mix(in oklab,var(--c) 60%,var(--surface));animation:mote-rise 7s linear infinite;animation-delay:var(--d)}
 .scene[data-hab=ice] .motes i{background:#fff;box-shadow:0 0 0 1px color-mix(in oklab,var(--c) 30%,transparent);animation:mote-fall 8s linear infinite;animation-delay:var(--d)}
 .scene[data-hab=ember] .motes i{background:color-mix(in oklab,var(--wars) 70%,var(--geography));animation:mote-rise 4.5s ease-out infinite;animation-delay:var(--d)}
+.scene.away .motes i,.scene.away .pg [class*="a-"]{animation-play-state:paused!important}
 @keyframes mote-air{0%,100%{translate:0 0}50%{translate:10px -12px}}
 @keyframes mote-tw{50%{opacity:.1;scale:.5}}
 @keyframes mote-rise{from{translate:0 60px;opacity:0}20%{opacity:.7}to{translate:6px -120px;opacity:0}}
@@ -535,6 +542,7 @@ button.tag:active{scale:.96}
 .burst{position:fixed;width:0;height:0;pointer-events:none;z-index:200}
 .burst i{position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:3px;background:var(--bc);animation:burst 640ms var(--e-out) forwards}
 @keyframes burst{to{translate:var(--tx) var(--ty);rotate:var(--rot);opacity:0;scale:.6}}
+@media (prefers-reduced-motion:reduce){.scene-art,.cs{animation:none}}
 
 /* sections */
 .sect{margin-top:28px}
