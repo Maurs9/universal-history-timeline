@@ -232,7 +232,7 @@ pullEl.addEventListener('click', ev => {
     case 'think-write': { const n = $('#noteIn'); if (n) { n.scrollIntoView({ block: 'center', behavior: motionOK() ? 'smooth' : 'auto' }); n.focus({ preventScroll: true }); } break; }
     case 'path-prev': pathStep(-1); break;
     case 'path-resume': if (pull.path) { pull.trail = []; openCard(PATH[pull.path.id].steps[pull.path.i].id, { push: false }); } break;
-    case 'skip': if (s) { clearTimeout(pull.advT); s.i++; s.i < s.queue.length ? openCard(s.queue[s.i], { push: false }) : renderSummary(); } break;
+    case 'skip': if (s) { clearTimeout(pull.advT); s.i++; s.i < s.queue.length ? openCard(s.queue[s.i], { push: false, dir: 1 }) : renderSummary(); } break;
     case 'resume': if (s) openCard(s.queue[s.i], { push: false }); break;
     default: if (b.dataset.act) doAct(b.dataset.act);
   }
@@ -248,7 +248,7 @@ pullEl.addEventListener('input', ev => {
   }
 });
 pullEl.addEventListener('close', () => {
-  clearTimeout(pull.advT); flight?.cancel();
+  clearTimeout(pull.advT); clearTimeout(pull.closeT); flight?.cancel();
   pullEl.classList.remove('opening', 'closing');
   const s = pull.session;
   if (s) { const n = s.tally.difficult + s.tally.review + s.tally.mastered; toast(t('paused', { n, m: s.queue.length })); }
@@ -267,6 +267,7 @@ document.addEventListener('keydown', ev => {
   if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
   const typing = ev.target.closest && ev.target.closest('textarea, select, [contenteditable=true], input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=file])');
   if (pullEl.open) {
+    if (pullEl.classList.contains('closing')) return;
     if (typing) { if (ev.key === 'Enter' && ev.target.id === 'guessIn') { ev.preventDefault(); doReveal(); } return; }
     if (ev.key === ' ' && !pull.revealed && studying()) { ev.preventDefault(); doReveal(); }
     else if (/^[123]$/.test(ev.key) && pull.id) { ev.preventDefault(); onGrade(GRADES[+ev.key - 1][0]); }
