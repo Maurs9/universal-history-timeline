@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "uruk-first-cities",
+  "title": "Uruk grows into one of the first cities",
+  "short": "Uruk",
+  "icon": "🏙️",
+  "date": {
+   "year": -3500
+  },
+  "end": {
+   "year": -3100
+  },
+  "label": "c. 3500–3100 BCE",
+  "domains": [
+   "geography",
+   "art"
+  ],
+  "places": [
+   "IQ"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "culture",
+   "economy"
+  ],
+  "tags": [
+   "Sumer",
+   "first cities",
+   "Mesopotamia"
+  ],
+  "summary": "On the plain of southern Mesopotamia, near an old channel of the Euphrates, Uruk swells from a settlement into a true city. By about 3200 BCE it is the largest settlement in the region and perhaps in the world. Officials keep track of goods and workers' rations with simple signs drawn on clay.",
+  "clue": "On a flat river plain, thousands of people who do not all know each other begin to live side by side.",
+  "significance": "Uruk led the early urban growth of Sumer, and archaeologists named a whole period after it. Some estimates give up to 50,000 residents at its peak around 3100 BCE. Whether it was the very first city is debated, but it shows how crowds, work and record-keeping grew together.",
+  "connections": [
+   {
+    "id": "cuneiform",
+    "rel": "led_to",
+    "note": "The simple signs used to manage goods and rations at Uruk were forerunners of cuneiform writing.",
+    "note_ro": "Semnele simple folosite la Uruk pentru evidența bunurilor și a rațiilor au fost precursoarele scrierii cuneiforme."
+   },
+   {
+    "id": "wheel",
+    "rel": "related",
+    "note": "The wheel appeared in the same centuries in which the first cities were growing.",
+    "note_ro": "Roata a apărut în aceleași secole în care creșteau primele orașe."
+   },
+   {
+    "id": "sargon-akkad",
+    "rel": "related",
+    "note": "The city lost its leading place after Sargon's Akkadian Empire rose over Sumer.",
+    "note_ro": "Orașul și-a pierdut întâietatea după ce Imperiul Akkadian al lui Sargon s-a ridicat deasupra Sumerului."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Uruk",
+    "url": "https://en.wikipedia.org/wiki/Uruk"
+   },
+   {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Uruk: The First City",
+    "url": "https://www.metmuseum.org/essays/uruk-the-first-city"
+   }
+  ],
+  "art": "uruk-city",
+  "i18n": {
+   "ro": {
+    "title": "Uruk devine unul dintre primele orașe",
+    "short": "Uruk",
+    "label": "c. 3500–3100 î.Hr.",
+    "summary": "În câmpia din sudul Mesopotamiei, lângă un vechi braț al Eufratului, Uruk crește dintr-o așezare într-un oraș adevărat. Pe la 3200 î.Hr. este cea mai mare așezare din regiune și poate din lume. Funcționarii țin evidența bunurilor și a rațiilor lucrătorilor cu semne simple desenate pe lut.",
+    "clue": "Într-o câmpie străbătută de un râu, mii de oameni care nu se cunosc toți între ei încep să trăiască alături.",
+    "significance": "Uruk s-a aflat în fruntea primei dezvoltări urbane din Sumer, iar arheologii au dat numele lui unei întregi perioade. Unele estimări ajung la 50.000 de locuitori în perioada de vârf, pe la 3100 î.Hr. Dacă a fost chiar primul oraș rămâne discutabil, dar el arată cum au crescut împreună mulțimile, munca și evidența scrisă.",
+    "tags": [
+     "Sumer",
+     "primele orașe",
+     "Mesopotamia"
+    ]
+   }
+  }
+ },
+ {
+  "id": "babylonian-exile",
+  "title": "The Babylonian exile reshapes Judaism",
+  "short": "Babylonian exile",
+  "icon": "🕎",
+  "date": {
+   "year": -587
+  },
+  "end": {
+   "year": -539
+  },
+  "label": "587/586–539 BCE",
+  "domains": [
+   "philosophy",
+   "languages"
+  ],
+  "places": [
+   "IL",
+   "PS",
+   "IQ"
+  ],
+  "scope": "regional",
+  "topics": [
+   "religion",
+   "culture",
+   "states"
+  ],
+  "tags": [
+   "Judaism",
+   "Jerusalem",
+   "Hebrew Bible"
+  ],
+  "summary": "Nebuchadnezzar II of Babylon destroys Jerusalem and its Temple and deports many of the people of Judah, after a first deportation in 597 BCE. Far from their land, the exiles keep the Sabbath and the festivals. After Persia takes Babylon in 539 BCE, they are allowed to return.",
+  "clue": "A people loses its temple and its city, and learns to carry its faith without them.",
+  "significance": "A religion centred on one temple learned to live in a community far from it. The contrast between one God and the many gods of other peoples became sharper. Scholars still debate how much of the Hebrew Bible took shape during and after the exile.",
+  "connections": [
+   {
+    "id": "cyrus-persia",
+    "rel": "related",
+    "note": "The Persian Empire that Cyrus founded took Babylon in 539 BCE and let the exiles return.",
+    "note_ro": "Imperiul Persan întemeiat de Cirus a cucerit Babilonul în 539 î.Hr. și le-a permis exilaților să se întoarcă."
+   },
+   {
+    "id": "jesus-crucifixion",
+    "rel": "related",
+    "note": "Jesus lived in the Jewish world that grew around the Second Temple, rebuilt after the exile.",
+    "note_ro": "Iisus a trăit în lumea iudaică formată în jurul celui de-al Doilea Templu, reconstruit după exil."
+   },
+   {
+    "id": "jerome-vulgate",
+    "rel": "related",
+    "note": "Centuries later Jerome translated most of the Hebrew Bible into Latin directly from Hebrew.",
+    "note_ro": "Secole mai târziu, Ieronim a tradus cea mai mare parte a Bibliei ebraice în latină direct din ebraică."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Babylonian captivity",
+    "url": "https://en.wikipedia.org/wiki/Babylonian_captivity"
+   },
+   {
+    "publisher": "Jewish Virtual Library",
+    "title": "Babylonian Exile",
+    "url": "https://www.jewishvirtuallibrary.org/exile-babylonian"
+   }
+  ],
+  "art": "exile-harp",
+  "i18n": {
+   "ro": {
+    "title": "Exilul babilonian remodelează iudaismul",
+    "short": "Exilul babilonian",
+    "label": "587/586–539 î.Hr.",
+    "summary": "Nabucodonosor al II-lea al Babilonului distruge Ierusalimul și Templul său și deportează o mare parte a locuitorilor din Iuda, după o primă deportare în 597 î.Hr. Departe de țara lor, exilații păstrează Sabatul și sărbătorile. După ce perșii cuceresc Babilonul în 539 î.Hr., li se permite să se întoarcă.",
+    "clue": "Un popor își pierde templul și orașul și învață să-și poarte credința fără ele.",
+    "significance": "O religie centrată pe un singur templu a învățat să trăiască într-o comunitate aflată departe de el. Contrastul dintre un singur Dumnezeu și mulțimea de zei ai altor popoare a devenit mai limpede. Cercetătorii încă dezbat cât din Biblia ebraică a prins formă în timpul exilului și după el.",
+    "tags": [
+     "iudaism",
+     "Ierusalim",
+     "Biblia ebraică"
+    ]
+   }
+  }
+ },
+ {
+  "id": "han-dynasty",
+  "title": "Liu Bang founds the Han dynasty",
+  "short": "Han dynasty",
+  "icon": "🐉",
+  "date": {
+   "year": -202
+  },
+  "end": {
+   "year": 220
+  },
+  "label": "202 BCE – 220 CE",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "culture"
+  ],
+  "tags": [
+   "China",
+   "Confucianism",
+   "empire"
+  ],
+  "summary": "After the short-lived Qin dynasty falls, the commoner Liu Bang wins a four-year struggle for power and becomes emperor. His dynasty rules China for some four centuries, with one brief interruption. Under Emperor Wu the court makes Confucian teaching the basis of education and government.",
+  "clue": "A man of humble birth takes the throne, and most Chinese people still call themselves by the name of the dynasty he founded.",
+  "significance": "The Han gave China a lasting model: an emperor ruling through scholar-officials trained in the Confucian classics. China's largest ethnic group, its language and its characters still bear the dynasty's name.",
+  "connections": [
+   {
+    "id": "qin-unification",
+    "rel": "caused_by",
+    "note": "The Han inherited the empire that the Qin had unified and that collapsed soon after the First Emperor died.",
+    "note_ro": "Dinastia Han a moștenit imperiul unificat de Qin, care s-a prăbușit la scurt timp după moartea Primului Împărat."
+   },
+   {
+    "id": "silk-road",
+    "rel": "led_to",
+    "note": "Han missions to Central Asia opened regular trade routes toward the west.",
+    "note_ro": "Misiunile Han în Asia Centrală au deschis drumuri comerciale constante spre apus."
+   },
+   {
+    "id": "cai-lun-paper",
+    "rel": "led_to",
+    "note": "Paper was presented at the Han court in 105 CE.",
+    "note_ro": "Hârtia a fost prezentată la curtea Han în anul 105 d.Hr."
+   },
+   {
+    "id": "confucius",
+    "rel": "related",
+    "note": "More than three centuries after Confucius, the Han court made Emperor Wu's officials study teachings in his name.",
+    "note_ro": "La peste trei secole după Confucius, curtea Han a împăratului Wu le cerea funcționarilor să studieze învățăturile puse sub numele lui."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Han dynasty",
+    "url": "https://en.wikipedia.org/wiki/Han_dynasty"
+   },
+   {
+    "publisher": "World History Encyclopedia",
+    "title": "Han Dynasty",
+    "url": "https://www.worldhistory.org/Han_Dynasty/"
+   }
+  ],
+  "art": "han-crown",
+  "i18n": {
+   "ro": {
+    "title": "Liu Bang întemeiază dinastia Han",
+    "short": "Dinastia Han",
+    "label": "202 î.Hr. – 220 d.Hr.",
+    "summary": "După căderea dinastiei Qin, care durase puțin, Liu Bang, un om de rând, câștigă o luptă de patru ani pentru putere și devine împărat. Dinastia lui conduce China vreme de circa patru secole, cu o singură întrerupere scurtă. Sub împăratul Wu, curtea face din învățătura confucianistă temelia educației și a guvernării.",
+    "clue": "Un om de origine umilă urcă pe tron, iar majoritatea chinezilor își spun și astăzi după numele dinastiei întemeiate de el.",
+    "significance": "Dinastia Han a dat Chinei un model de durată: un împărat care conduce prin cărturari-funcționari formați la clasicii confucianiști. Cel mai mare grup etnic al Chinei, limba și caracterele chinezești poartă și azi numele dinastiei.",
+    "tags": [
+     "China",
+     "confucianism",
+     "imperiu"
+    ]
+   }
+  }
+ },
+ {
+  "id": "early-caliphate",
+  "title": "Arab conquests build a caliphate from the Atlantic to the Indus",
+  "short": "The early caliphate",
+  "icon": "🐪",
+  "date": {
+   "year": 632
+  },
+  "end": {
+   "year": 750
+  },
+  "label": "632–750",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "SA",
+   "SY",
+   "IQ",
+   "EG",
+   "IR",
+   "MA",
+   "ES"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "Rashidun",
+   "Umayyad",
+   "Arabic language"
+  ],
+  "summary": "After the death of Muhammad, Arab Muslim armies expand out of Arabia. They overrun the Sasanian Empire of Persia and take Syria, Egypt and North Africa from Byzantium. Under the Umayyad caliphs, who rule from Damascus after 661, the state stretches from the Iberian Peninsula to Sind.",
+  "clue": "Within about a century, riders from a desert peninsula rule from one ocean almost to the edge of India.",
+  "significance": "The conquests ended one of the two great powers of the age and confined the other to a much smaller territory. Arabic became the language of government, and Islam gradually became the main religion of many of these lands. The map of languages and faiths they left behind can still be seen today.",
+  "connections": [
+   {
+    "id": "hijra",
+    "rel": "caused_by",
+    "note": "The state that began the conquests grew from the community Muhammad had formed at Medina after 622.",
+    "note_ro": "Statul care a pornit cuceririle a crescut din comunitatea formată de Muhammad la Medina după 622."
+   },
+   {
+    "id": "dome-of-the-rock",
+    "rel": "led_to",
+    "note": "The Umayyad caliph Abd al-Malik built the Dome of the Rock in conquered Jerusalem.",
+    "note_ro": "Califul omeiad Abd al-Malik a construit Domul Stâncii în Ierusalimul cucerit."
+   },
+   {
+    "id": "battle-of-talas",
+    "rel": "related",
+    "note": "A year after the Umayyads fell, their Abbasid successors met a Chinese army at Talas, in Central Asia.",
+    "note_ro": "La un an după căderea omeiazilor, urmașii lor abbasizi au întâlnit o armată chineză la Talas, în Asia Centrală."
+   },
+   {
+    "id": "fall-of-granada",
+    "rel": "related",
+    "note": "Muslim rule in Iberia began in this expansion and ended at Granada in 1492.",
+    "note_ro": "Stăpânirea musulmană din Peninsula Iberică a început în această expansiune și s-a încheiat la Granada, în 1492."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Early Muslim conquests",
+    "url": "https://en.wikipedia.org/wiki/Early_Muslim_conquests"
+   },
+   {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "The Art of the Umayyad Period (661–750)",
+    "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750"
+   }
+  ],
+  "art": "caliphate-camel",
+  "i18n": {
+   "ro": {
+    "title": "Cuceririle arabe creează un califat de la Atlantic la Indus",
+    "short": "Primul califat",
+    "label": "632–750",
+    "summary": "După moartea lui Muhammad, armatele arabe musulmane se extind dincolo de Arabia. Ele cuceresc Imperiul Sasanid al Persiei și iau Bizanțului Siria, Egiptul și Africa de Nord. Sub califii omeiazi, care conduc de la Damasc după 661, statul se întinde din Peninsula Iberică până în Sind.",
+    "clue": "În circa un secol, călăreți dintr-o peninsulă deșertică ajung să stăpânească de la un ocean până aproape de marginea Indiei.",
+    "significance": "Cuceririle au pus capăt uneia dintre cele două mari puteri ale epocii și au restrâns-o pe cealaltă la un teritoriu mult mai mic. Araba a devenit limba administrației, iar islamul a ajuns treptat religia principală în multe dintre aceste ținuturi. Harta limbilor și a credințelor pe care au lăsat-o se vede și astăzi.",
+    "tags": [
+     "Rashidun",
+     "omeiazi",
+     "limba arabă"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ottoman-founding",
+  "title": "Osman I founds the Ottoman state",
+  "short": "Osman I",
+  "icon": "🌳",
+  "date": {
+   "year": 1299
+  },
+  "label": "c. 1299 (traditional date)",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "TR"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Ottoman Empire",
+   "Anatolia",
+   "beylik"
+  ],
+  "summary": "In Bithynia, in north-western Anatolia, Osman leads one of many small Turkish principalities on the edge of the weakened Byzantine Empire. He raids and takes Byzantine land, and defeats a Byzantine army at Bapheus. The dynasty that follows takes his name.",
+  "clue": "Later legend tells of a dream in which a tree grows from a man's body until its shade covers the world.",
+  "significance": "The small principality grew into an empire that lasted until 1922 and ruled or dominated much of south-eastern Europe, including the Romanian lands. No written source survives from Osman's own reign, so 1299 is a convention and much of the early story is legend.",
+  "connections": [
+   {
+    "id": "manzikert",
+    "rel": "caused_by",
+    "note": "The Seljuk victory of 1071 had opened Anatolia to the Turkish settlement from which principalities like Osman's grew.",
+    "note_ro": "Victoria selgiucidă din 1071 deschisese Anatolia așezării turcilor, din care au crescut principate precum cel al lui Osman."
+   },
+   {
+    "id": "constantinople",
+    "rel": "led_to",
+    "note": "A century and a half later, Osman's descendant Mehmed II took Constantinople.",
+    "note_ro": "După un secol și jumătate, Mehmed al II-lea, urmaș al lui Osman, a cucerit Constantinopolul."
+   },
+   {
+    "id": "vienna-1683",
+    "rel": "related",
+    "note": "The state Osman founded reached the walls of Vienna in 1683, the turning point of its power in Europe.",
+    "note_ro": "Statul întemeiat de Osman a ajuns la zidurile Vienei în 1683, punctul de cotitură al puterii sale în Europa."
+   },
+   {
+    "id": "turkey-republic-1923",
+    "rel": "related",
+    "note": "The republic of 1923 replaced the state ruled by Osman's dynasty.",
+    "note_ro": "Republica din 1923 a înlocuit statul condus de dinastia lui Osman."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Osman I",
+    "url": "https://en.wikipedia.org/wiki/Osman_I"
+   },
+   {
+    "publisher": "World History Encyclopedia",
+    "title": "Osman I",
+    "url": "https://www.worldhistory.org/Osman_I/"
+   }
+  ],
+  "art": "osman-dream",
+  "i18n": {
+   "ro": {
+    "title": "Osman I întemeiază statul otoman",
+    "short": "Osman I",
+    "label": "c. 1299 (dată tradițională)",
+    "summary": "În Bitinia, în nord-vestul Anatoliei, Osman conduce unul dintre numeroasele mici principate turcești de la marginea Imperiului Bizantin slăbit. Face incursiuni, cucerește pământuri bizantine și înfrânge o armată bizantină la Bapheus. Dinastia care îi urmează îi poartă numele.",
+    "clue": "O legendă târzie povestește un vis în care un copac crește din trupul unui bărbat până când umbra lui acoperă lumea.",
+    "significance": "Micul principat a crescut până la un imperiu care a durat până în 1922 și a stăpânit sau a dominat o mare parte din sud-estul Europei, inclusiv Țările Române. Din vremea domniei lui Osman nu s-a păstrat niciun izvor scris, așa că anul 1299 este o convenție, iar o mare parte din povestea începuturilor este legendă.",
+    "tags": [
+     "Imperiul Otoman",
+     "Anatolia",
+     "beilic"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bucharest-treaty-1812",
+  "title": "Russia takes Bessarabia by the Treaty of Bucharest",
+  "short": "Bessarabia, 1812",
+  "icon": "🖋️",
+  "date": {
+   "year": 1812
+  },
+  "label": "28 May 1812 (16 May Old Style)",
+  "domains": [
+   "wars",
+   "geography"
+  ],
+  "places": [
+   "RO",
+   "MD",
+   "RU",
+   "TR"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Moldavia",
+   "Bessarabia",
+   "Prut"
+  ],
+  "summary": "At Manuc's Inn in Bucharest, the Russian and Ottoman empires end six years of war. The Ottomans, Moldavia's overlords, hand Russia the eastern half of the principality, between the Prut and the Dniester, which becomes known as Bessarabia. The Prut becomes the new border.",
+  "clue": "Two empires sign a peace in an inn, and a river that ran through the middle of a country becomes its edge.",
+  "significance": "Moldavia was split in two without being asked, and the people on the two banks of the Prut were set on different paths. The question of Bessarabia returned in 1918, in 1940 and in 1991. For Russia, the peace freed its southern army shortly before Napoleon's invasion.",
+  "connections": [
+   {
+    "id": "great-union",
+    "rel": "related",
+    "note": "In 1918 Bessarabia united with Romania, undoing the division of 1812.",
+    "note_ro": "În 1918, Basarabia s-a unit cu România, anulând împărțirea din 1812."
+   },
+   {
+    "id": "losses-1940",
+    "rel": "related",
+    "note": "In 1940 the Soviet Union took Bessarabia again, and the border returned to the Prut.",
+    "note_ro": "În 1940, Uniunea Sovietică a luat din nou Basarabia, iar granița a revenit pe Prut."
+   },
+   {
+    "id": "small-union-1859",
+    "rel": "related",
+    "note": "The union of 1859 joined Wallachia only with what was left of Moldavia, mostly west of the Prut.",
+    "note_ro": "Unirea din 1859 a legat Țara Românească doar de ceea ce mai rămăsese din Moldova, mai ales la vest de Prut."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Treaty of Bucharest (1812)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1812)"
+   },
+   {
+    "publisher": "Encyclopedia of Ukraine",
+    "title": "Bucharest Peace Treaty of 1812",
+    "url": "https://www.encyclopediaofukraine.com/pages%5CB%5CU%5CBucharestPeaceTreatyof1812.htm"
+   }
+  ],
+  "art": "prut-border",
+  "i18n": {
+   "ro": {
+    "title": "Rusia ia Basarabia prin Tratatul de la București",
+    "short": "Basarabia, 1812",
+    "label": "28 mai 1812 (16 mai pe stil vechi)",
+    "summary": "La Hanul lui Manuc din București, Imperiul Rus și cel Otoman pun capăt unui război de șase ani. Otomanii, suzeranii Moldovei, îi cedează Rusiei jumătatea de răsărit a principatului, dintre Prut și Nistru, care ajunge să fie numită Basarabia. Prutul devine noua graniță.",
+    "clue": "Două imperii semnează pacea într-un han, iar un râu care curgea prin mijlocul unei țări devine marginea ei.",
+    "significance": "Moldova a fost împărțită în două fără să fie întrebată, iar oamenii de pe cele două maluri ale Prutului au pornit pe drumuri diferite. Problema Basarabiei a revenit în 1918, în 1940 și în 1991. Pentru Rusia, pacea a eliberat armata din sud cu puțin înainte de invazia lui Napoleon.",
+    "tags": [
+     "Moldova",
+     "Basarabia",
+     "Prut"
+    ]
+   }
+  }
+ },
+ {
+  "id": "steam-railway-1825",
+  "title": "The Stockton and Darlington Railway opens",
+  "short": "Steam railway",
+  "icon": "🚂",
+  "date": {
+   "year": 1825
+  },
+  "label": "27 September 1825",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "technology",
+   "economy"
+  ],
+  "tags": [
+   "railway",
+   "Locomotion No. 1",
+   "George Stephenson"
+  ],
+  "summary": "In north-east England the locomotive Locomotion No. 1 pulls a train of wagons from Shildon through Darlington to Stockton. About 300 people hold tickets, but many more climb aboard. It is the first public railway to use steam locomotives.",
+  "clue": "Hundreds of people crowd onto coal wagons behind a hissing iron machine.",
+  "significance": "Railways soon carried goods and people farther, faster and more cheaply than roads or canals, and changed cities, trade and even timekeeping. The line was built mainly for coal: until 1833 its regular passenger coaches were drawn by horses.",
+  "connections": [
+   {
+    "id": "steam-engine",
+    "rel": "caused_by",
+    "note": "Steam locomotives grew out of the stationary steam engines that Watt had made far more efficient.",
+    "note_ro": "Locomotivele cu abur s-au născut din mașinile cu abur staționare, pe care Watt le făcuse mult mai eficiente."
+   },
+   {
+    "id": "telegraph",
+    "rel": "related",
+    "note": "Telegraph lines soon ran beside the tracks and helped control the trains.",
+    "note_ro": "Liniile de telegraf au ajuns curând să însoțească șinele și să ajute la dirijarea trenurilor."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Stockton and Darlington Railway",
+    "url": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+   },
+   {
+    "publisher": "National Railway Museum",
+    "title": "Shildon, the cradle of the railways, and Locomotion No. 1",
+    "url": "https://blog.railwaymuseum.org.uk/shildon-the-cradle-of-the-railways-and-locomotion-no-1/"
+   }
+  ],
+  "art": "locomotion-train",
+  "i18n": {
+   "ro": {
+    "title": "Se deschide calea ferată Stockton–Darlington",
+    "short": "Calea ferată",
+    "label": "27 septembrie 1825",
+    "summary": "În nord-estul Angliei, locomotiva Locomotion No. 1 trage un șir de vagoane de la Shildon, prin Darlington, până la Stockton. Circa 300 de oameni au bilete, dar mult mai mulți se urcă din mers. Este prima cale ferată publică pe care circulă locomotive cu abur.",
+    "clue": "Sute de oameni se înghesuie în vagoane de cărbune trase de o mașinărie de fier care șuieră.",
+    "significance": "Căile ferate au ajuns curând să ducă mărfuri și oameni mai departe, mai repede și mai ieftin decât drumurile sau canalele și au schimbat orașele, comerțul și chiar măsurarea timpului. Linia fusese construită mai ales pentru cărbune: până în 1833, vagoanele obișnuite de călători au fost trase de cai.",
+    "tags": [
+     "cale ferată",
+     "Locomotion No. 1",
+     "George Stephenson"
+    ]
+   }
+  }
+ },
+ {
+  "id": "xinhai-1911",
+  "title": "The 1911 Revolution ends imperial China",
+  "short": "Revolution in China",
+  "icon": "✂️",
+  "date": {
+   "year": 1911
+  },
+  "end": {
+   "year": 1912
+  },
+  "label": "10 October 1911 – 12 February 1912",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Sun Yat-sen",
+   "Qing dynasty",
+   "republic"
+  ],
+  "summary": "Soldiers of the New Army rise at Wuchang on 10 October 1911, and province after province abandons the Qing dynasty. The Republic of China is proclaimed on 1 January 1912, with Sun Yat-sen as provisional president. On 12 February the court of the child emperor Puyi signs the abdication.",
+  "clue": "A barracks mutiny spreads until a six-year-old boy gives up a throne more than two thousand years old.",
+  "significance": "It ended more than two thousand years of imperial rule in China and founded a republic. Power soon passed from Sun to the general Yuan Shikai, and the country slid into decades of division, war and rival revolutions.",
+  "connections": [
+   {
+    "id": "opium-war",
+    "rel": "caused_by",
+    "note": "Defeats by foreign powers, beginning with the Opium War, had worn down the Qing dynasty's authority.",
+    "note_ro": "Înfrângerile în fața puterilor străine, începând cu Războiul Opiului, slăbiseră autoritatea dinastiei Qing."
+   },
+   {
+    "id": "taiping-rebellion",
+    "rel": "related",
+    "note": "The Taiping had shaken the same dynasty half a century earlier but failed to overthrow it.",
+    "note_ro": "Răscoala Taiping zguduise aceeași dinastie cu o jumătate de secol înainte, dar nu reușise s-o răstoarne."
+   },
+   {
+    "id": "qin-unification",
+    "rel": "related",
+    "note": "The abdication closed the line of emperors opened by Qin Shi Huang in 221 BCE.",
+    "note_ro": "Abdicarea a încheiat șirul împăraților deschis de Qin Shi Huang în 221 î.Hr."
+   },
+   {
+    "id": "prc-1949",
+    "rel": "led_to",
+    "note": "The struggle over what should replace the empire ended with the communist victory of 1949.",
+    "note_ro": "Lupta pentru ceea ce trebuia să înlocuiască imperiul s-a încheiat cu victoria comunistă din 1949."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "1911 Revolution",
+    "url": "https://en.wikipedia.org/wiki/1911_Revolution"
+   },
+   {
+    "publisher": "EBSCO Research Starters",
+    "title": "Sun Yixian Overthrows the Qing Dynasty",
+    "url": "https://www.ebsco.com/research-starters/history/sun-yixian-overthrows-qing-dynasty"
+   }
+  ],
+  "art": "queue-scissors",
+  "i18n": {
+   "ro": {
+    "title": "Revoluția din 1911 pune capăt Chinei imperiale",
+    "short": "Revoluția chineză",
+    "label": "10 octombrie 1911 – 12 februarie 1912",
+    "summary": "Soldați din Noua Armată se răscoală la Wuchang pe 10 octombrie 1911, iar provinciile părăsesc una câte una dinastia Qing. Republica China este proclamată la 1 ianuarie 1912, cu Sun Yat-sen președinte provizoriu. Pe 12 februarie, curtea împăratului-copil Puyi semnează abdicarea.",
+    "clue": "O răzvrătire dintr-o cazarmă se întinde până când un băiat de șase ani renunță la un tron vechi de peste două mii de ani.",
+    "significance": "A pus capăt unei stăpâniri imperiale de peste două mii de ani în China și a întemeiat o republică. Puterea a trecut curând de la Sun la generalul Yuan Shikai, iar țara a alunecat în decenii de dezbinare, războaie și revoluții rivale.",
+    "tags": [
+     "Sun Yat-sen",
+     "dinastia Qing",
+     "republică"
+    ]
+   }
+  }
+ },
+ {
+  "id": "great-depression",
+  "title": "The Great Depression spreads around the world",
+  "short": "Great Depression",
+  "icon": "📉",
+  "date": {
+   "year": 1929
+  },
+  "end": {
+   "year": 1939
+  },
+  "label": "1929–1939",
+  "domains": [
+   "geography",
+   "philosophy"
+  ],
+  "places": [
+   "US",
+   "DE",
+   "GB",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "economy"
+  ],
+  "tags": [
+   "Wall Street crash",
+   "unemployment",
+   "banks"
+  ],
+  "summary": "Output in the United States begins to fall in the summer of 1929, and in October share prices crash on Wall Street. Banks fail, factories close and trade shrinks, and the crisis spreads around the world. By 1933 one American worker in four has no job.",
+  "clue": "Savings vanish overnight, and long queues form for bread in the richest country on Earth.",
+  "significance": "It was the deepest and longest economic crisis of the industrial age. It discredited governments and helped extremists in several countries, above all in Germany. It also changed what people expected of the state, from bank supervision to help for the unemployed.",
+  "connections": [
+   {
+    "id": "keynes-general-theory",
+    "rel": "led_to",
+    "note": "Keynes wrote his General Theory to explain why such mass unemployment could last.",
+    "note_ro": "Keynes și-a scris Teoria generală ca să explice de ce putea dura un asemenea șomaj în masă."
+   },
+   {
+    "id": "dust-bowl",
+    "rel": "related",
+    "note": "Drought and dust storms struck American farmers in the middle of the Depression.",
+    "note_ro": "Seceta și furtunile de praf i-au lovit pe fermierii americani în plină criză."
+   },
+   {
+    "id": "financial-crisis-2008",
+    "rel": "related",
+    "note": "In 2008 governments and central banks acted quickly because they feared a second Great Depression.",
+    "note_ro": "În 2008, guvernele și băncile centrale au acționat repede, de teama unei a doua Mari Crize."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Great Depression",
+    "url": "https://en.wikipedia.org/wiki/Great_Depression"
+   },
+   {
+    "publisher": "Federal Reserve History",
+    "title": "The Great Depression",
+    "url": "https://www.federalreservehistory.org/essays/great-depression"
+   }
+  ],
+  "art": "depression-breadline",
+  "i18n": {
+   "ro": {
+    "title": "Marea Criză economică cuprinde lumea",
+    "short": "Marea Criză",
+    "label": "1929–1939",
+    "summary": "Producția Statelor Unite începe să scadă în vara lui 1929, iar în octombrie prețul acțiunilor se prăbușește pe Wall Street. Băncile dau faliment, fabricile se închid, comerțul se restrânge, iar criza se întinde în toată lumea. În 1933, unul din patru muncitori americani nu are de lucru.",
+    "clue": "Economiile dispar peste noapte, iar în cea mai bogată țară din lume se formează cozi lungi la pâine.",
+    "significance": "A fost cea mai adâncă și mai lungă criză economică a epocii industriale. A discreditat guverne și i-a ajutat pe extremiști în mai multe țări, mai ales în Germania. A schimbat și așteptările oamenilor de la stat, de la supravegherea băncilor până la ajutorul pentru șomeri.",
+    "tags": [
+     "crahul de pe Wall Street",
+     "șomaj",
+     "bănci"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hitler-chancellor-1933",
+  "title": "Hitler comes to power in Germany",
+  "short": "Hitler in power",
+  "icon": "⚠️",
+  "date": {
+   "year": 1933
+  },
+  "label": "30 January 1933",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "DE"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Nazism",
+   "Weimar Republic",
+   "dictatorship"
+  ],
+  "summary": "President Paul von Hindenburg appoints Adolf Hitler, leader of the Nazi Party, as chancellor of Germany. Hitler takes office by legal means, without a coup and without having won a majority. Over the next year and a half the Nazis turn a democracy into a dictatorship.",
+  "clue": "An old president signs a legal appointment, and within eighteen months a democracy is gone.",
+  "significance": "It opened the way to the persecution and murder of Europe's Jews and to the Second World War. It remains the best-known warning that a democracy can be dismantled from within, using its own laws.",
+  "connections": [
+   {
+    "id": "great-depression",
+    "rel": "caused_by",
+    "note": "Mass unemployment after 1929 drove millions of desperate voters toward the Nazis.",
+    "note_ro": "Șomajul în masă de după 1929 a împins milioane de alegători disperați spre naziști."
+   },
+   {
+    "id": "treaty-of-versailles",
+    "rel": "related",
+    "note": "Nazi propaganda fed on German resentment of the peace of 1919.",
+    "note_ro": "Propaganda nazistă s-a hrănit din resentimentul germanilor față de pacea din 1919."
+   },
+   {
+    "id": "ww2",
+    "rel": "led_to",
+    "note": "Hitler's regime rearmed Germany and began the war in Europe by invading Poland in 1939.",
+    "note_ro": "Regimul lui Hitler a reînarmat Germania și a început războiul în Europa prin invadarea Poloniei, în 1939."
+   },
+   {
+    "id": "holocaust",
+    "rel": "led_to",
+    "note": "The regime moved from stripping Jews of their rights to murdering six million of them.",
+    "note_ro": "Regimul a trecut de la lipsirea evreilor de drepturi la uciderea a șase milioane dintre ei."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Adolf Hitler's rise to power",
+    "url": "https://en.wikipedia.org/wiki/Adolf_Hitler%27s_rise_to_power"
+   },
+   {
+    "publisher": "United States Holocaust Memorial Museum",
+    "title": "Hitler Appointed Chancellor",
+    "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/hitler-appointed-chancellor"
+   }
+  ],
+  "art": "broken-ballot",
+  "i18n": {
+   "ro": {
+    "title": "Hitler ajunge la putere în Germania",
+    "short": "Hitler la putere",
+    "label": "30 ianuarie 1933",
+    "summary": "Președintele Paul von Hindenburg îl numește cancelar al Germaniei pe Adolf Hitler, conducătorul Partidului Nazist. Hitler ajunge în funcție pe cale legală, fără lovitură de stat și fără să fi câștigat o majoritate. În următorul an și jumătate, naziștii transformă o democrație într-o dictatură.",
+    "clue": "Un președinte bătrân semnează o numire legală, iar în optsprezece luni o democrație dispare.",
+    "significance": "A deschis calea spre persecutarea și uciderea evreilor din Europa și spre Al Doilea Război Mondial. Rămâne cel mai cunoscut avertisment că o democrație poate fi desființată din interior, cu propriile ei legi.",
+    "tags": [
+     "nazism",
+     "Republica de la Weimar",
+     "dictatură"
+    ]
+   }
+  }
+ },
+ {
+  "id": "israel-nakba-1948",
+  "title": "Israel is founded; Palestinians live the Nakba",
+  "short": "Israel and the Nakba",
+  "icon": "🗝️",
+  "date": {
+   "year": 1948
+  },
+  "label": "14 May 1948",
+  "domains": [
+   "wars",
+   "geography"
+  ],
+  "places": [
+   "IL",
+   "PS"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Israel",
+   "Palestine",
+   "refugees"
+  ],
+  "summary": "As the British Mandate over Palestine ends, David Ben-Gurion proclaims the State of Israel in Tel Aviv. The UN had voted to divide the land; Jewish leaders accepted the plan and Arab leaders rejected it. The fighting that began before the proclamation widens as neighbouring Arab states attack, and some 700,000 to 750,000 Palestinians flee or are driven from their homes in the 1948 war.",
+  "clue": "One people celebrates a state of its own; another keeps the keys of houses it cannot return to.",
+  "significance": "For Israelis it is the independence of a Jewish state, three years after the Holocaust. For Palestinians it is the Nakba, 'the catastrophe': the loss of homes, land and society. The causes of the exodus and the refugees' right to return are still disputed, and the conflict still shapes world politics.",
+  "connections": [
+   {
+    "id": "holocaust",
+    "rel": "related",
+    "note": "The murder of Europe's Jews strengthened international support for a Jewish state, a goal Zionists had pursued for half a century.",
+    "note_ro": "Uciderea evreilor din Europa a întărit sprijinul internațional pentru un stat evreiesc, țel urmărit de sioniști de o jumătate de secol."
+   },
+   {
+    "id": "united-nations",
+    "rel": "related",
+    "note": "In November 1947 the young United Nations voted to divide Palestine into a Jewish and an Arab state.",
+    "note_ro": "În noiembrie 1947, tânăra Organizație a Națiunilor Unite a votat împărțirea Palestinei într-un stat evreiesc și unul arab."
+   },
+   {
+    "id": "babylonian-exile",
+    "rel": "related",
+    "note": "The declaration of 1948 invoked the ancient Jewish bond with the land and the memory of exile.",
+    "note_ro": "Declarația din 1948 a invocat vechea legătură a evreilor cu această țară și memoria exilului."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Israeli Declaration of Independence",
+    "url": "https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Nakba",
+    "url": "https://en.wikipedia.org/wiki/Nakba"
+   },
+   {
+    "publisher": "EBSCO Research Starters",
+    "title": "Israel Is Created as a Homeland for Jews",
+    "url": "https://ebsco.com/research-starters/history/israel-created-homeland-jews"
+   }
+  ],
+  "art": "declaration-key",
+  "i18n": {
+   "ro": {
+    "title": "Se întemeiază Israelul; palestinienii trăiesc Nakba",
+    "short": "Israelul și Nakba",
+    "label": "14 mai 1948",
+    "summary": "La sfârșitul mandatului britanic asupra Palestinei, David Ben-Gurion proclamă la Tel Aviv Statul Israel. ONU votase împărțirea teritoriului; conducătorii evrei acceptaseră planul, iar cei arabi îl respinseseră. Luptele începute înainte de proclamare se extind odată cu atacul statelor arabe vecine, iar între 700.000 și 750.000 de palestinieni fug sau sunt alungați din casele lor în războiul din 1948.",
+    "clue": "Un popor sărbătorește un stat al său; altul păstrează cheile unor case în care nu se mai poate întoarce.",
+    "significance": "Pentru israelieni este independența unui stat evreiesc, la trei ani după Holocaust. Pentru palestinieni este Nakba, „catastrofa”: pierderea caselor, a pământului și a societății lor. Cauzele exodului și dreptul refugiaților de a se întoarce sunt încă disputate, iar conflictul influențează și azi politica lumii.",
+    "tags": [
+     "Israel",
+     "Palestina",
+     "refugiați"
+    ]
+   }
+  }
+ },
+ {
+  "id": "moldova-independence-1991",
+  "title": "The Republic of Moldova declares independence",
+  "short": "Moldova independent",
+  "icon": "🇲🇩",
+  "date": {
+   "year": 1991
+  },
+  "label": "27 August 1991",
+  "domains": [
+   "wars",
+   "geography"
+  ],
+  "places": [
+   "MD"
+  ],
+  "scope": "national",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Chișinău",
+   "Great National Assembly",
+   "USSR"
+  ],
+  "summary": "Days after a failed coup in Moscow, tens of thousands of people gather in the centre of Chișinău and call on Parliament to leave the Soviet Union. The deputies adopt the Declaration of Independence with 278 votes. A few hours later Romania becomes the first country to recognise the new state.",
+  "clue": "A crowd fills a square between the Prut and the Dniester, and 278 deputies vote to leave a superpower.",
+  "significance": "It created today's Republic of Moldova, which joined the United Nations on 2 March 1992. In the same year a war over the breakaway region of Transnistria left part of the country outside the government's control.",
+  "connections": [
+   {
+    "id": "ussr-dissolution",
+    "rel": "related",
+    "note": "Moldova was one of the republics whose departure in 1991 brought the Soviet Union to an end.",
+    "note_ro": "Moldova a fost una dintre republicile a căror desprindere, în 1991, a dus la sfârșitul Uniunii Sovietice."
+   },
+   {
+    "id": "losses-1940",
+    "rel": "related",
+    "note": "The declaration condemned the Soviet annexation of Bessarabia in 1940.",
+    "note_ro": "Declarația a condamnat anexarea sovietică a Basarabiei din 1940."
+   },
+   {
+    "id": "bucharest-treaty-1812",
+    "rel": "related",
+    "note": "Most of the new state lies in Bessarabia, the land that Russia had split from Moldavia in 1812.",
+    "note_ro": "Cea mai mare parte a noului stat se află în Basarabia, ținutul pe care Rusia îl desprinsese de Moldova în 1812."
+   },
+   {
+    "id": "romanian-revolution",
+    "rel": "related",
+    "note": "The fall of Ceaușescu in 1989 reopened contacts between the two banks of the Prut.",
+    "note_ro": "Căderea lui Ceaușescu, în 1989, a redeschis legăturile dintre cele două maluri ale Prutului."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia (Romanian)",
+    "title": "Declarația de independență a Republicii Moldova",
+    "url": "https://ro.wikipedia.org/wiki/Declara%C8%9Bia_de_independen%C8%9B%C4%83_a_Republicii_Moldova"
+   },
+   {
+    "publisher": "IPN",
+    "title": "27 August 1991: the day Moldova's independence was proclaimed",
+    "url": "https://ipn.md/en/27-august-1991-the-day-moldovas-independence-was-proclaimed-7967_1106781.html"
+   }
+  ],
+  "art": "moldova-assembly",
+  "i18n": {
+   "ro": {
+    "title": "Republica Moldova își declară independența",
+    "short": "Moldova independentă",
+    "label": "27 august 1991",
+    "summary": "La câteva zile după un puci eșuat la Moscova, zeci de mii de oameni se adună în centrul Chișinăului și cer Parlamentului să iasă din Uniunea Sovietică. Deputații adoptă Declarația de Independență cu 278 de voturi. Câteva ore mai târziu, România devine prima țară care recunoaște noul stat.",
+    "clue": "O mulțime umple o piață dintre Prut și Nistru, iar 278 de deputați votează ieșirea dintr-o superputere.",
+    "significance": "A creat Republica Moldova de astăzi, care a intrat în Organizația Națiunilor Unite la 2 martie 1992. În același an, un război pentru regiunea separatistă Transnistria a lăsat o parte a țării în afara controlului guvernului.",
+    "tags": [
+     "Chișinău",
+     "Marea Adunare Națională",
+     "URSS"
+    ]
+   }
+  }
+ }
+]
