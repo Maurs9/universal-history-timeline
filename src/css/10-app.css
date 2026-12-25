@@ -43,48 +43,55 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .pg .ln,.pg .rg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 .pg .ln.s,.pg .rg.s{stroke:var(--pg-s)}.pg .ln.l,.pg .rg.l{stroke:var(--pg-l)}.pg .ln.k,.pg .rg.k{stroke:var(--pg-k)}.pg .ln.w,.pg .rg.w{stroke:var(--pg-w)}
 :root[data-theme=dark] .pg{--pg-s:color-mix(in oklab,currentColor 62%,#000);--pg-l:color-mix(in oklab,currentColor 45%,var(--surface))}
-/* ambient pictogram motion: defined paused; runs inside .live or while a tile is hovered or focused */
-.pg [class*="a-"]{transform-box:fill-box;transform-origin:center;animation-play-state:paused}
-.pg .a-spin{animation:pg-spin 9s linear infinite paused}
-.pg .a-orbit{transform-box:view-box;transform-origin:24px 24px;animation:pg-spin 10s linear infinite paused}
+/* ambient pictogram motion. A part names its animation in --an and plays none at rest: still tiles, print and the flying copy show the
+   drawing as drawn, and leaving a tile puts it back. Every keyframe starts from the drawn pose, so starting never jumps. */
+.pg [class*="a-"]{transform-box:fill-box;transform-origin:center}
+.pg .a-spin{--an:pg-spin;animation:9s linear infinite}
+.pg .a-orbit{transform-box:view-box;transform-origin:24px 24px;--an:pg-spin;animation:10s linear infinite}
 .pg .a-orbit.slow{animation-duration:17s}
-.pg .a-bob{animation:pg-bob 3.2s ease-in-out infinite paused}
-.pg .a-walk{animation:pg-walk 1.3s ease-in-out infinite paused}
-.pg .a-tw{animation:pg-tw 2.4s ease-in-out infinite paused}
-.pg .a-flick{transform-origin:50% 100%;animation:pg-flick 1.4s ease-in-out infinite paused}
-.pg .a-sway{transform-origin:50% 100%;animation:pg-sway 4s ease-in-out infinite paused}
-.pg .a-rise{animation:pg-rise 3.2s ease-out infinite paused}
-.pg .a-pulse{animation:pg-pulse 3s ease-in-out infinite paused}
-.pg .a-wave{animation:pg-wave 3s ease-in-out infinite paused}
-.pg .a-flag{transform-origin:0% 50%;animation:pg-flag 2.6s ease-in-out infinite paused}
-.pg .a-wag{transform-origin:100% 100%;animation:pg-wag .9s ease-in-out infinite paused}
-.pg .a-drop{animation:pg-drop 2.6s var(--e-in) infinite paused}
-.pg .a-swing{transform-origin:0% 50%;animation:pg-swing 2.2s ease-in-out infinite paused}
-.pg .a-flap{transform-origin:50% 100%;animation:pg-flap 1s ease-in-out infinite paused}
-.pg .a-rock{transform-origin:50% 100%;animation:pg-rock 3.4s ease-in-out infinite paused}
-.pg .a-flipx{animation:pg-flipx 4.4s ease-in-out infinite paused}
-.pg .a-grow{transform-origin:50% 100%;animation:pg-grow 3.4s ease-in-out infinite paused}
-.pg .a-hammer{transform-origin:100% 50%;animation:pg-hammer 1.4s ease-in-out infinite paused}
-.pg .a-prop{animation:pg-prop .22s linear infinite paused}
-.pg .a-draw{stroke-dasharray:100;animation:pg-draw 4.2s var(--e-out) infinite paused}
-.pg .d1{animation-delay:-.7s}.pg .d2{animation-delay:-1.4s}.pg .d3{animation-delay:-2.1s}
-.live .pg [class*="a-"],.ev:hover .pg [class*="a-"],.ev:focus-visible .pg [class*="a-"]{animation-play-state:running}
+.pg .a-bob{--an:pg-bob;animation:3.2s ease-in-out infinite}
+.pg .a-walk{--an:pg-walk;animation:1.3s ease-in-out infinite}
+.pg .a-tw{--an:pg-tw;animation:2.4s ease-in-out infinite}
+.pg .a-flick{transform-origin:50% 100%;--an:pg-flick;animation:1.4s ease-in-out infinite}
+.pg .a-sway{transform-origin:50% 100%;--an:pg-sway;animation:4s ease-in-out infinite}
+.pg .a-sway.mid{transform-origin:50% 50%}
+.pg .a-rise{--an:pg-rise;animation:3.2s ease-out infinite}
+.pg .a-pulse{--an:pg-pulse;animation:3s ease-in-out infinite}
+.pg .a-wave{--an:pg-wave;animation:3s ease-in-out infinite}
+.pg .a-flag{transform-origin:0% 50%;--an:pg-flag;animation:2.6s ease-in-out infinite}
+.pg .a-wag{transform-origin:100% 100%;--an:pg-wag;animation:.9s ease-in-out infinite}
+.pg .a-drop{--an:pg-drop;animation:2.6s cubic-bezier(.4,0,.2,1) infinite}
+.pg .a-swing{transform-origin:0% 50%;--an:pg-swing;animation:2.2s ease-in-out infinite}
+.pg .a-flap{transform-origin:50% 100%;--an:pg-flap;animation:1s ease-in-out infinite}
+.pg .a-rock{transform-origin:50% 100%;--an:pg-rock;animation:3.4s ease-in-out infinite}
+.pg .a-flipx{--an:pg-flipx;animation:4.4s ease-in-out infinite}
+.pg .a-crank{transform-origin:50% 0;--an:pg-crank;animation:1.8s ease-in-out infinite}
+.pg .a-grow{transform-origin:50% 100%;--an:pg-grow;animation:3.4s ease-in-out infinite}
+.pg .a-hammer{transform-origin:100% 50%;--an:pg-hammer;animation:1.4s ease-in-out infinite}
+.pg .a-prop{--an:pg-prop;animation:.22s linear infinite}
+.pg .a-draw{stroke-dasharray:100;--an:pg-draw;animation:4.2s var(--e-out) infinite}
+.pg .d1{animation-delay:.7s}.pg .d2{animation-delay:1.4s}.pg .d3{animation-delay:2.1s}
+.live .pg [class*="a-"],.ev:hover .pg [class*="a-"],.ev.is-hot:not(.is-active) .pg [class*="a-"]{animation-name:var(--an)}
+/* keyboard focus and a finger's press play it too; without hover, the tile last touched goes on until something else is */
+:is(.ev,.ix-row,.link-chip,.peek-item,.tchip,.path-card,.pin,.wc-row,.wc-ev,.hub-card):is(:focus-visible,:active) .pg [class*="a-"]{animation-name:var(--an)}
+@media (hover:none){:is(.ix-row,.link-chip,.peek-item,.pin):focus .pg [class*="a-"]{animation-name:var(--an)}}
 @keyframes pg-spin{to{rotate:360deg}}
 @keyframes pg-bob{50%{translate:0 -1.8px}}
 @keyframes pg-walk{25%{translate:-1px -1px}75%{translate:1px 0}}
 @keyframes pg-tw{50%{opacity:.35;scale:.72}}
 @keyframes pg-flick{30%{scale:.93 1.07}65%{scale:1.05 .95}}
-@keyframes pg-sway{0%,100%{rotate:-4deg}50%{rotate:4deg}}
+@keyframes pg-sway{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:-4deg}75%{rotate:4deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-rise{0%{translate:0 0;opacity:1}70%{translate:0 -9px;opacity:0}71%{translate:0 3px;opacity:0}100%{translate:0 0;opacity:1}}
 @keyframes pg-pulse{50%{scale:1.08}}
-@keyframes pg-wave{0%,100%{translate:-1.5px 0}50%{translate:1.5px 0}}
+@keyframes pg-wave{0%{translate:0 0;animation-timing-function:ease-out}25%{translate:1.5px 0}75%{translate:-1.5px 0;animation-timing-function:ease-in}100%{translate:0 0}}
 @keyframes pg-flag{50%{scale:.92 1.04}}
-@keyframes pg-wag{0%,100%{rotate:-10deg}50%{rotate:14deg}}
+@keyframes pg-wag{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:14deg}75%{rotate:-10deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-drop{0%{translate:0 0;opacity:1}60%{translate:0 9px;opacity:1}70%{translate:0 10px;opacity:0}71%{translate:0 -4px;opacity:0}100%{translate:0 0;opacity:1}}
-@keyframes pg-swing{0%,100%{rotate:-6deg}50%{rotate:9deg}}
+@keyframes pg-swing{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:9deg}75%{rotate:-6deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-flap{50%{scale:1 .55}}
-@keyframes pg-rock{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+@keyframes pg-rock{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:3deg}75%{rotate:-3deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-flipx{0%,100%{scale:1 1}50%{scale:-1 1}}
+@keyframes pg-crank{50%{scale:1 -1}}
 @keyframes pg-grow{50%{scale:1 .62}}
 @keyframes pg-hammer{0%,55%,100%{rotate:0deg}28%{rotate:-26deg}}
 @keyframes pg-prop{50%{scale:1 .12}}
@@ -258,7 +265,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .peek-item{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:10px;align-items:center;width:100%;padding:5px 8px 5px 4px;border:0;
   border-radius:var(--r-s);background:transparent;text-align:left;color:var(--ink)}
 .peek-item:hover,.peek-item:focus-visible{background:var(--surface-2)}
-.peek-item:hover .pg [class*="a-"],.peek-item:focus-visible .pg [class*="a-"]{animation-play-state:running}
+.peek-item:hover .pg [class*="a-"],.peek-item:focus-visible .pg [class*="a-"]{animation-name:var(--an)}
 .peek-item .ps{grid-row:span 2;width:36px;height:36px;color:var(--c)}
 .peek-item .pt{font-weight:600;font-size:14px;line-height:1.2}
 .peek-item .pd{font-size:12px;color:var(--ink-3)}
@@ -331,7 +338,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .tgroup h4{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3)}
 .tchip{padding:0 11px 0 6px}
 .tchip .tsym{width:22px;height:22px;color:var(--ink-2)}
-.tchip:hover .pg [class*="a-"]{animation-play-state:running}
+.tchip:hover .pg [class*="a-"]{animation-name:var(--an)}
 .tchip[aria-pressed=true] .tsym{color:var(--surface)}
 .tchip[aria-pressed=true] .pg{--pg-s:color-mix(in oklab,var(--surface) 70%,var(--ink));--pg-l:color-mix(in oklab,var(--surface) 35%,var(--ink));--pg-w:var(--ink);--pg-k:var(--surface)}
 .facet h3 .link{margin-left:auto;font-size:14px}
@@ -350,7 +357,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .path-card{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:10px;width:100%;padding:8px 10px 8px 8px;border:1px solid var(--line);border-radius:var(--r-m);
   background:var(--surface);text-align:left;transition:border-color var(--t1),background var(--t1),scale var(--t1) var(--e-pop)}
 .path-card:hover{border-color:var(--ink-3);background:var(--surface-2)}
-.path-card:hover .pg [class*="a-"]{animation-play-state:running}
+.path-card:hover .pg [class*="a-"]{animation-name:var(--an)}
 .path-card:active{scale:.98}
 .path-sym{width:40px;height:40px;padding:4px;border-radius:10px;background:color-mix(in oklab,var(--philosophy) 12%,var(--surface));color:var(--philosophy)}
 .path-t{display:flex;flex-direction:column;min-width:0}
@@ -382,7 +389,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
   border-radius:var(--r-m);background:transparent;text-align:left;transition:background var(--t1)}
 .ix-row:hover{background:var(--surface-2)}
 .ix-row .ix-sym{width:44px;height:44px;color:var(--c)}
-.ix-row:hover .ix-sym .pg [class*="a-"]{animation-play-state:running}
+.ix-row:hover .ix-sym .pg [class*="a-"]{animation-name:var(--an)}
 .ix-date{font-size:14px;color:var(--ink-3)}
 .ix-title{font-size:16px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis}
 .ix-places{font-size:14px;color:var(--ink-3);white-space:nowrap}
@@ -554,7 +561,7 @@ button.tag:active{scale:.96}
 .link-chip:hover{border-color:var(--c);background:color-mix(in oklab,var(--c) 7%,var(--surface))}
 .link-chip:active{scale:.96}
 .link-chip .lsym{width:34px;height:34px;color:var(--c)}
-.link-chip:hover .pg [class*="a-"]{animation-play-state:running}
+.link-chip:hover .pg [class*="a-"]{animation-name:var(--an)}
 .link-chip .lc-title{font-weight:600}
 .link-chip .lc-date{color:var(--ink-3)}
 .sources{margin:0;padding-left:22px;display:grid;gap:8px;font-size:16px}
@@ -605,7 +612,7 @@ button.tag:active{scale:.96}
 .pin .pn{position:absolute;top:-6px;right:-8px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--ink);color:var(--surface);
   font-size:12px;font-weight:600;line-height:20px;text-align:center}
 .pin:hover,.pin:focus-visible,.pin[aria-expanded=true]{scale:1.12;z-index:2}
-.pin:hover .pg [class*="a-"],.pin:focus-visible .pg [class*="a-"]{animation-play-state:running}
+.pin:hover .pg [class*="a-"],.pin:focus-visible .pg [class*="a-"]{animation-name:var(--an)}
 .pin:focus-visible{outline:2.5px solid var(--focus);outline-offset:3px}
 .pin.pop{animation:pin-pop 340ms var(--e-pop) backwards;animation-delay:calc(min(var(--k),24) * 18ms)}
 @keyframes pin-pop{from{opacity:0;scale:.3;translate:0 8px}}
