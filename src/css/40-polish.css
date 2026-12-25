@@ -44,6 +44,7 @@
 
 /* presses answer here, so the browser's own tap flash and double-tap zoom step aside */
 .btn,.seg button,.menu button,.chip,.era-chip{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.ev,.stack,.pin,.link-chip,.ctx-card,.peek-item{-webkit-tap-highlight-color:transparent}
 
 /* dialogs, the menu, and the empty-state note leave as they came: the closed state holds its box for one short fade */
 .modal{position:fixed;inset:0;margin:auto}

@@ -204,7 +204,8 @@ cardsEl.addEventListener('pointerout', ev => {
   const el = ev.target.closest('.ev'); if (!el || el.contains(ev.relatedTarget)) return;
   tipEl.hidden = true; if (state.hover === el.dataset.id) setHover(null);
 });
-cardsEl.addEventListener('focusin', ev => { const el = ev.target.closest('.ev'); if (el) { setHover(el.dataset.id); showTip(el); } });
+// focus handed back after a tap (a closed sheet) must not leave the chart dimmed under a tooltip
+cardsEl.addEventListener('focusin', ev => { const el = ev.target.closest('.ev'); if (el?.matches(':focus-visible')) { setHover(el.dataset.id); showTip(el); } });
 cardsEl.addEventListener('focusout', ev => { tipEl.hidden = true; if (!cardsEl.contains(ev.relatedTarget)) setHover(null); });
 cardsEl.addEventListener('keydown', ev => {
   const k = ev.key, el = ev.target.closest('.ev');

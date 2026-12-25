@@ -50,4 +50,12 @@ check('the peek closes at once and leaves an inert copy to fade', await t(`peekE
 await wait(300);
 check('which is then removed', await page.locator('.peek').count() === 1);
 check('no errors', !errors.length, errors.join(' | '));
+// a sheet closed by touch hands focus back without leaving the chart dimmed
+{
+  const phone = await open({ viewport: { width: 390, height: 844 } }), p = phone.page;
+  await p.locator('#cards .ev .ev-sym').first().click(); await p.waitForSelector('#pull[open]');
+  await p.mouse.move(5, 5); await p.locator('#pull .close').click(); await p.waitForSelector('#pull[open]', { state: 'detached' });
+  await p.waitForFunction(() => document.activeElement?.classList.contains('ev'));
+  check('closing the sheet by pointer leaves the chart clear', await phone.t('state.hover === null && tipEl.hidden'));
+}
 await finish();
