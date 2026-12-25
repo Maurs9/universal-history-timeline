@@ -71,6 +71,30 @@ railEl.addEventListener('click', ev => {
   else return;
   filterMotion(); savePrefs(); invalidate('filter');
 });
+// on a narrow screen a leftward swipe pushes the drawer back out; up and down still scrolls it
+let swipe = null;
+railEl.addEventListener('pointerdown', ev => {
+  swipe = ev.pointerType === 'touch' && ev.isPrimary && railEl.classList.contains('open') && matchMedia('(max-width:900px)').matches
+    ? { x: ev.clientX, y: ev.clientY, t: ev.timeStamp, on: false } : null;
+});
+railEl.addEventListener('pointermove', ev => {
+  if (!swipe) return;
+  const dx = ev.clientX - swipe.x;
+  if (!swipe.on) {
+    if (Math.abs(dx) < 10) return;
+    if (dx > 0 || Math.abs(ev.clientY - swipe.y) > -dx) { swipe = null; return; }
+    swipe.on = true; railEl.setPointerCapture(ev.pointerId); railEl.style.transition = 'none';
+  }
+  railEl.style.translate = `${Math.min(0, dx)}px 0`;
+});
+function endSwipe(ev) {
+  const s = swipe; swipe = null; if (!s?.on) return;
+  railEl.style.transition = railEl.style.translate = '';
+  const dx = ev.clientX - s.x;
+  if (ev.type === 'pointerup' && (dx < -railEl.offsetWidth / 3 || dx < -40 && -dx / (ev.timeStamp - s.t) > .5)) setRail(false);
+}
+railEl.addEventListener('pointerup', endSwipe);
+railEl.addEventListener('pointercancel', endSwipe);
 railEl.addEventListener('keydown', ev => {
   const r = ev.target.closest('[role=radio]'); if (!r || (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft' && ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp')) return;
   const all = $$('[role=radio]', r.parentElement), i = all.indexOf(r), n = all[(i + (ev.key === 'ArrowRight' || ev.key === 'ArrowDown' ? 1 : -1) + all.length) % all.length];
@@ -99,12 +123,16 @@ drawerEl.addEventListener('pointerdown', ev => {
   if (ev.target.closest('.zoombar, .note, .peek, .tour-hud')) return;
   if (typeof pauseTour === 'function') pauseTour();
   ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+  // a finger on a moving chart stops it (a log/linear morph runs on: there is no view half-way between)
+  const caught = !!anim?.glide;
+  if (anim && !morph) { anim = null; viewChanged(true); }
   if (ptrs.size === 2) {
     const [a, b] = [...ptrs.values()];
+    tipEl.hidden = true; setHover(null);
     drag = { pinch: true, d0: Math.hypot(a.x - b.x, a.y - b.y), v0: { ...state.view }, mid: (a.x + b.x) / 2 - drawerEl.getBoundingClientRect().left, moved: true };
     return;
   }
-  drag = { x0: ev.clientX, y0: ev.clientY, v0: { ...state.view }, moved: false };
+  drag = { x0: ev.clientX, y0: ev.clientY, v0: { ...state.view }, moved: false, caught, trail: [] };
 });
 drawerEl.addEventListener('pointermove', ev => {
   if (ptrs.has(ev.pointerId)) ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
@@ -112,22 +140,28 @@ drawerEl.addEventListener('pointermove', ev => {
   if (drag.pinch) {
     if (ptrs.size < 2) return;
     const [a, b] = [...ptrs.values()], v = drag.v0, span = (v.u1 - v.u0) * drag.d0 / Math.max(Math.hypot(a.x - b.x, a.y - b.y), 1);
-    const u = uOfX(drag.mid, v), r = (drag.mid - GEO.padL) / innerW();
+    // the date first under the fingers stays under them, so two fingers pan as well as zoom
+    const u = uOfX(drag.mid, v), r = ((a.x + b.x) / 2 - drawerEl.getBoundingClientRect().left - GEO.padL) / innerW();
     setView({ mode: v.mode, u0: u - r * span, u1: u - r * span + span }, false); return;
   }
   const dx = ev.clientX - drag.x0;
   if (!drag.moved && Math.hypot(dx, ev.clientY - drag.y0) > 4) {
     drag.moved = true; anim = null; morph = null; drag.v0 = { ...state.view };
     try { drawerEl.setPointerCapture(ev.pointerId); } catch {}
-    drawerEl.classList.add('dragging'); tipEl.hidden = true;
+    drawerEl.classList.add('dragging'); tipEl.hidden = true; setHover(null);
   }
-  if (drag.moved) { const v = drag.v0, du = -dx / innerW() * (v.u1 - v.u0); setView({ mode: v.mode, u0: v.u0 + du, u1: v.u1 + du }, false); }
+  if (drag.moved) {
+    drag.trail?.push([ev.timeStamp, ev.clientX]); while (drag.trail?.[0]?.[0] < ev.timeStamp - 100) drag.trail.shift(); const v = drag.v0, du = -dx / innerW() * (v.u1 - v.u0); setView({ mode: v.mode, u0: v.u0 + du, u1: v.u1 + du }, false); }
 });
 function endPointer(ev) {
   ptrs.delete(ev.pointerId);
   if (!drag) return;
   if (drag.pinch) { if (!ptrs.size) drag = null; else { const [p] = [...ptrs.values()]; drag = { x0: p.x, y0: p.y, v0: { ...state.view }, moved: true }; } return; }
-  if (drag.moved) { suppressClick = true; setTimeout(() => { suppressClick = false; }, 0); }
+  // a touch that only stopped a coasting chart is not a tap on the tile under it
+  if (drag.moved || drag.caught) { suppressClick = true; setTimeout(() => { suppressClick = false; }, 0); }
+  const first = drag.trail?.[0], last = drag.trail?.[drag.trail.length - 1];
+  // a finger that rested before lifting does not throw the chart
+  if (ev.type === 'pointerup' && first && last[0] - first[0] > 8 && ev.timeStamp - last[0] < 60) glide((last[1] - first[1]) / (last[0] - first[0]));
   drag = null; drawerEl.classList.remove('dragging');
 }
 drawerEl.addEventListener('pointerup', endPointer);
@@ -144,7 +178,8 @@ drawerEl.addEventListener('wheel', ev => {
   if (ev.ctrlKey) zoomAt(x, Math.exp(dy * .01));
   else if (Math.abs(dx) > Math.abs(dy)) panPx(-dx);
   else if (ev.shiftKey) panPx(-dy);
-  else zoomAt(x, Math.exp(dy * .0016));
+  // a mouse wheel notch is a big step, so it glides there; a trackpad's small steps follow directly
+  else zoomAt(x, Math.exp(dy * .0016), Math.abs(dy) >= 40 && 180);
 }, { passive: false });
 drawerEl.addEventListener('keydown', ev => {
   if (ev.target !== drawerEl) return;
@@ -163,12 +198,14 @@ stacksEl.addEventListener('click', ev => {
 });
 cardsEl.addEventListener('click', ev => { const el = ev.target.closest('.ev'); if (el && !suppressClick) { tipEl.hidden = true; openCard(el.dataset.id, { from: el.querySelector('.ev-sym') }); } });
 const setHover = id => { if (state.hover !== id) { state.hover = id; invalidate('cards', 'canvas'); } };
-cardsEl.addEventListener('pointerover', ev => { const el = ev.target.closest('.ev'); if (el && !(drag && drag.moved)) { setHover(el.dataset.id); if (ev.pointerType === 'mouse') showTip(el); } });
+// a finger has no hover: a swipe that starts on a tile must not dim the chart
+cardsEl.addEventListener('pointerover', ev => { const el = ev.target.closest('.ev'); if (el && ev.pointerType !== 'touch' && !(drag && drag.moved)) { setHover(el.dataset.id); if (ev.pointerType === 'mouse') showTip(el); } });
 cardsEl.addEventListener('pointerout', ev => {
   const el = ev.target.closest('.ev'); if (!el || el.contains(ev.relatedTarget)) return;
   tipEl.hidden = true; if (state.hover === el.dataset.id) setHover(null);
 });
-cardsEl.addEventListener('focusin', ev => { const el = ev.target.closest('.ev'); if (el) { setHover(el.dataset.id); showTip(el); } });
+// focus handed back after a tap (a closed sheet) must not leave the chart dimmed under a tooltip
+cardsEl.addEventListener('focusin', ev => { const el = ev.target.closest('.ev'); if (el?.matches(':focus-visible')) { setHover(el.dataset.id); showTip(el); } });
 cardsEl.addEventListener('focusout', ev => { tipEl.hidden = true; if (!cardsEl.contains(ev.relatedTarget)) setHover(null); });
 cardsEl.addEventListener('keydown', ev => {
   const k = ev.key, el = ev.target.closest('.ev');
@@ -196,10 +233,17 @@ ovEl.addEventListener('pointerdown', ev => {
   try { ovEl.setPointerCapture(ev.pointerId); } catch {}
   if (state.layout === 'index') setLayout('drawer');
   if (x >= a - 4 && x <= b + 4) ovDrag = { off: x - a };
-  else { ovDrag = { off: (b - a) / 2 }; const v = state.view, span = v.u1 - v.u0, u = uOf(Math.min(yAtMini(x), NOW), v.mode); setView({ mode: v.mode, u0: u - span / 2, u1: u + span / 2 }); }
+  else { ovDrag = { off: (b - a) / 2, from: x }; const v = state.view, span = v.u1 - v.u0, u = uOf(Math.min(yAtMini(x), NOW), v.mode); setView({ mode: v.mode, u0: u - span / 2, u1: u + span / 2 }); }
 });
-ovEl.addEventListener('pointermove', ev => { if (!ovDrag || ev.buttons === 0) return; leftEdgeTo(yAtMini(ev.clientX - ovEl.getBoundingClientRect().left - ovDrag.off), false); });
+ovEl.addEventListener('pointermove', ev => {
+  if (!ovDrag || ev.buttons === 0) return;
+  const x = ev.clientX - ovEl.getBoundingClientRect().left;
+  // the jitter of a tap must not cut short the flight to the tapped place
+  if (ovDrag.from !== undefined) { if (Math.abs(x - ovDrag.from) < 6) return; delete ovDrag.from; }
+  leftEdgeTo(yAtMini(x - ovDrag.off), false);
+});
 ovEl.addEventListener('pointerup', () => { ovDrag = null; });
+ovEl.addEventListener('pointercancel', () => { ovDrag = null; });
 ovEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { ev.preventDefault(); panPx((ev.key === 'ArrowLeft' ? 1 : -1) * GEO.w * .25); }
 });
@@ -232,7 +276,7 @@ pullEl.addEventListener('click', ev => {
     case 'think-write': { const n = $('#noteIn'); if (n) { n.scrollIntoView({ block: 'center', behavior: motionOK() ? 'smooth' : 'auto' }); n.focus({ preventScroll: true }); } break; }
     case 'path-prev': pathStep(-1); break;
     case 'path-resume': if (pull.path) { pull.trail = []; openCard(PATH[pull.path.id].steps[pull.path.i].id, { push: false }); } break;
-    case 'skip': if (s) { clearTimeout(pull.advT); s.i++; s.i < s.queue.length ? openCard(s.queue[s.i], { push: false }) : renderSummary(); } break;
+    case 'skip': if (s) { clearTimeout(pull.advT); s.i++; s.i < s.queue.length ? openCard(s.queue[s.i], { push: false, dir: 1 }) : renderSummary(); } break;
     case 'resume': if (s) openCard(s.queue[s.i], { push: false }); break;
     default: if (b.dataset.act) doAct(b.dataset.act);
   }
@@ -248,7 +292,8 @@ pullEl.addEventListener('input', ev => {
   }
 });
 pullEl.addEventListener('close', () => {
-  clearTimeout(pull.advT); flight?.cancel();
+  if (pullEl.open) return; // reported late: the sheet has already opened again
+  clearTimeout(pull.advT); clearTimeout(pull.closeT); flight?.cancel();
   pullEl.classList.remove('opening', 'closing');
   const s = pull.session;
   if (s) { const n = s.tally.difficult + s.tally.review + s.tally.mastered; toast(t('paused', { n, m: s.queue.length })); }
@@ -267,6 +312,7 @@ document.addEventListener('keydown', ev => {
   if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
   const typing = ev.target.closest && ev.target.closest('textarea, select, [contenteditable=true], input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=file])');
   if (pullEl.open) {
+    if (pullEl.classList.contains('closing')) return;
     if (typing) { if (ev.key === 'Enter' && ev.target.id === 'guessIn') { ev.preventDefault(); doReveal(); } return; }
     if (ev.key === ' ' && !pull.revealed && studying()) { ev.preventDefault(); doReveal(); }
     else if (/^[123]$/.test(ev.key) && pull.id) { ev.preventDefault(); onGrade(GRADES[+ev.key - 1][0]); }

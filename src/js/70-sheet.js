@@ -1,6 +1,6 @@
 /* ================= the detail sheet ================= */
 const pullEl = $('#pull'), pullBar = $('#pullBar'), pullBody = $('#pullBody');
-const pull = { id: null, trail: [], session: null, path: null, revealed: true, guess: '', fresh: null, lock: false, advT: 0, mode: 'calm' };
+const pull = { id: null, trail: [], session: null, path: null, revealed: true, guess: '', fresh: null, lock: false, advT: 0, closeT: 0, mode: 'calm', step: '' };
 const PROMPTS = () => t('prompts');
 const hashIdx = s => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
 const studying = () => !!pull.session || (state.study.on && (state.study.title || state.study.date || state.study.outcome));
@@ -31,29 +31,39 @@ function guessResult(e) {
   }
   return `<p class="guess-result" data-tone="${tone}">${esc(msg.replace(/\.\.$/, '.'))}</p>`;
 }
-function openCard(id, { push = true, from = null } = {}) {
+// where the event shows right now (tile, list row or pin), or null when it is not on screen
+function symOf(id) {
+  const q = CSS.escape(id), el = state.layout === 'index' ? $(`#index [data-open="${q}"] .ix-sym`) : state.layout === 'map' ? $(`#main .pin[data-ids~="${q}"] .ps`) : pool.get(id)?.querySelector('.ev-sym');
+  const b = el?.getBoundingClientRect();
+  return b?.width && b.right > 0 && b.left < innerWidth && b.bottom > 0 && b.top < innerHeight ? el : null;
+}
+// centres the iris on src (or near the hero when there is none) with a radius that covers the whole panel from there
+function aimIris(src) {
+  const r = pullEl.getBoundingClientRect(), sb = src?.isConnected ? src.getBoundingClientRect() : null, at = sb?.width ? sb : null;
+  const ox = at ? clamp(at.left + at.width / 2 - r.left, 24, r.width - 24) : r.width / 2, oy = at ? clamp(at.top + at.height / 2 - r.top, 24, r.height - 24) : 120;
+  const far = Math.hypot(Math.max(ox, r.width - ox), Math.max(oy, r.height - oy));
+  pullEl.style.setProperty('--ox', ox + 'px'); pullEl.style.setProperty('--oy', oy + 'px'); pullEl.style.setProperty('--or', Math.ceil(far + 20) + 'px');
+  return at;
+}
+// dir: which side the next event slides in from inside an open sheet (1 right, -1 left); by default, its place in time
+function openCard(id, { push = true, from = null, dir } = {}) {
   const e = byId.get(id); if (!e) return;
   if (pullEl.open && push && pull.id && pull.id !== id) pull.trail.push(pull.id);
-  const fresh = !pullEl.open;
+  // a sheet caught on its way out stays and opens again
+  const leaving = pullEl.classList.contains('closing'), fresh = !pullEl.open || leaving;
+  if (leaving) { clearTimeout(pull.closeT); pullEl.classList.remove('closing'); }
   if (fresh) pull.trail = [];
+  const d = dir ?? (byId.has(pull.id) ? Math.sign(e.y - byId.get(pull.id).y) : 0);
+  pull.step = fresh ? '' : d > 0 ? ' step go-r' : d < 0 ? ' step go-l' : ' step';
   pull.id = id; pull.revealed = !studying() || !!pull.session?.learn?.has(id) || !!(pull.path && PATH[pull.path.id]?.steps[pull.path.i]?.id === id); pull.guess = ''; pull.fresh = null; pull.lock = false; pull.mode = 'intro';
   state.active = id; state.hover = null;
   renderPull();
   if (fresh) {
-    pullEl.classList.remove('closing');
-    pullEl.showModal();
+    if (!pullEl.open) pullEl.showModal();
     if (motionOK()) {
-      const src = from || pool.get(id)?.querySelector('.ev-sym'), r = pullEl.getBoundingClientRect();
-      let ox = r.width / 2, oy = 120, sb = null;
-      if (src && src.isConnected) {
-        sb = src.getBoundingClientRect();
-        ox = clamp(sb.left + sb.width / 2 - r.left, 24, r.width - 24); oy = clamp(sb.top + sb.height / 2 - r.top, 24, r.height - 24);
-      }
-      if (sb && sb.width) flyArt(e, sb);
-      const far = Math.hypot(Math.max(ox, r.width - ox), Math.max(oy, r.height - oy));
-      pullEl.style.setProperty('--ox', ox + 'px'); pullEl.style.setProperty('--oy', oy + 'px'); pullEl.style.setProperty('--or', Math.ceil(far + 20) + 'px');
+      const sb = aimIris(from?.isConnected ? from : symOf(id));
+      if (sb) flyArt(e, sb);
       pullEl.classList.remove('opening'); void pullEl.offsetWidth; pullEl.classList.add('opening');
-      pullEl.addEventListener('animationend', () => pullEl.classList.remove('opening'), { once: true });
     }
   }
   pullBody.scrollTop = 0;
@@ -76,24 +86,36 @@ function flyArt(e, sb) {
   try { if (!flyer.matches(':popover-open')) flyer.showPopover(); } catch { return; }
   art.classList.add('landing');
   const s0 = sb.width / size, dx = sb.left - tx, dy = sb.top - ty;
-  flight = flyer.animate([
+  const run = flight = flyer.animate([
     { transform: `translate(${dx}px,${dy}px) scale(${s0})` },
     { transform: `translate(${dx * .3}px,${dy * .3 - 70}px) scale(${(s0 + 1) / 2}) rotate(-8deg)`, offset: .5 },
     { transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.5,0,.2,1)' });
   // swap to 'landed' rather than dropping the class, or the hero's own grow-in would replay after the flyer arrives
-  const land = () => { art.classList.replace('landing', 'landed'); try { flyer.hidePopover(); } catch {} flight = null; };
+  // a cancelled flight reports late: it must not take down the one that replaced it
+  const land = () => { art.classList.replace('landing', 'landed'); if (flight !== run) return; try { flyer.hidePopover(); } catch {} flight = null; };
   flight.onfinish = land; flight.oncancel = land;
 }
 function closePull() {
   if (!pullEl.open) return;
-  flight?.cancel();
+  flight?.cancel(); clearTimeout(pull.advT);
   if (!motionOK()) { pullEl.close(); return; }
   if (pullEl.classList.contains('closing')) return;
-  const el = pool.get(pull.id)?.querySelector('.ev-sym'), r = pullEl.getBoundingClientRect();
-  if (el) { const b = el.getBoundingClientRect(); pullEl.style.setProperty('--ox', (b.left + b.width / 2 - r.left) + 'px'); pullEl.style.setProperty('--oy', (b.top + b.height / 2 - r.top) + 'px'); }
+  // caught while still opening, the iris turns back from the size it has reached
+  const at = pullEl.classList.contains('opening') && /circle\(([\d.]+px)/.exec(getComputedStyle(pullEl).clipPath);
+  if (at) pullEl.style.setProperty('--or', at[1]); else aimIris(symOf(pull.id));
   pullEl.classList.remove('opening'); pullEl.classList.add('closing');
-  setTimeout(() => { pullEl.classList.remove('closing'); if (pullEl.open) pullEl.close(); }, 290);
+  clearTimeout(pull.closeT); pull.closeT = setTimeout(shutPull, 450); // in case the animation never reports
 }
+function shutPull() {
+  clearTimeout(pull.closeT);
+  if (!pullEl.classList.contains('closing')) return;
+  pullEl.classList.remove('closing'); if (pullEl.open) pullEl.close();
+}
+// the backdrop and everything inside report their animations here too: only the panel's own count
+pullEl.addEventListener('animationend', ev => {
+  if (ev.target !== pullEl || ev.pseudoElement) return;
+  if (ev.animationName === 'aperture') pullEl.classList.remove('opening'); else if (ev.animationName === 'aperture-out') shutPull();
+});
 function tagsHTML(e) {
   return e.domains.map(k => { const d = DOMAIN[k]; return `<span class="tag" style="--tc:var(--${d.cv})">${picto(DOMAIN_ART[k])}${esc(d.name)}</span>`; }).join('') +
     e.places.map(pl => `<span class="tag plain">${placeIcon(pl) ? `<span aria-hidden="true">${placeIcon(pl)}</span>` : ''}${esc(placeLabel(pl, e))}</span>`).join('');
@@ -135,15 +157,19 @@ function renderPull() {
   const h = hideFlags(), hidden = h.t || h.d || h.o, s = pull.session, inSession = s && s.queue[s.i] === e.id, d0 = DOMAIN[e.domains[0]];
   // a new event is read before it is rated, so its rating comes after "why it mattered"
   const learn = !!(inSession && s.learn?.has(e.id)), rate = `<div style="--k:1">${rateHTML(e, hidden, learn)}</div>`;
+  const was = {}; $$('.progress', pullBar).forEach(p => { was[p.className] = p.firstChild.style.transform; });
+  flight?.cancel(); // a redraw replaces the hero the flyer was heading for
   const PTH = pull.path && PATH[pull.path.id], onPath = PTH && PTH.steps[pull.path.i].id === e.id, pi = pull.path?.i ?? 0;
   pullBar.innerHTML = (pull.trail.length ? `<button class="btn sm" data-act="back" title="${t('backT')}">${t('back')}</button>` : '') +
     (PTH ? onPath ? `<span class="session">${t('pathOf', { i: pi + 1, n: PTH.steps.length })}</span><span class="progress path" aria-hidden="true"><i style="transform:scaleX(${((pi + 1) / PTH.steps.length).toFixed(3)})"></i></span>` +
       `<button class="btn sm" data-act="path-prev" ${pi ? '' : 'disabled'} aria-label="${t('pathPrev')}">←</button><button class="btn sm primary" data-act="path-next">${pi + 1 < PTH.steps.length ? t('pathNext') + ' →' : t('pathFinish')}</button>`
       : `<button class="btn sm" data-act="path-resume">${t('pathResume', { i: pi + 1, n: PTH.steps.length })}</button>` : '') +
-    (s ? inSession ? `<span class="session">${t(learn ? 'hbLearnOf' : 'reviewOf', { i: s.i + 1, n: s.queue.length })}</span><span class="progress" aria-hidden="true"><i style="transform:scaleX(${(s.i / s.queue.length).toFixed(3)})"></i></span>` +
+    (s ? inSession ? `<span class="session">${t(learn ? 'hbLearnOf' : 'reviewOf', { i: s.i + 1, n: s.queue.length })}</span><span class="progress" aria-hidden="true"><i style="transform:scaleX(${((s.i + (pull.lock ? 1 : 0)) / s.queue.length).toFixed(3)})"></i></span>` +
       `<button class="btn sm" data-act="skip">${t('skip')}</button>` : `<button class="btn sm" data-act="resume">${t('resume', { i: s.i + 1, n: s.queue.length })}</button>` : '') +
     (s || onPath ? '' : `<button class="btn sm icon" data-act="copy-link" title="${t('copyLinkEv')}" aria-label="${t('copyLinkEv')}"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.5 3.5 0 0 0 5 0l2.6-2.6a3.5 3.5 0 0 0-5-5L9.8 5.2M11.5 8.5a3.5 3.5 0 0 0-5 0l-2.6 2.6a3.5 3.5 0 0 0 5 5l1.3-1.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>`) +
     `<button class="btn sm close" data-act="close">${t('close')} <kbd>Esc</kbd></button>`;
+  if (motionOK()) $$('.progress', pullBar).forEach(p => { const i = p.firstChild, from = was[p.className];
+    if (from && from !== i.style.transform) i.animate({ transform: [from, i.style.transform] }, { duration: 360, easing: 'cubic-bezier(.2,0,0,1)' }); });
   const linkHTML = h.t ? `<div class="masked">${t('maskLinks')}</div>` : e._links.length ? chainHTML(e, h) : `<p class="prompt">${t('noLinks')}</p>`;
   const why = (h.o || h.t) ? `<div class="masked">${t('maskWhy')}</div>` : `<p>${esc(e.significance || t('noWhy'))}</p>`;
   const numbers = e.count && !h.t ? `<section class="sect" style="--k:2;--c:var(--${d0.cv})"><h3>${t('inNumbers')} <span>${t('oneSymbol')}</span></h3>${countChart(e)}</section>` : '';
@@ -151,7 +177,7 @@ function renderPull() {
     : (e.sources.length ? `<ol class="sources">${e.sources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a> <span>· ${esc(x.publisher)}</span></li>`).join('')}</ol>`
       : `<p class="prompt">${t('noSources')}</p>`) + `<p class="more-data">${t('wantMore', { btn: `<button class="link" data-act="import">${t('loadJson')}</button>` })}</p>`;
   const kws = h.t ? '' : `<div class="kw" aria-label="${t('keywords')}">${e.tags.filter(Boolean).map(tg => `<span>${esc(tg)}</span>`).join('')}</div>`;
-  const enter = !motionOK() ? '' : pull.mode === 'intro' ? 'reveal-in' : pull.mode === 'calm' ? 'calm' : '';
+  const enter = !motionOK() ? '' : pull.mode === 'intro' ? 'reveal-in' + pull.step : pull.mode === 'calm' ? 'calm' : 'turn';
   // while quizzed, rating sits right under the reveal; when reading, it follows the story and your own explanation
   const quizzing = studying();
   const open = !h.t && !h.d;
@@ -169,12 +195,16 @@ function renderPull() {
     (open && !s && !onPath ? neighboursHTML(e) : '') +
     `<section class="sect" style="--k:6"><h3>${t('sourcesH')}</h3>${sources}</section>${kws}</div>`;
   pull.mode = 'calm';
+  // the hero's motes and idle drawing rest while it is scrolled out of sight
+  restIO?.disconnect(); restIO?.observe($('.scene', pullBody));
 }
+const restIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => x.target.classList.toggle('away', !x.isIntersecting)), { root: pullBody }) : null;
 function doReveal() {
-  if (pull.revealed) return;
+  if (pull.revealed || $('#titleCard')?.classList.contains('flip-out')) return;
   const g = $('#guessIn'); if (g) pull.guess = g.value.trim();
   const e = byId.get(pull.id), card = $('#titleCard');
-  const finish = () => { pull.revealed = true; pull.mode = 'reveal'; const top = pullBody.scrollTop; renderPull(); pullBody.scrollTop = top;
+  const finish = () => { if (card && !card.isConnected) return; // moved on while the card was turning
+    pull.revealed = true; pull.mode = 'reveal'; const top = pullBody.scrollTop; renderPull(); pullBody.scrollTop = top;
     const tc = $('#titleCard'); if (motionOK() && tc) tc.classList.add('flip-in');
     pullBody.querySelector('.grade button')?.focus({ preventScroll: true }); };
   if (motionOK() && card && e) { card.classList.add('flip-out'); setTimeout(finish, 160); } else finish();
@@ -193,7 +223,7 @@ function burst(target, color) {
   setTimeout(() => host.remove(), 720);
 }
 function onGrade(s) {
-  const e = byId.get(pull.id); if (!e || pull.lock || (!pull.revealed && studying())) return;
+  const e = byId.get(pull.id); if (!e || pull.lock || pullEl.classList.contains('closing') || (!pull.revealed && studying())) return;
   const btn = pullBody.querySelector(`[data-grade=${s}]`);
   if (s === 'mastered') burst(btn, 'var(--ok)');
   const p = grade(e.id, s); pull.fresh = p.h[0][0];
@@ -208,7 +238,7 @@ function onGrade(s) {
     pull.advT = setTimeout(() => {
       if (pull.session !== sess) return;
       sess.i++;
-      if (sess.i < sess.queue.length) openCard(sess.queue[sess.i], { push: false }); else renderSummary();
+      if (sess.i < sess.queue.length) openCard(sess.queue[sess.i], { push: false, dir: 1 }); else renderSummary();
     }, motionOK() ? 650 : 80);
   } else {
     renderPull(); pullBody.scrollTop = top;

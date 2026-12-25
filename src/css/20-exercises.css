@@ -11,7 +11,11 @@
 .ex .body:focus{outline:0}
 .ex-stage{padding-bottom:4px}
 .ex-card{animation:rise var(--t2) var(--e-out)}
-.ex-card.answered,.ex-stage.calm .ex-card{animation:none}
+.ex-card.answered,.ex-stage.calm .ex-card,.ex-stage.calm .guess-result{animation:none}
+/* the explanation follows the verdict in; results arrive like a new question */
+.ex-stage:not(.calm) .ex-fb>:not(.guess-result){animation:rise var(--t2) var(--e-out) 80ms backwards}
+.ex-stage:not(.calm) :is(.ex-end,.ex-empty){animation:rise var(--t2) var(--e-out)}
+.ex-card.answered .ex-map{animation:fade var(--t2) var(--e-out)}
 .ex p.ex-note{margin:0 0 12px;padding:10px 14px;border-radius:var(--r-m);background:var(--surface-2);font-size:14px;color:var(--ink-2)}
 .ex p.ex-prompt{margin:0 0 10px;font-size:16px;font-weight:600}
 .ex .ex-ev+.ex-prompt{margin-top:14px}
@@ -79,7 +83,9 @@
 .ex-span{position:absolute;top:31px;height:11px;min-width:4px;border-radius:999px;background:color-mix(in oklab,var(--c) 45%,var(--surface))}
 .ex-gap{position:absolute;top:14px;border-top:2px dashed var(--ink-3);pointer-events:none}
 .ex-anchor{position:absolute;top:31px;width:11px;height:11px;margin-left:-5.5px;border:2px solid var(--ink-2);border-radius:50%;background:var(--surface)}
-.calm .ex-mark.truth{animation:none}
+.ex-gap{animation:gap-in var(--t3) var(--e-out) 200ms backwards}
+@keyframes gap-in{from{scale:0 1}}
+.calm .ex-mark.truth,.calm .ex-gap{animation:none}
 .ex-nudge{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:4px}
 .ex-nudge .btn{min-width:52px}
 .ex-keys{display:block}
@@ -145,4 +151,4 @@
   .ex-nudge{flex-wrap:nowrap}
   .ex-nudge .btn{min-width:0;flex:1;padding:0;height:40px}
 }
-@media (prefers-reduced-motion:reduce){.ex-card,.ex-opt.ok,.ex-mark.truth{animation:none}}
+@media (prefers-reduced-motion:reduce){.ex-card,.ex-opt.ok,.ex-mark.truth,.ex-gap,.ex .ex-fb>*,.ex-stage :is(.ex-end,.ex-empty){animation:none!important}}

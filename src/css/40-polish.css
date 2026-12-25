@@ -8,7 +8,7 @@
 .toolbar{gap:10px}
 .toolbar .seg{align-items:center}
 .era-chip{letter-spacing:.01em}
-.era-chip:hover{background:var(--surface-2)}
+@media (hover:hover){.era-chip:hover{background:var(--surface-2)}}
 
 .period{font-weight:600;letter-spacing:.01em;color:var(--ink)}
 .period:hover,.period:focus-visible{color:var(--ink)}
@@ -42,7 +42,32 @@
 :root[data-theme=dark] .grade button:disabled{background:var(--surface-2);color:var(--ink-2)}
 :root[data-theme=dark] .ctx-card{box-shadow:none}
 
+/* presses answer here, so the browser's own tap flash and double-tap zoom step aside */
+.btn,.seg button,.menu button,.chip,.era-chip{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.ev,.stack,.pin,.link-chip,.ctx-card,.peek-item{-webkit-tap-highlight-color:transparent}
+
+/* dialogs, the menu, and the empty-state note leave as they came: the closed state holds its box for one short fade */
+.modal{position:fixed;inset:0;margin:auto}
+.modal[open]::backdrop{animation:fade var(--t2) var(--e-out)}
+.modal:not([open]){opacity:0;scale:.96;pointer-events:none;z-index:60;
+  transition:opacity var(--t1) var(--e-in),scale var(--t1) var(--e-in),overlay var(--t1) allow-discrete,display var(--t1) allow-discrete}
+.modal.hub:not([open]){grid-template-rows:auto auto minmax(0,1fr)}
+.modal:not([open])::backdrop{opacity:0;pointer-events:none;transition:opacity var(--t1) var(--e-in),overlay var(--t1) allow-discrete,display var(--t1) allow-discrete}
+.menu[hidden]{opacity:0;scale:.96;translate:0 -4px;pointer-events:none;
+  transition:opacity var(--t1) var(--e-in),scale var(--t1) var(--e-in),translate var(--t1) var(--e-in),display var(--t1) allow-discrete}
+.note[hidden]{opacity:0;pointer-events:none;transition:opacity var(--t1) var(--e-in),display var(--t1) allow-discrete}
+
+/* a toast that only moved home must not arrive twice */
+.toast.still:not(.out){animation:none}
+
+/* a theme switch repaints at once, instead of controls trailing behind the chart */
+.theme-swap *,.theme-swap *::before,.theme-swap *::after{transition:none!important}
+
+/* the hero's loops cost a layout every frame: stop them under another dialog too, as when scrolled away */
+#pull:has(~ dialog.modal[open]) .scene :is(.pg [class*="a-"],.motes i){animation-play-state:paused}
+
 @media (max-width:560px){
+  .top .search{animation:search-in var(--t2) var(--e-out)}
   .search input{height:44px}
   .search>svg{top:13px}
   .brand h1{letter-spacing:-.01em}
@@ -51,3 +76,4 @@
 @media (prefers-reduced-motion:reduce){
   .ctx-card{transition:none}
 }
+@keyframes search-in{from{opacity:0;translate:16px 0}}

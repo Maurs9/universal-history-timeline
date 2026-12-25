@@ -33,8 +33,19 @@ function layoutRows() {
 
 /* ================= event tiles (virtualised DOM) ================= */
 const pool = new Map(), stackPool = new Map(), lwCache = new Map();
+// tiles still shrinking away, and tiles that have popped in the current entrance: neither plays twice
+const leaving = new Map(), popped = new Set();
 let placed = [], clusters = [], inView = 0, shown = 0, stacked = 0;
-function clearPool() { pool.forEach(el => el.remove()); pool.clear(); stackPool.forEach(el => el.remove()); stackPool.clear(); }
+function clearPool() { pool.forEach(el => el.remove()); pool.clear(); leaving.forEach(el => el.remove()); leaving.clear(); popped.clear(); stackPool.forEach(el => el.remove()); stackPool.clear(); }
+function leave(id, el) {
+  el.classList.remove('pop'); el.classList.add('leaving'); el.tabIndex = -1; el.setAttribute('aria-hidden', 'true'); leaving.set(id, el);
+  el._gone = setTimeout(() => { el.remove(); leaving.delete(id); }, 200);
+}
+function revive(id) {
+  const el = leaving.get(id); if (!el) return;
+  clearTimeout(el._gone); leaving.delete(id); el.classList.remove('leaving'); el.removeAttribute('tabindex'); el.removeAttribute('aria-hidden');
+  return el;
+}
 const MARK = { mastered: 1, review: 1, difficult: 1, due: 1 };
 const statusName = s => t({ mastered: 'gMastered', review: 'gReview', difficult: 'gDifficult', due: 'stDue', new: 'notStudied' }[s]);
 const markHTML = s => MARK[s] ? `<span class="mark" data-s="${s}" aria-hidden="true"></span>` : '';
@@ -118,15 +129,16 @@ function renderCards() {
   }
   const hot = hotLinks(), popping = now < popUntil && motionOK(), settling = now < settleUntil;
   cardsEl.classList.toggle('linking', !!hot);
+  if (!popping) popped.clear();
   const keep = new Set(), fresh = []; let created = 0;
   placed.sort((a, b) => a.x - b.x);
   for (const p of placed) {
     keep.add(p.e.id);
     let el = pool.get(p.e.id);
     if (!el) {
-      el = makeCard(p.e); pool.set(p.e.id, el); fresh.push([el, p]);
-      if (popping) { el.classList.add('pop'); el.style.setProperty('--dl', Math.min(created * 22, 420) + 'ms'); el.addEventListener('animationend', () => el.classList.remove('pop'), { once: true }); }
-      created++;
+      const back = revive(p.e.id);
+      el = back || makeCard(p.e); pool.set(p.e.id, el); fresh.push([el, p]);
+      if (popping && !back && !popped.has(p.e.id)) { popped.add(p.e.id); el.classList.add('pop'); el.style.setProperty('--dl', Math.min(created++ * 22, 420) + 'ms'); el.addEventListener('animationend', () => el.classList.remove('pop'), { once: true }); }
     }
     const c = `var(--${DOMAIN[p.row.key].cv})`;
     if (el._c !== c) { el.style.setProperty('--c', c); el._c = c; }
@@ -143,7 +155,7 @@ function renderCards() {
   }
   for (const [id, el] of pool) if (!keep.has(id)) {
     pool.delete(id);
-    if (settling && motionOK()) { el.classList.add('leaving'); setTimeout(() => el.remove(), 200); } else el.remove();
+    if (settling && motionOK()) leave(id, el); else el.remove();
   }
   // tab order follows time: both scales are monotonic, so tiles already there never swap and only new ones need slotting in
   // (moving every tile would restyle the whole chart on each frame of a pan)
@@ -190,7 +202,8 @@ function groupTallies(list) {
 }
 function renderStacks() {
   const groups = tallyGroups;
-  const counting = performance.now() < popUntil && motionOK();
+  // not in mid-flight: tallies are renamed on almost every frame of a zoom and their dots would keep popping
+  const counting = performance.now() < popUntil && !anim && motionOK();
   stacked = clusters.filter(c => c.x >= GEO.padL - 2 && c.x <= GEO.w).length;
   const keep = new Set();
   for (const g of groups) {
@@ -240,7 +253,7 @@ function updateNote() {
 /* ================= canvas: rows, eras, axis, spans, threads ================= */
 function visibleYears() {
   const v = state.view; let a = yOf(v.u0, v.mode), b = yOf(v.u1, v.mode);
-  if (morph) { a = Math.min(a, yOf(morph.a.u0, morph.a.mode)); b = Math.max(b, yOf(morph.a.u1, morph.a.mode)); }
+  for (let m = morph?.a; m; m = m.a) { const w = m.t === undefined ? m : m.b; a = Math.min(a, yOf(w.u0, w.mode)); b = Math.max(b, yOf(w.u1, w.mode)); }
   return [a, Math.min(b, NOW)];
 }
 function tickCandidates(ya, yb) {

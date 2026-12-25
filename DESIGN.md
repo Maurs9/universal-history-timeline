@@ -319,7 +319,11 @@ Motion follows the LottieFiles motion-design skill the user asked for: Playful f
 ### Named Rules
 **The Arrivals Overshoot Rule.** `--e-pop` (`cubic-bezier(.3,1.35,.6,1)`, a mild overshoot) is reserved for things arriving, answering a touch or being celebrated: tiles popping in, tally marks counting up, the peek, the hero pictogram, the reveal flip, the toast, presses, the hover lift and the toggle knob. Navigation moves on `--e-out` (`cubic-bezier(.2,0,0,1)`) or `--e-io` (`cubic-bezier(.65,0,.35,1)`); exits leave on `--e-in` (`cubic-bezier(.3,0,1,1)`). Nothing that navigates bounces.
 
-**The Still At Rest Rule.** Pictogram idle motion is declared paused. It plays only while a tile is hovered or focused, inside the hero and the round-complete card, and on hover in link chips, peek items and list rows. A chart full of pictograms is quiet until you touch one, and reduced motion removes the idle motion entirely.
+**The Still At Rest Rule.** Pictogram idle motion exists only on contact: a part names its animation (`--an`) and nothing plays at rest, so a still tile and print show the drawing as drawn, and leaving puts it back. It plays on the tile that is hovered, focused, pressed or linked, in the hero and the round-complete card, and on the same contact with link chips, peek items, list rows and cards. Every keyframe starts from the drawn pose; delays are positive. Stone, buildings and statues do not bob. Reduced motion removes the idle motion entirely.
+
+**The Exits Rule.** Anything that opens over content also leaves: dialogs, the menu and the empty note fade out over `--t1` on `--e-in`; the first-visit card and the tour controls drop away over 180ms; the peek shrinks over 140ms. Nothing takes clicks while leaving. A redraw never replays an entrance.
+
+**The Touch Rule.** Hover styles on shared controls apply only where the pointer can hover; presses answer with scale or a tint. Reduced motion also removes delays, coasting and transitions.
 
 ## Colors
 
@@ -489,8 +493,9 @@ Soft white pills that squash slightly under the finger.
 
 ### Navigation
 - **Header:** a white bar over a 1px Rule. The brand mark is three 24×32 pictograms (a big bang in Science Blue, a pyramid in Wars Red, a book in Language Green) before the wordmark in Headline type, with "& Learning Timeline" in Small Ink Quiet beneath. Search sits centred; Study, Review, Load custom JSON and More sit right.
-- **Filter rail:** domain rows of 44px (a 34px glyph on a 12% tint tile with a 10px radius, the name, a count, the toggle; an "Only" pill appears on hover), review chips, place chips with disclosure chevrons that rotate over 250ms, and a legend. Under 900px it slides in from the left over 400ms on `--e-out` above the Scrim.
-- **List view:** era groups with sticky Headline heads; 56px rows of a 44px pictogram, a 140px date column, the title, places and a status mark; Wash on hover; rows rise in with a 30ms stagger only right after a render.
+- **Filter rail:** domain rows of 44px (a 34px glyph on a 12% tint tile with a 10px radius, the name, a count, the toggle; an "Only" pill appears on hover), review chips, place chips with disclosure chevrons that rotate over 250ms, and a legend. It updates in place, so switches, chevrons and chips move to their new state. Under 900px it slides in from the left over 400ms on `--e-out` above the Scrim and leaves over 250ms on `--e-in`; a leftward swipe closes it.
+- **List view:** era groups with sticky Headline heads; 56px rows of a 44px pictogram, a 140px date column, the title, places and a status mark; Wash on hover; the list keeps its place through a redraw and only rows that join it rise in (30ms stagger, capped at 12).
+- **View switch:** the new view fades in over 220ms, sliding 16px from the side its segment sits on.
 - **Status line:** Small type in Ink Quiet with Chart Ink figures at 600 and a dot key ("● = 1 event").
 
 ### Domain Row and Pictogram Tile
@@ -501,7 +506,7 @@ The chart plate itself, painted on a canvas with tiles laid over it as buttons.
 - **States:** hover and focus apply The Lift On Contact Rule; hovering a tile draws its threads and fades unrelated tiles to 30%, while linked tiles get the Ink Ring. A 16px status mark sits on the pictogram's shoulder (Mastered Green, Review Amber, or Difficult Red; due marks breathe over 2.4s).
 - **Spans and threads:** a duration span is a 5px bar in the ink at 30%, 3px under the pictogram, reaching to the end date. Threads are 2.5px arcs that rise 26 to 90px between linked pictograms, in the ink of the row they land in, with a 10px dot marking the effect.
 - **Axis and now:** minor ticks 4px in Ink Quiet, major ticks 8px in Ink Soft with 500 12px labels ("CE" appended when the view also shows BCE years); a 12px Chart Ink dot with a breathing ring marks today, over a dashed "now" line.
-- **Motion:** new tiles pop in over 300ms on `--e-pop` (from 0.55 scale and 12px low) with a 22ms stagger capped at 420ms; leaving tiles shrink out over 180ms on `--e-in`; tiles settle to new positions over 360ms on `--e-out`. Pans and zooms ease out exponentially over 560ms, and a log/linear switch morphs over 760ms.
+- **Motion:** new tiles pop in over 300ms on `--e-pop` (from 0.55 scale and 12px low) with a 22ms stagger capped at 420ms; leaving tiles shrink out over 180ms on `--e-in`; tiles settle to new positions over 360ms on `--e-out`. Pans and zooms ease out exponentially over 560ms, and a log/linear switch morphs over 760ms; an interrupted morph carries on from what is on screen. A released drag coasts and slows (200ms decay) until it stops or is touched. A mouse-wheel notch glides over 180ms, while trackpad and pinch steps follow the fingers directly. A tile pops once per entrance.
 
 ### Chart Marks (named rule)
 Marks drawn *in* the chart rather than around it (period bars, span bars, tally "10" tokens, compact tallies, "During" chips) are data, not controls: they use small radii (3–5px) so they read as bars rather than pills, and a micro label step (9–13px, 500–700 weight) below the UI ramp. Nothing interactive outside the chart uses these values.
@@ -518,7 +523,7 @@ Marks drawn *in* the chart rather than around it (period bars, span bars, tally 
 Empires, dynasties and states run as 15px flat bars in a track between the era band and the first domain row, packed into 2–4 lanes by years (so a bar keeps its lane while you zoom). Bars are neutral ink at 9% with a 3px ink rule at the start, so they read as context, never competing with the six domain inks; labels use the short form in 11px Jost and appear only when the bar is wider than 46px. A "PERIODS" key sits in the frozen key column. Place filters swap in that place's own periods. In the detail sheet, "During" chips use the same bar treatment.
 
 ### Map
-A halftone dot map (Equal Earth projection, three dot grids: 6, 3 and 1.5 units, the finest only for Europe) in Ink at 11%, with countries that have matching events lifted to 27%. Each place gets a 40px round pin (34px on phones) on Chart White with a 2px ring in its leading event's domain ink and that event's pictogram; a Chart Ink count badge sits at the upper right. Pins closer than ~1.1 pin widths merge. Events tied to the whole world or a continent go to a chip tray below the map rather than a misleading pin. Region changes fly the viewBox over 620ms while pins step aside, then pins pop back in with an 18ms stagger.
+A halftone dot map (Equal Earth projection, three dot grids: 6, 3 and 1.5 units, the finest only for Europe) in Ink at 11%, with countries that have matching events lifted to 27%. Each place gets a 40px round pin (34px on phones) on Chart White with a 2px ring in its leading event's domain ink and that event's pictogram; a Chart Ink count badge sits at the upper right. Pins closer than ~1.1 pin widths merge. Events tied to the whole world or a continent go to a chip tray below the map rather than a misleading pin. Region changes fly the viewBox over 620ms while pins step aside, then pins pop back in with an 18ms stagger. A redraw during a flight lets it finish; outside a flight only places not pinned before pop in.
 
 ### Language Switch
 
@@ -537,8 +542,9 @@ The sheet's Isotype count: one symbol, one unit.
 - **Motion:** symbols pop in over 320ms on `--e-pop`, 12ms apart (capped after 36), after a 260ms pause.
 
 ### Portal Aperture and Detail Sheet
-- **Opening:** the sheet irises open as a circle growing from 22px at the pictogram's centre to cover the panel over 480ms on `--e-out`, while the scrim fades in over 300ms. The pictogram itself flies from its tile to the hero over 560ms on `cubic-bezier(.5,0,.2,1)`, arcing 70px up and tilting -8° at midflight. Closing reverses the iris back into the tile over 300ms on `--e-in`.
-- **Hero:** a 13% ink field holding a 210px habitat scene: air (drifting motes), space (a radial glow of the ink into Night with twinkling white stars, and the pictogram's paper turned white), sea (a deepening ink wash with rising bubbles), ice (falling flakes) or ember (rising sparks). The 156px pictogram plays its idle motion; its own entrance is a 640ms `--e-pop` grow-and-untilt (from 0.4 scale and -8°) after a 120ms pause.
+- **Opening:** the sheet irises open as a circle growing from 22px at the pictogram's centre to cover the panel over 480ms on `--e-out`, while the scrim fades in over 300ms. The pictogram itself flies from its tile to the hero over 560ms on `cubic-bezier(.5,0,.2,1)`, arcing 70px up and tilting -8° at midflight. Closing reverses the iris over 300ms on `--e-in`, into the event's tile, list row or pin if it is on screen and toward the hero if not; closed while still opening, it turns back from the size it has reached.
+- **Moving on:** inside an open sheet the next event's sections slide in 28px over 280ms, 30ms apart with no initial wait, from the right if it is later and the left if earlier (review rounds and paths follow their own order). Progress lines grow from where they were.
+- **Hero:** a 13% ink field holding a 210px habitat scene: air (drifting motes), space (a radial glow of the ink into Night with twinkling white stars, and the pictogram's paper turned white), sea (a deepening ink wash with rising bubbles), ice (falling flakes) or ember (rising sparks). The 156px pictogram plays its idle motion; its own entrance is a 640ms `--e-pop` grow-and-untilt (from 0.4 scale and -8°) after a 120ms pause. Motes and idle motion pause while the scene is out of view or under another dialog.
 - **Body:** tags, the Display title, the Action date in Ink Soft, Prose summary; then the rating, "In numbers", "Why it mattered", a self-explanation field, connected events as link chips (a 34px pictogram that plays on hover, the border turning to the ink with a 7% wash, press 0.96) and sources. Sections rise in over 360ms, 50ms apart, on first open.
 - **Study:** hidden titles and dates become crosshatched bars in the ink; the clue leads with a violet "Clue" pill; Reveal flips the title card shut over 160ms on `--e-in` and open over 300ms on `--e-pop`.
 
@@ -549,7 +555,7 @@ The sheet's Isotype count: one symbol, one unit.
 
 ### Tooltip and Toast
 - **Tooltip:** a Chart Ink box with white Label text and a regular second line at 75%, 8px radius, at most 260px wide, centred over the tile with a transform; it fades and slides 4px into place over 150ms.
-- **Toast:** a Chart Ink pill with white Body text and the Float shadow, centred 52px above the bottom with auto margins (docked bottom right inside the sheet). It rises 16px from 0.94 over 360ms on `--e-pop`, stays 4.2s and drops out over 200ms on `--e-in`.
+- **Toast:** a Chart Ink pill with white Body text and the Float shadow, centred 52px above the bottom with auto margins (docked bottom right inside the sheet). It rises 16px from 0.94 over 360ms on `--e-pop`, stays 4.2s and drops out over 200ms on `--e-in`. A toast already on screen changes its words in place.
 
 ### Named Rules
 **The Transform Box Rule.** Tiles, tallies, row keys, the today marker and the tooltip are positioned with `transform`. The individual `scale` property composes after `transform`, so scaling one of those boxes also scales its offset and throws it across the plate. Animate their children (the tile pop, the tally count, the today ring) or use `translate` and opacity only. Boxes placed with left/top or auto margins (the peek, the toast) may scale.
@@ -590,7 +596,11 @@ Under the bridging note, a white inset with a 3px philosophy rule carries the hi
 
 ## Chronology quiz dialog
 
-A 560px modal. "↑ Earliest" and "↓ Latest" caps labels frame a vertical list of rows (number, 40px pictogram in domain ink, title, ↑/↓ buttons); rows drag on desktop. After checking, rows turn ok/bad tints with ✓/✗, show the date and the correct position, and titles become links to the event. The primary button switches between "Check order" and "New round".
+A 560px modal. "↑ Earliest" and "↓ Latest" caps labels frame a vertical list of rows (number, 40px pictogram in domain ink, title, ↑/↓ buttons); rows drag on desktop. After checking, rows turn ok/bad tints with ✓/✗, show the date and the correct position, and titles become links to the event. The primary button switches between "Check order" and "New round". Rows slide to their new place over 250ms on `--e-out`; on Check the marks pop in top to bottom, 60ms apart, once.
+
+## Play through time
+
+The camera flies to its start, eases in over 800ms, lingers where events are dense and hurries through gaps, and brakes into today; any other camera move or dialog pauses it. With reduced motion it steps event by event and highlights each stop.
 
 ## Learning hub and exercises
 - The hub is a modal with a segmented tab list, full screen on phones. One ink-black primary button per tab at most.

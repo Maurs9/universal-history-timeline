@@ -290,7 +290,9 @@ function pathsHTML() {
 }
 
 /* ---------- the dialog ---------- */
-function renderHub() {
+// enter: the dialog opened or the tab changed; other redraws (a sheet closed over it, a choice) stay still
+function renderHub(enter) {
+  hubBody.classList.toggle('enter', enter === true);
   const had = hubEl.contains(document.activeElement), key = had ? document.activeElement.dataset.hk : null, top = hubBody.scrollTop;
   $('#hubTitle', hubEl).textContent = t('learnBtn');
   $('[data-close]', hubEl).textContent = t('close');
@@ -302,12 +304,12 @@ function renderHub() {
   hubBody.scrollTop = top;
   if (had) (key && $(`[data-hk="${CSS.escape(key)}"]`, hubEl) || $('[data-hk=go]', hubEl) || $('[aria-selected=true]', hubEl))?.focus({ preventScroll: true });
 }
-function hubTab(tab) { hub.tab = tab; hubBody.scrollTop = 0; renderHub(); $(`[data-hk="tab-${tab}"]`, hubEl).focus(); }
+function hubTab(tab) { const enter = tab !== hub.tab; hub.tab = tab; hubBody.scrollTop = 0; renderHub(enter); $(`[data-hk="tab-${tab}"]`, hubEl).focus(); }
 function openHub() {
   if (hubEl.open) return;
   hub.tab = 'today';
   document.body.appendChild(hubEl); // last among the dialogs, so toasts and bursts go to whatever is open above it
-  renderHub();
+  renderHub(true);
   hubEl.showModal();
   hubBody.scrollTop = 0;
   ($('[data-hk=go]', hubEl) || $('[aria-selected=true]', hubEl)).focus({ preventScroll: true });

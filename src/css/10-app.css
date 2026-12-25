@@ -43,48 +43,55 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .pg .ln,.pg .rg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
 .pg .ln.s,.pg .rg.s{stroke:var(--pg-s)}.pg .ln.l,.pg .rg.l{stroke:var(--pg-l)}.pg .ln.k,.pg .rg.k{stroke:var(--pg-k)}.pg .ln.w,.pg .rg.w{stroke:var(--pg-w)}
 :root[data-theme=dark] .pg{--pg-s:color-mix(in oklab,currentColor 62%,#000);--pg-l:color-mix(in oklab,currentColor 45%,var(--surface))}
-/* ambient pictogram motion: defined paused; runs inside .live or while a tile is hovered or focused */
-.pg [class*="a-"]{transform-box:fill-box;transform-origin:center;animation-play-state:paused}
-.pg .a-spin{animation:pg-spin 9s linear infinite paused}
-.pg .a-orbit{transform-box:view-box;transform-origin:24px 24px;animation:pg-spin 10s linear infinite paused}
+/* ambient pictogram motion. A part names its animation in --an and plays none at rest: still tiles, print and the flying copy show the
+   drawing as drawn, and leaving a tile puts it back. Every keyframe starts from the drawn pose, so starting never jumps. */
+.pg [class*="a-"]{transform-box:fill-box;transform-origin:center}
+.pg .a-spin{--an:pg-spin;animation:9s linear infinite}
+.pg .a-orbit{transform-box:view-box;transform-origin:24px 24px;--an:pg-spin;animation:10s linear infinite}
 .pg .a-orbit.slow{animation-duration:17s}
-.pg .a-bob{animation:pg-bob 3.2s ease-in-out infinite paused}
-.pg .a-walk{animation:pg-walk 1.3s ease-in-out infinite paused}
-.pg .a-tw{animation:pg-tw 2.4s ease-in-out infinite paused}
-.pg .a-flick{transform-origin:50% 100%;animation:pg-flick 1.4s ease-in-out infinite paused}
-.pg .a-sway{transform-origin:50% 100%;animation:pg-sway 4s ease-in-out infinite paused}
-.pg .a-rise{animation:pg-rise 3.2s ease-out infinite paused}
-.pg .a-pulse{animation:pg-pulse 3s ease-in-out infinite paused}
-.pg .a-wave{animation:pg-wave 3s ease-in-out infinite paused}
-.pg .a-flag{transform-origin:0% 50%;animation:pg-flag 2.6s ease-in-out infinite paused}
-.pg .a-wag{transform-origin:100% 100%;animation:pg-wag .9s ease-in-out infinite paused}
-.pg .a-drop{animation:pg-drop 2.6s var(--e-in) infinite paused}
-.pg .a-swing{transform-origin:0% 50%;animation:pg-swing 2.2s ease-in-out infinite paused}
-.pg .a-flap{transform-origin:50% 100%;animation:pg-flap 1s ease-in-out infinite paused}
-.pg .a-rock{transform-origin:50% 100%;animation:pg-rock 3.4s ease-in-out infinite paused}
-.pg .a-flipx{animation:pg-flipx 4.4s ease-in-out infinite paused}
-.pg .a-grow{transform-origin:50% 100%;animation:pg-grow 3.4s ease-in-out infinite paused}
-.pg .a-hammer{transform-origin:100% 50%;animation:pg-hammer 1.4s ease-in-out infinite paused}
-.pg .a-prop{animation:pg-prop .22s linear infinite paused}
-.pg .a-draw{stroke-dasharray:100;animation:pg-draw 4.2s var(--e-out) infinite paused}
-.pg .d1{animation-delay:-.7s}.pg .d2{animation-delay:-1.4s}.pg .d3{animation-delay:-2.1s}
-.live .pg [class*="a-"],.ev:hover .pg [class*="a-"],.ev:focus-visible .pg [class*="a-"]{animation-play-state:running}
+.pg .a-bob{--an:pg-bob;animation:3.2s ease-in-out infinite}
+.pg .a-walk{--an:pg-walk;animation:1.3s ease-in-out infinite}
+.pg .a-tw{--an:pg-tw;animation:2.4s ease-in-out infinite}
+.pg .a-flick{transform-origin:50% 100%;--an:pg-flick;animation:1.4s ease-in-out infinite}
+.pg .a-sway{transform-origin:50% 100%;--an:pg-sway;animation:4s ease-in-out infinite}
+.pg .a-sway.mid{transform-origin:50% 50%}
+.pg .a-rise{--an:pg-rise;animation:3.2s ease-out infinite}
+.pg .a-pulse{--an:pg-pulse;animation:3s ease-in-out infinite}
+.pg .a-wave{--an:pg-wave;animation:3s ease-in-out infinite}
+.pg .a-flag{transform-origin:0% 50%;--an:pg-flag;animation:2.6s ease-in-out infinite}
+.pg .a-wag{transform-origin:100% 100%;--an:pg-wag;animation:.9s ease-in-out infinite}
+.pg .a-drop{--an:pg-drop;animation:2.6s cubic-bezier(.4,0,.2,1) infinite}
+.pg .a-swing{transform-origin:0% 50%;--an:pg-swing;animation:2.2s ease-in-out infinite}
+.pg .a-flap{transform-origin:50% 100%;--an:pg-flap;animation:1s ease-in-out infinite}
+.pg .a-rock{transform-origin:50% 100%;--an:pg-rock;animation:3.4s ease-in-out infinite}
+.pg .a-flipx{--an:pg-flipx;animation:4.4s ease-in-out infinite}
+.pg .a-crank{transform-origin:50% 0;--an:pg-crank;animation:1.8s ease-in-out infinite}
+.pg .a-grow{transform-origin:50% 100%;--an:pg-grow;animation:3.4s ease-in-out infinite}
+.pg .a-hammer{transform-origin:100% 50%;--an:pg-hammer;animation:1.4s ease-in-out infinite}
+.pg .a-prop{--an:pg-prop;animation:.22s linear infinite}
+.pg .a-draw{stroke-dasharray:100;--an:pg-draw;animation:4.2s var(--e-out) infinite}
+.pg .d1{animation-delay:.7s}.pg .d2{animation-delay:1.4s}.pg .d3{animation-delay:2.1s}
+.live .pg [class*="a-"],.ev:hover .pg [class*="a-"],.ev.is-hot:not(.is-active) .pg [class*="a-"]{animation-name:var(--an)}
+/* keyboard focus and a finger's press play it too; without hover, the tile last touched goes on until something else is */
+:is(.ev,.ix-row,.link-chip,.peek-item,.tchip,.path-card,.pin,.wc-row,.wc-ev,.hub-card):is(:focus-visible,:active) .pg [class*="a-"]{animation-name:var(--an)}
+@media (hover:none){:is(.ix-row,.link-chip,.peek-item,.pin):focus .pg [class*="a-"]{animation-name:var(--an)}}
 @keyframes pg-spin{to{rotate:360deg}}
 @keyframes pg-bob{50%{translate:0 -1.8px}}
 @keyframes pg-walk{25%{translate:-1px -1px}75%{translate:1px 0}}
 @keyframes pg-tw{50%{opacity:.35;scale:.72}}
 @keyframes pg-flick{30%{scale:.93 1.07}65%{scale:1.05 .95}}
-@keyframes pg-sway{0%,100%{rotate:-4deg}50%{rotate:4deg}}
+@keyframes pg-sway{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:-4deg}75%{rotate:4deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-rise{0%{translate:0 0;opacity:1}70%{translate:0 -9px;opacity:0}71%{translate:0 3px;opacity:0}100%{translate:0 0;opacity:1}}
 @keyframes pg-pulse{50%{scale:1.08}}
-@keyframes pg-wave{0%,100%{translate:-1.5px 0}50%{translate:1.5px 0}}
+@keyframes pg-wave{0%{translate:0 0;animation-timing-function:ease-out}25%{translate:1.5px 0}75%{translate:-1.5px 0;animation-timing-function:ease-in}100%{translate:0 0}}
 @keyframes pg-flag{50%{scale:.92 1.04}}
-@keyframes pg-wag{0%,100%{rotate:-10deg}50%{rotate:14deg}}
+@keyframes pg-wag{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:14deg}75%{rotate:-10deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-drop{0%{translate:0 0;opacity:1}60%{translate:0 9px;opacity:1}70%{translate:0 10px;opacity:0}71%{translate:0 -4px;opacity:0}100%{translate:0 0;opacity:1}}
-@keyframes pg-swing{0%,100%{rotate:-6deg}50%{rotate:9deg}}
+@keyframes pg-swing{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:9deg}75%{rotate:-6deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-flap{50%{scale:1 .55}}
-@keyframes pg-rock{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+@keyframes pg-rock{0%{rotate:0deg;animation-timing-function:ease-out}25%{rotate:3deg}75%{rotate:-3deg;animation-timing-function:ease-in}100%{rotate:0deg}}
 @keyframes pg-flipx{0%,100%{scale:1 1}50%{scale:-1 1}}
+@keyframes pg-crank{50%{scale:1 -1}}
 @keyframes pg-grow{50%{scale:1 .62}}
 @keyframes pg-hammer{0%,55%,100%{rotate:0deg}28%{rotate:-26deg}}
 @keyframes pg-prop{50%{scale:1 .12}}
@@ -94,11 +101,11 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;
   background:var(--surface);font-weight:500;font-size:16px;white-space:nowrap;
   transition:background var(--t1) var(--e-out),border-color var(--t1) var(--e-out),scale var(--t1) var(--e-pop),box-shadow var(--t1)}
-.btn:hover{border-color:var(--ink-3)}
+@media (hover:hover){.btn:hover{border-color:var(--ink-3)}}
 .btn:active{scale:.96}
 .btn .ico{width:20px;height:20px;flex:none}
 .btn.primary{background:var(--ink);color:var(--surface);border-color:var(--ink)}
-.btn.primary:hover{background:color-mix(in oklab,var(--ink) 86%,var(--surface))}
+@media (hover:hover){.btn.primary:hover{background:color-mix(in oklab,var(--ink) 86%,var(--surface))}}
 .btn.sm{height:34px;padding:0 12px;font-size:14px}
 .btn.icon{width:40px;padding:0}
 .btn[aria-pressed=true]{background:color-mix(in oklab,var(--philosophy) 14%,var(--surface));border-color:var(--philosophy);color:var(--ink)}
@@ -108,8 +115,9 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .link:hover{color:var(--ink);text-decoration-color:currentColor}
 .seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--line-2)}
 .seg button{height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font-weight:500;font-size:14px;white-space:nowrap;
-  transition:background var(--t1) var(--e-out),color var(--t1),box-shadow var(--t1)}
-.seg button:hover{color:var(--ink)}
+  transition:background var(--t1) var(--e-out),color var(--t1),box-shadow var(--t1),scale var(--t1) var(--e-pop)}
+.seg button:active{scale:.95}
+@media (hover:hover){.seg button:hover{color:var(--ink)}}
 .seg button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(22,24,29,.14)}
 
 /* ---------- header ---------- */
@@ -125,7 +133,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .search input{width:100%;height:42px;padding:0 44px 0 42px;border:1px solid var(--line);border-radius:999px;background:var(--surface-2);font-size:16px;
   transition:border-color var(--t1),background var(--t1),box-shadow var(--t1)}
 .search input:hover{border-color:var(--ink-3)}
-.search input:focus{background:var(--surface);border-color:var(--focus);box-shadow:0 0 0 4px color-mix(in oklab,var(--focus) 18%,transparent);outline:0}
+.search input:focus{background:var(--surface);border-color:var(--focus);box-shadow:0 0 0 4px color-mix(in oklab,var(--focus) 18%,transparent);outline:2px solid transparent}
 .search input::placeholder{color:var(--ink-3);opacity:1}
 .search>svg{position:absolute;left:15px;top:12px;width:18px;height:18px;color:var(--ink-3);pointer-events:none}
 .search>kbd{position:absolute;right:12px;top:11px}
@@ -147,6 +155,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
   box-shadow:var(--shadow-lg);z-index:30;transform-origin:top right;animation:menu-in var(--t2) var(--e-out)}
 .menu button{display:flex;width:100%;align-items:center;gap:10px;padding:9px 12px;border:0;background:none;border-radius:var(--r-s);text-align:left;font-size:16px}
 .menu button:hover,.menu button:focus-visible{background:var(--surface-2)}
+.menu button:active{background:var(--line-2)}
 .menu button[aria-checked=true]::after{content:"";width:8px;height:8px;margin-left:auto;border-radius:50%;background:var(--ok)}
 .menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
 .menu .m-label{padding:8px 12px 2px;font-size:14px;color:var(--ink-3)}
@@ -173,7 +182,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .eras::-webkit-scrollbar{display:none}
 .era-chip{flex:none;height:32px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink-2);font-size:14px;font-weight:500;
   transition:background var(--t1),color var(--t1),border-color var(--t1),scale var(--t1) var(--e-pop)}
-.era-chip:hover{color:var(--ink);border-color:var(--ink-3)}
+@media (hover:hover){.era-chip:hover{color:var(--ink);border-color:var(--ink-3)}}
 .era-chip:active{scale:.95}
 .era-chip[aria-current=true]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
 
@@ -250,6 +259,9 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .peek{position:absolute;z-index:45;width:300px;max-height:min(320px,calc(100% - 16px));display:grid;grid-template-rows:auto minmax(0,1fr);padding:6px;
   background:var(--surface);border-radius:var(--r-m);box-shadow:var(--shadow-lg);cursor:default;transform-origin:var(--po,50% 100%);animation:peek-in 260ms var(--e-pop)}
 @keyframes peek-in{from{opacity:0;scale:.6}}
+.peek.out{pointer-events:none;animation:peek-out 140ms var(--e-in) forwards}
+.peek.out li{animation:none}
+@keyframes peek-out{to{opacity:0;scale:.9}}
 .peek-head{display:flex;align-items:center;gap:8px;padding:6px 8px 8px;font-size:14px}
 .peek-head b{font-weight:600}
 .peek-head .link{margin-left:auto}
@@ -258,7 +270,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .peek-item{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:10px;align-items:center;width:100%;padding:5px 8px 5px 4px;border:0;
   border-radius:var(--r-s);background:transparent;text-align:left;color:var(--ink)}
 .peek-item:hover,.peek-item:focus-visible{background:var(--surface-2)}
-.peek-item:hover .pg [class*="a-"],.peek-item:focus-visible .pg [class*="a-"]{animation-play-state:running}
+.peek-item:hover .pg [class*="a-"],.peek-item:focus-visible .pg [class*="a-"]{animation-name:var(--an)}
 .peek-item .ps{grid-row:span 2;width:36px;height:36px;color:var(--c)}
 .peek-item .pt{font-weight:600;font-size:14px;line-height:1.2}
 .peek-item .pd{font-size:12px;color:var(--ink-3)}
@@ -320,7 +332,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);
   font-size:14px;font-weight:500;white-space:nowrap;transition:background var(--t1),border-color var(--t1),color var(--t1),scale var(--t1) var(--e-pop)}
-.chip:hover{border-color:var(--ink-3)}
+@media (hover:hover){.chip:hover{border-color:var(--ink-3)}}
 .chip:active{scale:.95}
 .chip[aria-pressed=true],.chip[aria-checked=true]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 .chip[aria-pressed=true] .n,.chip[aria-checked=true] .n{color:inherit;opacity:.7}
@@ -331,7 +343,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .tgroup h4{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3)}
 .tchip{padding:0 11px 0 6px}
 .tchip .tsym{width:22px;height:22px;color:var(--ink-2)}
-.tchip:hover .pg [class*="a-"]{animation-play-state:running}
+.tchip:hover .pg [class*="a-"]{animation-name:var(--an)}
 .tchip[aria-pressed=true] .tsym{color:var(--surface)}
 .tchip[aria-pressed=true] .pg{--pg-s:color-mix(in oklab,var(--surface) 70%,var(--ink));--pg-l:color-mix(in oklab,var(--surface) 35%,var(--ink));--pg-w:var(--ink);--pg-k:var(--surface)}
 .facet h3 .link{margin-left:auto;font-size:14px}
@@ -350,7 +362,7 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .path-card{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:10px;width:100%;padding:8px 10px 8px 8px;border:1px solid var(--line);border-radius:var(--r-m);
   background:var(--surface);text-align:left;transition:border-color var(--t1),background var(--t1),scale var(--t1) var(--e-pop)}
 .path-card:hover{border-color:var(--ink-3);background:var(--surface-2)}
-.path-card:hover .pg [class*="a-"]{animation-play-state:running}
+.path-card:hover .pg [class*="a-"]{animation-name:var(--an)}
 .path-card:active{scale:.98}
 .path-sym{width:40px;height:40px;padding:4px;border-radius:10px;background:color-mix(in oklab,var(--philosophy) 12%,var(--surface));color:var(--philosophy)}
 .path-t{display:flex;flex-direction:column;min-width:0}
@@ -368,7 +380,8 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
 .legend dt{display:flex;gap:4px;align-items:center}
 .legend dd{margin:0;color:var(--ink-2)}
 .legend .mark{position:relative;top:auto;left:auto;display:inline-block;border-color:var(--surface-2)}
-.scrim{position:fixed;inset:0;background:var(--scrim);z-index:50;animation:fade var(--t2) var(--e-out)}
+.scrim{position:fixed;inset:0;background:var(--scrim);z-index:50;transition:opacity var(--t2) var(--e-out),visibility 0s}
+.scrim[hidden]{display:block!important;opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--t2) var(--e-in),visibility 0s var(--t2)}
 @keyframes fade{from{opacity:0}}
 
 /* ---------- list view ---------- */
@@ -382,13 +395,13 @@ kbd{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 
   border-radius:var(--r-m);background:transparent;text-align:left;transition:background var(--t1)}
 .ix-row:hover{background:var(--surface-2)}
 .ix-row .ix-sym{width:44px;height:44px;color:var(--c)}
-.ix-row:hover .ix-sym .pg [class*="a-"]{animation-play-state:running}
+.ix-row:hover .ix-sym .pg [class*="a-"]{animation-name:var(--an)}
 .ix-date{font-size:14px;color:var(--ink-3)}
 .ix-title{font-size:16px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis}
 .ix-places{font-size:14px;color:var(--ink-3);white-space:nowrap}
 .ix-row .mark{position:relative;top:auto;left:auto;display:block;border-color:var(--surface)}
 /* entrance only right after a render: groups use content-visibility, which would otherwise replay it on every scroll */
-.index.entering .ix-list li{animation:rise var(--t2) var(--e-out) backwards;animation-delay:calc(min(var(--k,0),12) * 30ms)}
+.index .ix-list li.in{animation:rise var(--t2) var(--e-out) backwards;animation-delay:calc(var(--k,0) * 30ms)}
 .index-empty{max-width:420px;margin:60px auto;text-align:center;color:var(--ink-2)}
 
 /* ---------- detail sheet ---------- */
@@ -400,18 +413,24 @@ dialog::backdrop{background:var(--scrim)}
 .pull.opening{animation:aperture 480ms var(--e-out)}
 .pull.closing{animation:aperture-out 300ms var(--e-in) forwards}
 .pull.opening::backdrop{animation:fade 300ms var(--e-out)}
-.pull.closing::backdrop{animation:fade 300ms var(--e-in) reverse forwards}
+.pull.closing::backdrop{animation:scrim-out 300ms var(--e-in) forwards}
+@keyframes scrim-out{to{opacity:0}}
 @keyframes aperture{from{clip-path:circle(22px at var(--ox,50%) var(--oy,50%))}to{clip-path:circle(var(--or,150%) at var(--ox,50%) var(--oy,50%))}}
 @keyframes aperture-out{from{clip-path:circle(var(--or,150%) at var(--ox,50%) var(--oy,50%))}to{clip-path:circle(22px at var(--ox,50%) var(--oy,50%))}}
 .pull-bar{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line-2)}
 .pull-bar .session{font-size:16px;font-weight:600}
 .pull-bar .progress{flex:1;max-width:240px;height:8px;border-radius:999px;background:var(--line-2);overflow:hidden}
-.pull-bar .progress i{display:block;width:100%;height:100%;border-radius:999px;background:var(--philosophy);transform-origin:left;transition:transform var(--t3) var(--e-out)}
+.pull-bar .progress i{display:block;width:100%;height:100%;border-radius:999px;background:var(--philosophy);transform-origin:left}
 .pull-bar .close{margin-left:auto}
 .pull-bar [data-act=copy-link]{margin-left:auto}.pull-bar [data-act=copy-link]+.close{margin-left:0}
-.pull-scroll{overflow:auto;padding:20px 24px 56px;scrollbar-width:thin}
+.pull-scroll{overflow:hidden auto;padding:20px 24px 56px;scrollbar-width:thin}
 .reveal-in>*{animation:rise 360ms var(--e-out) backwards;animation-delay:calc(var(--k,0) * 50ms + 140ms)}
-.calm .scene-art,.calm .cs,.calm .guess-result{animation:none}
+/* moving on inside an open sheet: no wait for the aperture, and a side to come from */
+.reveal-in.step>*{animation-duration:280ms;animation-delay:calc(var(--k,0) * 30ms)}
+.reveal-in.go-r>*{animation-name:in-r}.reveal-in.go-l>*{animation-name:in-l}
+@keyframes in-r{from{opacity:0;translate:28px 0}}
+@keyframes in-l{from{opacity:0;translate:-28px 0}}
+.calm .scene-art,.calm .cs,.calm .guess-result,.turn .scene-art{animation:none}
 .hero{position:relative;border-radius:var(--r-l);overflow:hidden;background:color-mix(in oklab,var(--c) 13%,var(--surface))}
 .scene{position:relative;height:210px;overflow:hidden}
 .scene[data-hab=space]{background:radial-gradient(120% 90% at 50% 100%,color-mix(in oklab,var(--c) 45%,var(--night)),var(--night))}
@@ -429,6 +448,7 @@ dialog::backdrop{background:var(--scrim)}
 .scene[data-hab=sea] .motes i{background:transparent;border:1.5px solid color-mix(in oklab,var(--c) 60%,var(--surface));animation:mote-rise 7s linear infinite;animation-delay:var(--d)}
 .scene[data-hab=ice] .motes i{background:#fff;box-shadow:0 0 0 1px color-mix(in oklab,var(--c) 30%,transparent);animation:mote-fall 8s linear infinite;animation-delay:var(--d)}
 .scene[data-hab=ember] .motes i{background:color-mix(in oklab,var(--wars) 70%,var(--geography));animation:mote-rise 4.5s ease-out infinite;animation-delay:var(--d)}
+.scene.away .motes i,.scene.away .pg [class*="a-"]{animation-play-state:paused!important}
 @keyframes mote-air{0%,100%{translate:0 0}50%{translate:10px -12px}}
 @keyframes mote-tw{50%{opacity:.1;scale:.5}}
 @keyframes mote-rise{from{translate:0 60px;opacity:0}20%{opacity:.7}to{translate:6px -120px;opacity:0}}
@@ -522,6 +542,7 @@ button.tag:active{scale:.96}
 .burst{position:fixed;width:0;height:0;pointer-events:none;z-index:200}
 .burst i{position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:3px;background:var(--bc);animation:burst 640ms var(--e-out) forwards}
 @keyframes burst{to{translate:var(--tx) var(--ty);rotate:var(--rot);opacity:0;scale:.6}}
+@media (prefers-reduced-motion:reduce){.scene-art,.cs{animation:none}}
 
 /* sections */
 .sect{margin-top:28px}
@@ -554,7 +575,7 @@ button.tag:active{scale:.96}
 .link-chip:hover{border-color:var(--c);background:color-mix(in oklab,var(--c) 7%,var(--surface))}
 .link-chip:active{scale:.96}
 .link-chip .lsym{width:34px;height:34px;color:var(--c)}
-.link-chip:hover .pg [class*="a-"]{animation-play-state:running}
+.link-chip:hover .pg [class*="a-"]{animation-name:var(--an)}
 .link-chip .lc-title{font-weight:600}
 .link-chip .lc-date{color:var(--ink-3)}
 .sources{margin:0;padding-left:22px;display:grid;gap:8px;font-size:16px}
@@ -605,7 +626,7 @@ button.tag:active{scale:.96}
 .pin .pn{position:absolute;top:-6px;right:-8px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--ink);color:var(--surface);
   font-size:12px;font-weight:600;line-height:20px;text-align:center}
 .pin:hover,.pin:focus-visible,.pin[aria-expanded=true]{scale:1.12;z-index:2}
-.pin:hover .pg [class*="a-"],.pin:focus-visible .pg [class*="a-"]{animation-play-state:running}
+.pin:hover .pg [class*="a-"],.pin:focus-visible .pg [class*="a-"]{animation-name:var(--an)}
 .pin:focus-visible{outline:2.5px solid var(--focus);outline-offset:3px}
 .pin.pop{animation:pin-pop 340ms var(--e-pop) backwards;animation-delay:calc(min(var(--k),24) * 18ms)}
 @keyframes pin-pop{from{opacity:0;scale:.3;translate:0 8px}}
@@ -655,12 +676,13 @@ button.tag:active{scale:.96}
 .ord-t b,.ord-t .link{display:block;font-size:15px;font-weight:600;line-height:1.3;text-align:left}
 .ord-t small{display:block;margin-top:2px;font-size:13px;color:var(--ink-2)}
 .ord-btns{display:flex;gap:4px}
-.ord-item.ok{background:color-mix(in oklab,var(--ok) 12%,var(--surface));border-color:color-mix(in oklab,var(--ok) 40%,var(--surface));animation:pop-in 300ms var(--e-pop)}
+.ord-item.ok{background:color-mix(in oklab,var(--ok) 12%,var(--surface));border-color:color-mix(in oklab,var(--ok) 40%,var(--surface))}
+.ord-list:not(.calm) :is(.ord-item.ok,.ord-mark){animation:pop-in 300ms var(--e-pop) backwards;animation-delay:calc(var(--i) * 60ms)}
 .ord-item.bad{background:color-mix(in oklab,var(--bad) 10%,var(--surface));border-color:color-mix(in oklab,var(--bad) 35%,var(--surface))}
 .ord-mark{font-size:18px;font-weight:700;padding:0 6px}.ok .ord-mark{color:var(--ok)}.bad .ord-mark{color:var(--bad)}
 .ord-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
 .ord-status{margin:0;font-weight:500}
-@media (prefers-reduced-motion:reduce){.ord-item{transition:none}.ord-item.ok{animation:none}}
+@media (prefers-reduced-motion:reduce){.ord-item{transition:none}.ord-list :is(.ord-item,.ord-mark){animation:none!important}}
 @media (max-width:560px){.wd-row{grid-template-columns:20px 64px minmax(0,1fr)}.wd-meta{grid-column:3;text-align:left}}
 
 /* status key */
@@ -789,6 +811,6 @@ button.tag:active{scale:.96}
   button.tag::after,.during button::after{content:"";position:absolute;inset:-7px 0}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  *,*::before,*::after,::backdrop{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:0s!important;transition-delay:0s!important;scroll-behavior:auto!important}
   .pg [class*="a-"],.motes i,.today::after,.mark[data-s=due]{animation:none!important}
 }

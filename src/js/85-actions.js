@@ -6,6 +6,7 @@ let peekFrom = null, peekList = [];
 function openPeek(btn) {
   const host = btn.closest('.mapview') ? mapEl : drawerEl, onMap = host === mapEl;
   if (peekEl.parentElement !== host) host.appendChild(peekEl);
+  closePeek();
   peekList = (btn._ids || btn.dataset.ids.split(' ')).map(id => byId.get(id)).filter(Boolean).sort((a, b) => a.y - b.y);
   const spread = !onMap && peekList[peekList.length - 1].y - peekList[0].y > 0;
   const head = btn.dataset.places ? `${esc(placeOf(btn.dataset.places.split('.')))} · ${t('nEvents', { n: peekList.length })}`
@@ -13,7 +14,6 @@ function openPeek(btn) {
   peekEl.innerHTML = `<div class="peek-head"><b>${head}</b>${spread ? `<button class="link" data-peek-zoom>${t('zIn')}</button>` : ''}</div><ul>` +
     peekList.map((e, k) => `<li style="--k:${k}"><button class="peek-item" data-open="${esc(e.id)}" style="--c:var(--${DOMAIN[e.domains[0]].cv})"><span class="ps">${picto(artOf(e))}</span>` +
       `<span class="pt">${hidesTitle() ? t('hiddenCard') : esc(e.title)}</span><span class="pd">${hidesDate() ? '· · · ·' : esc(fmtSpan(e))}</span></button></li>`).join('') + '</ul>';
-  if (peekFrom) peekFrom.setAttribute('aria-expanded', 'false');
   peekFrom = btn; btn.setAttribute('aria-expanded', 'true');
   peekEl.hidden = false;
   const r = btn.getBoundingClientRect(), d = host.getBoundingClientRect(), pw = peekEl.offsetWidth, ph = peekEl.offsetHeight, cx = r.left + r.width / 2 - d.left;
@@ -26,8 +26,17 @@ function openPeek(btn) {
   peekEl.style.setProperty('--po', `${Math.round(cx - left)}px ${below ? 0 : ph}px`);
   peekEl.querySelector('.peek-item')?.focus({ preventScroll: true });
 }
+// the closed panel is gone at once; an inert copy of it fades where it stood
+function fadePeek() {
+  if (!motionOK()) return;
+  const ghost = peekEl.cloneNode(true), top = peekEl.querySelector('ul')?.scrollTop;
+  ghost.removeAttribute('id'); ghost.removeAttribute('role'); ghost.inert = true; ghost.setAttribute('aria-hidden', 'true'); ghost.classList.add('out');
+  peekEl.after(ghost); if (top) ghost.querySelector('ul').scrollTop = top;
+  setTimeout(() => ghost.remove(), 160);
+}
 function closePeek(refocus = false) {
   if (peekEl.hidden) return;
+  fadePeek();
   peekEl.hidden = true; peekEl.innerHTML = '';
   const from = peekFrom; peekFrom = null;
   if (from) { from.setAttribute('aria-expanded', 'false'); if (refocus && from.isConnected) from.focus({ preventScroll: true }); }
@@ -49,9 +58,12 @@ document.addEventListener('pointerdown', ev => { if (!peekEl.hidden && !ev.targe
 /* ================= small helpers ================= */
 let toastT = 0;
 function toast(msg) {
-  const host = $('#toastHost'), parent = document.querySelector('dialog[open]') || document.body;
-  if (host.parentElement !== parent) parent.appendChild(host);
-  host.innerHTML = `<div class="toast" role="status">${esc(msg)}</div>`;
+  const host = $('#toastHost'), parent = toastHome();
+  if (host.parentElement !== parent) { parent.appendChild(host); host.innerHTML = ''; }
+  // a toast already on screen changes its words and nods, rather than blinking out to slide in again
+  const up = host.firstElementChild;
+  if (up && !up.classList.contains('out')) { up.textContent = msg; if (motionOK()) up.animate([{ scale: .96 }, { scale: 1 }], { duration: 200, easing: 'ease-out' }); }
+  else host.innerHTML = `<div class="toast" role="status">${esc(msg)}</div>`;
   clearTimeout(toastT);
   toastT = setTimeout(() => {
     const t = host.firstElementChild; if (!t) return;
@@ -59,6 +71,14 @@ function toast(msg) {
     t.classList.add('out'); toastT = setTimeout(() => { host.innerHTML = ''; }, 210);
   }, 4200);
 }
+// the last open dialog is the one on top
+const toastHome = () => $$('dialog[open]').pop() || document.body;
+// a dialog that closes must not take a live message with it
+document.addEventListener('close', ev => {
+  const host = $('#toastHost');
+  if (!ev.target.contains(host)) return;
+  host.firstElementChild?.classList.add('still'); toastHome().appendChild(host);
+}, true);
 function download(name, obj) {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' }));
@@ -117,6 +137,8 @@ function filterMotion() {
   cardsEl.classList.add('settle'); clearTimeout(settleT); settleT = setTimeout(() => cardsEl.classList.remove('settle'), 440);
 }
 function applyTheme() {
+  const root = document.documentElement.classList;
+  root.add('theme-swap'); requestAnimationFrame(() => requestAnimationFrame(() => root.remove('theme-swap')));
   document.documentElement.dataset.theme = state.theme === 'auto' ? (mqDark.matches ? 'dark' : 'light') : state.theme;
   readColors(); invalidate('canvas', 'mini', 'chrome', 'rail');
 }
@@ -131,14 +153,20 @@ function toggleStudy(on = !state.study.on) {
   if (motionOK()) popUntil = performance.now() + 600;
   toast(t(on ? 'studyOn' : 'studyOff'));
 }
+const VIEW_ORDER = ['drawer', 'index', 'map'];
 function showLayout() {
   const l = state.layout;
   $('#drawer').hidden = l !== 'drawer'; $('#index').hidden = l !== 'index'; mapEl.hidden = l !== 'map'; $('#zoomSeg').hidden = l !== 'drawer';
 }
 function setLayout(l) {
   if (state.layout === l) return;
+  const side = Math.sign(VIEW_ORDER.indexOf(l) - VIEW_ORDER.indexOf(state.layout));
   if (l !== 'drawer' && typeof stopTour === 'function') stopTour();
   closePeek(); state.layout = l; showLayout();
+  // the new view slides in from the side its segment sits on; it takes input from the first frame
+  if (motionOK()) (l === 'drawer' ? drawerEl : l === 'index' ? $('#index') : mapEl)
+    .animate([{ opacity: 0, translate: `${side * 16}px 0` }, { opacity: 1, translate: '0 0' }], { duration: 220, easing: 'cubic-bezier(.2,0,0,1)' });
+  if (l === 'index') ixSeen = null;
   if (l === 'map') invalidate('map');
   if (l === 'drawer' && motionOK()) popUntil = performance.now() + 900;
   savePrefs(); invalidate('measure', 'chrome', 'index', 'status');
@@ -149,7 +177,7 @@ function setRail(open) {
   $('#main').inert = $('.top').inert = $('.skip').inert = open && matchMedia('(max-width:900px)').matches;
   if (open) railEl.querySelector('button')?.focus(); else if (matchMedia('(max-width:900px)').matches) $('#filtersBtn').focus();
 }
-function setMenu(open) { menuEl.hidden = !open; moreBtn.setAttribute('aria-expanded', String(open)); if (open) menuEl.querySelector('button')?.focus(); }
+function setMenu(open) { menuEl.hidden = !open; menuEl.inert = !open; moreBtn.setAttribute('aria-expanded', String(open)); if (open) menuEl.querySelector('button')?.focus(); }
 function doAct(act) {
   switch (act) {
     case 'import': $('#file').click(); break;
@@ -258,7 +286,9 @@ function moveSuggest(d) {
 }
 qEl.addEventListener('input', () => runSearch(qEl.value));
 qEl.addEventListener('focus', () => { warmSearch(); renderSuggest(); });
-qEl.addEventListener('blur', () => setTimeout(() => { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); }, 120));
+function closeSuggest() { sugEl.hidden = true; qEl.setAttribute('aria-expanded', 'false'); qEl.removeAttribute('aria-activedescendant'); }
+// focus that comes straight back keeps the list
+qEl.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== qEl) closeSuggest(); }, 120));
 qEl.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { ev.preventDefault(); moveSuggest(1); }
   else if (ev.key === 'ArrowUp') { ev.preventDefault(); moveSuggest(-1); }
@@ -269,7 +299,7 @@ qEl.addEventListener('keydown', ev => {
     else if (sugList[sugIdx]) { sugEl.hidden = true; openCard(sugList[sugIdx].id); }
     else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters();
   }
-  else if (ev.key === 'Escape') { if (!sugEl.hidden) sugEl.hidden = true; else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
+  else if (ev.key === 'Escape') { if (!sugEl.hidden) closeSuggest(); else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
 });
 function runSearch(q) { qEl.value = state.f.q = q; computeFiltered(); invalidate('filtered'); renderSuggest(); syncHash(); }
 sugEl.addEventListener('mousedown', ev => {
