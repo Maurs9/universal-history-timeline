@@ -1,0 +1,1918 @@
+[
+ {
+  "id": "eratosthenes-earth",
+  "title": "Eratosthenes measures the Earth",
+  "short": "Eratosthenes",
+  "icon": "📐",
+  "date": {
+   "year": -240
+  },
+  "label": "c. 240 BCE",
+  "domains": [
+   "science",
+   "geography"
+  ],
+  "places": [
+   "EG"
+  ],
+  "scope": "global",
+  "topics": [
+   "mathematics",
+   "astronomy",
+   "discovery"
+  ],
+  "tags": [
+   "geometry",
+   "Alexandria",
+   "circumference"
+  ],
+  "summary": "Eratosthenes, head of the Library of Alexandria, learns that at noon on the summer solstice the Sun stands directly overhead at Syene, in the south of Egypt. In Alexandria, at the same moment, it is a little over 7° away from overhead, about one fiftieth of a circle. He multiplies the distance between the two cities by fifty.",
+  "clue": "With a shadow, an angle and the distance between two cities, a librarian works out the size of a planet.",
+  "significance": "It is the first known calculation of the Earth's circumference. How close he came depends on the length of the unit he used, the stadion, which is not known for certain. The method itself was sound, and it needed no journey around the world.",
+  "connections": [
+   {
+    "id": "library-alexandria",
+    "rel": "caused_by",
+    "note": "He worked at the Library of Alexandria, where reports from all over Egypt and the Greek world came together.",
+    "note_ro": "A lucrat la Biblioteca din Alexandria, unde se adunau informații din tot Egiptul și din lumea greacă."
+   },
+   {
+    "id": "euclid-elements",
+    "rel": "related",
+    "note": "His reasoning used the kind of geometry of angles and circles that Euclid had set in order.",
+    "note_ro": "Raționamentul lui folosea geometria unghiurilor și a cercurilor pe care o ordonase Euclid."
+   },
+   {
+    "id": "magellan-elcano",
+    "rel": "related",
+    "note": "Seventeen centuries later a ship sailed all the way around the globe he had measured.",
+    "note_ro": "După șaptesprezece secole, o corabie a înconjurat globul pe care el îl măsurase."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Eratosthenes",
+    "url": "https://en.wikipedia.org/wiki/Eratosthenes"
+   },
+   {
+    "publisher": "EBSCO Research Starters",
+    "title": "Eratosthenes Measures Earth's Circumference",
+    "url": "https://www.ebsco.com/research-starters/history/eratosthenes-measures-earths-circumference"
+   }
+  ],
+  "art": "eratosthenes-shadow",
+  "i18n": {
+   "ro": {
+    "title": "Eratostene măsoară Pământul",
+    "short": "Eratostene",
+    "label": "c. 240 î.Hr.",
+    "summary": "Eratostene, conducătorul Bibliotecii din Alexandria, află că la amiaza solstițiului de vară Soarele se află exact deasupra capului la Syene, în sudul Egiptului. La Alexandria, în același moment, este abătut cu puțin peste 7°, cam a cincizecea parte dintr-un cerc. El înmulțește cu cincizeci distanța dintre cele două orașe.",
+    "clue": "Cu o umbră, un unghi și distanța dintre două orașe, un bibliotecar calculează mărimea unei planete.",
+    "significance": "Este primul calcul cunoscut al circumferinței Pământului. Cât de aproape a ajuns depinde de lungimea unității folosite, stadiul, care nu se cunoaște cu certitudine. Metoda era însă corectă și nu cerea o călătorie în jurul lumii.",
+    "tags": [
+     "geometrie",
+     "Alexandria",
+     "circumferință"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mogao-caves",
+  "title": "The Mogao Caves are begun near Dunhuang",
+  "short": "Mogao Caves",
+  "icon": "🛕",
+  "date": {
+   "year": 366
+  },
+  "end": {
+   "year": 1350
+  },
+  "label": "366 CE – 14th century",
+  "domains": [
+   "art",
+   "philosophy"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "Dunhuang",
+   "Buddhist art",
+   "Silk Road"
+  ],
+  "summary": "Near the oasis of Dunhuang, on the Silk Road, the first caves for Buddhist meditation are cut into a cliff. For about a thousand years new ones are dug and painted. Today 492 caves survive, with some 45,000 square metres of murals and more than 2,000 painted sculptures.",
+  "clue": "Beside a desert oasis, a cliff slowly fills with hundreds of painted rooms.",
+  "significance": "UNESCO calls it the largest and longest-used treasure house of Buddhist art in the world. In 1900 a walled-up cave was found to hold tens of thousands of manuscripts, later scattered among libraries from Beijing to London.",
+  "connections": [
+   {
+    "id": "silk-road",
+    "rel": "caused_by",
+    "note": "Merchants, monks and patrons came to Dunhuang along the Silk Road.",
+    "note_ro": "Negustori, călugări și donatori ajungeau la Dunhuang pe Drumul Mătăsii."
+   },
+   {
+    "id": "diamond-sutra",
+    "rel": "related",
+    "note": "The Diamond Sutra of 868 was found in the sealed library cave at Mogao.",
+    "note_ro": "Sutra de Diamant din 868 a fost găsită în peștera-bibliotecă zidită de la Mogao."
+   },
+   {
+    "id": "ajanta-caves",
+    "rel": "related",
+    "note": "Both are painted Buddhist cave monasteries, one in India and one on China's western road.",
+    "note_ro": "Ambele sunt mănăstiri budiste pictate, săpate în stâncă, una în India și alta pe drumul apusean al Chinei."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Mogao Caves",
+    "url": "https://en.wikipedia.org/wiki/Mogao_Caves"
+   },
+   {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Mogao Caves",
+    "url": "https://whc.unesco.org/en/list/440/"
+   }
+  ],
+  "art": "mogao-cliff",
+  "i18n": {
+   "ro": {
+    "title": "Încep să fie săpate Peșterile Mogao de la Dunhuang",
+    "short": "Peșterile Mogao",
+    "label": "366 d.Hr. – secolul al XIV-lea",
+    "summary": "Lângă oaza Dunhuang, pe Drumul Mătăsii, sunt săpate într-o faleză primele peșteri pentru meditația budistă. Timp de circa o mie de ani se sapă și se pictează altele noi. Astăzi se păstrează 492 de peșteri, cu aproximativ 45.000 de metri pătrați de picturi murale și peste 2.000 de sculpturi pictate.",
+    "clue": "Lângă o oază din deșert, o faleză se umple încet cu sute de încăperi pictate.",
+    "significance": "UNESCO îl numește cel mai mare și cel mai îndelung folosit tezaur de artă budistă din lume. În 1900, într-o peșteră zidită au fost găsite zeci de mii de manuscrise, risipite apoi prin biblioteci de la Beijing la Londra.",
+    "tags": [
+     "Dunhuang",
+     "artă budistă",
+     "Drumul Mătăsii"
+    ]
+   }
+  }
+ },
+ {
+  "id": "srivijaya",
+  "title": "Srivijaya rises at the crossroads of the sea routes",
+  "short": "Srivijaya",
+  "icon": "⛵",
+  "date": {
+   "year": 682
+  },
+  "label": "late 7th century (inscription of 682)",
+  "domains": [
+   "geography",
+   "philosophy"
+  ],
+  "places": [
+   "ID",
+   "MY"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "religion",
+   "economy"
+  ],
+  "tags": [
+   "Sumatra",
+   "Palembang",
+   "Buddhism"
+  ],
+  "summary": "Around Palembang, on Sumatra, a Malay state grows rich on the trade between China and India. The Chinese monk Yijing stops there in 671 and finds more than a thousand Buddhist monks. An inscription of 682 is the first to give the kingdom's name.",
+  "clue": "Ships waiting for the monsoon to turn make a river port on Sumatra rich and learned.",
+  "significance": "It was the first state to dominate much of western island South-East Asia and helped spread Buddhism there. It was then forgotten until scholars pieced its story together in the 20th century. Whether its strength lay mainly at sea or on land is still debated.",
+  "connections": [
+   {
+    "id": "chola-expedition-1025",
+    "rel": "related",
+    "note": "The Chola fleet that raided Srivijaya in 1025 struck a blow from which it never fully recovered.",
+    "note_ro": "Flota Chola care a atacat Srivijaya în 1025 i-a dat o lovitură din care nu și-a mai revenit pe deplin."
+   },
+   {
+    "id": "borobudur",
+    "rel": "related",
+    "note": "Borobudur, on nearby Java, belongs to the same Buddhist world of the islands.",
+    "note_ro": "Borobudur, de pe insula vecină Java, ține de aceeași lume budistă a insulelor."
+   },
+   {
+    "id": "malacca-sultanate",
+    "rel": "related",
+    "note": "Centuries later Malacca grew rich from the same strait.",
+    "note_ro": "Secole mai târziu, Malacca s-a îmbogățit de pe urma aceleiași strâmtori."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Srivijaya",
+    "url": "https://en.wikipedia.org/wiki/Srivijaya"
+   },
+   {
+    "publisher": "EBSCO Research Starters",
+    "title": "Srivijaya",
+    "url": "https://ebsco.com/research-starters/history/srivijaya"
+   }
+  ],
+  "art": "srivijaya-ship",
+  "i18n": {
+   "ro": {
+    "title": "Srivijaya se ridică la răscrucea drumurilor maritime",
+    "short": "Srivijaya",
+    "label": "sfârșitul secolului al VII-lea (inscripție din 682)",
+    "summary": "În jurul orașului Palembang, pe insula Sumatra, un stat malaiez se îmbogățește din comerțul dintre China și India. Călugărul chinez Yijing se oprește acolo în 671 și găsește peste o mie de călugări budiști. O inscripție din 682 este prima în care apare numele regatului.",
+    "clue": "Corăbiile care așteaptă schimbarea musonului fac dintr-un port fluvial din Sumatra un loc bogat și învățat.",
+    "significance": "A fost primul stat care a dominat o mare parte din vestul Asiei de Sud-Est insulare și a ajutat la răspândirea budismului acolo. A fost apoi uitat, până când cercetătorii i-au reconstituit povestea în secolul XX. Încă se discută dacă puterea lui stătea mai ales pe mare sau pe uscat.",
+    "tags": [
+     "Sumatra",
+     "Palembang",
+     "budism"
+    ]
+   }
+  }
+ },
+ {
+  "id": "kojiki",
+  "title": "The Kojiki, Japan's oldest surviving book",
+  "short": "Kojiki",
+  "icon": "⛩️",
+  "date": {
+   "year": 712
+  },
+  "label": "712",
+  "domains": [
+   "languages",
+   "philosophy"
+  ],
+  "places": [
+   "JP"
+  ],
+  "scope": "national",
+  "topics": [
+   "writing",
+   "religion",
+   "culture"
+  ],
+  "tags": [
+   "Shinto",
+   "Amaterasu",
+   "chronicle"
+  ],
+  "summary": "The court scholar Ō no Yasumaro presents Empress Genmei with the Kojiki, the 'Record of Ancient Matters'. It begins with the gods Izanagi and Izanami making the islands and follows the imperial family down to 628. It is written with Chinese characters, some of them used to spell out Japanese sounds.",
+  "clue": "A court fears its oldest stories will be lost, so it writes down how gods stirred the islands out of the sea.",
+  "significance": "It is usually considered the oldest surviving literary work of Japan. By tracing the emperors back to the sun goddess Amaterasu, it gave their rule a sacred origin, and its myths remain part of Shinto.",
+  "connections": [
+   {
+    "id": "tale-of-genji",
+    "rel": "related",
+    "note": "Three centuries later Murasaki Shikibu wrote in a script developed from Chinese characters used for Japanese sounds.",
+    "note_ro": "După trei secole, Murasaki Shikibu a scris într-o scriere născută din caracterele chinezești folosite pentru sunetele japoneze."
+   },
+   {
+    "id": "tang-dynasty",
+    "rel": "related",
+    "note": "Japan borrowed its writing and much of its court culture from China, then ruled by the Tang.",
+    "note_ro": "Japonia a împrumutat scrierea și o mare parte din cultura de curte din China, condusă atunci de dinastia Tang."
+   },
+   {
+    "id": "homer",
+    "rel": "related",
+    "note": "Both set down in writing myths that had long been told aloud.",
+    "note_ro": "Ambele au pus în scris mituri povestite multă vreme prin viu grai."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Kojiki",
+    "url": "https://en.wikipedia.org/wiki/Kojiki"
+   },
+   {
+    "publisher": "World History Encyclopedia",
+    "title": "Kojiki",
+    "url": "https://www.worldhistory.org/Kojiki/"
+   }
+  ],
+  "art": "kojiki-spear",
+  "i18n": {
+   "ro": {
+    "title": "Kojiki, cea mai veche carte păstrată a Japoniei",
+    "short": "Kojiki",
+    "label": "712",
+    "summary": "Cărturarul de curte Ō no Yasumaro îi prezintă împărătesei Genmei lucrarea Kojiki, „Cronica faptelor vechi”. Ea începe cu zeii Izanagi și Izanami, care creează insulele, și urmărește familia imperială până în 628. Este scrisă cu caractere chinezești, unele folosite pentru a reda sunetele limbii japoneze.",
+    "clue": "O curte se teme că cele mai vechi povești se vor pierde și pune în scris cum au scos zeii insulele din mare.",
+    "significance": "Este considerată de obicei cea mai veche operă literară păstrată a Japoniei. Legându-i pe împărați de zeița soarelui, Amaterasu, a dat domniei lor o origine sacră, iar miturile ei fac și azi parte din șintoism.",
+    "tags": [
+     "șintoism",
+     "Amaterasu",
+     "cronică"
+    ]
+   }
+  }
+ },
+ {
+  "id": "orkhon-inscriptions",
+  "title": "The Orkhon inscriptions record early Turkic",
+  "short": "Orkhon inscriptions",
+  "icon": "🪨",
+  "date": {
+   "year": 732
+  },
+  "end": {
+   "year": 735
+  },
+  "label": "730s CE",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "MN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "writing",
+   "states"
+  ],
+  "tags": [
+   "Göktürks",
+   "Old Turkic",
+   "steles"
+  ],
+  "summary": "In the Orkhon valley of Mongolia, Göktürk rulers raise tall stone steles in memory of Prince Kül Tigin and his brother Bilge Khagan. One side is in Chinese; the others tell, in the Turkic language and its own script, how the Turks lost their freedom and won it back.",
+  "clue": "On the steppe, two brothers are remembered in stone, in a script no one will read again for a thousand years.",
+  "significance": "They are among the earliest known texts in any Turkic language, a family that today reaches from Turkey to Siberia. The Danish linguist Vilhelm Thomsen deciphered the script in 1893.",
+  "connections": [
+   {
+    "id": "tang-dynasty",
+    "rel": "related",
+    "note": "The texts recall Turkic subjection to the Tang and warn against Chinese influence.",
+    "note_ro": "Textele amintesc supunerea turcilor față de dinastia Tang și avertizează împotriva influenței chineze."
+   },
+   {
+    "id": "rosetta",
+    "rel": "related",
+    "note": "Like the Rosetta Stone, the steles carried a second, readable language that helped decipherment.",
+    "note_ro": "Ca și Piatra din Rosetta, stelele aveau și un text într-o limbă cunoscută, care a ajutat la descifrare."
+   },
+   {
+    "id": "sogdian-letters",
+    "rel": "related",
+    "note": "Both are rare written voices of Central Asia before Islam.",
+    "note_ro": "Ambele sunt rare mărturii scrise ale Asiei Centrale dinainte de islam."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Orkhon inscriptions",
+    "url": "https://en.wikipedia.org/wiki/Orkhon_inscriptions"
+   },
+   {
+    "publisher": "Lex (Danish national encyclopedia)",
+    "title": "Orkhonindskrifterne",
+    "url": "https://lex.dk/Orkhonindskrifterne"
+   }
+  ],
+  "art": "orkhon-stele",
+  "i18n": {
+   "ro": {
+    "title": "Inscripțiile de la Orhon păstrează turca veche",
+    "short": "Inscripțiile de la Orhon",
+    "label": "anii 730 d.Hr.",
+    "summary": "În valea Orhonului din Mongolia, conducătorii göktürcilor ridică stele înalte de piatră în amintirea prințului Kül Tigin și a fratelui său, Bilge Hagan. O latură este în chineză; celelalte povestesc, în limba turcică și cu scrierea ei proprie, cum și-au pierdut turcii libertatea și cum au recâștigat-o.",
+    "clue": "În stepă, doi frați sunt pomeniți în piatră, într-o scriere pe care nimeni n-o va mai citi vreme de o mie de ani.",
+    "significance": "Se numără printre cele mai vechi texte cunoscute într-o limbă turcică, familie care se întinde astăzi din Turcia până în Siberia. Lingvistul danez Vilhelm Thomsen a descifrat scrierea în 1893.",
+    "tags": [
+     "göktürci",
+     "turca veche",
+     "stele"
+    ]
+   }
+  }
+ },
+ {
+  "id": "song-paper-money",
+  "title": "Song China issues state paper money",
+  "short": "Paper money",
+  "icon": "💴",
+  "date": {
+   "year": 1023
+  },
+  "label": "c. 1023",
+  "domains": [
+   "geography",
+   "science"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "global",
+  "topics": [
+   "economy",
+   "technology"
+  ],
+  "tags": [
+   "jiaozi",
+   "Sichuan",
+   "money"
+  ],
+  "summary": "In Sichuan, everyday money is made of iron and too heavy to carry in large sums. Merchants already leave coins with deposit shops and trade with the receipts. Around 1023 the Song government takes the idea over and issues the notes, called jiaozi, itself.",
+  "clue": "Iron coins are so heavy that people prefer to pay with the receipt.",
+  "significance": "The jiaozi is regarded as the first paper money in history. Money became a promise that depended on trust in whoever issued it. Later governments printed too much, and China also discovered paper-money inflation.",
+  "connections": [
+   {
+    "id": "cai-lun-paper",
+    "rel": "caused_by",
+    "note": "Paper money needed cheap, strong paper, made in China since Han times.",
+    "note_ro": "Banii de hârtie aveau nevoie de hârtie ieftină și rezistentă, produsă în China încă din epoca Han."
+   },
+   {
+    "id": "lydian-coins",
+    "rel": "related",
+    "note": "Coins carried their value in metal; notes carried it in a promise.",
+    "note_ro": "Monedele își purtau valoarea în metal; bancnotele, într-o promisiune."
+   },
+   {
+    "id": "diamond-sutra",
+    "rel": "related",
+    "note": "Printing, already used for Buddhist texts, made it possible to produce identical notes.",
+    "note_ro": "Tiparul, folosit deja pentru texte budiste, a făcut posibile bancnotele identice."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Jiaozi (currency)",
+    "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+   },
+   {
+    "publisher": "World History Encyclopedia",
+    "title": "Paper Money in Song China",
+    "url": "https://www.worldhistory.org/article/3002/paper-money-in-song-china/"
+   }
+  ],
+  "art": "jiaozi-note",
+  "i18n": {
+   "ro": {
+    "title": "China dinastiei Song emite bani de hârtie de stat",
+    "short": "Banii de hârtie",
+    "label": "c. 1023",
+    "summary": "În Sichuan, banii obișnuiți sunt din fier și prea grei pentru sume mari. Negustorii își lasă deja monedele la case de depozit și fac comerț cu chitanțele. Pe la 1023, guvernul Song preia ideea și emite el însuși aceste bancnote, numite jiaozi.",
+    "clue": "Monedele de fier sunt atât de grele, încât oamenii preferă să plătească cu chitanța.",
+    "significance": "Jiaozi sunt considerați primii bani de hârtie din istorie. Banii au devenit o promisiune care depindea de încrederea în cel care îi emitea. Guvernele de mai târziu au tipărit prea mult, iar China a descoperit și inflația banilor de hârtie.",
+    "tags": [
+     "jiaozi",
+     "Sichuan",
+     "bani"
+    ]
+   }
+  }
+ },
+ {
+  "id": "guido-notation",
+  "title": "Guido of Arezzo writes music on a staff",
+  "short": "Musical staff",
+  "icon": "🎼",
+  "date": {
+   "year": 1025
+  },
+  "label": "c. 1025–1035",
+  "domains": [
+   "art",
+   "languages"
+  ],
+  "places": [
+   "IT"
+  ],
+  "scope": "global",
+  "topics": [
+   "arts",
+   "writing"
+  ],
+  "tags": [
+   "music",
+   "notation",
+   "monastery"
+  ],
+  "summary": "The Benedictine monk Guido teaches cathedral singers at Arezzo by writing melodies on a set of lines, so that each height stands for one exact note. Singers can now learn a chant they have never heard. Pope John XIX calls him to Rome to show how it works.",
+  "clue": "A monk draws a few lines, and a singer can perform a melody never heard before.",
+  "significance": "Guido built on lines and signs already in use, but his system became the basis of Western notation. Once music could be written exactly, it could travel, be kept and grow far more complex.",
+  "connections": [
+   {
+    "id": "beethoven-ninth",
+    "rel": "related",
+    "note": "A work for full orchestra and choir such as the Ninth depends on exact written notation.",
+    "note_ro": "O lucrare pentru orchestră mare și cor, precum Simfonia a IX-a, depinde de notația scrisă exactă."
+   },
+   {
+    "id": "greek-alphabet",
+    "rel": "related",
+    "note": "An alphabet fixed the sounds of speech in writing; the staff did the same for melody.",
+    "note_ro": "Alfabetul a fixat în scris sunetele vorbirii; portativul a făcut același lucru pentru melodie."
+   },
+   {
+    "id": "phonograph-1877",
+    "rel": "related",
+    "note": "The staff stored instructions for music; the phonograph later stored the sound itself.",
+    "note_ro": "Portativul păstra instrucțiuni pentru muzică; fonograful a păstrat mai târziu sunetul însuși."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Guido of Arezzo",
+    "url": "https://en.wikipedia.org/wiki/Guido_of_Arezzo"
+   },
+   {
+    "publisher": "Catholic Encyclopedia",
+    "title": "Guido of Arezzo",
+    "url": "https://www.newadvent.org/cathen/07065a.htm"
+   }
+  ],
+  "art": "guido-staff",
+  "i18n": {
+   "ro": {
+    "title": "Guido d'Arezzo scrie muzica pe portativ",
+    "short": "Portativul muzical",
+    "label": "c. 1025–1035",
+    "summary": "Călugărul benedictin Guido îi învață pe cântăreții catedralei din Arezzo scriind melodiile pe un grup de linii, astfel încât fiecare înălțime să însemne o notă precisă. Cântăreții pot învăța acum o cântare pe care nu au auzit-o niciodată. Papa Ioan al XIX-lea îl cheamă la Roma ca să-i arate metoda.",
+    "clue": "Un călugăr trage câteva linii, iar un cântăreț poate interpreta o melodie pe care n-a auzit-o niciodată.",
+    "significance": "Guido a pornit de la linii și semne deja folosite, dar sistemul lui a devenit baza notației occidentale. Odată ce a putut fi scrisă exact, muzica a putut călători, a putut fi păstrată și a devenit mult mai complexă.",
+    "tags": [
+     "muzică",
+     "notație",
+     "mănăstire"
+    ]
+   }
+  }
+ },
+ {
+  "id": "safavid-iran",
+  "title": "The Safavids make Iran a Shi'a state",
+  "short": "Safavid Iran",
+  "icon": "🕌",
+  "date": {
+   "year": 1501
+  },
+  "end": {
+   "year": 1736
+  },
+  "label": "1501–1736",
+  "domains": [
+   "philosophy",
+   "wars",
+   "art"
+  ],
+  "places": [
+   "IR",
+   "AZ"
+  ],
+  "scope": "continental",
+  "topics": [
+   "religion",
+   "states",
+   "culture"
+  ],
+  "tags": [
+   "Shah Ismail",
+   "Shi'ism",
+   "Isfahan"
+  ],
+  "summary": "Ismail, the young leader of the Safavid order, is crowned shah at Tabriz with the support of Qizilbash warriors. He declares Twelver Shi'ism the official religion. Within ten years he rules all of Iran.",
+  "clue": "Warriors in red caps crown a young shah, who changes the official faith of a whole country.",
+  "significance": "The conversion took generations, but Iran is still a mostly Shi'a country, set apart from its Sunni neighbours. Safavid patronage of books, carpets and the new capital, Isfahan, shaped Persian art.",
+  "connections": [
+   {
+    "id": "iranian-revolution",
+    "rel": "related",
+    "note": "The Shi'a clergy that led the revolution of 1979 belonged to a tradition the Safavids had made official.",
+    "note_ro": "Clerul șiit care a condus revoluția din 1979 ținea de o tradiție pe care safavizii o făcuseră oficială."
+   },
+   {
+    "id": "mughal-empire",
+    "rel": "related",
+    "note": "Safavid Iran and Mughal India were neighbouring empires that shared Persian court culture.",
+    "note_ro": "Iranul safavid și India mogulă au fost imperii vecine care împărtășeau cultura persană de curte."
+   },
+   {
+    "id": "shahnameh",
+    "rel": "related",
+    "note": "Safavid shahs commissioned some of the finest illustrated copies of Ferdowsi's epic.",
+    "note_ro": "Șahii safavizi au comandat unele dintre cele mai frumoase copii ilustrate ale epopeii lui Ferdowsi."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Safavid Iran",
+    "url": "https://en.wikipedia.org/wiki/Safavid_Iran"
+   },
+   {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "The Art of the Safavids before 1600",
+    "url": "https://www.metmuseum.org/essays/the-art-of-the-safavids-before-1600"
+   }
+  ],
+  "art": "safavid-shah",
+  "i18n": {
+   "ro": {
+    "title": "Safavizii fac din Iran un stat șiit",
+    "short": "Iranul safavid",
+    "label": "1501–1736",
+    "summary": "Ismail, tânărul conducător al ordinului safavid, este încoronat șah la Tabriz cu sprijinul războinicilor kizilbași. El declară șiismul duodeciman religie oficială. În zece ani stăpânește întregul Iran.",
+    "clue": "Războinici cu bonete roșii încoronează un șah tânăr, care schimbă credința oficială a unei țări întregi.",
+    "significance": "Convertirea a durat generații, dar Iranul este și astăzi o țară majoritar șiită, deosebită de vecinii săi sunniți. Sprijinul safavid pentru cărți, covoare și noua capitală, Isfahan, a modelat arta persană.",
+    "tags": [
+     "șahul Ismail",
+     "șiism",
+     "Isfahan"
+    ]
+   }
+  }
+ },
+ {
+  "id": "gregorian-calendar",
+  "title": "The Gregorian calendar skips ten days",
+  "short": "Gregorian calendar",
+  "icon": "📅",
+  "date": {
+   "year": 1582
+  },
+  "label": "4–15 October 1582",
+  "domains": [
+   "science",
+   "philosophy"
+  ],
+  "places": [
+   "VA",
+   "IT",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "astronomy",
+   "religion",
+   "mathematics"
+  ],
+  "tags": [
+   "Pope Gregory XIII",
+   "Easter",
+   "leap year"
+  ],
+  "summary": "The Julian calendar has slipped about ten days behind the seasons, pulling Easter away from the spring equinox. Advised by scholars such as the Jesuit Christoph Clavius, Pope Gregory XIII orders a correction. In the first countries to obey, Thursday 4 October 1582 is followed by Friday 15 October.",
+  "clue": "People go to bed on the 4th of the month and wake up on the 15th.",
+  "significance": "A new rule drops three leap years in every four centuries, and it became the world's civil calendar. Protestant and Orthodox countries resisted for a long time: Britain changed in 1752 and Romania in 1919, when 31 March was followed by 14 April.",
+  "connections": [
+   {
+    "id": "nicaea",
+    "rel": "related",
+    "note": "The reform aimed to bring the equinox back to where it stood when the Council of Nicaea dealt with the date of Easter.",
+    "note_ro": "Reforma urmărea să readucă echinocțiul la data din vremea Conciliului de la Niceea, care se ocupase de data Paștelui."
+   },
+   {
+    "id": "copernicus",
+    "rel": "related",
+    "note": "Copernicus had worked on the length of the year, one of the questions the reform had to settle.",
+    "note_ro": "Copernic studiase lungimea anului, una dintre întrebările pe care reforma trebuia să le rezolve."
+   },
+   {
+    "id": "reformation",
+    "rel": "related",
+    "note": "Western Christianity was already divided, so Protestant states refused a calendar decreed by the pope.",
+    "note_ro": "Creștinătatea apuseană era deja împărțită, așa că statele protestante au refuzat un calendar hotărât de papă."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Gregorian calendar",
+    "url": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Adoption of the Gregorian calendar",
+    "url": "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar"
+   },
+   {
+    "publisher": "University of Cambridge, Starry Messenger",
+    "title": "The calendar",
+    "url": "https://www.sites.hps.cam.ac.uk/starry/calendar.html"
+   }
+  ],
+  "art": "ten-lost-days",
+  "i18n": {
+   "ro": {
+    "title": "Calendarul gregorian sare zece zile",
+    "short": "Calendarul gregorian",
+    "label": "4–15 octombrie 1582",
+    "summary": "Calendarul iulian a rămas cu circa zece zile în urma anotimpurilor și a îndepărtat Paștele de echinocțiul de primăvară. Sfătuit de învățați precum iezuitul Christoph Clavius, papa Grigore al XIII-lea poruncește o corectare. În primele țări care o aplică, după joi, 4 octombrie 1582, urmează vineri, 15 octombrie.",
+    "clue": "Oamenii se culcă pe data de 4 și se trezesc pe data de 15.",
+    "significance": "O regulă nouă elimină trei ani bisecți la fiecare patru secole, iar acesta a devenit calendarul civil al lumii. Țările protestante și ortodoxe s-au opus mult timp: Marea Britanie l-a adoptat în 1752, iar România în 1919, când după 31 martie a urmat 14 aprilie.",
+    "tags": [
+     "papa Grigore al XIII-lea",
+     "Paște",
+     "an bisect"
+    ]
+   }
+  }
+ },
+ {
+  "id": "qing-conquest-1644",
+  "title": "The Manchu Qing take Beijing",
+  "short": "Qing dynasty",
+  "icon": "🏯",
+  "date": {
+   "year": 1644
+  },
+  "label": "1644",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Ming",
+   "Manchus",
+   "Li Zicheng"
+  ],
+  "summary": "Rebels led by Li Zicheng enter Beijing in April 1644, and the last Ming emperor to rule there hangs himself. The Ming general Wu Sangui, who guards a pass of the Great Wall, joins the Manchus instead of the rebels. Together they defeat Li, and the Manchu Qing dynasty takes the capital.",
+  "clue": "A general opens a gate in the Great Wall to the very people it was meant to keep out.",
+  "significance": "The Qing were China's last dynasty and ruled until 1912. Resistance lasted until 1683, and the wars of the transition may have cost as many as 25 million lives. The dynasty later added Mongolia, Tibet and Xinjiang to the empire.",
+  "connections": [
+   {
+    "id": "forbidden-city",
+    "rel": "related",
+    "note": "The Qing moved into the Forbidden City that the Ming had built.",
+    "note_ro": "Dinastia Qing s-a instalat în Orașul Interzis construit de Ming."
+   },
+   {
+    "id": "taiping-rebellion",
+    "rel": "related",
+    "note": "Two centuries later the Taiping rose against the same dynasty.",
+    "note_ro": "După două secole, răsculații Taiping s-au ridicat împotriva aceleiași dinastii."
+   },
+   {
+    "id": "xinhai-1911",
+    "rel": "related",
+    "note": "The dynasty that took Beijing in 1644 gave up the throne in 1912.",
+    "note_ro": "Dinastia care a luat Beijingul în 1644 a renunțat la tron în 1912."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Transition from Ming to Qing",
+    "url": "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing"
+   },
+   {
+    "publisher": "Lumen Learning (SUNY)",
+    "title": "The Last Chinese Dynasty",
+    "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-last-chinese-dynasty/"
+   }
+  ],
+  "art": "great-wall-gate",
+  "i18n": {
+   "ro": {
+    "title": "Manciurienii Qing cuceresc Beijingul",
+    "short": "Dinastia Qing",
+    "label": "1644",
+    "summary": "Răsculații conduși de Li Zicheng intră în Beijing în aprilie 1644, iar ultimul împărat Ming care a domnit acolo se spânzură. Generalul Ming Wu Sangui, care păzește o trecătoare a Marelui Zid, li se alătură manciurienilor, nu răsculaților. Împreună îl înving pe Li, iar dinastia manciuriană Qing ia capitala.",
+    "clue": "Un general deschide o poartă a Marelui Zid tocmai celor pe care zidul trebuia să-i oprească.",
+    "significance": "Qing a fost ultima dinastie a Chinei și a domnit până în 1912. Rezistența a durat până în 1683, iar războaiele trecerii de la o dinastie la alta ar fi costat până la 25 de milioane de vieți. Mai târziu, dinastia a adăugat imperiului Mongolia, Tibetul și Xinjiangul.",
+    "tags": [
+     "Ming",
+     "manciurieni",
+     "Li Zicheng"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bill-of-rights-1689",
+  "title": "The Bill of Rights limits the English Crown",
+  "short": "Bill of Rights",
+  "icon": "📜",
+  "date": {
+   "year": 1689
+  },
+  "label": "16 December 1689",
+  "domains": [
+   "philosophy"
+  ],
+  "places": [
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Parliament",
+   "William and Mary",
+   "Glorious Revolution"
+  ],
+  "summary": "After King James II flees, Parliament offers the throne jointly to William and Mary, together with a list of the late king's abuses. In December the list becomes law. The Crown may not suspend laws, raise taxes or keep an army in peacetime without Parliament's consent.",
+  "clue": "A couple is offered a crown together with a list of things that monarchs may no longer do.",
+  "significance": "It placed the monarch under the law and made regular parliaments and free elections part of the constitution. Its words on cruel punishments were copied into the American Bill of Rights. It protected Parliament and Protestants above all: it barred Catholics from the throne.",
+  "connections": [
+   {
+    "id": "magna-carta",
+    "rel": "related",
+    "note": "Magna Carta had first set written limits on an English king in 1215.",
+    "note_ro": "Magna Carta pusese pentru prima dată limite scrise unui rege englez, în 1215."
+   },
+   {
+    "id": "locke-treatises",
+    "rel": "related",
+    "note": "Locke's Two Treatises, from the same year, defended government by consent.",
+    "note_ro": "Cele două tratate ale lui Locke, din același an, apărau guvernarea prin consimțământ."
+   },
+   {
+    "id": "us-constitution",
+    "rel": "led_to",
+    "note": "The first ten amendments to the US Constitution took both their name and some of their wording from it.",
+    "note_ro": "Primele zece amendamente la Constituția SUA au preluat de aici și numele, și o parte din formulări."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Bill of Rights 1689",
+    "url": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689"
+   },
+   {
+    "publisher": "The National Archives (UK)",
+    "title": "Declaration of Rights",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/declaration-of-rights/"
+   }
+  ],
+  "art": "crown-under-law",
+  "i18n": {
+   "ro": {
+    "title": "Declarația Drepturilor limitează Coroana engleză",
+    "short": "Declarația Drepturilor",
+    "label": "16 decembrie 1689",
+    "summary": "După fuga regelui Iacob al II-lea, Parlamentul le oferă tronul împreună lui William și Mary, odată cu o listă a abuzurilor fostului rege. În decembrie, lista devine lege. Coroana nu mai poate suspenda legi, stabili taxe sau ține armată pe timp de pace fără acordul Parlamentului.",
+    "clue": "Unui cuplu i se oferă o coroană împreună cu o listă de lucruri pe care monarhii nu le mai pot face.",
+    "significance": "L-a pus pe monarh sub lege și a făcut din parlamentele regulate și alegerile libere o parte a constituției. Formularea despre pedepsele crude a fost preluată în Declarația Drepturilor din America. Ocrotea mai ales Parlamentul și pe protestanți: le interzicea catolicilor accesul la tron.",
+    "tags": [
+     "Parlament",
+     "William și Mary",
+     "Revoluția Glorioasă"
+    ]
+   }
+  }
+ },
+ {
+  "id": "jones-sanskrit-1786",
+  "title": "William Jones links Sanskrit, Greek and Latin",
+  "short": "Language families",
+  "icon": "🌿",
+  "date": {
+   "year": 1786
+  },
+  "label": "2 February 1786",
+  "domains": [
+   "languages",
+   "science"
+  ],
+  "places": [
+   "IN",
+   "GB"
+  ],
+  "scope": "global",
+  "topics": [
+   "discovery",
+   "writing"
+  ],
+  "tags": [
+   "Sanskrit",
+   "Indo-European",
+   "Calcutta"
+  ],
+  "summary": "In a lecture to the Asiatic Society in Calcutta, the British judge William Jones says that Sanskrit resembles Greek and Latin too closely for chance. All three, he argues, must have sprung from 'some common source', which perhaps no longer exists.",
+  "clue": "A judge in Bengal studies an ancient Indian language and hears in it relatives of Europe's classics.",
+  "significance": "Others had noticed the likeness before him, but his lecture made it famous and helped launch the comparative study of languages. Linguists now trace Hindi, Persian, Greek, Romanian and English to one lost ancestor.",
+  "connections": [
+   {
+    "id": "indo-european",
+    "rel": "related",
+    "note": "The common source he guessed at is now called Proto-Indo-European.",
+    "note_ro": "Sursa comună pe care a bănuit-o se numește astăzi proto-indo-europeana."
+   },
+   {
+    "id": "panini-grammar",
+    "rel": "related",
+    "note": "European scholars learned Sanskrit through a grammatical tradition that went back to Pāṇini.",
+    "note_ro": "Învățații europeni au deprins sanscrita printr-o tradiție gramaticală care cobora până la Pāṇini."
+   },
+   {
+    "id": "battle-of-plassey",
+    "rel": "related",
+    "note": "Jones served as a judge in Bengal, which had come under British control after Plassey.",
+    "note_ro": "Jones era judecător în Bengal, ajuns sub control britanic după Plassey."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "William Jones (philologist)",
+    "url": "https://en.wikipedia.org/wiki/William_Jones_(philologist)"
+   },
+   {
+    "publisher": "University of Texas, Linguistics Research Center",
+    "title": "The Third Anniversary Discourse, on the Hindus",
+    "url": "https://lrc.la.utexas.edu/books/reader/1-wm-jones"
+   }
+  ],
+  "art": "language-roots",
+  "i18n": {
+   "ro": {
+    "title": "William Jones leagă sanscrita de greacă și latină",
+    "short": "Familiile de limbi",
+    "label": "2 februarie 1786",
+    "summary": "Într-o conferință la Societatea Asiatică din Calcutta, judecătorul britanic William Jones spune că sanscrita seamănă prea mult cu greaca și latina ca să fie o întâmplare. Toate trei, susține el, trebuie să se fi născut dintr-o „sursă comună”, care poate nu mai există.",
+    "clue": "Un judecător din Bengal studiază o limbă indiană veche și recunoaște în ea rude ale limbilor clasice ale Europei.",
+    "significance": "Și alții observaseră asemănarea înaintea lui, dar conferința lui a făcut-o celebră și a ajutat la nașterea studiului comparat al limbilor. Lingviștii leagă astăzi hindi, persana, greaca, româna și engleza de un singur strămoș pierdut.",
+    "tags": [
+     "sanscrită",
+     "indo-europeană",
+     "Calcutta"
+    ]
+   }
+  }
+ },
+ {
+  "id": "sokoto-caliphate",
+  "title": "Usman dan Fodio founds the Sokoto Caliphate",
+  "short": "Sokoto Caliphate",
+  "icon": "🌍",
+  "date": {
+   "year": 1804
+  },
+  "end": {
+   "year": 1903
+  },
+  "label": "1804–1903",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "NG",
+   "NE",
+   "africa"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "religion"
+  ],
+  "tags": [
+   "Fulani",
+   "Hausa",
+   "jihad"
+  ],
+  "summary": "Driven out of the Hausa state of Gobir, the Fulani scholar Usman dan Fodio calls for a holy war against rulers he accuses of betraying Islam. By about 1808 his followers control most of the Hausa cities. Their caliphate joins some thirty emirates under Sokoto.",
+  "clue": "An exiled teacher gathers his students, and they overturn the kings of several walled cities.",
+  "significance": "It became one of the largest states in Africa, known for its scholars and its trade. It also held an enormous number of enslaved people, perhaps between one and two and a half million by 1900. The British conquered it in 1903, but the sultan of Sokoto is still an important religious figure in Nigeria.",
+  "connections": [
+   {
+    "id": "songhai-askia",
+    "rel": "related",
+    "note": "Askia Muhammad of Songhai had also ruled in the name of Islamic reform, three centuries earlier.",
+    "note_ro": "Și Askia Muhammad din Songhai condusese în numele reformei islamice, cu trei secole mai devreme."
+   },
+   {
+    "id": "berlin-conference",
+    "rel": "related",
+    "note": "After the Berlin Conference, European powers divided and conquered the region.",
+    "note_ro": "După Conferința de la Berlin, puterile europene au împărțit și au cucerit regiunea."
+   },
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "related",
+    "note": "Slavery grew inside the caliphate even as the Atlantic trade was being abolished.",
+    "note_ro": "Sclavia a crescut în interiorul califatului chiar în vremea în care comerțul atlantic era abolit."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Sokoto Caliphate",
+    "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+   },
+   {
+    "publisher": "BlackPast",
+    "title": "Sultanate of Sokoto (Sokoto Caliphate)",
+    "url": "https://blackpast.org/gah/sultanate-sokoto-sokoto-caliphate"
+   }
+  ],
+  "art": "sokoto-gate",
+  "i18n": {
+   "ro": {
+    "title": "Usman dan Fodio întemeiază Califatul de Sokoto",
+    "short": "Califatul de Sokoto",
+    "label": "1804–1903",
+    "summary": "Alungat din statul hausa Gobir, cărturarul fulani Usman dan Fodio cheamă la război sfânt împotriva unor conducători pe care îi acuză că trădează islamul. Pe la 1808, adepții lui controlează cele mai multe orașe hausa. Califatul lor reunește circa treizeci de emirate sub Sokoto.",
+    "clue": "Un învățător exilat își adună discipolii, iar aceștia îi răstoarnă pe regii mai multor orașe cu ziduri.",
+    "significance": "A devenit unul dintre cele mai mari state din Africa, cunoscut pentru cărturarii și comerțul său. Avea însă și un număr uriaș de sclavi, poate între un milion și două milioane și jumătate în 1900. Britanicii l-au cucerit în 1903, dar sultanul din Sokoto este și azi o figură religioasă importantă în Nigeria.",
+    "tags": [
+     "fulani",
+     "hausa",
+     "jihad"
+    ]
+   }
+  }
+ },
+ {
+  "id": "serf-emancipation-1861",
+  "title": "Russia frees its serfs",
+  "short": "End of serfdom",
+  "icon": "⛓️",
+  "date": {
+   "year": 1861
+  },
+  "label": "3 March 1861 (19 February Old Style)",
+  "domains": [
+   "philosophy",
+   "wars"
+  ],
+  "places": [
+   "RU",
+   "UA",
+   "BY"
+  ],
+  "scope": "continental",
+  "topics": [
+   "rights",
+   "economy",
+   "farming"
+  ],
+  "tags": [
+   "Alexander II",
+   "serfdom",
+   "reform"
+  ],
+  "summary": "Tsar Alexander II signs a manifesto that ends serfdom on private estates. More than 20 million people who could not marry, move or own property without a landlord's consent become legally free. To get land, however, they must pay for it.",
+  "clue": "'Better from above than from below', a ruler warns his nobles, and frees millions with a signature.",
+  "significance": "It was the greatest of Alexander's reforms and came four years before the United States abolished slavery. Payments and lack of land kept many villages poor, and rural anger returned in the revolutions of 1905 and 1917.",
+  "connections": [
+   {
+    "id": "roma-emancipation",
+    "rel": "related",
+    "note": "A few years earlier, Moldavia and Wallachia had freed their enslaved Roma.",
+    "note_ro": "Cu câțiva ani înainte, Moldova și Țara Românească îi dezrobiseră pe romi."
+   },
+   {
+    "id": "us-civil-war",
+    "rel": "related",
+    "note": "The manifesto was signed one day before Lincoln took office, on the eve of the war that ended American slavery.",
+    "note_ro": "Manifestul a fost semnat cu o zi înainte ca Lincoln să preia funcția, în ajunul războiului care a pus capăt sclaviei în America."
+   },
+   {
+    "id": "russian-revolution",
+    "rel": "related",
+    "note": "The peasants' unsolved hunger for land helped fuel the revolution of 1917.",
+    "note_ro": "Setea de pământ a țăranilor, rămasă nerezolvată, a alimentat revoluția din 1917."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Emancipation reform of 1861",
+    "url": "https://en.wikipedia.org/wiki/Emancipation_reform_of_1861"
+   },
+   {
+    "publisher": "Smithsonian Magazine",
+    "title": "This Russian Czar Freed 20 Million Serfs",
+    "url": "https://www.smithsonianmag.com/history/before-lincoln-issued-the-emancipation-proclamation-this-russian-czar-freed-20-million-serfs-180980652/"
+   }
+  ],
+  "art": "serf-chain",
+  "i18n": {
+   "ro": {
+    "title": "Rusia își eliberează iobagii",
+    "short": "Sfârșitul iobăgiei",
+    "label": "3 martie 1861 (19 februarie pe stil vechi)",
+    "summary": "Țarul Alexandru al II-lea semnează un manifest care pune capăt iobăgiei de pe moșiile particulare. Peste 20 de milioane de oameni care nu se puteau căsători, muta sau avea proprietăți fără voia moșierului devin liberi prin lege. Pentru pământ trebuie însă să plătească.",
+    "clue": "„Mai bine de sus decât de jos”, îi avertizează un suveran pe nobili și eliberează milioane de oameni cu o semnătură.",
+    "significance": "A fost cea mai mare dintre reformele lui Alexandru și a venit cu patru ani înainte ca Statele Unite să abolească sclavia. Plățile și lipsa pământului au ținut multe sate în sărăcie, iar furia țăranilor a revenit în revoluțiile din 1905 și 1917.",
+    "tags": [
+     "Alexandru al II-lea",
+     "iobăgie",
+     "reformă"
+    ]
+   }
+  }
+ },
+ {
+  "id": "phonograph-1877",
+  "title": "Edison records and replays sound",
+  "short": "Phonograph",
+  "icon": "📢",
+  "date": {
+   "year": 1877
+  },
+  "label": "1877",
+  "domains": [
+   "science",
+   "art"
+  ],
+  "places": [
+   "US"
+  ],
+  "scope": "global",
+  "topics": [
+   "technology",
+   "physics",
+   "arts"
+  ],
+  "tags": [
+   "sound recording",
+   "Thomas Edison",
+   "tinfoil"
+  ],
+  "summary": "At Menlo Park, Thomas Edison speaks the rhyme 'Mary had a little lamb' into a machine built by his mechanic John Kruesi. A needle presses the vibrations into tinfoil wrapped around a cylinder. When the cylinder is turned again, the machine speaks back.",
+  "clue": "A machine wrapped in tinfoil repeats a nursery rhyme in its inventor's voice.",
+  "significance": "For the first time a sound could be kept and heard again. Voices outlived their speakers, and music could be heard without musicians in the room. The exact day of the first test in 1877 is uncertain.",
+  "connections": [
+   {
+    "id": "telephone",
+    "rel": "caused_by",
+    "note": "Edison reached the idea while working on telephone and telegraph equipment.",
+    "note_ro": "Edison a ajuns la idee în timp ce lucra la aparate de telefon și telegraf."
+   },
+   {
+    "id": "jazz-recording",
+    "rel": "led_to",
+    "note": "Records descended from his machine carried jazz around the world from 1917.",
+    "note_ro": "Discurile apărute pe urma mașinăriei lui au purtat jazzul în lume începând din 1917."
+   },
+   {
+    "id": "voyager-1",
+    "rel": "related",
+    "note": "A century later, a record of Earth's sounds left for the stars aboard Voyager 1.",
+    "note_ro": "După un secol, un disc cu sunetele Pământului a plecat spre stele la bordul sondei Voyager 1."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Phonograph",
+    "url": "https://en.wikipedia.org/wiki/Phonograph"
+   },
+   {
+    "publisher": "Library of Congress",
+    "title": "History of the Cylinder Phonograph",
+    "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/"
+   }
+  ],
+  "art": "tinfoil-phonograph",
+  "i18n": {
+   "ro": {
+    "title": "Edison înregistrează și redă sunetul",
+    "short": "Fonograful",
+    "label": "1877",
+    "summary": "La Menlo Park, Thomas Edison rostește versurile „Mary had a little lamb” într-o mașinărie construită de mecanicul său, John Kruesi. Un ac imprimă vibrațiile într-o foiță de staniol înfășurată pe un cilindru. Când cilindrul este rotit din nou, mașinăria îi răspunde cu propria lui voce.",
+    "clue": "O mașinărie învelită în staniol repetă o poezie pentru copii cu vocea inventatorului ei.",
+    "significance": "Pentru prima dată, un sunet putea fi păstrat și ascultat din nou. Vocile au supraviețuit celor care vorbiseră, iar muzica s-a putut auzi fără muzicieni în încăpere. Ziua exactă a primei încercări din 1877 nu este sigură.",
+    "tags": [
+     "înregistrare sonoră",
+     "Thomas Edison",
+     "staniol"
+    ]
+   }
+  }
+ },
+ {
+  "id": "philippine-revolution",
+  "title": "The Philippine Revolution against Spain",
+  "short": "Philippine Revolution",
+  "icon": "☀️",
+  "date": {
+   "year": 1896
+  },
+  "end": {
+   "year": 1898
+  },
+  "label": "1896–1898",
+  "domains": [
+   "wars",
+   "languages"
+  ],
+  "places": [
+   "PH",
+   "ES",
+   "US"
+  ],
+  "scope": "national",
+  "topics": [
+   "rights",
+   "states"
+  ],
+  "tags": [
+   "Katipunan",
+   "José Rizal",
+   "Emilio Aguinaldo"
+  ],
+  "summary": "In August 1896 the Spanish discover the Katipunan, a secret society led by Andrés Bonifacio, and it rises in arms. In December the writer José Rizal, who had called for reform, is shot in Manila. In June 1898, with Spain at war with the United States, Emilio Aguinaldo's followers declare independence.",
+  "clue": "A novelist faces a firing squad, and a secret brotherhood becomes an army.",
+  "significance": "It brought 333 years of Spanish rule to an end. Independence was not recognised: Spain handed the islands to the United States, which fought a new war to keep them.",
+  "connections": [
+   {
+    "id": "manila-galleon",
+    "rel": "related",
+    "note": "Spanish Manila had grown rich on the galleons that crossed the Pacific.",
+    "note_ro": "Manila spaniolă se îmbogățise de pe urma galioanelor care traversau Pacificul."
+   },
+   {
+    "id": "latin-independence",
+    "rel": "related",
+    "note": "Spain had lost most of its American colonies seventy years earlier; the Philippines were among the last.",
+    "note_ro": "Spania pierduse majoritatea coloniilor americane cu șaptezeci de ani mai devreme; Filipinele erau printre ultimele."
+   },
+   {
+    "id": "indonesian-independence",
+    "rel": "related",
+    "note": "Half a century later, neighbouring Indonesia also declared independence in the middle of a wider war's end.",
+    "note_ro": "După o jumătate de secol, și Indonezia vecină și-a proclamat independența, la sfârșitul unui război mai larg."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Philippine Revolution",
+    "url": "https://en.wikipedia.org/wiki/Philippine_Revolution"
+   },
+   {
+    "publisher": "Library of Congress Country Studies",
+    "title": "Philippines: The Katipunan revolt",
+    "url": "https://countrystudies.us/philippines/12.htm"
+   }
+  ],
+  "art": "katipunan-sun",
+  "i18n": {
+   "ro": {
+    "title": "Revoluția filipineză împotriva Spaniei",
+    "short": "Revoluția filipineză",
+    "label": "1896–1898",
+    "summary": "În august 1896, spaniolii descoperă Katipunan, o societate secretă condusă de Andrés Bonifacio, iar aceasta pornește lupta armată. În decembrie, scriitorul José Rizal, care ceruse reforme, este împușcat la Manila. În iunie 1898, când Spania se află în război cu Statele Unite, adepții lui Emilio Aguinaldo proclamă independența.",
+    "clue": "Un romancier ajunge în fața plutonului de execuție, iar o frăție secretă devine armată.",
+    "significance": "A pus capăt unei stăpâniri spaniole de 333 de ani. Independența nu a fost recunoscută: Spania a cedat insulele Statelor Unite, care au purtat un nou război ca să le păstreze.",
+    "tags": [
+     "Katipunan",
+     "José Rizal",
+     "Emilio Aguinaldo"
+    ]
+   }
+  }
+ },
+ {
+  "id": "russo-japanese-war",
+  "title": "Japan defeats Russia",
+  "short": "Russo-Japanese War",
+  "icon": "⚓",
+  "date": {
+   "year": 1904
+  },
+  "end": {
+   "year": 1905
+  },
+  "label": "February 1904 – September 1905",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "JP",
+   "RU",
+   "CN",
+   "KR"
+  ],
+  "scope": "continental",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Port Arthur",
+   "Mukden",
+   "Tsushima"
+  ],
+  "summary": "Rivals for Manchuria and Korea, the two empires go to war when Japan attacks the Russian fleet at Port Arthur. The Japanese take the port and then Mukden. A Russian fleet that has sailed for seven months from the Baltic is destroyed at Tsushima, and peace is signed at Portsmouth, in the United States.",
+  "clue": "A fleet sails for seven months to save a war and is lost at the end of the voyage.",
+  "significance": "An Asian power had beaten one of Europe's great empires, which encouraged opponents of colonial rule across Asia. In Russia defeat fed the revolution of 1905; in Asia it opened the way to Japan's annexation of Korea.",
+  "connections": [
+   {
+    "id": "meiji",
+    "rel": "caused_by",
+    "note": "The army and navy that won the war were built during the Meiji reforms.",
+    "note_ro": "Armata și flota care au câștigat războiul au fost construite în timpul reformelor Meiji."
+   },
+   {
+    "id": "russian-revolution",
+    "rel": "related",
+    "note": "Defeat weakened the tsar's authority and helped bring on the revolution of 1905, a forerunner of 1917.",
+    "note_ro": "Înfrângerea a slăbit autoritatea țarului și a contribuit la revoluția din 1905, premergătoare celei din 1917."
+   },
+   {
+    "id": "pearl-harbor",
+    "rel": "related",
+    "note": "In 1941, as at Port Arthur, Japan opened a war with a surprise attack on a fleet in harbour.",
+    "note_ro": "În 1941, ca la Port Arthur, Japonia a început un război cu un atac-surpriză asupra unei flote aflate în port."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Russo-Japanese War",
+    "url": "https://en.wikipedia.org/wiki/Russo-Japanese_War"
+   },
+   {
+    "publisher": "Theodore Roosevelt Center",
+    "title": "Treaty of Portsmouth",
+    "url": "https://www.theodorerooseveltcenter.org/encyclopedia/foreign-affairs/treaty-of-portsmouth/"
+   }
+  ],
+  "art": "tsushima-battleship",
+  "i18n": {
+   "ro": {
+    "title": "Japonia învinge Rusia",
+    "short": "Războiul Ruso-Japonez",
+    "label": "februarie 1904 – septembrie 1905",
+    "summary": "Rivale pentru Manciuria și Coreea, cele două imperii intră în război când Japonia atacă flota rusă la Port Arthur. Japonezii cuceresc portul, apoi Mukdenul. O flotă rusă care navigase șapte luni din Marea Baltică este distrusă la Tsushima, iar pacea se semnează la Portsmouth, în Statele Unite.",
+    "clue": "O flotă navighează șapte luni ca să salveze un război și se pierde la capătul drumului.",
+    "significance": "O putere asiatică învinsese unul dintre marile imperii ale Europei, ceea ce i-a încurajat pe adversarii colonialismului din toată Asia. În Rusia, înfrângerea a alimentat revoluția din 1905; în Asia, a deschis calea anexării Coreei de către Japonia.",
+    "tags": [
+     "Port Arthur",
+     "Mukden",
+     "Tsushima"
+    ]
+   }
+  }
+ },
+ {
+  "id": "nato-1949",
+  "title": "NATO is founded as the Cold War divides Europe",
+  "short": "NATO",
+  "icon": "🛡️",
+  "date": {
+   "year": 1949
+  },
+  "label": "4 April 1949",
+  "domains": [
+   "wars"
+  ],
+  "places": [
+   "US",
+   "CA",
+   "europe"
+  ],
+  "scope": "global",
+  "topics": [
+   "states"
+  ],
+  "tags": [
+   "Cold War",
+   "alliance",
+   "Article 5"
+  ],
+  "summary": "In Washington, twelve countries of North America and Western Europe sign the North Atlantic Treaty. An armed attack against one of them is to be considered an attack against all. The Soviet blockade of West Berlin, still going on, has convinced them that they need a common defence.",
+  "clue": "Twelve countries promise that an attack on one will count as an attack on all.",
+  "significance": "It tied the United States to the defence of Europe in peacetime and fixed the two camps of the Cold War; the Soviet Union answered with the Warsaw Pact in 1955. The alliance outlived the Cold War and took in many former members of the other side, Romania among them, in 2004.",
+  "connections": [
+   {
+    "id": "ww2",
+    "rel": "caused_by",
+    "note": "The alliance answered the division of Europe left by the Second World War.",
+    "note_ro": "Alianța a fost un răspuns la împărțirea Europei rămasă după Al Doilea Război Mondial."
+   },
+   {
+    "id": "korean-war",
+    "rel": "related",
+    "note": "The war in Korea, a year later, pushed the allies to build a permanent military command.",
+    "note_ro": "Războiul din Coreea, un an mai târziu, i-a împins pe aliați să creeze un comandament militar permanent."
+   },
+   {
+    "id": "romania-eu",
+    "rel": "led_to",
+    "note": "Romania joined the alliance in 2004.",
+    "note_ro": "România a intrat în alianță în 2004."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "North Atlantic Treaty",
+    "url": "https://en.wikipedia.org/wiki/North_Atlantic_Treaty"
+   },
+   {
+    "publisher": "History.com",
+    "title": "NATO pact signed",
+    "url": "https://www.history.com/this-day-in-history/april-4/nato-pact-signed"
+   }
+  ],
+  "art": "nato-shield",
+  "i18n": {
+   "ro": {
+    "title": "Se înființează NATO, iar Războiul Rece împarte Europa",
+    "short": "NATO",
+    "label": "4 aprilie 1949",
+    "summary": "La Washington, douăsprezece țări din America de Nord și Europa de Vest semnează Tratatul Atlanticului de Nord. Un atac armat împotriva uneia dintre ele va fi considerat un atac împotriva tuturor. Blocada sovietică a Berlinului de Vest, încă în desfășurare, le convinsese că au nevoie de o apărare comună.",
+    "clue": "Douăsprezece țări promit că un atac asupra uneia va fi socotit un atac asupra tuturor.",
+    "significance": "A legat Statele Unite de apărarea Europei pe timp de pace și a fixat cele două tabere ale Războiului Rece; Uniunea Sovietică a răspuns cu Pactul de la Varșovia, în 1955. Alianța a supraviețuit Războiului Rece și a primit multe foste state din tabăra cealaltă, printre care România, în 2004.",
+    "tags": [
+     "Războiul Rece",
+     "alianță",
+     "articolul 5"
+    ]
+   }
+  }
+ },
+ {
+  "id": "pinyin-1958",
+  "title": "China adopts pinyin",
+  "short": "Pinyin",
+  "icon": "🔤",
+  "date": {
+   "year": 1958
+  },
+  "label": "11 February 1958",
+  "domains": [
+   "languages"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "global",
+  "topics": [
+   "writing",
+   "culture"
+  ],
+  "tags": [
+   "Zhou Youguang",
+   "literacy",
+   "Latin alphabet"
+  ],
+  "summary": "China's National People's Congress approves a way of writing the sounds of Mandarin in Latin letters, with marks for the tones. A group of linguists, among them Zhou Youguang, had worked on it for several years. It will be taught first in schools.",
+  "clue": "Twenty-six foreign letters help children learn thousands of characters.",
+  "significance": "Pinyin did not replace the characters; it helps people learn and pronounce them. It gave the world spellings such as Beijing, and it is now the usual way to type Chinese on phones and computers.",
+  "connections": [
+   {
+    "id": "oracle-bones",
+    "rel": "related",
+    "note": "The characters pinyin helps to pronounce go back to the signs on oracle bones.",
+    "note_ro": "Caracterele pe care pinyin ajută să le pronunți coboară până la semnele de pe oasele oraculare."
+   },
+   {
+    "id": "hangul",
+    "rel": "related",
+    "note": "Korea had designed its own alphabet for common people five centuries earlier.",
+    "note_ro": "Coreea își crease propriul alfabet pentru oamenii de rând cu cinci secole mai devreme."
+   },
+   {
+    "id": "prc-1949",
+    "rel": "caused_by",
+    "note": "The new state made mass literacy and a common spoken language national goals.",
+    "note_ro": "Noul stat și-a făcut din alfabetizarea în masă și din limba vorbită comună țeluri naționale."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Pinyin",
+    "url": "https://en.wikipedia.org/wiki/Pinyin"
+   },
+   {
+    "publisher": "Pinyin.info",
+    "title": "Resolution of the National People's Congress, 11 February 1958",
+    "url": "https://pinyin.info/readings/zhou_enlai/resolution_1958.html"
+   }
+  ],
+  "art": "pinyin-tones",
+  "i18n": {
+   "ro": {
+    "title": "China adoptă pinyin",
+    "short": "Pinyin",
+    "label": "11 februarie 1958",
+    "summary": "Adunarea Națională Populară a Chinei aprobă un mod de a scrie sunetele limbii mandarine cu litere latine, cu semne pentru tonuri. Un grup de lingviști, între care Zhou Youguang, lucrase la el câțiva ani. Va fi predat mai întâi în școli.",
+    "clue": "Douăzeci și șase de litere străine îi ajută pe copii să învețe mii de caractere.",
+    "significance": "Pinyin nu a înlocuit caracterele; îi ajută pe oameni să le învețe și să le pronunțe. A dat lumii grafii precum Beijing și este astăzi modul obișnuit de a scrie în chineză pe telefoane și calculatoare.",
+    "tags": [
+     "Zhou Youguang",
+     "alfabetizare",
+     "alfabetul latin"
+    ]
+   }
+  }
+ },
+ {
+  "id": "great-chinese-famine",
+  "title": "The Great Leap Forward brings famine to China",
+  "short": "Great Chinese Famine",
+  "icon": "🥣",
+  "date": {
+   "year": 1959
+  },
+  "end": {
+   "year": 1961
+  },
+  "label": "1959–1961",
+  "domains": [
+   "geography",
+   "wars"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "national",
+  "topics": [
+   "farming",
+   "states"
+  ],
+  "tags": [
+   "Mao Zedong",
+   "communes",
+   "Great Leap Forward"
+  ],
+  "summary": "Mao Zedong's Great Leap Forward, begun in 1958, herds peasants into communes and sends them to make steel in backyard furnaces. Officials report harvests that do not exist, and the state takes grain on the strength of those figures. Millions starve in the villages while food is still being exported.",
+  "clue": "On paper the harvests break records; in the villages there is nothing left to eat.",
+  "significance": "It was probably the deadliest famine in history. Most estimates lie between 15 and 46 million deaths, and about 30 million is often quoted. Weather played a part, but policy was the main cause, as the Chinese Communist Party itself admitted in 1981.",
+  "connections": [
+   {
+    "id": "prc-1949",
+    "rel": "caused_by",
+    "note": "The state founded in 1949 had taken control of land, harvests and information.",
+    "note_ro": "Statul întemeiat în 1949 preluase controlul asupra pământului, recoltelor și informației."
+   },
+   {
+    "id": "great-famine-ireland",
+    "rel": "related",
+    "note": "In both famines food left the country while people starved.",
+    "note_ro": "În ambele cazuri, alimentele au părăsit țara în timp ce oamenii mureau de foame."
+   },
+   {
+    "id": "china-reform-1978",
+    "rel": "led_to",
+    "note": "Memory of the famine made peasants and leaders ready to give up the communes after 1978.",
+    "note_ro": "Amintirea foametei i-a pregătit pe țărani și pe conducători să renunțe la comune după 1978."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Great Chinese Famine",
+    "url": "https://en.wikipedia.org/wiki/Great_Chinese_Famine"
+   },
+   {
+    "publisher": "BMJ (PubMed Central)",
+    "title": "China's great famine: 40 years later",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1127087"
+   }
+  ],
+  "art": "empty-bowl",
+  "i18n": {
+   "ro": {
+    "title": "Marele Salt Înainte aduce foametea în China",
+    "short": "Marea foamete din China",
+    "label": "1959–1961",
+    "summary": "Marele Salt Înainte al lui Mao Zedong, început în 1958, îi adună pe țărani în comune populare și îi trimite să facă oțel în cuptoare improvizate. Funcționarii raportează recolte inexistente, iar statul ia grânele pe baza acelor cifre. Milioane de oameni mor de foame la sate, în timp ce încă se exportă alimente.",
+    "clue": "Pe hârtie, recoltele bat recorduri; în sate nu mai este nimic de mâncare.",
+    "significance": "A fost probabil cea mai ucigătoare foamete din istorie. Cele mai multe estimări sunt între 15 și 46 de milioane de morți, iar cifra de circa 30 de milioane este des citată. Vremea a avut rolul ei, dar cauza principală a fost politica, după cum a recunoscut în 1981 chiar Partidul Comunist Chinez.",
+    "tags": [
+     "Mao Zedong",
+     "comune populare",
+     "Marele Salt Înainte"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ceausescu-1968",
+  "title": "Ceaușescu condemns the invasion of Czechoslovakia",
+  "short": "Bucharest, August 1968",
+  "icon": "🎙️",
+  "date": {
+   "year": 1968
+  },
+  "label": "21 August 1968",
+  "domains": [
+   "wars",
+   "philosophy"
+  ],
+  "places": [
+   "RO",
+   "CZ",
+   "SK"
+  ],
+  "scope": "regional",
+  "topics": [
+   "states",
+   "rights"
+  ],
+  "tags": [
+   "Prague Spring",
+   "Warsaw Pact",
+   "Bucharest"
+  ],
+  "summary": "During the night, Soviet-led troops enter Czechoslovakia to crush the reforms of the Prague Spring. Romania, though a member of the Warsaw Pact, refuses to take part. That day Nicolae Ceaușescu condemns the invasion before a huge crowd in Bucharest, and the Party calls for the troops to withdraw at once.",
+  "clue": "From a balcony, a communist leader denounces his own allies, and the crowd cheers.",
+  "significance": "It made Ceaușescu popular at home and welcome in the West. Independence from Moscow did not mean freedom for Romanians: he used the trust he won to tighten his personal rule, which grew into one of the harshest dictatorships in the Eastern bloc.",
+  "connections": [
+   {
+    "id": "brasov-revolt",
+    "rel": "related",
+    "note": "Nineteen years later, workers in Brașov rose against the leader the crowd had cheered in 1968.",
+    "note_ro": "După nouăsprezece ani, muncitorii din Brașov s-au ridicat împotriva conducătorului aclamat de mulțime în 1968."
+   },
+   {
+    "id": "romanian-revolution",
+    "rel": "related",
+    "note": "In December 1989 he spoke in the same square, and this time the crowd booed him.",
+    "note_ro": "În decembrie 1989 a vorbit în aceeași piață, iar de data aceasta mulțimea l-a huiduit."
+   },
+   {
+    "id": "nato-1949",
+    "rel": "related",
+    "note": "The crisis showed that the Eastern alliance was held together by force, not by free choice.",
+    "note_ro": "Criza a arătat că alianța din Est era ținută laolaltă cu forța, nu prin liberă alegere."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Warsaw Pact invasion of Czechoslovakia",
+    "url": "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia"
+   },
+   {
+    "publisher": "Wilson Center Digital Archive",
+    "title": "Protocol No. 5 of the Romanian Communist Party leadership, 21 August 1968",
+    "url": "https://digitalarchive.wilsoncenter.org/document/110454"
+   },
+   {
+    "publisher": "European Network Remembrance and Solidarity",
+    "title": "Ceaușescu's speech of 1968",
+    "url": "https://enrs.eu/news/ceausescu-s-speech-of-1968"
+   }
+  ],
+  "art": "balcony-1968",
+  "i18n": {
+   "ro": {
+    "title": "Ceaușescu condamnă invadarea Cehoslovaciei",
+    "short": "București, august 1968",
+    "label": "21 august 1968",
+    "summary": "În timpul nopții, trupe conduse de sovietici intră în Cehoslovacia ca să zdrobească reformele Primăverii de la Praga. România, deși membră a Pactului de la Varșovia, refuză să participe. În aceeași zi, Nicolae Ceaușescu condamnă invazia în fața unei mulțimi uriașe la București, iar partidul cere retragerea imediată a trupelor.",
+    "clue": "De la un balcon, un conducător comunist își denunță propriii aliați, iar mulțimea îl aclamă.",
+    "significance": "L-a făcut pe Ceaușescu popular în țară și bine primit în Occident. Independența față de Moscova nu a însemnat libertate pentru români: a folosit încrederea câștigată ca să-și întărească puterea personală, devenită una dintre cele mai dure dictaturi din blocul estic.",
+    "tags": [
+     "Primăvara de la Praga",
+     "Pactul de la Varșovia",
+     "București"
+    ]
+   }
+  }
+ },
+ {
+  "id": "voyager-1",
+  "title": "Voyager 1 sets out for interstellar space",
+  "short": "Voyager 1",
+  "icon": "🛰️",
+  "date": {
+   "year": 1977
+  },
+  "label": "5 September 1977",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "US",
+   "global"
+  ],
+  "scope": "cosmic",
+  "topics": [
+   "space",
+   "astronomy"
+  ],
+  "tags": [
+   "NASA",
+   "Jupiter",
+   "Saturn",
+   "Golden Record"
+  ],
+  "summary": "NASA launches a probe toward Jupiter and Saturn, where it finds new moons and sees active volcanoes on Jupiter's moon Io. It carries a gold-plated disc with sounds and pictures of Earth, in case anyone should ever find it. Then it keeps going.",
+  "clue": "A machine with 68 kilobytes of memory carries greetings from Earth out of the Sun's domain.",
+  "significance": "On 25 August 2012 it became the first human-made object to enter interstellar space. It is still the most distant thing people have ever made, and since November 2026 its signals have needed a whole day to reach us.",
+  "connections": [
+   {
+    "id": "sputnik",
+    "rel": "caused_by",
+    "note": "Twenty years separate the first satellite from a probe bound for the outer planets.",
+    "note_ro": "Douăzeci de ani despart primul satelit de o sondă trimisă spre planetele exterioare."
+   },
+   {
+    "id": "apollo-11",
+    "rel": "related",
+    "note": "People stopped at the Moon; robots went on to the planets.",
+    "note_ro": "Oamenii s-au oprit la Lună; roboții au mers mai departe, spre planete."
+   },
+   {
+    "id": "galileo",
+    "rel": "related",
+    "note": "Voyager photographed up close the moons of Jupiter that Galileo had seen as points of light.",
+    "note_ro": "Voyager a fotografiat de aproape sateliții lui Jupiter pe care Galilei îi văzuse ca puncte de lumină."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Voyager 1",
+    "url": "https://en.wikipedia.org/wiki/Voyager_1"
+   },
+   {
+    "publisher": "NASA Jet Propulsion Laboratory",
+    "title": "Voyager 1",
+    "url": "https://www.jpl.nasa.gov/missions/voyager-1/"
+   }
+  ],
+  "art": "voyager-probe",
+  "i18n": {
+   "ro": {
+    "title": "Voyager 1 pornește spre spațiul interstelar",
+    "short": "Voyager 1",
+    "label": "5 septembrie 1977",
+    "summary": "NASA lansează o sondă spre Jupiter și Saturn, unde descoperă noi sateliți și vede vulcani activi pe Io, un satelit al lui Jupiter. Poartă un disc aurit cu sunete și imagini de pe Pământ, în caz că îl va găsi vreodată cineva. Apoi merge mai departe.",
+    "clue": "O mașinărie cu 68 de kiloocteți de memorie duce salutul Pământului dincolo de domeniul Soarelui.",
+    "significance": "La 25 august 2012 a devenit primul obiect făcut de om care a intrat în spațiul interstelar. Este și astăzi cel mai îndepărtat lucru creat de oameni, iar din noiembrie 2026 semnalele lui au nevoie de o zi întreagă ca să ajungă la noi.",
+    "tags": [
+     "NASA",
+     "Jupiter",
+     "Saturn",
+     "Discul de aur"
+    ]
+   }
+  }
+ },
+ {
+  "id": "china-reform-1978",
+  "title": "China begins reform and opening up",
+  "short": "China's reforms",
+  "icon": "🏗️",
+  "date": {
+   "year": 1978
+  },
+  "label": "December 1978",
+  "domains": [
+   "geography",
+   "philosophy"
+  ],
+  "places": [
+   "CN"
+  ],
+  "scope": "global",
+  "topics": [
+   "economy",
+   "states"
+  ],
+  "tags": [
+   "Deng Xiaoping",
+   "Shenzhen",
+   "market"
+  ],
+  "summary": "Two years after Mao's death, a Communist Party meeting guided by Deng Xiaoping decides on gradual but fundamental economic reform. Farm families may work land for profit once they have delivered their quota. In 1979 four special zones, among them Shenzhen, open to foreign companies.",
+  "clue": "Farmers may keep what they grow above the quota, and a town beside Hong Kong starts to become a metropolis.",
+  "significance": "Growth lifted hundreds of millions of people out of poverty and made China one of the world's great economic powers. The Party opened markets but not politics: calls for democracy were crushed at Tiananmen in June 1989.",
+  "connections": [
+   {
+    "id": "prc-1949",
+    "rel": "related",
+    "note": "The reforms kept the one-party state of 1949 but abandoned its planned economy step by step.",
+    "note_ro": "Reformele au păstrat statul cu partid unic din 1949, dar au renunțat pas cu pas la economia planificată."
+   },
+   {
+    "id": "belt-and-road",
+    "rel": "led_to",
+    "note": "Wealth and industry built after 1978 made it possible for China to finance projects abroad.",
+    "note_ro": "Bogăția și industria acumulate după 1978 i-au permis Chinei să finanțeze proiecte în străinătate."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Reform and opening up",
+    "url": "https://en.wikipedia.org/wiki/Reform_and_opening_up"
+   },
+   {
+    "publisher": "Library of Congress Country Studies",
+    "title": "China: Reform of the economic system",
+    "url": "https://countrystudies.us/china/92.htm"
+   }
+  ],
+  "art": "shenzhen-cranes",
+  "i18n": {
+   "ro": {
+    "title": "China începe reforma și deschiderea",
+    "short": "Reformele Chinei",
+    "label": "decembrie 1978",
+    "summary": "La doi ani după moartea lui Mao, o ședință a Partidului Comunist îndrumată de Deng Xiaoping hotărăște o reformă economică treptată, dar profundă. Familiile de țărani pot lucra pământul în câștigul lor după ce predau cota cerută. În 1979, patru zone speciale, între care Shenzhen, se deschid companiilor străine.",
+    "clue": "Țăranii pot păstra ce produc peste cotă, iar un oraș de lângă Hong Kong începe să devină metropolă.",
+    "significance": "Creșterea economică a scos din sărăcie sute de milioane de oameni și a făcut din China una dintre marile puteri economice ale lumii. Partidul a deschis piețele, dar nu și viața politică: cererile de democrație au fost înăbușite la Tiananmen, în iunie 1989.",
+    "tags": [
+     "Deng Xiaoping",
+     "Shenzhen",
+     "piață"
+    ]
+   }
+  }
+ },
+ {
+  "id": "moldova-language-1989",
+  "title": "Moldova returns to the Latin alphabet",
+  "short": "Limba noastră",
+  "icon": "🔠",
+  "date": {
+   "year": 1989
+  },
+  "label": "31 August 1989",
+  "domains": [
+   "languages",
+   "wars"
+  ],
+  "places": [
+   "MD"
+  ],
+  "scope": "national",
+  "topics": [
+   "writing",
+   "rights"
+  ],
+  "tags": [
+   "Romanian language",
+   "Chișinău",
+   "Latin script"
+  ],
+  "summary": "A great crowd gathers in Chișinău, in what is still Soviet Moldavia, to demand rights for its language. On 31 August the republic's parliament makes it the state language and brings back the Latin alphabet in place of the Cyrillic one imposed under Soviet rule.",
+  "clue": "Hundreds of thousands of people fill a square to win back the letters of their own language.",
+  "significance": "It was the first great victory of the national movement that led to independence two years later. The law still called the language 'Moldovan'; the Declaration of Independence of 1991 called it Romanian. Moldova celebrates 31 August as its Language Day.",
+  "connections": [
+   {
+    "id": "romanian-latin-alphabet",
+    "rel": "related",
+    "note": "Romania had made the same change from Cyrillic to Latin letters in the 19th century.",
+    "note_ro": "România făcuse aceeași trecere de la literele chirilice la cele latine în secolul al XIX-lea."
+   },
+   {
+    "id": "moldova-independence-1991",
+    "rel": "led_to",
+    "note": "The movement for the language grew into the movement for independence.",
+    "note_ro": "Mișcarea pentru limbă a devenit mișcarea pentru independență."
+   },
+   {
+    "id": "baltic-way-1989",
+    "rel": "related",
+    "note": "A week earlier, the Baltic peoples had joined hands in their own peaceful protest against Soviet rule.",
+    "note_ro": "Cu o săptămână mai devreme, popoarele baltice își dăduseră mâna în propriul protest pașnic împotriva stăpânirii sovietice."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia (Romanian)",
+    "title": "Limba noastră (sărbătoare)",
+    "url": "https://ro.wikipedia.org/wiki/Limba_noastr%C4%83_(s%C4%83rb%C4%83toare)"
+   },
+   {
+    "publisher": "Moldpres",
+    "title": "Romanian Language Day celebrated in Chișinău",
+    "url": "https://moldpres.md/eng/society/romanian-language-day-celebrated-in-chisinau-through-great-national-dictation-and-cultural-events"
+   }
+  ],
+  "art": "latin-letters-md",
+  "i18n": {
+   "ro": {
+    "title": "Moldova revine la alfabetul latin",
+    "short": "Limba noastră",
+    "label": "31 august 1989",
+    "summary": "O mulțime uriașă se adună la Chișinău, în Moldova încă sovietică, ca să ceară drepturi pentru limba ei. La 31 august, parlamentul republicii o declară limbă de stat și readuce alfabetul latin în locul celui chirilic, impus sub stăpânirea sovietică.",
+    "clue": "Sute de mii de oameni umplu o piață ca să-și recapete literele propriei limbi.",
+    "significance": "A fost prima mare victorie a mișcării naționale care a dus, doi ani mai târziu, la independență. Legea numea încă limba „moldovenească”; Declarația de Independență din 1991 a numit-o română. Moldova sărbătorește la 31 august Ziua Limbii Române.",
+    "tags": [
+     "limba română",
+     "Chișinău",
+     "grafia latină"
+    ]
+   }
+  }
+ }
+]
