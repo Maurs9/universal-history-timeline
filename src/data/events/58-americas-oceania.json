@@ -467,9 +467,9 @@
    },
    {
     "id": "french-revolution",
-    "rel": "led_to",
-    "note": "Revolutionary France combined the Quito equatorial measurements with a new Paris meridian survey to adopt the standard metre in 1799.",
-    "note_ro": "Franța revoluționară a combinat măsurătorile ecuatoriale de la Quito cu o nouă triangulație a meridianului Parisului pentru a adopta metrul etalon în 1799."
+    "rel": "related",
+    "note": "Revolutionary France later combined the Quito equatorial measurements with a new Paris meridian survey to adopt the standard metre in 1799.",
+    "note_ro": "Franța revoluționară a combinat mai târziu măsurătorile ecuatoriale de la Quito cu o nouă triangulație a meridianului Parisului pentru a adopta metrul etalon în 1799."
    }
   ],
   "sources": [
@@ -1105,7 +1105,7 @@
   "connections": [
    {
     "id": "udhr",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "The Mothers invoked universal human rights standards to expose clandestine detention, torture and forced disappearances to the world.",
     "note_ro": "Mamele au invocat normele universale ale drepturilor omului pentru a demasca în fața lumii detențiile clandestine, tortura și disparițiile forțate."
    },

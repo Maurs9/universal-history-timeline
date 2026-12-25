@@ -94,7 +94,26 @@
   "summary": "Neacșu, a merchant of Câmpulung, warns the mayor of Brașov of Ottoman troop movements in a letter written in Romanian with Cyrillic letters.",
   "clue": "A merchant from Câmpulung warns Brașov about Ottoman troops, in his own vernacular.",
   "significance": "The oldest surviving precisely dated document in Romanian, a Latin-derived language then written in Cyrillic. The Hurmuzaki Psalter, dated by its paper to about 1491–1504, may be older. It anchors the written history of the language.",
-  "connections": [],
+  "connections": [
+   {
+    "id": "dacian-wars",
+    "rel": "caused_by",
+    "note": "Roman rule began the Latinisation of Dacia that most Romanian historians see as the root of Neacșu's language.",
+    "note_ro": "Stăpânirea romană a început latinizarea Daciei, în care istoricii români văd de regulă rădăcina limbii lui Neacșu."
+   },
+   {
+    "id": "great-moravia-cyril-methodius",
+    "rel": "related",
+    "note": "Romanian was first written in the Cyrillic tradition that grew from the Slavic mission.",
+    "note_ro": "Româna a fost scrisă mai întâi în tradiția chirilică crescută din misiunea slavă."
+   },
+   {
+    "id": "eminescu",
+    "rel": "led_to",
+    "note": "Eminescu later perfected the literary Romanian first glimpsed in this letter.",
+    "note_ro": "Eminescu a desăvârșit mai târziu româna literară întrezărită în această scrisoare."
+   }
+  ],
   "sources": [
    {
     "publisher": "Wikipedia",
@@ -293,7 +312,7 @@
   "connections": [
    {
     "id": "steam-engine",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Newtonian mechanics fostered the engineering culture that improved steam power.",
     "note_ro": "Mecanica newtoniană a încurajat cultura inginerească ce a perfecționat motorul cu aburi."
    },
@@ -583,7 +602,32 @@
   "summary": "Enslaved people in the French colony of Saint-Domingue rise up, defeat French, Spanish and British forces and declare the independent republic of Haiti.",
   "clue": "The richest colony in the Caribbean becomes the first nation founded by formerly enslaved people.",
   "significance": "Often called the only successful large-scale slave revolt in history. It forced abolition onto the world's agenda and helped persuade Napoleon to sell Louisiana to the United States.",
-  "connections": [],
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "caused_by",
+    "note": "Revolutionary ideals of liberty reached Saint-Domingue and helped spark the rising of 1791.",
+    "note_ro": "Idealurile revoluționare de libertate au ajuns în Saint-Domingue și au contribuit la izbucnirea răscoalei din 1791."
+   },
+   {
+    "id": "atlantic-slave-trade",
+    "rel": "caused_by",
+    "note": "The plantation colony rested on the Atlantic slave trade that the revolution overthrew.",
+    "note_ro": "Colonia de plantații se sprijinea pe comerțul atlantic cu sclavi, pe care revoluția l-a răsturnat."
+   },
+   {
+    "id": "latin-independence",
+    "rel": "led_to",
+    "note": "Independent Haiti later sheltered Bolívar and supplied arms on his promise to advance abolition.",
+    "note_ro": "Haiti independent l-a adăpostit mai târziu pe Bolívar și i-a furnizat arme, cu condiția să promoveze abolirea."
+   },
+   {
+    "id": "us-civil-war",
+    "rel": "related",
+    "note": "Haiti's slave revolution haunted and inspired the American debate over slavery.",
+    "note_ro": "Revoluția sclavilor din Haiti a bântuit și a inspirat dezbaterea americană despre sclavie."
+   }
+  ],
   "sources": [
    {
     "publisher": "Britannica",
@@ -720,7 +764,26 @@
   "summary": "Using the Rosetta Stone's parallel Greek, Demotic and hieroglyphic texts, Jean-François Champollion shows that hieroglyphs combine sound signs and meaning signs.",
   "clue": "A decree in three scripts, found in 1799, lets a French scholar read Egyptian writing again.",
   "significance": "Reopened 3,000 years of Egyptian records to direct reading and founded modern Egyptology. A model for every later decipherment.",
-  "connections": [],
+  "connections": [
+   {
+    "id": "french-revolution",
+    "rel": "related",
+    "note": "During the revolutionary wars, Napoleon's Egypt expedition unearthed the Rosetta Stone in 1799.",
+    "note_ro": "În timpul războaielor revoluționare, expediția lui Napoleon în Egipt a scos la iveală Piatra de la Rosetta în 1799."
+   },
+   {
+    "id": "giza",
+    "rel": "related",
+    "note": "Champollion's decipherment let us read the pyramid builders' own words.",
+    "note_ro": "Descifrarea lui Champollion ne-a permis să citim chiar cuvintele constructorilor piramidelor."
+   },
+   {
+    "id": "linear-b",
+    "rel": "related",
+    "note": "Ventris's reading of Linear B was a later decipherment in the same tradition of unlocking a lost script.",
+    "note_ro": "Citirea Linearei B de către Ventris a fost o descifrare mai târzie, în aceeași tradiție a descuiatului unei scrieri pierdute."
+   }
+  ],
   "sources": [
    {
     "publisher": "British Museum",
@@ -1198,7 +1261,26 @@
   "summary": "An assembly at Alba Iulia proclaims the union of Transylvania with Romania, following the unions of Bessarabia and Bukovina earlier that year.",
   "clue": "An assembly at Alba Iulia votes to join Transylvania to the kingdom; the date is now a national day.",
   "significance": "Created the borders of 'Greater Romania' that largely define the modern state. 1 December is Romania's National Day.",
-  "connections": [],
+  "connections": [
+   {
+    "id": "ww1",
+    "rel": "caused_by",
+    "note": "The collapse of Austria-Hungary and Russia in 1918 let Transylvania, Bessarabia and Bukovina join Romania.",
+    "note_ro": "Prăbușirea Austro-Ungariei și a Rusiei în 1918 a permis Transilvaniei, Basarabiei și Bucovinei să se unească cu România."
+   },
+   {
+    "id": "small-union-1859",
+    "rel": "caused_by",
+    "note": "The union of Moldavia and Wallachia was the first step toward the wider union of 1918.",
+    "note_ro": "Unirea Moldovei cu Țara Românească a fost primul pas spre unirea mai largă din 1918."
+   },
+   {
+    "id": "losses-1940",
+    "rel": "led_to",
+    "note": "In 1940 Romania lost Bessarabia, Northern Bukovina and Northern Transylvania, undoing much of the 1918 union.",
+    "note_ro": "În 1940 România a pierdut Basarabia, nordul Bucovinei și nordul Transilvaniei, anulând o mare parte din unirea din 1918."
+   }
+  ],
   "sources": [
    {
     "publisher": "Wikipedia",
@@ -1574,7 +1656,7 @@
    },
    {
     "id": "electric-light",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "Coal-fired power stations became a leading source of rising CO₂.",
     "note_ro": "Centralele pe cărbune au devenit o sursă principală a creșterii CO₂."
    }
@@ -1820,7 +1902,26 @@
   "summary": "Protests in Timișoara spread to Bucharest. Nicolae Ceaușescu flees on 22 December and is executed on the 25th; much of the uprising is broadcast live on television.",
   "clue": "Protests that start in Timișoara end a dictatorship in ten days, largely broadcast on live television.",
   "significance": "The only violent overthrow of a communist regime in the 1989 revolutions, with over a thousand dead. It opened Romania's path to democracy, NATO (2004) and the EU (2007).",
-  "connections": [],
+  "connections": [
+   {
+    "id": "berlin-wall",
+    "rel": "caused_by",
+    "note": "Communist regimes falling across Europe emboldened the protests that began in Timișoara.",
+    "note_ro": "Căderea regimurilor comuniste din Europa a încurajat protestele începute la Timișoara."
+   },
+   {
+    "id": "brasov-revolt",
+    "rel": "caused_by",
+    "note": "The 1987 Brașov revolt showed anger that spread across the country two years later.",
+    "note_ro": "Revolta de la Brașov din 1987 a arătat o furie care a cuprins țara doi ani mai târziu."
+   },
+   {
+    "id": "romania-eu",
+    "rel": "led_to",
+    "note": "Ending communist rule opened Romania's path to NATO in 2004 and the European Union in 2007.",
+    "note_ro": "Sfârșitul regimului comunist a deschis drumul României spre NATO în 2004 și spre Uniunea Europeană în 2007."
+   }
+  ],
   "sources": [
    {
     "publisher": "Wikipedia (Romanian)",
@@ -1955,7 +2056,26 @@
   "summary": "Nearly every nation agrees to hold global warming well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C.",
   "clue": "Nearly every nation signs on to keep warming 'well below 2 °C'.",
   "significance": "The first climate treaty under which nearly all countries, rich and poor, make their own national pledges, renewed every five years. Its targets are now the yardstick for climate policy, although the United States left the agreement again in January 2026.",
-  "connections": [],
+  "connections": [
+   {
+    "id": "keeling-curve",
+    "rel": "caused_by",
+    "note": "Decades of rising CO₂ readings pushed nations to agree on emission cuts.",
+    "note_ro": "Decenii de măsurători ale creșterii CO₂ au împins statele să convină reducerea emisiilor."
+   },
+   {
+    "id": "earth-summit-1992",
+    "rel": "caused_by",
+    "note": "The Paris Agreement was negotiated inside the UNFCCC framework launched at Rio.",
+    "note_ro": "Acordul de la Paris a fost negociat în cadrul convenției UNFCCC lansate la Rio."
+   },
+   {
+    "id": "warming-1-5c",
+    "rel": "related",
+    "note": "The 2015 agreement aimed to keep long-term warming well below 2 °C and pursue 1.5 °C.",
+    "note_ro": "Acordul din 2015 își propunea să țină încălzirea pe termen lung mult sub 2 °C și să tindă spre 1,5 °C."
+   }
+  ],
   "sources": [
    {
     "publisher": "UNFCCC",
@@ -2017,7 +2137,26 @@
   "summary": "A 6.5 m infrared space telescope, built by NASA with ESA and CSA, begins observing galaxies that formed only a few hundred million years after the Big Bang.",
   "clue": "A gold-mirrored infrared telescope parked 1.5 million km away sees galaxies from the universe's infancy.",
   "significance": "Closes the loop of this timeline: human-made instruments now observe the first chapters of cosmic history directly, testing models of how the first stars and galaxies formed. By January 2026 Webb had confirmed a galaxy seen just 280 million years after the Big Bang.",
-  "connections": [],
+  "connections": [
+   {
+    "id": "apollo-11",
+    "rel": "caused_by",
+    "note": "NASA's lunar programme built the capacity for later ambitious space observatories.",
+    "note_ro": "Programul lunar al NASA a creat capacitatea pentru observatoare spațiale ambițioase de mai târziu."
+   },
+   {
+    "id": "cosmic-dawn",
+    "rel": "related",
+    "note": "Webb was designed to catch light from the first galaxies.",
+    "note_ro": "Telescopul Webb a fost construit pentru a capta lumina primelor galaxii."
+   },
+   {
+    "id": "hubble-expansion",
+    "rel": "related",
+    "note": "Webb refined the cosmic distance scale that began with Hubble's measurement of expansion.",
+    "note_ro": "Webb a rafinat scara distanțelor cosmice care a început cu măsurarea expansiunii de către Hubble."
+   }
+  ],
   "sources": [
    {
     "publisher": "NASA",
@@ -3444,7 +3583,7 @@
   "connections": [
    {
     "id": "indian-independence",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "Gandhi's nonviolent campaign in India inspired Nkrumah's 'positive action' strategy.",
     "note_ro": "Campania nonviolentă a lui Gandhi din India a inspirat strategia „acțiunii pozitive” a lui Nkrumah."
    },
@@ -10668,7 +10807,7 @@
    },
    {
     "id": "ww1",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Britain bought into the company in 1914 to secure fuel for an oil-burning navy.",
     "note_ro": "În 1914, Marea Britanie a cumpărat acțiuni în companie ca să asigure combustibil unei flote pe petrol."
    },
@@ -10755,7 +10894,7 @@
   "connections": [
    {
     "id": "silk-road",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "The project borrows its name and its story from the ancient Silk Road.",
     "note_ro": "Proiectul își împrumută numele și povestea de la vechiul Drum al Mătăsii."
    },

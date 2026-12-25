@@ -375,7 +375,7 @@
   "connections": [
    {
     "id": "great-dying",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Cambrian diversity built the marine world that the Great Dying nearly erased.",
     "note_ro": "Diversitatea apărută în Cambrian a clădit lumea marină aproape ștearsă de Marea Extincție."
    }
@@ -916,7 +916,7 @@
   "connections": [
    {
     "id": "gobekli-tepe",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Shared imagined worlds, painted in caves, were much later carved in stone at monumental sites.",
     "note_ro": "Lumile imaginare comune, pictate în peșteri, au fost mult mai târziu sculptate în piatră în situri monumentale."
    }
@@ -1891,7 +1891,7 @@
   "connections": [
    {
     "id": "french-revolution",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Athenian democracy was one of the ancient models the revolutionaries of 1789 argued over.",
     "note_ro": "Democrația ateniană a fost unul dintre modelele antice pe care le-au disputat revoluționarii din 1789."
    },
@@ -3576,7 +3576,7 @@
    },
    {
     "id": "chicxulub",
-    "rel": "led_to",
+    "rel": "related",
     "note": "The asteroid ended the dinosaurs’ long dominance; only birds survived.",
     "note_ro": "Asteroidul a pus capăt lungii dominații a dinozaurilor; au supraviețuit doar păsările."
    }
@@ -3728,7 +3728,7 @@
    },
    {
     "id": "neanderthals",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Neanderthals used fire to cook and keep warm, though how routinely is debated.",
     "note_ro": "Neanderthalienii foloseau focul pentru gătit și încălzire, deși cât de des este încă disputat."
    }
@@ -3837,7 +3837,7 @@
   "short": "Out of Africa",
   "art": "walkers",
   "date": {
-   "ka": 60
+   "ka": 70
   },
   "label": "c. 70,000–50,000 years ago (main dispersal)",
   "domains": [
@@ -4858,7 +4858,7 @@
   "connections": [
    {
     "id": "mongol-empire",
-    "rel": "led_to",
+    "rel": "related",
     "note": "Silk Road wealth drew steppe empires; the Mongols unified and policed it.",
     "note_ro": "Bogăția Drumului Mătăsii a atras imperiile stepei; mongolii l-au unificat și păzit."
    },
@@ -8556,7 +8556,7 @@
   "connections": [
    {
     "id": "cuneiform",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "Near Eastern clay-tablet archives pioneered collecting written knowledge.",
     "note_ro": "Arhivele de tăblițe de lut din Orientul Apropiat au deschis drumul colecțiilor de texte."
    },
@@ -9360,9 +9360,9 @@
    },
    {
     "id": "kilwa",
-    "rel": "led_to",
-    "note": "Portuguese fleets soon forced tribute from Kilwa and sacked it in 1505.",
-    "note_ro": "Flotele portugheze au silit curând Kilwa să plătească tribut și au jefuit orașul în 1505."
+    "rel": "related",
+    "note": "Portuguese fleets following da Gama's route forced tribute from Kilwa and sacked it in 1505.",
+    "note_ro": "Flotele portugheze care au urmat ruta lui da Gama au silit Kilwa să plătească tribut și au jefuit orașul în 1505."
    },
    {
     "id": "voc",

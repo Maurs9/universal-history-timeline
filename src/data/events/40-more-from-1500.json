@@ -2611,8 +2611,8 @@
    {
     "id": "berlin-wall",
     "rel": "related",
-    "note": "A year after the Wall, the rivalry moved to the Caribbean.",
-    "note_ro": "La un an după Zid, rivalitatea s-a mutat în Caraibe."
+    "note": "The 1962 crisis belonged to the same Cold War division of Europe that the Berlin Wall enforced until its fall in 1989.",
+    "note_ro": "Criza din 1962 a ținut de aceeași împărțire a Europei din Războiul Rece pe care Zidul Berlinului a păzit-o până la căderea lui din 1989."
    },
    {
     "id": "ussr-dissolution",
@@ -2920,7 +2920,7 @@
   "connections": [
    {
     "id": "russian-revolution",
-    "rel": "caused_by",
+    "rel": "related",
     "note": "It ended the state born of the 1917 revolution.",
     "note_ro": "A pus capăt statului născut din revoluția din 1917."
    },
