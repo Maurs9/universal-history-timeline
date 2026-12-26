@@ -178,7 +178,7 @@
   "tags": [
    "Armenia",
    "alphabet",
-   "Mesrop Mashtots",
+   "Mesrop Maștoț",
    "translation"
   ],
   "summary": "With the backing of King Vramshapuh and Patriarch Sahak, the monk and scholar Mesrop Mashtots invents a distinct 36-letter alphabet tailored to Armenian speech, drawing partly on Greek and Persian writing traditions.",
@@ -213,16 +213,16 @@
   "art": "armenian-letters",
   "i18n": {
    "ro": {
-    "title": "Mesrop Mashtots creează alfabetul armean",
+    "title": "Mesrop Maștoț creează alfabetul armean",
     "short": "Alfabetul armean",
     "label": "405 d.Hr.",
-    "summary": "Cu sprijinul regelui Vramshapuh și al patriarhului Sahak, călugărul și cărturarul Mesrop Mashtots inventează un alfabet distinct de 36 de litere adaptat sunetelor limbii armene, inspirându-se parțial din scrierile greacă și persană.",
+    "summary": "Cu sprijinul regelui Vramshapuh și al patriarhului Sahak, călugărul și cărturarul Mesrop Maștoț inventează un alfabet distinct de 36 de litere adaptat sunetelor limbii armene, inspirându-se parțial din scrierile greacă și persană.",
     "clue": "Un cărturar din secolul al V-lea creează 36 de litere pentru limba țării sale, ca Biblia să nu mai fie citită doar în greacă sau siriacă.",
     "significance": "Scrierea a permis traducerea Bibliei și a deschis epoca de aur a literaturii, istoriei și liturghiei armene. Extins ulterior la 38 de litere, alfabetul este folosit zi de zi și după mai bine de 1.600 de ani.",
     "tags": [
      "Armenia",
      "alfabet",
-     "Mesrop Mashtots",
+     "Mesrop Maștoț",
      "traducere"
     ]
    }
@@ -563,7 +563,7 @@
    "resistance"
   ],
   "summary": "After leaving Ottoman service and reclaiming his family fortress of Krujë in 1443, George Kastrioti (Skanderbeg) brings rival Albanian lords together in the League of Lezhë, uniting their forces under his command.",
-  "clue": "A nobleman who once served the sultan raises a horned-helmet banner and unites Albania's princes against Ottoman advance.",
+  "clue": "A nobleman who once served the sultan raises a red banner with a black double-headed eagle and unites Albania's princes against Ottoman advance.",
   "significance": "For nearly 25 years until his death in 1468, Skanderbeg held off repeated Ottoman campaigns in Albania's mountains, delaying Ottoman expansion toward Italy. He became Albania's enduring national hero.",
   "connections": [
    {
@@ -598,7 +598,7 @@
     "short": "Liga de la Lezhë",
     "label": "2 martie 1444",
     "summary": "După ce părăsește slujba otomanilor și își recucerește cetatea familiei de la Krujë în 1443, Gheorghe Castriotul (Skanderbeg) îi adună pe seniorii albanezi rivali în Liga de la Lezhë, unindu-le oștile sub comanda sa.",
-    "clue": "Un nobil care slujise odinioară sultanul ridică un coif cu coarne de țap și unește principii albanezi împotriva înaintării otomane.",
+    "clue": "Un nobil care slujise odinioară sultanul ridică un steag roșu cu un vultur negru bicefal și unește principii albanezi împotriva înaintării otomane.",
     "significance": "Timp de aproape 25 de ani, până la moartea sa în 1468, Skanderbeg a respins repetate campanii otomane în munții Albaniei, întârziind expansiunea spre Italia. A devenit eroul național durabil al Albaniei.",
     "tags": [
      "Albania",
@@ -729,7 +729,7 @@
    {
     "id": "trajan-bridge",
     "rel": "related",
-    "note": "Both are celebrated feats of imperial stone-and-timber bridge building in Southeastern Europe.",
+    "note": "Both are celebrated feats of imperial bridge building in Southeastern Europe.",
     "note_ro": "Ambele sunt realizări celebre ale podurilor imperiale din sud-estul Europei."
    }
   ],
@@ -791,7 +791,7 @@
    "democracy"
   ],
   "summary": "As Denmark cedes Norway to Sweden after the Napoleonic Wars, 112 delegates gather at Eidsvoll Manor House, adopt a liberal constitution inspired by the American and French revolutions, and sign it on 17 May 1814.",
-  "clue": "At a manor house north of Oslo, 112 delegates write a constitution in six weeks so their country will not simply be handed to a new king.",
+  "clue": "At a manor house north of Oslo, 112 delegates write a constitution in about five weeks so their country will not simply be handed to a new king.",
   "significance": "Although Norway entered a personal union with Sweden later that year, it kept its constitution and parliament, gaining full independence peacefully in 1905. Amended over time, the 1814 charter is among the oldest written constitutions still in force; 17 May is Norway's national day.",
   "connections": [
    {
@@ -832,7 +832,7 @@
     "short": "Eidsvoll 1814",
     "label": "17 mai 1814",
     "summary": "În timp ce Danemarca cedează Norvegia Suediei după războaiele napoleoniene, 112 delegați se reunesc la conacul Eidsvoll, adoptă o constituție liberală inspirată de revoluțiile americană și franceză și o semnează la 17 mai 1814.",
-    "clue": "Într-un conac de la nord de Oslo, 112 delegați scriu o constituție în șase săptămâni pentru ca țara lor să nu fie pur și simplu cedată unui nou rege.",
+    "clue": "Într-un conac de la nord de Oslo, 112 delegați scriu o constituție în circa cinci săptămâni pentru ca țara lor să nu fie pur și simplu cedată unui nou rege.",
     "significance": "Deși Norvegia a intrat mai târziu în acel an într-o uniune personală cu Suedia, și-a păstrat constituția și parlamentul, obținând independența deplină pașnic în 1905. Modificat în timp, actul din 1814 este printre cele mai vechi constituții scrise aflate încă în vigoare; 17 mai este ziua națională a Norvegiei.",
     "tags": [
      "Norvegia",
@@ -951,7 +951,7 @@
    "parliament",
    "democracy"
   ],
-  "summary": "Following a general strike in 1905, the Grand Duchy of Finland replaces its medieval four-estate Diet with a unicameral parliament elected by universal, equal suffrage for all citizens over 24, giving women both the vote and the right to run for office.",
+  "summary": "Following a general strike in 1905, the Grand Duchy of Finland replaces its medieval four-estate Diet with a unicameral parliament elected by universal, equal suffrage for all citizens aged 24 and over, giving women both the vote and the right to run for office.",
   "clue": "The first country in Europe to let women vote also sends the world's first nineteen elected female MPs to parliament the next year.",
   "significance": "Finland increased its electorate tenfold in a single reform, becoming the first country in Europe to enact universal women's suffrage and the first in the world to elect women to a national parliament — 19 female MPs in March 1907.",
   "connections": [
@@ -984,6 +984,11 @@
     "publisher": "Wikipedia",
     "title": "Parliament of Finland",
     "url": "https://en.wikipedia.org/wiki/Parliament_of_Finland"
+   },
+   {
+    "title": "Women's suffrage 110 years: historical background",
+    "publisher": "Parliament of Finland",
+    "url": "https://www2.eduskunta.fi/EN/naineduskuntatoimii/kirjasto/aineistot/yhteiskunta/womens-suffrage-110-years/Pages/historical-background.aspx"
    }
   ],
   "art": "finland-ballot",
@@ -992,7 +997,7 @@
     "title": "Finlanda introduce votul universal și eligibilitatea femeilor",
     "short": "Finlanda 1906",
     "label": "20 iulie 1906",
-    "summary": "După greva generală din 1905, Marele Ducat al Finlandei înlocuiește vechea Dietă a celor patru stări cu un parlament unicameral ales prin vot universal și egal pentru toți cetățenii de peste 24 de ani, oferindu-le femeilor atât dreptul de a vota, cât și pe cel de a candida.",
+    "summary": "După greva generală din 1905, Marele Ducat al Finlandei înlocuiește vechea Dietă a celor patru stări cu un parlament unicameral ales prin vot universal și egal pentru toți cetățenii de la 24 de ani în sus, oferindu-le femeilor atât dreptul de a vota, cât și pe cel de a candida.",
     "clue": "Prima țară din Europa care le dă femeilor drept de vot trimite în anul următor și primele nouăsprezece deputate alese din lume.",
     "significance": "Printr-o singură reformă, Finlanda și-a mărit de zece ori electoratul, devenind prima țară din Europa cu vot universal pentru femei și prima din lume care a ales femei într-un parlament național — 19 deputate în martie 1907.",
     "tags": [

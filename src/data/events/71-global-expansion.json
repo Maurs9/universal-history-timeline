@@ -1297,8 +1297,8 @@
    {
     "id": "first-crusade",
     "rel": "related",
-    "note": "Crusaders captured Jerusalem in 1099, about four centuries after the Dome was built, and briefly turned it into a church.",
-    "note_ro": "Cruciații au cucerit Ierusalimul în 1099, la aproximativ patru secole după construirea Domului, și l-au transformat pentru scurt timp în biserică."
+    "note": "Crusaders captured Jerusalem in 1099, about four centuries after the Dome was built, and used it as a church until Saladin retook the city in 1187.",
+    "note_ro": "Cruciații au cucerit Ierusalimul în 1099, la aproximativ patru secole după construirea Domului, și l-au folosit ca biserică până când Saladin a recucerit orașul în 1187."
    },
    {
     "id": "uthman-quran",
@@ -1716,8 +1716,8 @@
    "Tokugawa shogunate",
    "gunboat diplomacy"
   ],
-  "summary": "In July 1853, US Commodore Matthew C. Perry sails four warships into Tokyo Bay to demand that Japan open relations with the United States. The Japanese remember the steam-powered vessels as the Black Ships. Perry returns in 1854, and Japan signs the Convention of Kanagawa, beginning the end of more than two centuries of restricted foreign contact.",
-  "clue": "Black steamships anchor in a bay of a country that has kept most foreigners out for over two hundred years.",
+  "summary": "In July 1853, US Commodore Matthew C. Perry sails four warships into Tokyo Bay to demand that Japan open relations with the United States. Two of them are steamers, and the Japanese remember them all as the Black Ships. Perry returns in 1854, and Japan signs the Convention of Kanagawa, beginning the end of more than two centuries of restricted foreign contact.",
+  "clue": "Black-hulled warships, two of them trailing smoke, anchor in a bay of a country that has kept most foreigners out for over two hundred years.",
   "significance": "The expedition forced Japan to begin diplomatic and trade relations with Western powers. The crisis that followed weakened the Tokugawa shogunate and helped lead to the Meiji Restoration of 1868.",
   "connections": [
    {
@@ -1768,8 +1768,8 @@
     "title": "Corăbiile negre ale lui Perry sosesc în Japonia",
     "short": "Corăbiile negre",
     "label": "1853–1854",
-    "summary": "În iulie 1853, comodorul american Matthew C. Perry intră cu patru nave de război în golful Tokyo pentru a cere Japoniei să deschidă relații cu Statele Unite. Japonezii își amintesc navele cu aburi drept Corăbiile negre. Perry revine în 1854, iar Japonia semnează Convenția de la Kanagawa, începând sfârșitul a peste două secole de contacte restrânse cu străinii.",
-    "clue": "Corăbii negre cu aburi ancorează în golful unei țări care i-a ținut departe pe cei mai mulți străini timp de peste două sute de ani.",
+    "summary": "În iulie 1853, comodorul american Matthew C. Perry intră cu patru nave de război în golful Tokyo pentru a cere Japoniei să deschidă relații cu Statele Unite. Două dintre ele sunt cu aburi, iar japonezii și le amintesc pe toate drept Corăbiile negre. Perry revine în 1854, iar Japonia semnează Convenția de la Kanagawa, începând sfârșitul a peste două secole de contacte restrânse cu străinii.",
+    "clue": "Nave de război cu coca neagră, două dintre ele scoțând fum, ancorează în golful unei țări care i-a ținut departe pe cei mai mulți străini timp de peste două sute de ani.",
     "significance": "Expediția a obligat Japonia să înceapă relații diplomatice și comerciale cu puterile occidentale. Criza care a urmat a slăbit shogunatul Tokugawa și a contribuit la Restaurația Meiji din 1868.",
     "tags": [
      "comodorul Perry",
@@ -1806,7 +1806,7 @@
   ],
   "summary": "Two days after Japan's surrender, Sukarno reads a short declaration of independence in Jakarta, with Mohammad Hatta at his side. The two sign it on behalf of the Indonesian people. The next day they are appointed president and vice-president of the new republic.",
   "clue": "In the days after an occupying power surrenders, two leaders read a brief declaration and raise a new flag.",
-  "significance": "The proclamation began the Indonesian National Revolution against the returning Dutch. The Netherlands recognised Indonesian sovereignty in 1949. Ten years later, newly independent Indonesia hosted the Bandung Conference of Asian and African nations.",
+  "significance": "The proclamation began the Indonesian National Revolution against the returning Dutch. The Netherlands recognised Indonesian sovereignty in 1949. In 1955, newly independent Indonesia hosted the Bandung Conference of Asian and African nations.",
   "connections": [
    {
     "id": "ww2",
@@ -1853,7 +1853,7 @@
     "label": "17 august 1945",
     "summary": "La două zile după capitularea Japoniei, Sukarno citește la Jakarta o scurtă declarație de independență, avându-l alături pe Mohammad Hatta. Cei doi o semnează în numele poporului indonezian. A doua zi sunt numiți președinte și vicepreședinte ai noii republici.",
     "clue": "În zilele de după capitularea unei puteri ocupante, doi lideri citesc o scurtă declarație și ridică un nou steag.",
-    "significance": "Proclamația a deschis Revoluția Națională Indoneziană împotriva olandezilor care reveneau. Țările de Jos au recunoscut suveranitatea Indoneziei în 1949. Zece ani mai târziu, Indonezia, proaspăt independentă, a găzduit Conferința de la Bandung a națiunilor din Asia și Africa.",
+    "significance": "Proclamația a deschis Revoluția Națională Indoneziană împotriva olandezilor care reveneau. Țările de Jos au recunoscut suveranitatea Indoneziei în 1949. În 1955, Indonezia, proaspăt independentă, a găzduit Conferința de la Bandung a națiunilor din Asia și Africa.",
     "tags": [
      "Sukarno",
      "Mohammad Hatta",
@@ -1889,7 +1889,7 @@
    "palace",
    "frescoes"
   ],
-  "summary": "Around 1900 BCE the first palace rises at Knossos on Crete, centre of the Minoan civilization, the earliest in the Aegean. Rebuilt on a grander scale after destruction around 1700 BCE, it has a central court, storerooms, workshops, a throne room and frescoes of dolphins and bull-leaping, and it is run with records written in Linear A.",
+  "summary": "Around 1900 BCE the first palace rises at Knossos on Crete, centre of the Minoan civilization, often called the first in Europe. Rebuilt on a grander scale after destruction around 1700 BCE, it has a central court, storerooms, workshops, a throne room and frescoes of dolphins and bull-leaping, and it is run with records written in Linear A.",
   "clue": "A maze of corridors around a great courtyard, walls painted with leaping bulls and dolphins, on an island south of Greece.",
   "significance": "Knossos shows a complex Bronze Age society in Europe with palatial administration and writing before the Greek alphabet. Sir Arthur Evans excavated it from 1900, and in 2025 it was listed by UNESCO among the Minoan Palatial Centres.",
   "connections": [
@@ -1897,7 +1897,7 @@
     "id": "linear-b",
     "rel": "related",
     "note": "Later, under Mycenaean rule, Knossos kept records in Linear B, the script Ventris deciphered in 1952.",
-    "note_ro": "Mai târziu, sub stăpânire miceniană, Knossos a ținut evidențe în Liniar B, scrierea descifrată de Ventris în 1952."
+    "note_ro": "Mai târziu, sub stăpânire miceniană, Knossos a ținut evidențe în Lineara B, scrierea descifrată de Ventris în 1952."
    },
    {
     "id": "bronze-age-collapse",
@@ -1928,6 +1928,11 @@
     "publisher": "Wikipedia",
     "title": "Knossos",
     "url": "https://en.wikipedia.org/wiki/Knossos"
+   },
+   {
+    "title": "Minoan civilization",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Minoan_civilization"
    }
   ],
   "art": "minoan-palace",
@@ -1935,8 +1940,8 @@
    "ro": {
     "title": "Palatul de la Knossos și Creta minoică",
     "short": "Knossos",
-    "label": "cca. 1900 î.Hr.",
-    "summary": "În jurul anului 1900 î.Hr. se ridică primul palat de la Knossos, în Creta, centrul civilizației minoice, cea mai veche din Egee. Reconstruit la o scară mai mare după distrugerea din jurul anului 1700 î.Hr., are o curte centrală, magazii, ateliere, o sală a tronului și fresce cu delfini și săritori peste tauri, fiind administrat cu evidențe scrise în Liniar A.",
+    "label": "c. 1900 î.Hr.",
+    "summary": "În jurul anului 1900 î.Hr. se ridică primul palat de la Knossos, în Creta, centrul civilizației minoice, considerată adesea prima din Europa. Reconstruit la o scară mai mare după distrugerea din jurul anului 1700 î.Hr., are o curte centrală, magazii, ateliere, o sală a tronului și fresce cu delfini și săritori peste tauri, fiind administrat cu evidențe scrise în Lineara A.",
     "clue": "Un labirint de coridoare în jurul unei curți mari, pereți pictați cu tauri săritori și delfini, pe o insulă la sud de Grecia.",
     "significance": "Knossos arată o societate complexă a epocii bronzului în Europa, cu administrație palatială și scriere înaintea alfabetului grecesc. Sir Arthur Evans l-a excavat începând din 1900, iar în 2025 a fost înscris de UNESCO printre Centrele palatiale minoice.",
     "tags": [
@@ -2332,7 +2337,7 @@
   ],
   "summary": "After a war that began in 1482, Muhammad XII, known as Boabdil, surrenders the city of Granada and the Alhambra to the forces of Ferdinand II of Aragon and Isabella I of Castile on 2 January 1492. The Emirate of Granada, the last Muslim state in Iberia, is annexed to Castile.",
   "clue": "The keys of a palace city beneath the Sierra Nevada are handed to two Catholic monarchs.",
-  "significance": "The fall of Granada ended centuries of Muslim rule in Iberia and completed the union of Spain under the Catholic Monarchs. In the same year they ordered the expulsion of the Jews and sponsored Columbus's voyage.",
+  "significance": "The fall of Granada ended centuries of Muslim rule in Iberia and brought almost all of present-day Spain under the Catholic Monarchs; Navarre followed from 1512. In the same year they ordered the expulsion of the Jews and sponsored Columbus's voyage.",
   "connections": [
    {
     "id": "columbus",
@@ -2369,6 +2374,11 @@
     "publisher": "Wikipedia",
     "title": "Granada War",
     "url": "https://en.wikipedia.org/wiki/Granada_War"
+   },
+   {
+    "title": "Spanish conquest of Iberian Navarre",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_Iberian_Navarre"
    }
   ],
   "art": "granada-key",
@@ -2379,7 +2389,7 @@
     "label": "2 ianuarie 1492",
     "summary": "După un război început în 1482, Muhammad al XII-lea, cunoscut ca Boabdil, predă orașul Granada și Alhambra trupelor lui Ferdinand al II-lea de Aragon și Isabelei I de Castilia, la 2 ianuarie 1492. Emiratul Granadei, ultimul stat musulman din Iberia, este anexat Castiliei.",
     "clue": "Cheile unui oraș-palat de sub Sierra Nevada sunt înmânate celor doi regi catolici.",
-    "significance": "Căderea Granadei a pus capăt secolelor de stăpânire musulmană în Iberia și a încheiat unirea Spaniei sub Regii Catolici. În același an, ei au poruncit expulzarea evreilor și au sponsorizat călătoria lui Columb.",
+    "significance": "Căderea Granadei a pus capăt secolelor de stăpânire musulmană în Iberia și a adus aproape toată Spania de azi sub Regii Catolici; Navarra a urmat din 1512. În același an, ei au poruncit expulzarea evreilor și au sponsorizat călătoria lui Columb.",
     "tags": [
      "Reconquista",
      "Granada",
@@ -2507,7 +2517,7 @@
   ],
   "summary": "On 18 January 1871, during the siege of Paris in the Franco-Prussian War, King Wilhelm I of Prussia is proclaimed German Emperor in the Hall of Mirrors at Versailles. Otto von Bismarck reads the proclamation before the German princes and officers, uniting dozens of German states under Prussian leadership.",
   "clue": "In the mirrored gallery of a French royal palace, a Prussian king is hailed as emperor of a united Germany.",
-  "significance": "The new German Empire quickly became Europe's leading industrial and military power, reshaping the balance of power on the continent.",
+  "significance": "The new German Empire built the strongest army in Europe and by 1913 had the largest economy on the continent, reshaping the European balance of power.",
   "connections": [
    {
     "id": "revolutions-1848",
@@ -2554,7 +2564,7 @@
     "label": "18 ianuarie 1871",
     "summary": "La 18 ianuarie 1871, în timpul asediului Parisului din Războiul franco-prusac, regele Wilhelm I al Prusiei este proclamat împărat german în Sala Oglinzilor de la Versailles. Otto von Bismarck citește proclamația în fața prinților și ofițerilor germani, unind zeci de state germane sub conducerea Prusiei.",
     "clue": "În galeria cu oglinzi a unui palat regal francez, un rege prusac este aclamat ca împărat al unei Germanii unite.",
-    "significance": "Noul Imperiu German a devenit rapid principala putere industrială și militară a Europei, schimbând echilibrul de putere de pe continent.",
+    "significance": "Noul Imperiu German și-a construit cea mai puternică armată din Europa, iar până în 1913 avea cea mai mare economie de pe continent, schimbând echilibrul de putere european.",
     "tags": [
      "Imperiul German",
      "Otto von Bismarck",
@@ -2591,7 +2601,7 @@
    "Gdańsk Shipyard",
    "Eastern Bloc"
   ],
-  "summary": "After strikes that begin at the Gdańsk Shipyard on 14 August 1980, the communist government signs an agreement on 31 August allowing independent trade unions. On 17 September regional committees merge into one national union, NSZZ Solidarność, led by the electrician Lech Wałęsa. It becomes the first independent trade union in the Soviet bloc.",
+  "summary": "After strikes that begin at the Gdańsk Shipyard on 14 August 1980, the communist government signs an agreement on 31 August allowing independent trade unions. On 17 September regional committees merge into one national union, NSZZ Solidarność, led by the electrician Lech Wałęsa. It becomes the first independent trade union recognised by the state in a Warsaw Pact country.",
   "clue": "Shipyard workers hang demands on a gate, and a government signs away its monopoly on trade unions.",
   "significance": "Suppressed under martial law in December 1981, Solidarity survived underground and returned to negotiate the Round Table talks of 1989, which led to partially free elections and the end of communist rule in Poland.",
   "connections": [
@@ -2632,7 +2642,7 @@
     "title": "Se naște Solidaritatea în Polonia",
     "short": "Solidaritatea",
     "label": "31 august 1980",
-    "summary": "După grevele începute la Șantierul Naval din Gdańsk la 14 august 1980, guvernul comunist semnează la 31 august un acord care permite sindicate independente. La 17 septembrie, comitetele regionale se unesc într-un singur sindicat național, NSZZ Solidarność, condus de electricianul Lech Wałęsa. Acesta devine primul sindicat independent din blocul sovietic.",
+    "summary": "După grevele începute la Șantierul Naval din Gdańsk la 14 august 1980, guvernul comunist semnează la 31 august un acord care permite sindicate independente. La 17 septembrie, comitetele regionale se unesc într-un singur sindicat național, NSZZ Solidarność, condus de electricianul Lech Wałęsa. Acesta devine primul sindicat independent recunoscut de stat într-o țară din Pactul de la Varșovia.",
     "clue": "Muncitorii din șantierul naval afișează revendicări pe o poartă, iar un guvern renunță prin semnătură la monopolul asupra sindicatelor.",
     "significance": "Interzisă prin legea marțială din decembrie 1981, Solidaritatea a supraviețuit în clandestinitate și a revenit pentru a negocia discuțiile de la Masa rotundă din 1989, care au dus la alegeri parțial libere și la sfârșitul regimului comunist din Polonia.",
     "tags": [
@@ -2772,8 +2782,8 @@
    {
     "id": "cahokia",
     "rel": "related",
-    "note": "Both are great Native American earthwork centres in the Mississippi valley, but Cahokia, built by maize farmers more than 2,500 years later, was a city.",
-    "note_ro": "Ambele sunt mari centre de lucrări de pământ native americane din valea fluviului Mississippi, dar Cahokia, construită de cultivatori de porumb cu peste 2.500 de ani mai târziu, era un oraș."
+    "note": "Both are great Native American earthwork centres in the Mississippi valley, but Cahokia, built by maize farmers more than 2,000 years later, was a city.",
+    "note_ro": "Ambele sunt mari centre de lucrări de pământ native americane din valea fluviului Mississippi, dar Cahokia, construită de cultivatori de porumb cu peste 2.000 de ani mai târziu, era un oraș."
    },
    {
     "id": "olmec",
@@ -3450,7 +3460,7 @@
     "label": "1830–1850",
     "summary": "După Legea strămutării indienilor din 1830, Statele Unite obligă circa 60.000 de nativi americani din națiunile cherokee, muscogee, seminole, chickasaw și choctaw să-și părăsească pământurile natale din sud-est pentru Teritoriul Indian, în actuala Oklahoma. Pe drumurile spre vest, ei suferă de frig, boli și foame, iar mii dintre ei mor. Strămutarea cherokeilor din 1838–1839 este cea mai cunoscută.",
     "clue": "Soldați alungă familii din casele lor în lagăre de adunare, iar coloane lungi merg spre vest prin iarnă, lăsând morminte de-a lungul drumului.",
-    "significance": "Strămutările au deschis milioane de acri de pământ nativ pentru coloniști și sclavie. Cercetătorii le descriu ca purificare etnică, iar unii ca genocid; națiunile s-au refăcut în Teritoriul Indian și rămân națiuni suverane și astăzi.",
+    "significance": "Strămutările au deschis milioane de hectare de pământ nativ pentru coloniști și sclavie. Cercetătorii le descriu ca purificare etnică, iar unii ca genocid; națiunile s-au refăcut în Teritoriul Indian și rămân națiuni suverane și astăzi.",
     "tags": [
      "strămutarea indienilor",
      "cherokee",
@@ -3508,8 +3518,8 @@
    {
     "id": "earth-summit-1992",
     "rel": "related",
-    "note": "The Rio summit's conventions on climate change and desertification addressed the kinds of drought and land degradation that made the Dust Bowl so destructive.",
-    "note_ro": "Convențiile summitului de la Rio privind schimbările climatice și deșertificarea au abordat tipurile de secetă și degradare a terenurilor care au făcut Dust Bowl atât de distrugător."
+    "note": "The Rio summit opened the climate convention for signature and led to the 1994 convention on desertification, which address the kinds of drought and land degradation that made the Dust Bowl so destructive.",
+    "note_ro": "Summitul de la Rio a deschis spre semnare convenția privind clima și a dus la convenția din 1994 privind deșertificarea, care abordează tipurile de secetă și degradare a terenurilor care au făcut Dust Bowl atât de distrugător."
    },
    {
     "id": "keynes-general-theory",
@@ -4543,8 +4553,8 @@
    {
     "id": "peopling-americas",
     "rel": "related",
-    "note": "Footprints at White Sands suggest people were in North America by about 22,000 years ago; Monte Verde shows people living near the southern tip of South America about 14,500 years ago.",
-    "note_ro": "Urmele de pași de la White Sands sugerează că oamenii erau în America de Nord acum circa 22.000 de ani; Monte Verde arată oameni trăind aproape de extremitatea sudică a Americii de Sud acum circa 14.500 de ani."
+    "note": "Footprints at White Sands suggest people were in North America by about 22,000 years ago; Monte Verde shows people living in the south of Chile about 14,500 years ago.",
+    "note_ro": "Urmele de pași de la White Sands sugerează că oamenii erau în America de Nord acum circa 22.000 de ani; Monte Verde arată oameni trăind în sudul statului Chile acum circa 14.500 de ani."
    },
    {
     "id": "megafauna-americas",
@@ -4996,7 +5006,7 @@
   ],
   "summary": "In 1864 Paraguay's president, Francisco Solano López, goes to war with Brazil after Brazil intervenes in Uruguay. In 1865 Argentina joins Brazil and Uruguay in the Triple Alliance against Paraguay. The war ends with López's death on 1 March 1870 and leaves Paraguay devastated, with Brazil and Argentina annexing Paraguayan territory.",
   "clue": "Gunboats clash on a great river, and a small landlocked republic fights three neighbours at once.",
-  "significance": "Britannica calls it the bloodiest conflict in Latin American history. Paraguay lost a large share of its population and about 55,000 square miles of territory to Argentina and Brazil.",
+  "significance": "Britannica calls it the bloodiest conflict in Latin American history. Paraguay lost a large but disputed share of its population, and almost 40% of the territory it had claimed went to Argentina and Brazil.",
   "connections": [
    {
     "id": "latin-independence",
@@ -5037,7 +5047,7 @@
     "label": "1864–1870",
     "summary": "În 1864, președintele Paraguayului, Francisco Solano López, pornește război împotriva Braziliei după ce Brazilia intervine în Uruguay. În 1865, Argentina se alătură Braziliei și Uruguayului în Tripla Alianță împotriva Paraguayului. Războiul se încheie cu moartea lui López la 1 martie 1870 și lasă Paraguayul devastat, iar Brazilia și Argentina anexează teritorii paraguayene.",
     "clue": "Nave de război se înfruntă pe un fluviu mare, iar o mică republică fără ieșire la mare luptă deodată cu trei vecini.",
-    "significance": "Britannica îl numește cel mai sângeros conflict din istoria Americii Latine. Paraguayul a pierdut o mare parte din populație și circa 55.000 de mile pătrate de teritoriu în favoarea Argentinei și Braziliei.",
+    "significance": "Britannica îl numește cel mai sângeros conflict din istoria Americii Latine. Paraguayul a pierdut o mare parte din populație, în proporții încă disputate, iar aproape 40% din teritoriul pe care îl revendica a revenit Argentinei și Braziliei.",
     "tags": [
      "Războiul din Paraguay",
      "Francisco Solano López",
@@ -5250,7 +5260,7 @@
     "id": "gran-colombia",
     "rel": "related",
     "note": "Gran Colombia, proclaimed in 1819, was the Spanish American counterpart of the new Brazilian state, but it broke apart by 1831 while Brazil stayed united.",
-    "note_ro": "Gran Colombia, proclamată în 1819, a fost corespondentul sud-american spaniol al noului stat brazilian, dar s-a destrămat până în 1831, în timp ce Brazilia a rămas unită."
+    "note_ro": "Marea Columbie, proclamată în 1819, a fost corespondentul sud-american spaniol al noului stat brazilian, dar s-a destrămat până în 1831, în timp ce Brazilia a rămas unită."
    },
    {
     "id": "lei-aurea",
@@ -5540,7 +5550,7 @@
     "label": "c. 534 î.Hr.",
     "summary": "La Marile Dionisii din Atena se instituie concursuri pentru cea mai bună tragedie, iar tradiția spune că Thespis l-a câștigat pe primul. Autorii antici îi atribuie ieșirea din cor ca actor care vorbea în numele unor personaje individuale, folosind măști, transformând cântecul coral în dialog.",
     "clue": "Un cântăreț se desprinde de cor, își pune o mască și îi răspunde conducătorului corului cu vocea unui personaj.",
-    "significance": "Thespis a rămas în memorie drept inventatorul tragediei, iar actorii sunt numiți și astăzi „thespieni” după el. Tragedia ateniană a atins mai târziu apogeul cu Eschil, Sofocle și Euripide.",
+    "significance": "Thespis a rămas în memorie drept inventatorul tragediei, iar în engleză actorii sunt numiți și astăzi „thespians” după el. Tragedia ateniană a atins mai târziu apogeul cu Eschil, Sofocle și Euripide.",
     "tags": [
      "tragedie greacă",
      "Thespis",
@@ -6289,7 +6299,7 @@
   ],
   "summary": "A huge volcanic eruption tears apart the Aegean island of Thera, today called Santorini, around 1600 BCE. It buries the Minoan town of Akrotiri under ash and pumice, and earthquakes and tsunamis damage communities on nearby islands and the coast of Crete. Ash and pumice from the eruption have been found as far away as Egypt and Israel.",
   "clue": "An island volcano blows itself apart, and a seaside town is sealed under metres of ash.",
-  "significance": "It was one of the largest eruptions known, and its ash layer is a key marker for dating the Bronze Age Aegean. Its exact date is still debated: archaeology suggests about 1500 BCE, while ice-core, tree-ring and radiocarbon evidence points to the 1620s BCE. Some scholars have linked it to the legend of Atlantis.",
+  "significance": "It was one of the largest eruptions known, and its ash layer is a key marker for dating the Bronze Age Aegean. Its exact date is still debated: archaeology suggests about 1500 BCE, while radiocarbon dates point earlier, to around 1600 BCE. Some scholars have linked it to the legend of Atlantis.",
   "connections": [
    {
     "id": "pompeii",
@@ -6330,7 +6340,7 @@
     "label": "c. 1600 î.Hr. (dată disputată)",
     "summary": "O erupție vulcanică uriașă sfâșie insula egeeană Thera, numită astăzi Santorini, în jurul anului 1600 î.Hr. Ea îngroapă orașul minoic Akrotiri sub cenușă și piatră ponce, iar cutremurele și tsunamiurile afectează comunitățile de pe insulele vecine și de pe coasta Cretei. Cenușă și piatră ponce din erupție au fost găsite până în Egipt și Israel.",
     "clue": "Un vulcan insular explodează, iar un oraș de pe malul mării rămâne pecetluit sub metri de cenușă.",
-    "significance": "A fost una dintre cele mai mari erupții cunoscute, iar stratul ei de cenușă este un reper important pentru datarea Epocii Bronzului în Marea Egee. Data exactă este încă disputată: arheologia sugerează circa 1500 î.Hr., în timp ce dovezile din carotele de gheață, inelele copacilor și datarea cu radiocarbon indică anii 1620 î.Hr. Unii cercetători au legat-o de legenda Atlantidei.",
+    "significance": "A fost una dintre cele mai mari erupții cunoscute, iar stratul ei de cenușă este un reper important pentru datarea Epocii Bronzului în Marea Egee. Data exactă este încă disputată: arheologia sugerează circa 1500 î.Hr., în timp ce datările cu radiocarbon indică o dată mai timpurie, în jurul anului 1600 î.Hr. Unii cercetători au legat-o de legenda Atlantidei.",
     "tags": [
      "vulcan",
      "Santorini",
@@ -6645,8 +6655,8 @@
    {
     "id": "dias-cape",
     "rel": "related",
-    "note": "Mercator's chart of 1569 was drawn for ocean navigators, a generation after Portuguese pilots had rounded the Cape.",
-    "note_ro": "Harta lui Mercator din 1569 a fost desenată pentru navigatorii oceanici, la o generație după ce piloții portughezi ocoliseră Capul."
+    "note": "Mercator's chart of 1569 was drawn for ocean navigators, about eighty years after Portuguese pilots had rounded the Cape.",
+    "note_ro": "Harta lui Mercator din 1569 a fost desenată pentru navigatorii oceanici, la circa optzeci de ani după ce piloții portughezi ocoliseră Capul."
    }
   ],
   "sources": [
@@ -6765,7 +6775,7 @@
     "title": "Humboldt explorează Americile",
     "short": "Humboldt în Americi",
     "label": "1799–1804",
-    "summary": "Naturalistul german Alexander von Humboldt și botanistul francez Aimé Bonpland pleacă din La Coruña în iunie 1799 și debarcă la Cumaná, în Venezuela, în iulie. Timp de cinci ani străbat mii de mile prin Venezuela, bazinul fluviului Orinoco, Anzi, Peru și Mexic, măsurând poziții, vremea, magnetismul și altitudinea și colectând plante. În 1802, Humboldt urcă până sus pe vulcanul Chimborazo.",
+    "summary": "Naturalistul german Alexander von Humboldt și botanistul francez Aimé Bonpland pleacă din La Coruña în iunie 1799 și debarcă la Cumaná, în Venezuela, în iulie. Timp de cinci ani străbat mii de kilometri prin Venezuela, bazinul fluviului Orinoco, Anzi, Peru și Mexic, măsurând poziții, vremea, magnetismul și altitudinea și colectând plante. În 1802, Humboldt urcă până sus pe vulcanul Chimborazo.",
     "clue": "Doi călători cu barometre și prese pentru plante urcă vulcani și cartografiază râuri pe un întreg continent.",
     "significance": "Măsurătorile și comparațiile lui Humboldt au contribuit la întemeierea geografiei fizice și a biogeografiei, iar izotermele sale au ajutat la constituirea climatologiei comparative.",
     "tags": [
@@ -6850,7 +6860,7 @@
     "title": "Antarctica este zărită",
     "short": "Antarctica zărită",
     "label": "ianuarie 1820",
-    "summary": "În ianuarie 1820, corăbii ajung la marginea ultimului continent necunoscut. La 27 ianuarie, expediția rusă a lui Fabian Gottlieb von Bellingshausen și Mihail Lazarev zărește o masă de gheață, probabil marginea calotei continentale. La 30 ianuarie, ofițerul marinei britanice Edward Bransfield zărește un țărm care făcea probabil parte din Peninsula Antarctică, iar în noiembrie vânătorul american de foci Nathaniel Palmer vede continentul.",
+    "summary": "În ianuarie 1820, corăbii ajung la marginea ultimului continent necunoscut. La 27 ianuarie, expediția rusă a lui Fabian Gottlieb von Bellingshausen și Mihail Lazarev zărește o masă de gheață, posibil marginea calotei continentale. La 30 ianuarie, ofițerul marinei britanice Edward Bransfield zărește un țărm care făcea probabil parte din Peninsula Antarctică, iar în noiembrie vânătorul american de foci Nathaniel Palmer vede continentul.",
     "clue": "Marinari aflați în mările înghețate ale sudului zăresc un țărm înghețat pe care nicio hartă nu-l arătase.",
     "significance": "Cine a văzut primul Antarctica este încă disputat, dar anul 1820 este considerat în general anul în care continentul a fost zărit. Expedițiile ulterioare i-au cartografiat coastele, iar în 1911 Amundsen a ajuns la Polul Sud.",
     "tags": [
@@ -6892,7 +6902,7 @@
    "HMS Challenger"
   ],
   "summary": "From December 1872 to May 1876, the British corvette HMS Challenger sails about 127,600 km around the world's oceans, in a joint effort of the Royal Navy and the Royal Society. Under the scientific direction of Charles Wyville Thomson, the crew takes observations at 362 stations, makes 492 deep soundings and 133 dredgings. They measure ocean temperatures and currents and map the depths and shapes of the great ocean basins.",
-  "clue": "A converted warship lowers weighted lines and dredges into the deepest parts of the sea, voyage after voyage.",
+  "clue": "A converted warship lowers weighted lines and dredges into the deep sea, station after station, all the way around the world.",
   "significance": "The expedition laid the foundations of oceanography. Its scientific results filled 50 volumes published between 1880 and 1895, and many of its measurements are still used today.",
   "connections": [
    {
@@ -6939,7 +6949,7 @@
     "short": "Expediția Challenger",
     "label": "1872–1876",
     "summary": "Din decembrie 1872 până în mai 1876, corveta britanică HMS Challenger navighează circa 127.600 km prin oceanele lumii, într-un efort comun al Marinei Regale și al Societății Regale. Sub conducerea științifică a lui Charles Wyville Thomson, echipajul face observații în 362 de stații, 492 de sondaje de adâncime și 133 de dragaje. Sunt măsurate temperaturile și curenții oceanici și sunt cartografiate adâncimile și formele marilor bazine oceanice.",
-    "clue": "O navă de război transformată coboară sonde cu greutăți și drage în cele mai adânci părți ale mării, călătorie după călătorie.",
+    "clue": "O navă de război transformată coboară sonde cu greutăți și drage în adâncul mării, stație după stație, în jurul lumii.",
     "significance": "Expediția a pus bazele oceanografiei. Rezultatele ei științifice au umplut 50 de volume publicate între 1880 și 1895, iar multe dintre măsurătorile ei sunt folosite și astăzi.",
     "tags": [
      "oceanografie",
@@ -6973,7 +6983,7 @@
    "Tokyo",
    "Yokohama"
   ],
-  "summary": "Near noon on 1 September 1923, an earthquake of magnitude 7.9 strikes the Tokyo–Yokohama area of Japan. More than half of the brick buildings in the region collapse, and fires fanned by strong winds burn hundreds of thousands of houses. A tsunami up to 12 metres high hits Atami on Sagami Bay. More than 140,000 people are estimated to have died.",
+  "summary": "Near noon on 1 September 1923, an earthquake of magnitude 7.9 strikes the Tokyo–Yokohama area of Japan. More than half of the brick buildings in the region collapse, and fires fanned by strong winds burn hundreds of thousands of houses. A tsunami up to 12 metres high hits Atami on Sagami Bay. About 105,000 people are killed or go missing; older estimates put the toll as high as 140,000.",
   "clue": "At lunchtime the ground lurches under two great cities, and fires spread through streets of wooden houses.",
   "significance": "It was one of the deadliest natural disasters in Japan's history. In the chaos that followed, rumours spread and vigilante groups killed ethnic Koreans and others mistaken for them, as well as some political activists; estimates of the Korean victims range from several hundred to several thousand.",
   "connections": [
@@ -7020,7 +7030,7 @@
     "title": "Marele cutremur din Kantō",
     "short": "Cutremurul din Kantō, 1923",
     "label": "1 septembrie 1923",
-    "summary": "Aproape de amiaza zilei de 1 septembrie 1923, un cutremur cu magnitudinea 7,9 lovește zona Tokyo–Yokohama din Japonia. Mai mult de jumătate dintre clădirile din cărămidă din regiune se prăbușesc, iar incendiile ațâțate de vânturi puternice ard sute de mii de case. Un tsunami înalt de până la 12 metri lovește Atami, pe golful Sagami. Se estimează că au murit peste 140.000 de oameni.",
+    "summary": "Aproape de amiaza zilei de 1 septembrie 1923, un cutremur cu magnitudinea 7,9 lovește zona Tokyo–Yokohama din Japonia. Mai mult de jumătate dintre clădirile din cărămidă din regiune se prăbușesc, iar incendiile ațâțate de vânturi puternice ard sute de mii de case. Un tsunami înalt de până la 12 metri lovește Atami, pe golful Sagami. Circa 105.000 de oameni mor sau dispar; estimările mai vechi ajungeau la 140.000.",
     "clue": "La ora prânzului, pământul se zguduie sub două mari orașe, iar focul se răspândește pe străzi cu case de lemn.",
     "significance": "A fost unul dintre cele mai mortale dezastre naturale din istoria Japoniei. În haosul care a urmat s-au răspândit zvonuri, iar grupuri de vigilenți au ucis coreeni și alte persoane confundate cu aceștia, precum și unii activiști politici; estimările privind victimele coreene variază de la câteva sute la câteva mii.",
     "tags": [
@@ -7247,7 +7257,7 @@
     "id": "linear-b",
     "rel": "related",
     "note": "Linear B had written Mycenaean Greek centuries earlier and disappeared around 1200 BCE, long before the alphabet arrived.",
-    "note_ro": "Liniarul B scrisese greaca miceniană cu secole mai devreme și a dispărut în jurul anului 1200 î.Hr., cu mult înainte de apariția alfabetului."
+    "note_ro": "Lineara B notase greaca miceniană cu secole mai devreme și a dispărut în jurul anului 1200 î.Hr., cu mult înainte de apariția alfabetului."
    },
    {
     "id": "armenian-alphabet",
@@ -7423,7 +7433,7 @@
    {
     "id": "hijra",
     "rel": "related",
-    "note": "The revelations of the Quran began after Muhammad's mission, and the Hijra of 622 marks the rise of the community that later standardized the text.",
+    "note": "The revelations of the Quran began with Muhammad's mission, and the Hijra of 622 marks the rise of the community that later standardized the text.",
     "note_ro": "Revelațiile Coranului au început odată cu misiunea lui Mahomed, iar Hegira din 622 marchează apariția comunității care a standardizat ulterior textul."
    },
    {
@@ -7523,8 +7533,8 @@
    {
     "id": "persepolis-darius",
     "rel": "related",
-    "note": "The Shahnameh retells the Iranian royal past, including the Achaemenid age whose ceremonial capital was Persepolis.",
-    "note_ro": "Shahnameh repovestește trecutul regal iranian, inclusiv epoca ahemenidă, a cărei capitală ceremonială a fost Persepolis."
+    "note": "Later Persians linked the ruins of Persepolis with Jamshid, a legendary king of the Shahnameh, and called them the Throne of Jamshid.",
+    "note_ro": "Persanii de mai târziu au legat ruinele de la Persepolis de Jamshid, un rege legendar din Shahnameh, și le-au numit Tronul lui Jamshid."
    }
   ],
   "sources": [
@@ -7537,6 +7547,11 @@
     "publisher": "Wikipedia",
     "title": "Shahnameh",
     "url": "https://en.wikipedia.org/wiki/Shahnameh"
+   },
+   {
+    "title": "Persepolis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Persepolis"
    }
   ],
   "art": "shahnameh-throne",
@@ -9610,7 +9625,7 @@
    "microwave radiation"
   ],
   "summary": "At Bell Labs in Holmdel, New Jersey, Arno Penzias and Robert Wilson find a faint microwave noise that comes evenly from every direction and that they cannot remove from their antenna. A Princeton team led by Robert Dicke explains it as the cooled remnant radiation of the hot early universe.",
-  "clue": "Two radio engineers chase a stubborn hiss in their antenna that comes equally from every direction, and find an echo from the early universe.",
+  "clue": "Two radio astronomers chase a stubborn hiss in their antenna that comes equally from every direction, and find an echo from the early universe.",
   "significance": "The discovery was strong evidence for the Big Bang over rival steady-state models. Later maps of tiny variations in the background became a key tool for measuring the universe's age, composition and geometry.",
   "connections": [
    {
@@ -9651,7 +9666,7 @@
     "short": "Radiația cosmică de fond",
     "label": "1965",
     "summary": "La Bell Labs din Holmdel, New Jersey, Arno Penzias și Robert Wilson găsesc un slab zgomot de microunde care vine uniform din toate direcțiile și pe care nu-l pot elimina din antena lor. O echipă de la Princeton condusă de Robert Dicke îl explică drept radiația rămasă, răcită, a universului timpuriu fierbinte.",
-    "clue": "Doi ingineri radio urmăresc un șuierat încăpățânat din antena lor, care vine la fel din toate direcțiile, și găsesc un ecou din universul timpuriu.",
+    "clue": "Doi radioastronomi urmăresc un șuierat încăpățânat din antena lor, care vine la fel din toate direcțiile, și găsesc un ecou din universul timpuriu.",
     "significance": "Descoperirea a fost o dovadă puternică în favoarea Big Bangului, împotriva modelelor rivale ale stării staționare. Hărțile ulterioare ale variațiilor minuscule ale radiației de fond au devenit un instrument esențial pentru măsurarea vârstei, compoziției și geometriei universului.",
     "tags": [
      "Penzias",
@@ -9687,7 +9702,7 @@
    "Leonidas",
    "Sparta"
   ],
-  "summary": "As Xerxes I led a huge Persian army into Greece, an alliance of Greek city-states under the Spartan king Leonidas held the narrow pass of Thermopylae for three days. Betrayed by a local path, the Greeks were outflanked; Leonidas sent most of the army away and stayed with a small force that was killed.",
+  "summary": "As Xerxes I led a huge Persian army into Greece, an alliance of Greek city-states under the Spartan king Leonidas held the narrow pass of Thermopylae for three days. A local man, Ephialtes, showed the Persians a mountain path and the Greeks were outflanked; Leonidas sent most of the army away and stayed with a small force that was killed.",
   "clue": "A few thousand soldiers block a narrow pass between mountain and sea against an army many times larger.",
   "significance": "The defeat opened the way for the Persians to burn Athens, but the stand became a lasting symbol of resistance against impossible odds. Weeks later the Greek fleet won at Salamis, and the invasion ended at Plataea in 479 BCE.",
   "connections": [
@@ -9728,7 +9743,7 @@
     "title": "Apărătorii greci țin trecătoarea de la Termopile",
     "short": "Termopile",
     "label": "480 î.Hr.",
-    "summary": "În timp ce Xerxes I conducea o uriașă armată persană în Grecia, o alianță de cetăți grecești condusă de regele spartan Leonidas a ținut trei zile trecătoarea îngustă de la Termopile. Trădați printr-o potecă locală, grecii au fost încercuiți; Leonidas a trimis cea mai mare parte a armatei înapoi și a rămas cu o mică trupă care a fost ucisă.",
+    "summary": "În timp ce Xerxes I conducea o uriașă armată persană în Grecia, o alianță de cetăți grecești condusă de regele spartan Leonidas a ținut trei zile trecătoarea îngustă de la Termopile. Un localnic, Efialtes, le-a arătat perșilor o potecă de munte, iar grecii au fost încercuiți; Leonidas a trimis cea mai mare parte a armatei înapoi și a rămas cu o mică trupă care a fost ucisă.",
     "clue": "Câteva mii de soldați blochează o trecătoare îngustă dintre munte și mare în fața unei armate de multe ori mai mari.",
     "significance": "Înfrângerea le-a deschis perșilor drumul spre incendierea Atenei, dar rezistența a devenit un simbol durabil al luptei împotriva unor șanse imposibile. Câteva săptămâni mai târziu, flota greacă a învins la Salamina, iar invazia s-a încheiat la Plateea în 479 î.Hr.",
     "tags": [

@@ -191,7 +191,7 @@
    "paleolakes",
    "Sahara pump"
   ],
-  "summary": "Driven by Earth’s 26,000-year orbital wobble, stronger summer monsoons turn the Sahara from hyper-arid desert into savannahs, rivers and vast lakes during the Eemian interglacial—one of more than 200 humid phases over the last several million years.",
+  "summary": "Driven by the slow wobble of Earth’s axis, stronger summer monsoons turn the Sahara from hyper-arid desert into savannahs, rivers and vast lakes during the Eemian interglacial—one of more than 200 humid phases over the last several million years.",
   "clue": "A shift in Earth's orbit supercharges the African monsoon, replacing dunes with grasslands, hippos and giant lakes.",
   "significance": "Called the “Sahara pump,” these repeating green windows opened migration corridors across North Africa into Arabia and the Levant, then drove populations back toward refuges like the Nile Valley when the desert returned. A later Holocene Green Sahara peaked again around 11,700–5,500 years ago.",
   "connections": [
@@ -232,7 +232,7 @@
     "title": "Coridorul Saharei Verzi",
     "short": "Sahara Verde",
     "label": "acum c. 130–115 ka",
-    "summary": "Împiși de oscilația orbitală a Pământului de 26.000 de ani, musonii de vară transformă Sahara dintr-un deșert hiperarid în savane, râuri și lacuri uriașe în timpul interglaciarului Eemian — una dintre cele peste 200 de faze umede din ultimele milioane de ani.",
+    "summary": "Intensificați de oscilația lentă a axei Pământului, musonii de vară transformă Sahara dintr-un deșert hiperarid în savane, râuri și lacuri uriașe în timpul interglaciarului Eemian — una dintre cele peste 200 de faze umede din ultimele milioane de ani.",
     "clue": "O schimbare în orbita Pământului amplifică musonul african, înlocuind dunele cu pajiști, hipopotami și lacuri uriașe.",
     "significance": "Numite „pompa sahariană”, aceste ferestre verzi repetate au deschis coridoare de migrație din Africa de Nord spre Arabia și Levant, iar revenirea deșertului a împins populațiile spre refugii precum Valea Nilului. O nouă Sahară Verde a avut loc în Holocen, acum c. 11.700–5.500 de ani.",
     "tags": [
@@ -420,8 +420,8 @@
    "Indonesia"
   ],
   "summary": "In the limestone cave of Leang Karampuang on Sulawesi, artists paint a wild pig interacting with three small human-like figures in red pigment. Laser-ablation uranium-series dating published in 2024 places the scene at least 51,200 years ago.",
-  "clue": "Painted in red pigment on a cave ceiling in Indonesia, three small human-like figures surround a wild pig—more than 15,000 years older than Chauvet.",
-  "significance": "As the oldest known figurative and narrative painting in the world, Leang Karampuang overturns the old belief that cave art began in Ice Age Europe. Abstract visual storytelling accompanied early Homo sapiens along the southern route through Southeast Asia.",
+  "clue": "Painted in red pigment on a cave ceiling in Indonesia, three small human-like figures surround a wild pig—many thousands of years older than Chauvet.",
+  "significance": "As the oldest known figurative and narrative painting in the world, Leang Karampuang overturns the old belief that cave art began in Ice Age Europe. Hand stencils in Southeast Sulawesi, reported in 2026, are older still: at least 67,800 years.",
   "connections": [
    {
     "id": "out-of-africa",
@@ -452,6 +452,11 @@
     "title": "Indonesian Cave Painting Is Oldest-Known Visual Storytelling",
     "publisher": "Smithsonian Magazine",
     "url": "https://www.smithsonianmag.com/smart-news/indonesian-cave-painting-is-oldest-known-visual-storytelling-180984660/"
+   },
+   {
+    "title": "Rock art from at least 67,800 years ago in Sulawesi",
+    "publisher": "Nature Asia",
+    "url": "https://www.natureasia.com/en/info/press-releases/detail/9213"
    }
   ],
   "art": "sulawesi-pig",
@@ -461,8 +466,8 @@
     "short": "Picturi din Sulawesi",
     "label": "acum c. 51 ka",
     "summary": "În peștera de calcar Leang Karampuang din Sulawesi, artiști pictează cu pigment roșu un porc sălbatic alături de trei figurine asemănătoare oamenilor. Datarea prin ablație laser din seria uraniului, publicată în 2024, arată că scena are cel puțin 51.200 de ani.",
-    "clue": "Pictate cu pigment roșu pe tavanul unei peșteri din Indonezia, trei siluete umane înconjoară un porc sălbatic — cu peste 15.000 de ani mai vechi decât Chauvet.",
-    "significance": "Fiind cea mai veche pictură figurativă și narativă cunoscută din lume, Leang Karampuang răstoarnă ideea veche că arta rupestră a început în Europa glaciară. Povestirea vizuală abstractă i-a însoțit pe primii Homo sapiens de-a lungul rutei sudice prin Asia de Sud-Est.",
+    "clue": "Pictate cu pigment roșu pe tavanul unei peșteri din Indonezia, trei siluete umane înconjoară un porc sălbatic — cu multe mii de ani mai vechi decât Chauvet.",
+    "significance": "Fiind cea mai veche pictură figurativă și narativă cunoscută din lume, Leang Karampuang răstoarnă ideea veche că arta rupestră a început în Europa glaciară. Contururile de mâini din sud-estul insulei Sulawesi, anunțate în 2026, sunt și mai vechi: cel puțin 67.800 de ani.",
     "tags": [
      "Leang Karampuang",
      "pictură rupestră",
