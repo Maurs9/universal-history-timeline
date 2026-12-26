@@ -116,11 +116,6 @@ Object.assign(PG, {
     + G('a-pulse', C(38, 11, 4.5, 'l') + C(38, 11, 2.2, 'w'))
     + [12, 16, 20, 24, 28, 32, 36].map((x, i) => C(x, 40.2, 1.2, i % 2 ? 'w' : 'l')).join(''),
 
-  // Ballot box with checked vote (Taiwan democratization, 1987)
-  'taiwan-ballot': () => R(8, 22, 32, 21, 2.5)
-    + R(13, 25, 22, 3.6, 1.8, 'k')
-    + G('a-bob', T('rotate(-10 24 14)', R(17, 5, 14, 19, 1.5, 'l')
-      + L('M20.5 14.5L23.2 17.2L28 11', 2.4, 'k')))
-    + R(2, 42.5, 44, 2, 1, 's')
-    + G('a-tw', P(star(40, 10, 4, 4, 1.4), 's'))
+  // Taiwan 1987: the lock of martial law opened over the island
+  'taiwan-ballot': () => P('M27 2C34 3 34 12 31 20L24 34 21 45C14 39 9 30 12 20C14 11 19 4 27 2Z') + G('a-rock', L('M30.6 29V21.4A5.6 5.6 0 0 1 41.6 19', 3.4, 'k') + R(25.6, 27, 20, 16, 3, 'w') + R(27, 28.4, 18, 14.6, 2.4, 'k') + C(36, 34, 2.2, 'w') + R(35, 35, 2, 4.4, .6, 'w')),
 });
