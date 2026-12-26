@@ -1,0 +1,171 @@
+[
+ {
+  "id": "exoplanet-51-pegasi",
+  "title": "The first planet around another Sun-like star",
+  "short": "First exoplanets",
+  "icon": "🪐",
+  "date": {
+   "year": 1995
+  },
+  "label": "6 October 1995",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "FR",
+   "CH",
+   "global"
+  ],
+  "scope": "cosmic",
+  "topics": [
+   "astronomy",
+   "discovery",
+   "space"
+  ],
+  "tags": [
+   "exoplanet",
+   "51 Pegasi b",
+   "Mayor and Queloz"
+  ],
+  "summary": "The Swiss astronomers Michel Mayor and Didier Queloz, observing from Haute-Provence in France, announce a planet circling the star 51 Pegasi. They have not seen it: they measured how its pull makes the star wobble. It has at least half the mass of Jupiter, yet its year lasts only four days.",
+  "clue": "A star wobbles every four days, and something no one can see must be pulling it.",
+  "significance": "Planets had been found in 1992 around a pulsar, a dead star, but this one circled a star like our own. A giant so close to its star also upset ideas about how planets form. More than 6,000 exoplanets are now confirmed, many of them found by the Kepler telescope, and Mayor and Queloz received half of the 2019 Nobel Prize in Physics.",
+  "connections": [
+   {
+    "id": "copernicus",
+    "rel": "related",
+    "note": "Copernicus made the Earth one planet among others; now the solar system became one planetary system among many.",
+    "note_ro": "Copernic a făcut din Pământ o planetă printre altele; acum și sistemul solar a devenit unul dintre multe sisteme planetare."
+   },
+   {
+    "id": "kepler-laws",
+    "rel": "related",
+    "note": "Kepler's laws let astronomers work out a planet's distance from the length of its orbit, even when it cannot be seen.",
+    "note_ro": "Legile lui Kepler le permit astronomilor să afle distanța unei planete din durata orbitei, chiar dacă nu o pot vedea."
+   },
+   {
+    "id": "jwst",
+    "rel": "led_to",
+    "note": "The James Webb telescope studies the atmospheres of planets around other stars.",
+    "note_ro": "Telescopul James Webb studiază atmosferele planetelor din jurul altor stele."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "51 Pegasi b",
+    "url": "https://en.wikipedia.org/wiki/51_Pegasi_b"
+   },
+   {
+    "publisher": "Wikipedia",
+    "title": "Exoplanet",
+    "url": "https://en.wikipedia.org/wiki/Exoplanet"
+   },
+   {
+    "publisher": "The Nobel Prize",
+    "title": "Press release: The Nobel Prize in Physics 2019",
+    "url": "https://nobelprize.org/prizes/physics/2019/press-release/"
+   }
+  ],
+  "art": "exoplanet-wobble",
+  "i18n": {
+   "ro": {
+    "title": "Prima planetă din jurul altei stele asemănătoare Soarelui",
+    "short": "Primele exoplanete",
+    "label": "6 octombrie 1995",
+    "summary": "Astronomii elvețieni Michel Mayor și Didier Queloz, care observă din Haute-Provence, în Franța, anunță o planetă în jurul stelei 51 Pegasi. Nu au văzut-o: au măsurat cum atracția ei face steaua să se clatine. Are cel puțin jumătate din masa lui Jupiter, dar anul ei durează doar patru zile.",
+    "clue": "O stea se clatină la fiecare patru zile, iar ceva ce nimeni nu poate vedea trebuie să o tragă.",
+    "significance": "În 1992 fuseseră găsite planete în jurul unui pulsar, o stea moartă, dar aceasta se rotea în jurul unei stele ca a noastră. Un gigant atât de aproape de steaua lui a răsturnat și ideile despre formarea planetelor. Astăzi sunt confirmate peste 6.000 de exoplanete, multe găsite de telescopul Kepler, iar Mayor și Queloz au primit jumătate din Premiul Nobel pentru Fizică din 2019.",
+    "tags": [
+     "exoplanetă",
+     "51 Pegasi b",
+     "Mayor și Queloz"
+    ]
+   }
+  }
+ },
+ {
+  "id": "casgevy",
+  "title": "The first CRISPR gene-editing therapy is approved",
+  "short": "CRISPR therapy",
+  "icon": "🩸",
+  "date": {
+   "year": 2023
+  },
+  "label": "15 November 2023 (announced 16 November)",
+  "domains": [
+   "science"
+  ],
+  "places": [
+   "GB",
+   "US",
+   "global"
+  ],
+  "scope": "global",
+  "topics": [
+   "medicine",
+   "biology"
+  ],
+  "tags": [
+   "Casgevy",
+   "sickle cell disease",
+   "thalassaemia"
+  ],
+  "summary": "Britain's medicines regulator approves Casgevy, a treatment for sickle cell disease and a severe form of thalassaemia; the United States follows in December. Doctors take a patient's own blood stem cells, edit one gene with CRISPR and return them. The cells then make fetal haemoglobin, a healthy form that the body normally stops producing after birth.",
+  "clue": "Patients are healed with their own blood cells, after one line of their genetic text has been rewritten.",
+  "significance": "It was the first medicine based on CRISPR to be approved anywhere, eleven years after the method was published. In the main trial, 29 of 31 sickle cell patients went at least a year without a severe pain crisis. It needs strong chemotherapy and costs about 2.2 million dollars in the United States, so it remains out of reach for most patients, many of whom live in Africa.",
+  "connections": [
+   {
+    "id": "crispr",
+    "rel": "caused_by",
+    "note": "The therapy uses the gene-editing tool described in 2012.",
+    "note_ro": "Terapia folosește instrumentul de editare genetică descris în 2012."
+   },
+   {
+    "id": "human-genome",
+    "rel": "related",
+    "note": "Reading the human genome helped researchers find which genes control haemoglobin.",
+    "note_ro": "Citirea genomului uman i-a ajutat pe cercetători să găsească genele care controlează hemoglobina."
+   },
+   {
+    "id": "mendel",
+    "rel": "related",
+    "note": "Sickle cell disease is inherited in the way Mendel described: a child needs a copy of the changed gene from each parent.",
+    "note_ro": "Anemia falciformă se moștenește așa cum a descris Mendel: copilul primește câte o copie a genei modificate de la fiecare părinte."
+   }
+  ],
+  "sources": [
+   {
+    "publisher": "Wikipedia",
+    "title": "Exagamglogene autotemcel",
+    "url": "https://en.wikipedia.org/wiki/Exagamglogene_autotemcel"
+   },
+   {
+    "publisher": "UK Government (MHRA)",
+    "title": "MHRA authorises world-first gene therapy",
+    "url": "https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia"
+   },
+   {
+    "publisher": "U.S. Food and Drug Administration",
+    "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+   }
+  ],
+  "art": "edited-blood",
+  "i18n": {
+   "ro": {
+    "title": "Este aprobată prima terapie de editare genetică CRISPR",
+    "short": "Terapia CRISPR",
+    "label": "15 noiembrie 2023 (anunțată pe 16 noiembrie)",
+    "summary": "Autoritatea britanică a medicamentului aprobă Casgevy, un tratament pentru anemia falciformă și o formă severă de talasemie; Statele Unite îl aprobă în decembrie. Medicii iau celulele stem din sângele pacientului, editează o genă cu CRISPR și i le dau înapoi. Celulele produc apoi hemoglobină fetală, o formă sănătoasă pe care corpul încetează de obicei să o producă după naștere.",
+    "clue": "Pacienții sunt tratați cu propriile celule de sânge, după ce un rând din textul lor genetic a fost rescris.",
+    "significance": "A fost primul medicament bazat pe CRISPR aprobat undeva în lume, la unsprezece ani după publicarea metodei. În studiul principal, 29 din 31 de pacienți cu anemie falciformă nu au avut nicio criză severă de durere timp de cel puțin un an. Cere chimioterapie puternică și costă circa 2,2 milioane de dolari în Statele Unite, așa că rămâne inaccesibil pentru cei mai mulți pacienți, dintre care mulți trăiesc în Africa.",
+    "tags": [
+     "Casgevy",
+     "anemie falciformă",
+     "talasemie"
+    ]
+   }
+  }
+ }
+]
