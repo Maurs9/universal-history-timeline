@@ -25,8 +25,8 @@ Object.assign(PG, {
   /* ---------- Asia ---------- */
   // Persepolis: the Apadana terrace, its tall columns and the stairway with tribute reliefs
   'persepolis-terrace': () => R(4, 36, 40, 5, .6, 's') + P('M4 41H20V38H24V36', 'l') + [8, 16, 24, 32, 40].map(x => R(x - 1.3, 14, 2.6, 22, .3) + P('M' + (x - 3) + ' 14V11H' + (x - 1) + 'V9H' + (x + 1) + 'V11H' + (x + 3) + 'V14Z', 's')).join('') + R(5, 32, 38, 1.6, .4, 'l') + [10, 14, 17.5].map((x, i) => R(x, 38 + i * 0, 2.2, 3, .4, 'w')).join('') + G('a-tw', C(24, 6, 1.4, 'k')) + R(4, 42.6, 40, 1.6, .8, 'l'),
-  // Mauryan Empire: the Lion Capital of Sarnath, four lions back to back on the abacus with the wheel
-  'maurya-lion': () => R(21, 36, 6, 6, .6, 's') + R(9, 30, 30, 6, 1) + C(24, 33, 2.3, 'w') + L(spokes(24, 33, .6, 2.1, 8), .8, 's') + P('M11 30V22C8 21 7 17 9 14C11 11 16 11 18 14L20 17V30Z') + P('M37 30V22C40 21 41 17 39 14C37 11 32 11 30 14L28 17V30Z') + P('M18 30V20C15 17 16 10 20 8C24 6 28 8 29 12C31 16 30 19 30 20V30Z', 's') + C(12.5, 15.5, .9, 'w') + C(35.5, 15.5, .9, 'w') + C(21, 12, .9, 'w') + C(25.5, 12, .9, 'w') + L('M21.5 15.5Q23.2 17 25 15.5', 1, 'w') + G('a-pulse', O(23.2, 12.5, 9, 1.2, 'l')) + R(4, 42.4, 40, 1.8, .9, 'l'),
+  // the Lion Capital of Ashoka's dynasty: lions back to back above the wheel
+  'maurya-lion': () => P(star(10, 17.6, 12, 10, 8)) + P(star(38, 17.6, 12, 10, 8)) + R(7, 20, 34, 13) + C(7.6, 18, 4.8, 'l') + C(40.4, 18, 4.8, 'l') + C(6, 16.8, 1.3, 'k') + C(42, 16.8, 1.3, 'k') + R(15, 20, 18, 13, 0, 's') + P(star(24, 15.6, 12, 13, 10.4), 's') + C(24, 16.6, 7.6, 'l') + C(21, 14.6, 1.5, 'k') + C(27, 14.6, 1.5, 'k') + P('M21.8 18H26.2L24 20.6Z', 'k') + R(4, 32.4, 40, 9.4, 1.4) + C(24, 37, 3.8, 'w') + L(spokes(24, 37, 0, 3, 8), 1, 's') + R(12, 41.6, 24, 3.4, 1, 's'),
   // Qin Great Wall: the wall winding over ridges, with watchtowers and crenellations
   'qin-long-wall': () => P('M2 42L12 24 20 34 30 16 38 28 46 20V42Z', 'l') + L('M2 34L12 18 20 28 30 10 38 22 46 14', 4.2) + [6, 12, 20, 30, 38, 44].map((x, i) => R(x - 1.2, [27, 13, 23, 5, 17, 9][i], 2.4, 2.6, .3, 's')).join('') + R(27, 4, 6, 9, .6, 's') + R(28.5, 7, 1.2, 2, .2, 'w') + R(30.5, 7, 1.2, 2, .2, 'w') + G('a-rise', C(30, 2.5, 1.2, 'k')) + R(2, 42.4, 44, 1.8, .9, 'k'),
   // Tang dynasty: a dragon among clouds over the palace gate of Chang'an
@@ -77,8 +77,8 @@ Object.assign(PG, {
   'longhouse-peace': () => P('M4 40V26C4 18 12 16 18 16H30V40Z') + P('M4 26C4 18 12 16 18 16', 's') + L('M8 22V40M14 18V40M20 16.5V40M26 16V40', 1, 'l') + R(15, 30, 6, 10, 2.4, 'w') + L('M38 34V18', 2, 'k') + C(38, 14, 6, 's') + C(35, 11, 3.6, 's') + C(41, 12, 3.4, 's') + L('M38 34L33 40M38 34L43 40M38 34V41', 1.2, 'l') + G('a-tw', P(star(38, 4, 4, 2.4, .9), '')) + R(4, 42.4, 40, 1.8, .9, 'l'),
   // Jamestown 1607: the triangular palisade fort with bastions, beside the James River
   'jamestown-fort': () => P('M6 38L24 8 42 38Z', 'l') + L('M6 38L24 8 42 38Z', 1.6, 's') + [10, 15, 20, 28, 33, 38].map((x, i) => { const y = x < 24 ? 38 - (x - 6) * 30 / 18 : 8 + (x - 24) * 30 / 18; return P('M' + (x - 1.2) + ' ' + (y + 1) + 'V' + (y - 3) + 'L' + x + ' ' + (y - 4.6) + 'L' + (x + 1.2) + ' ' + (y - 3) + 'V' + (y + 1) + 'Z'); }).join('') + [6, 24, 42].map((x, i) => C(x, i === 1 ? 8 : 38, 3.2)).join('') + R(19, 28, 10, 7, .4, 's') + P('M18 28L24 23 30 28Z', 'k') + G('a-wave', wave(42, 1.4, 'l', 1.6)),
-  // Pueblo Revolt 1680: the knotted cord that carried the day of the rising, before the stepped adobe pueblo
-  'pueblo-knot-cord': () => R(4, 28, 18, 13, .4, 'l') + R(7, 20, 14, 8, .4, 'l') + R(10, 13, 9, 7, .4, 'l') + R(11, 34, 4, 7, .4, 'w') + L('M22 30L24 24M20 24L23 22', 1, 'k') + L('M24 8C28 18 24 26 32 30C40 34 34 42 44 38', 2.2) + [0, 1, 2, 3].map(i => C([25.6, 29.5, 35.5, 39.5][i], [17, 28.6, 32.6, 39][i], 2, 's') + C([25.6, 29.5, 35.5, 39][i], [17, 28.6, 32.6, 39][i], .8, 'w')).join('') + G('a-bob', C(43, 36, 1.6, 'k')) + R(4, 42.6, 40, 1.6, .8, 'k'),
+  // the Pueblo Revolt: knots in a cord count the days, beside the adobe houses
+  'pueblo-knot-cord': () => P('M0 43V27H6V17H12V8H23V17H28V43Z') + R(4, 32, 6, 11, .4, 'w') + R(15, 32, 6, 5, .4, 'w') + R(15, 21, 5, 5, .4, 'w') + L('M1 27H27M7 17H22', 2, 's') + G('a-sway', L('M39 2C36 9 42 14 39 21S36 32 39 45', 3, 'k') + E(39, 9, 4.8, 3.4, 's') + E(39.4, 19, 4.8, 3.4, 's') + E(38, 29, 4.8, 3.4, 's') + E(38.6, 39, 4.8, 3.4, 's')) + R(0, 42.6, 30, 2, 1, 's'),
   // Treaty of Paris 1763: a map of North America split along the Mississippi, with a wax seal
   'paris-1763-map': () => P('M6 10L18 7 26 11 36 8 42 12V36L34 40 22 37 12 40 6 35Z', 'l') + L('M18 7L20 18 17 28 19 39', 1.6, 's') + L('M26 12C24 20 28 26 25 36', 1.8, 'k') + P('M28 16L36 14 38 22 33 26 29 22Z', '') + P('M8 14L16 12 17 20 10 22Z', 's') + G('a-bob', C(35, 34, 5) + P(star(35, 34, 5, 3, 1.3), 'w')) + R(4, 42.6, 40, 1.6, .8, 'l'),
   // US Constitution 1787: the parchment with its opening words suggested by lines, signatures and a quill
@@ -91,22 +91,22 @@ Object.assign(PG, {
   'sierra-star': () => P('M2 42L14 22 22 32 32 16 46 42Z') + P('M32 16L28.5 22 31 21 33 24 35.5 20Z', 'w') + P('M14 22L11.6 26 14 25.4 15.4 27.4 17 24.6Z', 'w') + G('a-tw', P(star(24, 10, 5, 6, 2.5), 's')) + fig(38, 30, 11, { c: 'k', r: 'up' }) + R(2, 42.4, 44, 1.8, .9, 'l'),
 
   /* ---------- Oceania ---------- */
-  // Lake Mungo: the crescent-shaped lunette dune and a burial sprinkled with red ochre
-  'mungo-cremation': () => P('M2 40C6 22 16 12 28 12C38 12 45 22 46 40Z', 'l') + P('M8 40C12 28 20 20 30 20C38 20 42 28 43 40Z', '') + E(26, 35, 8, 3.4, 's') + P('M20 35C20 32 23 31 26 32C29 31 32 32 32 35Z', 'k') + C(19.5, 33.5, 2, 'k') + G('a-drop', C(23, 28, .9, 's') + C(27, 27, .8, 's') + C(30, 29, .9, 's')) + R(2, 42.4, 44, 1.8, .9, 'k'),
+  // Lake Mungo: a person laid in the ground and sprinkled with red ochre
+  'mungo-cremation': () => P('M0 44V25C10 16 38 16 48 25V44Z') + R(4, 26, 40, 14.6, 3, 'k') + C(11, 33.6, 3.8, 'l') + L('M18.4 34H27.4L33 30.4 39 35.6', 4.4, 'l') + G('a-drop', C(16, 5, 2.2, 's') + C(24, 3, 2.2, 's') + C(32, 6, 2.2, 's') + C(20, 11, 2.2) + C(28, 12, 2.2)),
   // Polynesian settlement of Hawaiʻi: a double-hulled voyaging canoe with crab-claw sail
   'hawaii-voyagers': () => G('a-sway', P('M22 30C22 18 26 8 36 3C32 12 32 22 34 30Z', 'l') + L('M22 30L36 3', 1.2, 'k')) + P('M4 32H44L41 36H7Z') + P('M8 37H40L38 40H10Z', 's') + L('M14 32V37M24 32V37M34 32V37', 1.4, 'k') + fig(18, 20, 12, { c: 'k' }) + G('a-wave', wave(43, 1.4, 'l', 1.6)),
   // Nan Madol: walls of stacked basalt columns, laid log-cabin style, rising from the reef
   'nan-madol-basalt': () => G('a-wave', wave(40, 1.4, 'l', 1.6)) + [0, 1, 2, 3, 4].map(i => { const y = 34 - i * 5.2; return i % 2 ? [8, 19, 30].map(x => R(x, y, 10, 4.6, 1.2, i % 4 === 1 ? 's' : '')).join('') : [6, 17, 28, 39].map(x => R(x, y, 4.4, 4.6, 1, i % 4 === 2 ? 's' : '')).join(''); }).join('') + R(20, 6, 8, 4.6, 1.2, 'l') + R(4, 38.4, 40, 1.6, .8, 'k'),
-  // First Fleet 1788: square-rigged ships anchored in Sydney Cove, sandstone headlands
-  'first-fleet-cove': () => P('M0 36L6 18 12 26V40H0Z', 'l') + P('M48 36L42 16 36 26V40H48Z', 'l') + P('M14 32H34L31 37H17Z') + L('M24 32V8', 1.4, 'k') + R(18, 11, 12, 6, .4) + R(19, 19, 10, 6, .4, 's') + P('M24 8H29L27.5 9.6 29 11H24Z', 'k') + P('M8 35H16L14.5 38H9.5Z', 's') + L('M12 35V28', 1, 'k') + G('a-wave', wave(41, 1.4, 'l', 1.6)),
-  // Australian Federation 1901: the seven-pointed Commonwealth Star above the six federating colonies
-  'federation-commonwealth': () => G('a-tw', P(star(24, 15, 7, 12, 5.2), '')) + P(star(24, 15, 7, 5, 2.2), 'w') + [6, 13, 20, 27, 34, 41].map((x, i) => R(x - 2.6, 34, 5.2, 7, .8, i % 2 ? 's' : 'l')).join('') + R(4, 42.4, 40, 1.8, .9, 'k'),
+  // the First Fleet: ships under sail together
+  'first-fleet-cove': () => L('M24 34V3M7 38V17M41 38V17', 2, 'k') + P('M24 3H32L29.6 5.4 32 8H24Z', 'k') + P('M15.4 10H32.6L34 19H14Z') + P('M13.4 21H34.6L36 31H12Z') + P('M2.6 19H11.4L12 31H2Z', 's') + P('M36.6 19H45.4L46 31H36Z', 's') + P('M10 33H38L33.6 42H14.4Z', 'k') + P('M0 34H10L13 41H2.6Z', 's') + P('M48 34H38L35 41H45.4Z', 's') + G('a-wave', wave(44.6, 1.8, 'l', 2.4)),
+  // Australian federation: six colonies gathered in the seven-pointed Commonwealth Star
+  'federation-commonwealth': () => G('a-pulse', P(star(24, 25, 7, 23, 12.4))) + [0, 1, 2, 3, 4, 5].map(i => C(24 + 7.6 * Math.cos((i * 60 - 90) * Math.PI / 180), 25 + 7.6 * Math.sin((i * 60 - 90) * Math.PI / 180), 2.5, 'w')).join('') + C(24, 25, 3, 's'),
   // Gallipoli 1915: an ANZAC slouch hat with its turned-up brim, before the steep ridges of the peninsula
   'gallipoli-anzac': () => P('M0 42L10 20 18 30 30 14 48 42Z', 'l') + P('M30 14L27 19 30 18 32 21 34 18Z', 'w') + E(24, 34, 18, 5) + P('M13 33C13 20 35 20 35 33Z', 's') + R(13, 29, 22, 3, .6, 'k') + L('M35 31C40 30 42 26 41 24', 1.6) + R(2, 42.4, 44, 1.8, .9, 's'),
-  // Antarctic Treaty 1959: the ice continent ringed by a treaty seal, peaceful and scientific
-  'antarctic-treaty-seal': () => O(24, 23, 20, 2) + P('M10 24C10 16 16 12 22 14C26 10 34 13 36 18C40 22 38 30 32 31C28 34 20 33 18 30C12 30 10 28 10 24Z', 'l') + P('M16 22L20 17 24 21 28 16 33 22Z', 'w') + G('a-spin', [0, 60, 120, 180, 240, 300].map(a => T('rotate(' + a + ' 24 23)', C(24, 5, 1.3, 's'))).join('')) + R(18, 37, 12, 6, 1) + L('M21 40H27', 1.2, 'w') + R(4, 45, 40, 1.4, .7, 'l'),
-  // 1967 referendum: a ballot paper with a ticked box dropping into the ballot box
-  'referendum-yes-vote': () => G('a-drop', R(15, 4, 18, 18, 1, 'l') + R(18, 9, 6, 6, .6, 'w') + L('M19 12L21 14.5 24.5 9.5', 1.6, 'k') + L('M26 11H31M26 15H30', 1.2, 's')) + R(8, 24, 32, 17, 2) + R(17, 22, 14, 2.6, .6, 'k') + R(12, 30, 24, 6, 1, 'l') + L('M15 33H33', 1.2, 's') + R(4, 42.4, 40, 1.8, .9, 's'),
+  // the Antarctic Treaty: a penguin between two olive branches
+  'antarctic-treaty-seal': () => P('M8 45L13 38H35L40 45Z', 'l') + G('a-rock', P('M24 3C31 3 32 10 32 15C36 20 38 27 36 33L33 30C33 36 30 41 24 41S15 36 15 30L12 33C10 27 12 20 16 15C16 10 17 3 24 3Z', 'k') + P('M24 17C30 18 31 38 24 38S18 18 24 17Z', 'w') + C(21, 9.6, 1.5, 'w') + C(27, 9.6, 1.5, 'w') + P('M21.6 12H26.4L24 16Z')) + E(19.6, 41.4, 4, 2) + E(28.4, 41.4, 4, 2) + [[5, 32, -14], [3.4, 23, 6], [6, 14, 28]].map(([x, y, r]) => E(x, y, 2.6, 5, '', r) + E(48 - x, y, 2.6, 5, '', -r)).join(''),
+  // the 1967 referendum: the answer written on the ballot paper
+  'referendum-yes-vote': () => R(1, 5, 46, 38, 3) + L('M6 12L10.4 20 14.8 12M10.4 20V28', 3.4, 'w') + L('M28.4 12H20.6V28H28.4M20.6 20H27', 3.4, 'w') + L('M42 13.6C40 11 34 11.4 34 15.6C34 20.6 42 19.4 42 24.2C42 28.6 35.6 29 33.6 26', 3.4, 'w') + R(6, 33, 36, 6, 1, 'l') + G('a-pulse', L('M20 35L23.4 38.6 30 30.6', 3.4, 'k')),
   // Ozone hole 1985: the protective ozone layer around the globe, thinned to a gap over Antarctica
   'ozone-hole-antarctica': () => C(24, 25, 13) + E(24, 25, 6, 13, 'l') + L('M11 25H37M24 12V38', 1, 's') + P('M19 31L22 28 27 29 29 33 25 35 20 34Z', 'w') + L('M5 30A20 20 0 1 1 43 30', 3, 'l') + G('a-pulse', L('M14 12A20 20 0 0 1 34 12', 3, 's')) + R(4, 42.4, 40, 1.8, .9, 'l'),
   // Mabo 1992: Murray Island (Mer) in the Torres Strait, with its garden plots and a title document
@@ -157,8 +157,8 @@ Object.assign(PG, {
   'stravinsky-dancer': () => C(24, 9, 4) + P('M18 6Q24 2 30 6L29 8H19Z', 's') + P('M19 14H29L33 34H15Z') + L('M19 30H29M20 26H28', 1.2, 'l') + L('M20 16L12 10M28 16L36 11', 2.4) + L('M21 34L18 42M27 34L30 42', 2.6) + L('M18 42L14.5 41M30 42L33.5 41', 2.2, 's') + G('a-bob', L('M6 18Q8 14 10 18M38 20Q40 16 42 20', 1.4, 'l')) + R(4, 43.4, 40, 1.6, .8, 'l'),
 
   /* ---------- Geography & disasters ---------- */
-  // Thera eruption: the exploded volcanic island, a crescent rim around the flooded caldera
-  'thera-caldera': () => G('a-rise', C(22, 6, 3.4, 'l') + C(27, 4, 4, 'l') + C(31, 8, 2.6, 'l')) + P('M8 28C8 14 40 14 40 28C40 40 8 40 8 28Z') + E(25, 28, 9, 7, 'w') + P('M36 22L42 18 40 26Z', 's') + E(25, 29, 6, 4, 'l') + G('a-wave', wave(43, 1.4, 'l', 1.6)),
+  // Thera from above: the ring of land left around the flooded crater
+  'thera-caldera': () => C(24, 24, 23, 'l') + L('M14 11.6C25 3 40 11 40 24S25 45 14 36.4', 9) + L('M7.6 20V28', 5.4, 's') + G('a-pulse', P(star(24, 24, 8, 8, 4.4), 'k')) + C(24, 24, 2.4, 'l') + L('M20 10C28 8 35 15 35.4 23', 2, 's'),
   // Dias 1488: a caravel rounding the Cape of Good Hope at the tip of Africa
   'dias-cape': () => P('M8 3H26C28 3 28.5 6 27 8C29 9 31 9 33 8C33.5 10 32 11.5 31 13C32 16 31 19 30 22C30 27 28 33 25 38C23.5 41 21 41.5 20 39C19 35 18 31 17 27C15 25 13 24 12 21C10 20 8 19 8 16C6 14 7 10 7 7C7 5 7 3 8 3Z') + G('a-rock', P('M31 33H45L42.5 37.5H33.5Z', 'k') + L('M38 33V21', 1.2, 'k') + P('M38 22Q44 26 38 31Z', 's') + P('M38 23Q33 26.5 38 30Z', 'l')) + G('a-pulse', O(23, 38, 3.2, 1.2, 's')) + G('a-wave', wave(42, 1.4, 'l', 1.6)),
   // Balboa 1513: the explorer on a peak of the isthmus, looking out over the South Sea
@@ -169,10 +169,10 @@ Object.assign(PG, {
   'mercator-grid': () => R(5, 6, 38, 34, 1.4, 'l') + [13, 20, 27, 34].map(x => L('M' + x + ' 6V40', .9, 's')).join('') + [13, 20, 27, 34].map(y => L('M5 ' + y + 'H43', .9, 's')).join('') + P('M8 12L14 10 16 16 12 20 8 17Z') + P('M18 14L24 12 25 18 21 24 18 20Z', 's') + P('M28 12L38 11 39 17 33 20 29 17Z') + P('M20 26L25 25 26 34 22 36Z', 's') + P('M30 24L38 25 36 32 31 31Z') + '<path class="ln k a-draw" pathLength="100" d="M7 37L41 9" stroke-width="1.6"/>' + R(4, 42.4, 40, 1.8, .9, 'k'),
   // Humboldt: Chimborazo and the Andes, with the bands of vegetation he charted by altitude
   'humboldt-andes': () => P('M2 42L18 8 26 22 32 14 46 42Z') + P('M18 8L14 16 17 15 19 18 22 14Z', 'w') + L('M8 32H20M6 36H24M12 27H18', 1.4, 'l') + L('M28 24V42', 1.4, 's') + [26, 31, 36].map(y => L('M28 ' + y + 'H34', 1.4, 'w')).join('') + G('a-bob', fig(38, 28, 13, { c: 'k', r: 'fwd' })) + R(2, 42.4, 44, 1.8, .9, 'l'),
-  // Antarctica sighted 1820: the ice-covered continent with flat-topped icebergs and a sailing ship
-  'antarctica-ice': () => P('M2 36L6 26H18L22 30H34L38 24H46V40H2Z') + P('M6 26H18L17 29H7Z', 'w') + P('M38 24H46V27H37Z', 'w') + P('M28 34H36L35 38H29Z', 'l') + L('M14 30V18', 1.2, 'k') + P('M14 19L20 27H14Z', 's') + P('M9 30H19L17.5 33H10.5Z') + G('a-wave', wave(42, 1.4, 'l', 1.6)),
-  // Challenger expedition: the corvette sounding the deep ocean with a weighted line
-  'challenger-sounding': () => P('M6 22H34L31 28H9Z') + L('M14 22V10M26 22V8', 1.2, 'k') + P('M14 11H20V16H14Z', 'l') + P('M26 9H32V14H26Z', 's') + R(18, 17, 4, 5, .4) + G('a-wave', wave(26, 1.4, 'l', 1.6)) + L('M34 24C38 26 38 32 37 36', 1.2, 'k') + G('a-drop', P('M35 36H39L37 42Z', 's')) + L('M4 34H14M6 39H16', 1, 'l') + R(4, 44.4, 40, 1.4, .7, 'l'),
+  // Antarctica sighted in 1820: a flat wall of ice above a small ship
+  'antarctica-ice': () => P('M1 14L9 6H41L35 14Z', 'l') + P('M1 14H35V39H1Z') + P('M35 14L41 6 47 13V39H35Z', 's') + L('M9 18V27M17 20V33M25 17V25', 2, 'l') + P('M17 35H44L40 42.4H21Z', 'k') + L('M26 35V21M35 35V23', 1.8, 'k') + P('M20.6 23H31V32.4H20.6Z', 'w') + P('M32.6 25H40.6V32.4H32.6Z', 'w') + G('a-wave', wave(44.6, 1.8, 'l', 2.4)),
+  // HMS Challenger: a weighted line let down to the deep sea floor
+  'challenger-sounding': () => R(0, 18, 48, 28, 0, 'l') + P('M5 13H37L32.6 21.4H9.6Z') + L('M14 13V2M26 13V2', 2, 'k') + R(9.6, 3, 8.8, 7.4, .6, 's') + R(21.6, 3, 8.8, 7.4, .6, 's') + L('M36 14L40 12V34', 2, 'k') + G('a-bob', P('M37.4 32H42.6L44 39H36Z', 'k')) + P('M0 38C7 32 13 41 21 39S38 45 48 38V46H0Z', 's') + G('a-bob d2', E(17, 29, 4.4, 2.4) + P('M20 29L25 26V32Z')),
   // Great Kantō earthquake 1923: Tokyo burning, flames and fire whirlwinds over the city
   'kanto-fire': () => R(6, 30, 8, 11, .4, 'l') + R(34, 28, 8, 13, .4, 'l') + P('M18 41V32H30V41Z', 's') + G('a-flick', P('M10 30C6 24 12 20 10 14C16 18 17 22 15 25C18 23 18 20 18 18C22 24 18 30 14 30Z') + P('M38 28C34 22 40 18 38 10C44 15 45 20 42 23C45 22 45 18 45 17C48 23 44 28 41 28Z')) + G('a-flick d2', P('M24 32C19 26 24 22 23 16C28 20 30 24 27 27C30 26 31 23 31 22C34 28 30 32 27 32Z', 's')) + R(2, 42.4, 44, 1.8, .9, 'k'),
   // 1931 China floods: the Yangtze bursting its banks, houses half under water, a rescue boat
@@ -181,14 +181,14 @@ Object.assign(PG, {
   /* ---------- Languages & literature ---------- */
   // Egyptian hieroglyphs: small bone and ivory tags from Tomb U-j at Abydos, pierced and marked with signs
   'abydos-tags': () => [[8, 8, -8], [26, 6, 6], [16, 24, 3]].map(([x, y, r], i) => T('rotate(' + r + ' ' + (x + 7) + ' ' + (y + 8) + ')', R(x, y, 14, 16, 2, i === 1 ? 's' : '') + C(x + 7, y + 2.6, 1.2, 'w') + L('M' + (x + 4) + ' ' + (y + 7) + 'H' + (x + 10) + 'M' + (x + 7) + ' ' + (y + 7) + 'V' + (y + 12) + 'M' + (x + 4) + ' ' + (y + 12) + 'H' + (x + 10), 1.2, 'w'))).join('') + G('a-bob', R(33, 26, 10, 13, 1.6, 'l') + C(38, 28.4, 1, 's') + L('M36 32L38 35 40 32M38 31V36', 1.2, 'k')) + R(4, 42.6, 40, 1.6, .8, 'l'),
-  // Greek alphabet: the letter alpha, first of the letters, with the vowels the Greeks added
-  'alpha-vowels': () => L('M30 14C22 10 13 16 13 25C13 34 22 38 30 33', 4) + L('M29 13C27 22 28 30 34 36', 4) + ['E', 'I', 'O'].map((_, i) => 0).join('') + R(36, 6, 2.2, 8, .4, 's') + L('M36 6H41M36 10H40M36 14H41', 1.8, 's') + L('M8 6V13', 2, 'l') + C(42, 26, 3.4, 'l') + O(42, 26, 3.4, 1.6, 's') + G('a-tw', C(42, 38, 1.4, 'k')) + R(4, 42.6, 40, 1.6, .8, 'l'),
+  // Greek alphabet: alpha, with the vowels epsilon and omicron
+  'alpha-vowels': () => L('M4 42L16.5 6 29 42M9 30H24', 6) + L('M45 6H36V21H45M36 13.5H43', 3.6, 's') + G('a-pulse', O(40, 35, 6, 3.6, 's')),
   // Jerome's Vulgate: the scholar-saint at his desk translating scripture into Latin
   'vulgate-codex': () => R(5, 34, 38, 3, .6, 's') + R(8, 37, 3, 5, .4, 's') + R(37, 37, 3, 5, .4, 's') + P('M7 33C12 30 18 30 23.5 32.5V22C18 19.5 12 19.5 7 22Z', 'l') + P('M41 33C36 30 30 30 24.5 32.5V22C30 19.5 36 19.5 41 22Z', 'l') + L('M10 25H20M10 28H20M28 25H38M28 28H38', 1, 's') + fig(24, 4, 17, { r: 'fwd' }) + O(24, 7.2, 6.2, 1.3, 's') + G('a-sway', L('M28 16L33 11', 1.4, 'k')) + R(4, 42.6, 40, 1.6, .8, 'l'),
-  // Uthmanic codex: an early Quran manuscript page with angular Kufic lines and a decorated sura marker
-  'uthmanic-codex': () => R(7, 5, 34, 37, 2) + R(10, 8, 28, 31, 1, 'l') + R(13, 11, 22, 5, .6, 's') + C(24, 13.5, 1.4, 'w') + [20, 24.5, 29, 33.5].map((y, i) => L('M14 ' + y + 'H34', 1.8, i % 2 ? 'k' : 's') + R(14, y - 2.6, 1.4, 2.4, .2, i % 2 ? 'k' : 's')).join('') + G('a-tw', P(star(38, 37, 8, 2.4, 1), 's')) + R(4, 43.4, 40, 1.6, .8, 'k'),
-  // Shahnameh: the Persian king on his throne, the Book of Kings
-  'shahnameh-throne': () => R(12, 22, 24, 16, 1) + R(14, 10, 20, 14, 2, 's') + P('M13 10L17 4 21 8 24 2 27 8 31 4 35 10Z') + C(24, 15, 3.4, 'l') + P('M18 22C18 18 30 18 30 22Z', 'l') + R(9, 24, 3, 12, .6, 's') + R(36, 24, 3, 12, .6, 's') + R(10, 38, 28, 3, .6, 'k') + L('M17 28H31M17 32H31', 1.2, 'l') + G('a-tw', P(star(41, 14, 4, 2.6, 1), 'l')) + R(4, 42.4, 40, 1.8, .9, 'l'),
+  // the Quran of Uthman, open on its folding stand
+  'uthmanic-codex': () => L('M9 44L33 21M39 44L15 21', 4.6, 's') + P('M24 27C18 19.6 9 18 1 20V6C9 4 18 5.6 24 12.6C30 5.6 39 4 47 6V20C39 18 30 19.6 24 27Z') + L('M24 13V26', 1.8, 'k') + L('M5.6 10.6Q13 9.6 19 14M5.6 15.4Q13 14.4 19 18.8M42.4 10.6Q35 9.6 29 14M42.4 15.4Q35 14.4 29 18.8', 2, 'w') + R(4, 43, 40, 2, 1, 'l'),
+  // Shahnameh: the Persian crown above the Book of Kings
+  'shahnameh-throne': () => G('a-bob', C(24, 4.4, 3.6, 's') + P('M10 23V9L17 14.4 24 7 31 14.4 38 9V23Z') + R(10, 19.4, 28, 4, .8, 's') + C(24, 14.8, 2.2, 'w')) + P('M23 45C17 40.6 8 40.6 1 42.6V28.6C8 26.6 17 27 23 31Z') + P('M25 45C31 40.6 40 40.6 47 42.6V28.6C40 26.6 31 27 25 31Z', 's') + L('M6 32.6Q12 31.4 18 33.6M6 37Q12 35.8 18 38M42 32.6Q36 31.4 30 33.6M42 37Q36 35.8 30 38', 1.8, 'w'),
   // Toledo translators: an Arabic manuscript and a Latin one side by side, knowledge passing between them
   'toledo-translation': () => R(4, 12, 17, 26, 1.4) + R(27, 12, 17, 26, 1.4, 's') + [17, 22, 27, 32].map(y => L('M7 ' + y + 'Q10 ' + (y - 2) + ' 13 ' + y + 'T18 ' + y, 1.3, 'w')).join('') + [17, 22, 27, 32].map(y => L('M30 ' + y + 'H38', 1.3, 'w')).join('') + G('a-bob', L('M21 25H27M25 23L27 25 25 27', 1.6, 'k')) + P('M19 12V8A5 5 0 0 1 29 8V12H26V8.5A2 2 0 0 0 22 8.5V12Z', 'l') + R(4, 42.4, 40, 1.8, .9, 'l'),
   // Canterbury Tales: pilgrims riding to the cathedral, its twin towers ahead
@@ -197,8 +197,8 @@ Object.assign(PG, {
   'red-chamber-lantern': () => L('M24 2V8', 1.4, 'k') + E(24, 22, 13, 12) + E(24, 22, 8, 12, 's') + L('M24 10V34', 1, 'l') + R(18, 8, 12, 3, .6, 'k') + R(18, 33, 12, 3, .6, 'k') + L('M24 36V40', 1.2, 'k') + G('a-sway', L('M21 40V45M24 40V46M27 40V45', 1.2, 's')) + R(4, 8, 4, 30, .4, 'l') + R(40, 8, 4, 30, .4, 'l'),
   // Braille 1824: the six-dot braille cell, raised dots read by a fingertip
   'braille-cell': () => R(6, 6, 22, 34, 3, 'l') + [[12, 13], [22, 13], [12, 23], [22, 23], [12, 33], [22, 33]].map(([x, y], i) => C(x, y, 3, [0, 2, 3, 5].includes(i) ? '' : 'w') + ([0, 2, 3, 5].includes(i) ? '' : O(x, y, 3, 1, 's'))).join('') + P('M32 44V30C32 24 42 24 42 30V44Z', 's') + L('M34 32Q37 30 40 32M34 36Q37 34 40 36', 1, 'w') + G('a-bob', C(37, 22, 1.4, 'k')),
-  // Unicode 1.0: glyphs from different scripts gathered into one coded grid
-  'unicode-glyphs': () => [[6, 6], [26, 6], [6, 26], [26, 26]].map(([x, y], i) => R(x, y, 16, 16, 2, i % 3 === 0 ? 'l' : 'w') + (i % 3 === 0 ? '' : O(x + 8, y + 8, 7.4, 1, 'l'))).join('') + L('M10 18L14 10 18 18M11.5 15H16.5', 1.8) + L('M30 10V18M30 10H37M30 14H35M34 18Q37 18 37 14', 1.6, 's') + L('M9 30H17M13 30V38M10 34Q13 37 16 34', 1.6, 's') + L('M30 38V30H38V38M34 30V38', 1.6) + G('a-tw', C(24, 24, 1.6, 'k')),
+  // Unicode: letters of four scripts around one plus sign
+  'unicode-glyphs': () => R(1, 1, 22, 22, 3) + R(25, 1, 22, 22, 3, 's') + R(1, 25, 22, 22, 3, 's') + R(25, 25, 22, 22, 3) + L('M6 18L11 6 16 18M8 14H14', 2.6, 'w') + L('M42 18V6H36.6A3.6 3.6 0 0 0 36.6 13H42M37 13L32.6 18', 2.6, 'w') + L('M5.6 33H18.4V40H5.6ZM12 29.4V44', 2.6, 'w') + L('M32 42H34.6C30 37 31.6 30 37 30S44 37 39.4 42H42', 2.6, 'w') + C(24, 24, 5.6, 'k') + G('a-pulse', L('M24 21.4V26.6M21.4 24H26.6', 1.8, 'w')),
 
   /* ---------- Philosophy & religion ---------- */
   // Mahavira: the Jain teacher seated in meditation, the open palm of ahimsa (non-violence) raised
@@ -225,8 +225,8 @@ Object.assign(PG, {
   /* ---------- Science ---------- */
   // Antikythera mechanism: corroded bronze gears with triangular teeth, meshing inside the fragment
   'antikythera-gears': () => P('M6 8L30 4 42 12 40 36 28 43 8 38 4 20Z', 'l') + G('a-spin', L(spokes(19, 24, 7, 11.5, 10), 3) + C(19, 24, 8) + C(19, 24, 3, 'w') + L(spokes(19, 24, 3, 7, 4), 1.6, 'w')) + G('a-spin', L(spokes(34, 31, 4, 6.8, 8), 2.4, 's') + C(34, 31, 5, 's') + C(34, 31, 1.6, 'w')) + L(spokes(34, 13, 2.5, 4.4, 6), 1.8, 'k') + C(34, 13, 3, 'k') + R(4, 44.4, 40, 1.4, .7, 'k'),
-  // Zhang Heng's seismoscope: the bronze urn ringed by eight dragons, each holding a ball above a toad
-  'dragon-seismoscope': () => E(24, 16, 11, 4, 's') + P('M13 16C11 26 14 34 18 36H30C34 34 37 26 35 16Z') + [10, 38].map(x => P('M' + x + ' 20C' + (x + (x < 24 ? -4 : 4)) + ' 20 ' + (x + (x < 24 ? -5 : 5)) + ' 26 ' + (x + (x < 24 ? -2 : 2)) + ' 28L' + x + ' 26Z', 's')).join('') + [16, 32].map(x => C(x, 24, 2.2, 'l')).join('') + G('a-drop', C(10, 31, 1.8)) + [10, 38].map(x => P('M' + (x - 3) + ' 40C' + (x - 3) + ' 35 ' + (x + 3) + ' 35 ' + (x + 3) + ' 40Z', 'k') + P('M' + (x - 2) + ' 36L' + x + ' 33  ' + (x + 2) + ' 36Z', 'k')).join('') + R(4, 42.4, 40, 1.8, .9, 'l'),
+  // Zhang Heng's seismoscope: a bronze urn with dragon heads; one ball has dropped towards the toad below
+  'dragon-seismoscope': () => P('M15 13C11 22 12 33 18 41H30C36 33 37 22 33 13Z') + P('M15 11.5C16 5 32 5 33 11.5Z', 's') + C(24, 4, 2.4, 's') + L('M14 25H34', 2.4, 'l') + L('M15 17C10 13 5 15 5 21M33 17C38 13 43 15 43 21', 4.4, 's') + C(5, 24.6, 2.6, 'k') + G('a-drop', C(43, 31, 2.6, 'k')) + P('M0 44C0 37 11 37 11 44Z', 's') + P('M37 44C37 37 48 37 48 44Z', 's') + R(14, 41, 20, 3.4, 1, 's'),
   // Harvey's circulation: the heart pumping blood through a closed loop of arteries and veins
   'harvey-heart': () => P('M24 36C14 28 10 22 12 16C14 11 21 11 24 16C27 11 34 11 36 16C38 22 34 28 24 36Z') + L('M20 14V8H12M28 14V7H36', 2, 's') + G('a-orbit', O(24, 25, 19, 1.6, 'l') + P('M41 21L43 26 45 21Z', 's') + P('M7 29L5 24 3 29Z', 's')) + G('a-pulse', C(24, 23, 2.4, 'w')) + R(4, 45, 40, 1.4, .7, 'l'),
   // Voltaic pile: alternating discs of zinc and copper separated by brine-soaked cloth, with wires
@@ -237,16 +237,16 @@ Object.assign(PG, {
   'carbolic-spray': () => R(8, 24, 12, 16, 2) + R(11, 18, 6, 6, 1, 's') + L('M14 18V12H18', 1.6, 'k') + L('M20 27L32 22', 2.4, 's') + G('a-rise', [0, 1, 2, 3, 4, 5].map(i => C(34 + (i % 3) * 4, 18 + Math.floor(i / 3) * 5 + (i % 2) * 2, 1.2, 'l')).join('')) + R(24, 34, 20, 3, .6) + L('M27 37V42M41 37V42', 2, 'k') + G('a-pulse', P('M12 28H16V30H18V34H16V36H12V34H10V30H12Z', 'w')) + R(4, 42.6, 40, 1.6, .8, 'l'),
   // Röntgen's X-rays: the famous radiograph of a hand, bones and a ring showing through
   'xray-hand': () => R(5, 4, 38, 40, 3, 'k') + P('M16 40V26L11 20A2 2 0 0 1 14 17.4L18 22V10A2 2 0 0 1 22 10V21 7A2 2 0 0 1 26 7V21 9A2 2 0 0 1 30 9V22 13A2 2 0 0 1 34 13V30C34 36 32 40 30 41Z', 'l') + L('M20 12V26M24 9V26M28 11V26M32 15V27M13 19L18 25', 1.2, 's') + O(20, 29, 2.2, 1.2, 'w') + G('a-pulse', C(38, 9, 1.6, 'w')),
-  // Special relativity: the light clock, a pulse of light bouncing between two mirrors in a moving frame
-  'light-clock': () => R(12, 8, 24, 3, .6) + R(12, 36, 24, 3, .6) + L('M6 39H42', 1.4, 's') + '<path class="ln s a-draw" pathLength="100" d="M14 36L24 11 34 36" stroke-width="1.8"/>' + G('a-pulse', C(24, 11, 2.4) + C(14, 36, 1.6, 'l') + C(34, 36, 1.6, 'l')) + L('M38 22H45M42 19L45 22 42 25', 1.6, 'k') + R(4, 42.4, 40, 1.8, .9, 'l'),
+  // Special relativity: a moving clock, squeezed along its path and running slow
+  'light-clock': () => L('M3 14H12M1 24H9M3 34H12', 3, 's') + E(30, 24, 14.5, 20) + E(30, 24, 10.5, 15.6, 'w') + L('M30 11V13M30 35V37M22.4 24H23.4M36.6 24H37.6', 2.4, 's') + G('a-sway', L('M30 24V15', 3, 'k')) + L('M30 24L35 28', 3, 'k') + C(30, 24, 2.4, 'k'),
   // Shannon's information theory: a stream of binary digits passing through a channel
   'shannon-bits': () => R(4, 14, 40, 20, 3, 'l') + [8, 16, 25, 33].map((x, i) => i % 3 === 1 ? R(x, 18, 3, 12, 1.2, i === 1 ? 's' : '') : O(x + 2.5, 24, 4, 2.2, i === 3 ? 's' : '')).join('') + G('a-bob', L('M4 10H44M4 38H44', 1.2, 's')) + R(4, 42.4, 40, 1.8, .9, 'k'),
   // Cosmic microwave background: the giant horn antenna at Holmdel that picked up the afterglow
   'cmb-horn': () => P('M3 8L8 6 30 20 30 28 8 42 3 40Z') + P('M3 8L8 6 8.8 8.4 4 10.4Z', 's') + R(30, 20, 8, 8, .8, 's') + L('M20 32L17 42M26 30L31 42', 2, 'k') + G('a-wave', L('M40 14Q43 18 40 22M43 10Q48 18 43 26', 1.4, 'l')) + G('a-tw', C(14, 3, 1.1, 's') + C(24, 5, 1, 's')) + R(4, 43.4, 40, 1.6, .8, 'l'),
 
   /* ---------- Wars ---------- */
-  // Thermopylae: the narrow pass between the mountains and the sea, held by a wall of hoplite shields and spears
-  'thermopylae-pass': () => P('M0 42L4 8 16 22 18 42Z') + P('M48 30L44 42H30Z', 'l') + G('a-wave', L('M30 38Q34 36 38 38T46 38', 1.4, 'l')) + [20, 26].map(x => C(x, 32, 4.4, 's') + C(x, 32, 1.4, 'w')).join('') + C(23, 30, 4.6) + L('M18 10L22 40M24 8L27 40M30 11L33 40', 1.2, 'k') + R(0, 42.4, 48, 1.8, .9, 'l'),
+  // Thermopylae: a wall of Spartan shields between the cliff and the sea
+  'thermopylae-pass': () => L('M20 27L25 2M31 27L36 2M41 27L46 2', 2.4, 'k') + P('M0 44V3L8 7 11 17 17 27 14 44Z', 's') + [40, 30, 20].map(x => C(x, 32, 8.6, 'w') + C(x, 32, 7.6)).join('') + L('M17 35L20 28.4 23 35M27.6 35L30.6 28.4 33.6 35M38 35L41 28.4 44 35', 2.2, 'w') + G('a-wave', wave(44, 1.8, 'l', 2.6)),
   // Zama 202 BCE: Hannibal's war elephant with tower, facing the Roman line
   'zama-elephants': () => G('a-walk', P('M8 32C6 22 12 16 20 16H30C36 16 39 20 39 25C42 27 43 32 40 35L38 32C37 30 36 32 36 34L34 34C34 30 31 30 30 33H18C16 30 13 30 12 34L10 34Z') + E(14, 24, 6, 7, 's') + L('M38 28C43 30 43 37 39 40', 2.2) + P('M36 31L42 34 37 35Z', 'w') + L('M14 34V41M20 34V41M28 34V41M34 34V41', 3) + R(20, 9, 10, 7, .6, 's') + fig(25, 3, 7, { c: 'k', r: 'up' }) + C(33, 22, 1, 'w')) + R(4, 42.4, 40, 1.8, .9, 'l'),
   // Manzikert 1071: a Seljuk horse archer's banner, the crescent on a pole with a yak tail
@@ -257,8 +257,8 @@ Object.assign(PG, {
   'vienna-hussars': () => P('M0 42L12 30H48V42Z', 'l') + G('a-walk', E(24, 32, 11, 5) + P('M33 30L38 22 41 24 36 32Z') + L('M16 36L14 42M21 37V42M28 37V42M33 36L35 42', 2.2) + L('M14 32L8 28', 1.6) + fig(23, 14, 14, { r: 'fwd' }) + P('M20 26C12 22 10 12 14 4C15 12 17 18 22 22Z', 's') + L('M26 20L44 12', 1.4, 'k') + P('M40 12L44 10 43 14Z', 's')) + R(2, 42.4, 44, 1.8, .9, 'k'),
   // Taiping Rebellion: the Taiping banner with its bold characters, raised over the Yangtze
   'taiping-banner': () => L('M8 3V44', 2.2, 'k') + G('a-flag', P('M8 6L42 8 40 30 8 28Z') + L('M18 13V24M14 17H22M16 21H20', 1.8, 'w') + L('M28 12L32 16M33 12L29 17M26 20H36M28 20V26M34 20V26M26 26H36', 1.6, 'w')) + fig(16, 30, 12, { c: 's', r: 'up' }) + R(4, 44.4, 40, 1.4, .7, 'l'),
-  // Treaty of Versailles 1919: the treaty document with seals and fountain pen on the table in the Hall of Mirrors
-  'versailles-treaty': () => R(4, 6, 6, 30, 3, 'l') + R(38, 6, 6, 30, 3, 'l') + R(12, 8, 24, 28, 1, 'l') + L('M16 14H32M16 19H32M16 24H28', 1.4, 's') + L('M16 30Q20 27 24 30', 1.2, 'k') + C(31, 31, 3.4) + G('a-sway', T('rotate(35 36 22)', R(34.4, 8, 3.2, 22, 1.4, 'k') + P('M34.4 30H37.6L36 35Z', 's'))) + R(4, 38, 40, 3, .6, 's') + R(4, 42.6, 40, 1.6, .8, 'l'),
+  // Treaty of Versailles: the signed paper before the arches of the Hall of Mirrors
+  'versailles-treaty': () => R(0, 2, 48, 36, 1) + [3, 18, 33].map(x => P(`M${x} 38V14A6 6 0 0 1 ${x + 12} 14V38Z`, 'l') + L(`M${x + 6} 9V38`, 1.2, 'w')).join('') + R(0, 36, 48, 5, 1, 's') + R(4, 40, 5, 5, .4, 's') + R(39, 40, 5, 5, .4, 's') + R(14, 19, 20, 24, 1, 'k') + R(15.6, 20.6, 16.8, 20.8, .6, 'w') + L('M19 25.6H29M19 30.4H29', 2, 'k') + G('a-pulse', C(27.6, 36.6, 3)),
   // Pearl Harbor: a torpedo bomber diving over the battleships in the harbour, smoke rising
   'pearl-harbor-raid': () => P('M3 33H34L31 39H7Z', 'k') + R(10, 28, 4, 5, .4, 's') + R(20, 27, 4, 6, .4, 's') + L('M16 28V22M26 27V22', 1, 'k') + G('a-rise', C(12, 22, 2.6, 'l') + C(22, 19, 3, 'l')) + T('rotate(30 36 13)', P('M24 13L33 11.5 35 5 37.5 11.5 46 13 46 15 37.5 15.5 37 19.5 40 20.5V22H32V20.5L35 19.5 34.5 15.5 24 15Z', 's')) + G('a-wave', wave(42, 1.4, 'l', 1.6)),
   // Stalingrad: the ruined grain elevator and shattered apartment blocks on the Volga
