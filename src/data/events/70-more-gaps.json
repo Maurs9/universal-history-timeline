@@ -12,10 +12,10 @@
   "topics": ["culture", "evolution"],
   "tags": ["cave art", "Palaeolithic", "Dordogne"],
   "summary": "In a cave above the Vézère valley, painters cover walls and ceilings with more than 600 figures: horses, bulls, deer and a famous scene of a wounded bison facing a bird-headed man. The animals are drawn with shading, overlapping and a sense of movement.",
-  "clue": "A cave sealed for millennia holds a hall of bulls and horses painted in ochre, charcoal and manganese.",
+  "clue": "A cave sealed for millennia holds a hall of bulls and horses painted in ochre and manganese.",
   "significance": "Discovered in 1940, Lascaux became one of the best-known ensembles of Upper Palaeolithic art. UNESCO lists it with the decorated caves of the Vézère. The cave was closed to the public in 1963 to protect the paintings.",
   "connections": [
-   { "id": "chauvet", "rel": "related", "note": "Chauvet is older; Lascaux belongs to a later Magdalenian flowering of cave art in the same region of France.", "note_ro": "Chauvet este mai veche; Lascaux ține de o înflorire magdaleniană mai târzie a artei rupestre din aceeași regiune a Franței." },
+   { "id": "chauvet", "rel": "related", "note": "Chauvet is older; Lascaux belongs to a much later flowering of cave art, in the Dordogne rather than the Ardèche.", "note_ro": "Chauvet este mai veche; Lascaux ține de o înflorire mult mai târzie a artei rupestre, în Dordogne, nu în Ardèche." },
    { "id": "lion-man", "rel": "related", "note": "Both show Ice Age artists in Europe working with animals as the main subject of their images.", "note_ro": "Ambele arată artiști din epoca glaciară din Europa care lucrează cu animalele ca subiect principal al imaginilor." },
    { "id": "sulawesi-cave-art", "rel": "related", "note": "Narrative animal scenes appear in Sulawesi tens of thousands of years before Lascaux.", "note_ro": "Scene narative cu animale apar în Sulawesi cu zeci de mii de ani înainte de Lascaux." }
   ],
@@ -29,7 +29,7 @@
    "short": "Lascaux",
    "label": "c. 19.000–15.000 î.Hr.",
    "summary": "Într-o peșteră de deasupra văii Vézère, pictorii acoperă pereții și tavanele cu peste 600 de figuri: cai, tauri, cerbi și o scenă celebră cu un bizon rănit în fața unui om cu cap de pasăre. Animalele sunt desenate cu umbre, suprapuneri și un simț al mișcării.",
-   "clue": "O peșteră pecetluită milenii întregi păstrează o sală cu tauri și cai pictați în ocru, cărbune și mangan.",
+   "clue": "O peșteră pecetluită milenii întregi păstrează o sală cu tauri și cai pictați în ocru și mangan.",
    "significance": "Descoperită în 1940, Lascaux a devenit unul dintre cele mai cunoscute ansambluri de artă din paleoliticul superior. UNESCO o înscrie alături de peșterile decorate din valea Vézère. Peștera a fost închisă publicului în 1963 pentru a proteja picturile.",
    "tags": ["artă rupestră", "paleolitic", "Dordogne"]
   } }
@@ -81,7 +81,7 @@
   "scope": "regional",
   "topics": ["states"],
   "tags": ["Hannibal", "Second Punic War", "Carthage"],
-  "summary": "Near the village of Cannae in south-eastern Italy, Hannibal's smaller Carthaginian army surrounds and destroys a much larger Roman force. Ancient writers give Roman losses of about 55,000 to 70,000.",
+  "summary": "Near the village of Cannae in south-eastern Italy, Hannibal's smaller Carthaginian army surrounds and destroys a much larger Roman force. Ancient writers put the Roman dead at between about 48,000 and 70,000.",
   "clue": "A Carthaginian general lets his centre fall back until a Roman army is closed inside a ring.",
   "significance": "Military historians still study Cannae as a classic double envelopment. Rome did not surrender; it returned to a strategy of avoiding pitched battle and eventually defeated Hannibal.",
   "connections": [
@@ -98,7 +98,7 @@
    "title": "Hannibal nimicește o armată romană la Cannae",
    "short": "Cannae",
    "label": "august 216 î.Hr.",
-   "summary": "Lângă satul Cannae din sud-estul Italiei, armata cartagineză mai mică a lui Hannibal încercuiește și distruge o oaste romană mult mai numeroasă. Autorii antici dau pierderi romane de circa 55.000–70.000.",
+   "summary": "Lângă satul Cannae din sud-estul Italiei, armata cartagineză mai mică a lui Hannibal încercuiește și distruge o oaste romană mult mai numeroasă. Autorii antici dau între circa 48.000 și 70.000 de romani uciși.",
    "clue": "Un general cartaginez își lasă centrul să se retragă până când o armată romană este închisă într-un inel.",
    "significance": "Istoricii militari studiază și azi Cannae ca exemplu clasic de dublă învăluire. Roma nu s-a predat; a revenit la o strategie de evitare a bătăliilor deschise și l-a învins în cele din urmă pe Hannibal.",
    "tags": ["Hannibal", "al doilea război punic", "Cartagina"]
@@ -445,7 +445,7 @@
   "connections": [
    { "id": "reformation", "rel": "caused_by", "note": "The demand for an English Bible grew from the Reformation argument that scripture should be widely readable.", "note_ro": "Cererea pentru o Biblie engleză a crescut din argumentul Reformei că Scriptura trebuie să poată fi citită pe scară largă." },
    { "id": "gutenberg", "rel": "caused_by", "note": "Print made a large authorised Bible cheap enough to place in churches across the kingdom.", "note_ro": "Tiparul a făcut o Biblie mare, autorizată, destul de ieftină încât să fie așezată în bisericile din tot regatul." },
-   { "id": "shakespeare", "rel": "related", "note": "The First Folio and the King James Bible appeared within a dozen years and both shaped modern English.", "note_ro": "Primul Folio și Biblia regelui Iacob au apărut la mai puțin de doisprezece ani distanță și au modelat amândouă engleza modernă." },
+   { "id": "shakespeare", "rel": "related", "note": "The First Folio and the King James Bible appeared within a dozen years and both shaped modern English.", "note_ro": "Primul Folio și Biblia regelui Iacob au apărut la doisprezece ani distanță și au modelat amândouă engleza modernă." },
    { "id": "jesus-crucifixion", "rel": "related", "note": "The New Testament of this Bible retells the life and death of Jesus in English.", "note_ro": "Noul Testament al acestei Biblii repovestește în engleză viața și moartea lui Iisus." }
   ],
   "sources": [
@@ -834,7 +834,7 @@
   "topics": ["exploration"],
   "tags": ["Antarctica", "Amundsen", "Scott"],
   "summary": "Roald Amundsen and four companions reach the South Pole after leaving the Bay of Whales with dog sledges. They return safely. Robert Falcon Scott's party arrives a month later and dies on the way back.",
-  "clue": "A Norwegian team plants a flag at the bottom of the world and walks home.",
+  "clue": "A Norwegian team plants a flag at the bottom of the world and makes it home safely.",
   "significance": "It completed the race to the last unreached pole on Earth and showed the value of careful polar planning, dogs and depots.",
   "connections": [
    { "id": "racovita-belgica", "rel": "related", "note": "Amundsen had wintered in Antarctic ice as mate on the Belgica, the expedition Racoviță joined.", "note_ro": "Amundsen iernase în gheața antarctică, ca secund pe Belgica, expediția la care a participat Racoviță." },
@@ -851,7 +851,7 @@
    "short": "Polul Sud",
    "label": "14 decembrie 1911",
    "summary": "Roald Amundsen și patru însoțitori ajung la Polul Sud după ce au plecat din Golful Balenelor cu sănii trase de câini. Se întorc teferi. Grupul lui Robert Falcon Scott sosește o lună mai târziu și moare pe drumul de întoarcere.",
-   "clue": "O echipă norvegiană înfige un steag la capătul de jos al lumii și se întoarce pe jos.",
+   "clue": "O echipă norvegiană înfige un steag la capătul de jos al lumii și se întoarce cu bine.",
    "significance": "A încheiat cursa spre ultimul pol neatins de pe Pământ și a arătat valoarea planificării polare atente, a câinilor și a depozitelor de hrană.",
    "tags": ["Antarctica", "Amundsen", "Scott"]
   } }
@@ -995,7 +995,7 @@
    "title": "Gandhi conduce Marșul Sării",
    "short": "Marșul Sării",
    "label": "12 martie – 6 aprilie 1930",
-   "summary": "Mohandas Gandhi merge pe jos circa 240 de mile de la ashramul Sabarmati la Dandi, pe coasta Gujaratului. La 6 aprilie ridică sare de pe țărm, încălcând monopolul britanic al sării. Gestul deschide o campanie mai largă de nesupunere civică.",
+   "summary": "Mohandas Gandhi merge pe jos circa 385 km de la ashramul Sabarmati la Dandi, pe coasta Gujaratului. La 6 aprilie ridică sare de pe țărm, încălcând monopolul britanic al sării. Gestul deschide o campanie mai largă de nesupunere civică.",
    "clue": "Un bărbat slab, într-un șal alb, merge până la mare și ridică un pumn de sare, sfidând taxa.",
    "significance": "Marșul a făcut faimoasă în lume rezistența nonviolentă și a devenit un reper al mișcării pentru independența Indiei. Circa 60.000 de oameni au fost închiși în acel an.",
    "tags": ["Gandhi", "satyagraha", "Dandi"]
@@ -1094,7 +1094,7 @@
    { "id": "ww2", "rel": "caused_by", "note": "Korea, annexed by Japan, was split by US and Soviet occupation after Japan's defeat.", "note_ro": "Coreea, anexată de Japonia, a fost împărțită prin ocupația americană și sovietică după înfrângerea Japoniei." },
    { "id": "prc-1949", "rel": "related", "note": "The new People's Republic of China entered the war in late 1950 and fought UN forces to a standstill.", "note_ro": "Noua Republică Populară Chineză a intrat în război la sfârșitul lui 1950 și a oprit forțele ONU." },
    { "id": "united-nations", "rel": "related", "note": "The Security Council authorised a UN force because the Soviet delegate was boycotting the Council.", "note_ro": "Consiliul de Securitate a autorizat o forță ONU pentru că delegatul sovietic boicota Consiliul." },
-   { "id": "cuban-missile-crisis", "rel": "related", "note": "Korea and Cuba were the two moments when Cold War rivalry came closest to wider war.", "note_ro": "Coreea și Cuba au fost cele două momente în care rivalitatea Războiului Rece s-a apropiat cel mai mult de un război mai larg." }
+   { "id": "cuban-missile-crisis", "rel": "related", "note": "Korea and Cuba were two of the moments when Cold War rivalry came closest to wider war.", "note_ro": "Coreea și Cuba au fost două dintre momentele în care rivalitatea Războiului Rece s-a apropiat cel mai mult de un război mai larg." }
   ],
   "sources": [
    { "publisher": "Britannica", "title": "Korean War", "url": "https://www.britannica.com/event/Korean-War" },
@@ -1230,7 +1230,7 @@
   "scope": "global",
   "topics": ["states", "rights"],
   "tags": ["Vietnam War", "reunification", "evacuation"],
-  "summary": "North Vietnamese tanks enter Saigon and break through the gates of the presidential palace. South Vietnam surrenders, ending the Vietnam War. US helicopters evacuate thousands from rooftops in Operation Frequent Wind.",
+  "summary": "North Vietnamese tanks enter Saigon and break through the gates of the presidential palace. South Vietnam surrenders, ending the Vietnam War. US helicopters evacuate about 7,000 people in Operation Frequent Wind.",
   "clue": "A tank crashes through a palace gate, and helicopters lift people from a city roof to ships offshore.",
   "significance": "The war ended with Vietnam reunified under communist rule. Hundreds of thousands of refugees later fled by sea.",
   "connections": [
@@ -1240,14 +1240,15 @@
   ],
   "sources": [
    { "publisher": "Britannica", "title": "Fall of Saigon", "url": "https://www.britannica.com/event/Fall-of-Saigon" },
-   { "publisher": "Wikipedia", "title": "Fall of Saigon", "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon" }
+   { "publisher": "Wikipedia", "title": "Fall of Saigon", "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon" },
+   { "title": "Operation Frequent Wind", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Operation_Frequent_Wind" }
   ],
   "art": "saigon-gate",
   "i18n": { "ro": {
    "title": "Saigonul cade și Războiul din Vietnam se încheie",
    "short": "Căderea Saigonului",
    "label": "30 aprilie 1975",
-   "summary": "Tancuri nord-vietnameze intră în Saigon și sparg porțile palatului prezidențial. Vietnamul de Sud capitulează, încheind Războiul din Vietnam. Elicoptere americane evacuează mii de oameni de pe acoperișuri în Operațiunea Frequent Wind.",
+   "summary": "Tancuri nord-vietnameze intră în Saigon și sparg porțile palatului prezidențial. Vietnamul de Sud capitulează, încheind Războiul din Vietnam. Elicoptere americane evacuează circa 7.000 de oameni în Operațiunea Frequent Wind.",
    "clue": "Un tanc sparge poarta unui palat, iar elicopterele ridică oameni de pe un acoperiș al orașului spre navele din larg.",
    "significance": "Războiul s-a încheiat cu Vietnamul reunificat sub conducere comunistă. Sute de mii de refugiați au fugit mai târziu pe mare.",
    "tags": ["Războiul din Vietnam", "reunificare", "evacuare"]

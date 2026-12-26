@@ -28,7 +28,7 @@
   ],
   "summary": "On the Aegean island of Lesbos, Sappho composes lyric poems written to be sung to the lyre. Unlike epic tales of war, her verses speak in a vivid first-person voice about longing, memory, weddings, friendship and love.",
   "clue": "A poet from an Aegean island sung to the lyre; ancient writers called her the tenth Muse, though almost all her songs are lost.",
-  "significance": "She is one of the most celebrated women writers of antiquity, and her stanza form—the Sapphic stanza—is still imitated today. Alexandrian scholars collected her poems in nine books, yet only one poem survives complete; the rest remain as fragments on papyrus, including new lines published in 2014.",
+  "significance": "She is one of the most celebrated women writers of antiquity, and her stanza form—the Sapphic stanza—is still imitated today. Alexandrian scholars collected her poems in nine books, yet only one poem survives complete; the rest remain as fragments on papyrus and in quotations by ancient authors, including new lines published in 2014.",
   "connections": [
    {
     "id": "homer",
@@ -74,7 +74,7 @@
     "label": "c. 600 î.Hr.",
     "summary": "Pe insula egeeană Lesbos, Sappho compune poeme lirice menite să fie cântate la liră. Spre deosebire de epopeile despre război, versurile ei vorbesc la persoana întâi, cu o forță vie, despre dor, amintire, nunți, prietenie și iubire.",
     "clue": "O poetă dintr-o insulă a Mării Egee, cântată la liră; autorii antici o numeau a zecea muză, deși aproape toate cântecele ei s-au pierdut.",
-    "significance": "Este una dintre cele mai admirate scriitoare ale Antichității, iar strofa ei – strofa safică – este imitată și astăzi. Învățații din Alexandria i-au adunat poemele în nouă cărți, dar un singur poem s-a păstrat întreg; restul supraviețuiesc în fragmente pe papirus, inclusiv versuri noi publicate în 2014.",
+    "significance": "Este una dintre cele mai admirate scriitoare ale Antichității, iar strofa ei – strofa safică – este imitată și astăzi. Învățații din Alexandria i-au adunat poemele în nouă cărți, dar un singur poem s-a păstrat întreg; restul supraviețuiesc în fragmente pe papirus și în citate la autori antici, inclusiv versuri noi publicate în 2014.",
     "tags": [
      "poezie",
      "femei",
@@ -114,7 +114,7 @@
   ],
   "summary": "In late Roman Alexandria, Hypatia—daughter of the mathematician Theon—teaches Neoplatonist philosophy, mathematics and astronomy to Christian and pagan students alike. In March 415 she is killed by a Christian mob caught up in a power struggle between the bishop Cyril and the Roman prefect Orestes.",
   "clue": "A mathematician and philosopher in Roman Egypt, murdered by a mob during a bitter clash between bishop and governor.",
-  "significance": "She is the earliest female mathematician whose life is reasonably well documented. She helped edit and comment on classic texts, including Diophantus and Apollonius, and advised her city's elite. None of her own writings survive; her death later became a lasting symbol of the tension between learning and political or religious strife.",
+  "significance": "She is the earliest female mathematician whose life is reasonably well documented. She helped edit and comment on classic texts, including Diophantus and Apollonius, and advised her city's elite. No work survives under her name, though parts of her commentaries may be preserved inside the texts she edited; her death later became a lasting symbol of the tension between learning and political or religious strife.",
   "connections": [
    {
     "id": "library-alexandria",
@@ -152,9 +152,9 @@
     "title": "Hypatia predă matematica la Alexandria",
     "short": "Hypatia",
     "label": "c. 415 d.Hr. (moartea)",
-    "summary": "În Alexandria romană târzie, Hypatia – fiica matematicianului Theon – predă filozofie neoplatonică, matematică și astronomie deopotrivă studenților creștini și celor păgâni. În martie 415 este ucisă de o mulțime creștină prinsă în lupta pentru putere dintre episcopul Chiril și prefectul roman Orestes.",
-    "clue": "O matematiciană și filozofă din Egiptul roman, ucisă de mulțime în timpul unui conflict aprig între episcop și guvernator.",
-    "significance": "Este prima femeie matematician a cărei viață este bine documentată. A comentat și editat texte clasice, printre care lucrările lui Diofant și Apoloniu, și i-a sfătuit pe conducătorii orașului. Nu s-a păstrat niciuna dintre scrierile ei; moartea sa a devenit un simbol durabil al tensiunii dintre cunoaștere și conflictele politice sau religioase.",
+    "summary": "În Alexandria romană târzie, Hypatia – fiica matematicianului Theon – predă filosofie neoplatonică, matematică și astronomie deopotrivă studenților creștini și celor păgâni. În martie 415 este ucisă de o mulțime creștină prinsă în lupta pentru putere dintre episcopul Chiril și prefectul roman Orestes.",
+    "clue": "O matematiciană și filosoafă din Egiptul roman, ucisă de mulțime în timpul unui conflict aprig între episcop și guvernator.",
+    "significance": "Este prima femeie matematician a cărei viață este bine documentată. A comentat și editat texte clasice, printre care lucrările lui Diofant și Apoloniu, și i-a sfătuit pe conducătorii orașului. Nu s-a păstrat nicio lucrare sub numele ei, deși părți din comentariile sale ar putea dăinui în textele pe care le-a editat; moartea sa a devenit un simbol durabil al tensiunii dintre cunoaștere și conflictele politice sau religioase.",
     "tags": [
      "femei în știință",
      "Alexandria",
@@ -192,7 +192,7 @@
   ],
   "summary": "At age 23, the Indian mathematician and astronomer Aryabhata composes the Aryabhatiya, a compact Sanskrit treatise in verse. It covers arithmetic, algebra, plane trigonometry and astronomy, giving a table of sines and an approximation of pi accurate to 3.1416.",
   "clue": "A 23-year-old scholar in Gupta India writes in Sanskrit verse that the stars appear to move because the Earth turns on its axis.",
-  "significance": "He explained that the Moon and planets shine by reflected sunlight, argued that eclipses are caused by shadows rather than demons, and proposed Earth's daily rotation a millennium before Copernicus. Translated into Arabic in the late 8th century, his work deeply influenced Islamic and later European mathematics and astronomy.",
+  "significance": "He explained that the Moon and planets shine by reflected sunlight, argued that eclipses are caused by shadows rather than demons, and proposed Earth's daily rotation a millennium before Copernicus. Translated into Arabic in about 800, his work deeply influenced Islamic and later European mathematics and astronomy.",
   "connections": [
    {
     "id": "zero-brahmagupta",
@@ -228,6 +228,11 @@
     "title": "Aryabhata and his commentators",
     "publisher": "MacTutor History of Mathematics (University of St Andrews)",
     "url": "https://mathshistory.st-andrews.ac.uk/Projects/Pearce/chapter-10/"
+   },
+   {
+    "title": "Āryabhaṭa I (Dictionary of Scientific Biography)",
+    "publisher": "MacTutor, University of St Andrews",
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Aryabhata_I.pdf"
    }
   ],
   "art": "aryabhata-sine",
@@ -238,7 +243,7 @@
     "label": "499 d.Hr.",
     "summary": "La 23 de ani, matematicianul și astronomul indian Aryabhata compune „Aryabhatiya”, un tratat concis în versuri sanscrite. Lucrarea cuprinde aritmetică, algebră, trigonometrie plană și astronomie, oferind un tabel de sinusuri și o aproximare a lui pi de 3,1416.",
     "clue": "Un învățat de 23 de ani din India dinastiei Gupta scrie în versuri sanscrite că stelele par să se miște pentru că Pământul se rotește în jurul axei sale.",
-    "significance": "A explicat că Luna și planetele strălucesc prin lumina reflectată a Soarelui, că eclipsele sunt provocate de umbre și nu de demoni, și a propus rotația zilnică a Pământului cu un mileniu înaintea lui Copernic. Tradusă în arabă spre sfârșitul secolului al VIII-lea, opera sa a influențat adânc matematica și astronomia islamică și, ulterior, europeană.",
+    "significance": "A explicat că Luna și planetele strălucesc prin lumina reflectată a Soarelui, că eclipsele sunt provocate de umbre și nu de demoni, și a propus rotația zilnică a Pământului cu un mileniu înaintea lui Copernic. Tradusă în arabă în jurul anului 800, opera sa a influențat adânc matematica și astronomia islamică și, ulterior, europeană.",
     "tags": [
      "India",
      "trigonometrie",
@@ -518,7 +523,7 @@
   ],
   "summary": "An unusually deadly H1N1 influenza virus sweeps across the globe in three main waves from 1918 to 1919, sped along by troop movements at the end of World War I. It infects roughly a third of humanity and hits healthy young adults with exceptional ferocity.",
   "clue": "Nicknamed after a neutral country whose uncensored press reported it freely, it killed more people than the war that helped spread it.",
-  "significance": "Estimates of the toll range from at least 25 million to 40–50 million deaths, with India alone losing roughly 12 million people or more. It remains the most severe pandemic of the 20th century, reshaped public-health systems and served as a sobering benchmark during COVID-19.",
+  "significance": "Estimates of the toll range from 17 million to as many as 100 million deaths, with 25–50 million most often cited; India alone lost roughly 12 million people or more. It remains the most severe pandemic of the 20th century, reshaped public-health systems and served as a sobering benchmark during COVID-19.",
   "connections": [
    {
     "id": "ww1",
@@ -559,7 +564,7 @@
     "label": "1918–1919",
     "summary": "Un virus gripal H1N1 neobișnuit de letal străbate planeta în trei valuri principale, în 1918–1919, purtat de mișcările de trupe de la sfârșitul Primului Război Mondial. Infectează cam o treime din omenire și îi lovește neobișnuit de dur pe tinerii adulți sănătoși.",
     "clue": "Poreclită după o țară neutră a cărei presă necenzurată a relatat liber despre ea, a ucis mai mulți oameni decât războiul care i-a grăbit răspândirea.",
-    "significance": "Estimările numărului de victime variază de la cel puțin 25 de milioane până la 40–50 de milioane de morți, numai India pierzând circa 12 milioane de oameni sau mai mult. Rămâne cea mai gravă pandemie a secolului al XX-lea, a reformat sistemele de sănătate publică și a servit drept termen de comparație în timpul pandemiei COVID-19.",
+    "significance": "Estimările numărului de victime variază de la 17 milioane până la 100 de milioane de morți, cel mai des fiind citate 25–50 de milioane, numai India pierzând circa 12 milioane de oameni sau mai mult. Rămâne cea mai gravă pandemie a secolului al XX-lea, a reformat sistemele de sănătate publică și a servit drept termen de comparație în timpul pandemiei COVID-19.",
     "tags": [
      "pandemie",
      "H1N1",
@@ -811,7 +816,7 @@
  },
  {
   "id": "hiv-aids",
-  "title": "HIV/AIDS is recognised as a global pandemic",
+  "title": "The first AIDS cases are reported",
   "short": "HIV/AIDS identified",
   "icon": "🎗️",
   "date": {
@@ -841,7 +846,7 @@
   ],
   "summary": "On 5 June 1981 the US Centers for Disease Control reports a cluster of rare pneumonia cases in Los Angeles—the first official recognition of AIDS. In 1983 French virologists Luc Montagnier and Françoise Barré-Sinoussi isolate the virus behind it, later named HIV.",
   "clue": "A brief 1981 medical bulletin marks the start of a global crisis that would reshape immunology, public health and patient activism.",
-  "significance": "The virus spread widely before it was identified—genetic studies trace its main origin to Kinshasa, DR Congo, decades earlier—and has killed tens of millions, devastating Sub-Saharan Africa hardest. Grassroots activism forced faster drug testing and wider access to antiretrovirals, turning an almost certain death sentence into a manageable condition for those with care.",
+  "significance": "The virus spread widely before it was identified—genetic studies trace the start of the pandemic to Kinshasa, DR Congo, in about the 1920s—and has killed tens of millions, devastating Sub-Saharan Africa hardest. Grassroots activism forced faster drug testing and wider access to antiretrovirals, turning an almost certain death sentence into a manageable condition for those with care.",
   "connections": [
    {
     "id": "smallpox-eradicated",
@@ -876,12 +881,12 @@
   "art": "red-ribbon",
   "i18n": {
    "ro": {
-    "title": "HIV/SIDA este recunoscută ca pandemie globală",
+    "title": "Sunt raportate primele cazuri de SIDA",
     "short": "Identificarea HIV/SIDA",
     "label": "1981 (HIV izolat: 1983)",
     "summary": "La 5 iunie 1981, Centrul pentru Controlul Bolilor din SUA raportează un grup neobișnuit de cazuri rare de pneumonie la Los Angeles – prima recunoaștere oficială a SIDA. În 1983, virusologii francezi Luc Montagnier și Françoise Barré-Sinoussi izolează virusul cauzal, numit ulterior HIV.",
     "clue": "Un scurt buletin medical din 1981 marchează începutul unei crize mondiale care a schimbat imunologia, sănătatea publică și activismul pacienților.",
-    "significance": "Virusul se răspândise deja pe scară largă înainte de a fi identificat – studiile genetice îi plasează originea principală la Kinshasa, în RD Congo, cu decenii mai devreme – și a ucis zeci de milioane de oameni, lovind cel mai dur Africa subsahariană. Activismul civic a impus testarea mai rapidă a medicamentelor și accesul la antiretrovirale, transformând o boală aproape sigur fatală într-o afecțiune controlabilă acolo unde există tratament.",
+    "significance": "Virusul se răspândise deja pe scară largă înainte de a fi identificat – studiile genetice plasează începutul pandemiei la Kinshasa, în RD Congo, în jurul anilor 1920 – și a ucis zeci de milioane de oameni, lovind cel mai dur Africa subsahariană. Activismul civic a impus testarea mai rapidă a medicamentelor și accesul la antiretrovirale, transformând o boală aproape sigur fatală într-o afecțiune controlabilă acolo unde există tratament.",
     "tags": [
      "pandemie",
      "HIV",
