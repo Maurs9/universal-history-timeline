@@ -12,9 +12,10 @@ function hideFlags() {
 }
 function redact(text, title) {
   let out = text;
+  // from the start of a word to its end, so inflected forms go too: Roman, Romans, romanii
   title.split(/[\s:,'’()–-]+/).filter(w => w.length >= 4).forEach(w => {
     const escW = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    out = out.replace(new RegExp(`(?<![\\p{L}\\p{N}])${escW}(?![\\p{L}\\p{N}])`, 'giu'), '…');
+    out = out.replace(new RegExp(`(?<![\\p{L}\\p{N}])${escW}[\\p{L}\\p{N}]*`, 'giu'), '…');
   });
   return out;
 }

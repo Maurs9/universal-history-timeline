@@ -119,7 +119,7 @@ function refreshWikidata() {
   if (wdStatusState) setWdStatus(wdStatusState.key, wdStatusState.vars, wdStatusState.tone);
   renderWdResults();
 }
-wdEl.addEventListener('close', () => { wdBusy?.abort(); wdBusy = null; });
+wdEl.addEventListener('close', () => { wdBusy?.abort(); wdBusy = null; if (wdStatusState?.key === 'wdSearching') setWdStatus(''); });
 new MutationObserver(() => { if (wdEl.open) refreshWikidata(); }).observe(document.documentElement, { attributeFilter: ['lang'] });
 $('#wdForm').addEventListener('submit', ev => { ev.preventDefault(); wdSearch(); });
 wdResults.addEventListener('change', ev => { const i = ev.target.dataset.wd; if (i != null) { wdRows[+i].on = ev.target.checked; updateWdCount(); } });

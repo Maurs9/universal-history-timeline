@@ -72,7 +72,8 @@ function humanYears(v) {
   if (v >= 1 / 12) return sig(v * 12) + (ro ? ' luni' : ' months');
   return Math.max(1, Math.round(v * 365)) + (ro ? ' zile' : ' days');
 }
-function normDateNum(n, scaled) {
+// thousands: the separator that groups digits when a scale word follows (',' in English, '.' in Romanian, '' for billions, where 4.543 is a decimal)
+function normDateNum(n, scaled, thousands) {
   const hasC = n.includes(','), hasD = n.includes('.');
   if (hasC && hasD) {
     const decSep = n.lastIndexOf(',') > n.lastIndexOf('.') ? ',' : '.';
@@ -81,12 +82,12 @@ function normDateNum(n, scaled) {
   }
   if (hasC) {
     if ((n.match(/,/g) || []).length > 1) return n.replace(/,/g, '');
-    if (!scaled && /^[1-9]\d{0,2},\d{3}$/.test(n)) return n.replace(',', '');
+    if ((!scaled || thousands === ',') && /^[1-9]\d{0,2},\d{3}$/.test(n)) return n.replace(',', '');
     return n.replace(',', '.');
   }
   if (hasD) {
     if ((n.match(/\./g) || []).length > 1) return n.replace(/\./g, '');
-    if (!scaled && /^[1-9]\d{0,2}\.\d{3}$/.test(n)) return n.replace('.', '');
+    if ((!scaled || thousands === '.') && /^[1-9]\d{0,2}\.\d{3}$/.test(n)) return n.replace('.', '');
   }
   return n;
 }
@@ -95,12 +96,14 @@ function parseWhen(v) {
   if (typeof v === 'number') return v;
   if (typeof v === 'string') {
     let s = fold(v.trim()).replace(/^(c\.|ca\.|circa|cca\.?|c)\s*/, '');
+    const roScale = /\d\s*(milioane|milion|mil\.?|mii)\b/.test(s);
     s = s.replace(/^acum\s+/, '').replace(/\s+(in urma|ago)$/, ' ago')
       .replace(/\s*(miliarde|miliard|mld\.?)(\s+de)?(\s+ani)?$/, ' ga').replace(/\s*(milioane|milion|mil\.?)(\s+de)?(\s+ani)?$/, ' ma')
       .replace(/\s*mii(\s+de)?(\s+ani)?$/, ' ka').replace(/\s+(de\s+)?ani$/, ' years ago')
       .replace(/\s*(i\.?\s?hr\.?|i\.?\s?e\.?\s?n\.?)$/, ' bce').replace(/\s*(d\.?\s?hr\.?|e\.?\s?n\.?)$/, ' ce').replace(/\s*(he|eh)$/, ' he');
     const scaled = /\s*(ga|gya|bya|ma|mya|ka|kya|billion|million|thousand)\b/.test(s);
-    s = s.replace(/^(-?)(\d[\d.,]*)/, (_, sign, numStr) => sign + normDateNum(numStr, scaled));
+    const thousands = /\s*(ga|gya|bya|billion)\b/.test(s) ? '' : roScale ? '.' : ',';
+    s = s.replace(/^((?:ad|ce)\s*|-)?(\d[\d.,]*)/, (_, pre = '', numStr) => pre + normDateNum(numStr, scaled, thousands));
     let m;
     if ((m = s.match(/^(-?\d+(?:\.\d+)?)\s*(ga|gya|bya|billion years ago|billion years|billion)$/))) return NOW - m[1] * 1e9;
     if ((m = s.match(/^(-?\d+(?:\.\d+)?)\s*(ma|mya|million years ago|million years|million)$/))) return NOW - m[1] * 1e6;

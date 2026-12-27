@@ -68,7 +68,7 @@ function drawLand(active) {
   mapLand.innerHTML = `<path class="land" d="${off}"/><path class="land on" d="${on}"/>`;
 }
 function renderPins(pop) {
-  const { pins, tray } = mapBuckets(), W = mapStage.clientWidth, H = mapStage.clientHeight, size = W < 560 ? 34 : 40;
+  const { pins, tray } = mapBuckets(), W = mapStage.clientWidth, H = mapStage.clientHeight, size = matchMedia('(max-width:560px)').matches ? 44 : 40; // the .pin width in 10-app.css
   drawLand(new Set(pins.keys()));
   // biggest places first; a pin that would overlap a placed one joins it as a cluster
   const list = [...pins.values()].sort((a, b) => b.ev.size - a.ev.size || a.x - b.x), placed = [];
