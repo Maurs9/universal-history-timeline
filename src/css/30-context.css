@@ -4,9 +4,10 @@
 .tags.meta{margin:14px 0 0}
 .ctx-card{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:10px;width:100%;min-height:52px;margin:0;padding:6px 12px 6px 8px;border:1px solid var(--line);
   border-radius:var(--r-m);background:var(--surface);text-align:left;font-size:14px;transition:border-color var(--t1),background var(--t1),scale var(--t1) var(--e-pop)}
-.ctx-card:hover{border-color:var(--c);background:color-mix(in oklab,var(--c) 7%,var(--surface))}
+@media (hover:hover){.ctx-card:hover{border-color:var(--c);background:color-mix(in oklab,var(--c) 7%,var(--surface))}}
 .ctx-card:active{scale:.97}
-.ctx-card:hover .pg [class*="a-"],.ctx-card:focus-visible .pg [class*="a-"]{animation-name:var(--an)}
+@media (hover:hover){.ctx-card:hover .pg [class*="a-"]{animation-name:var(--an)}}
+.ctx-card:focus-visible .pg [class*="a-"]{animation-name:var(--an)}
 .ctx-sym{width:36px;height:36px;color:var(--c)}
 .ctx-t{display:flex;flex-direction:column;min-width:0}
 .ctx-t b{font-weight:600;line-height:1.2}
@@ -102,9 +103,10 @@
 .welcome ul{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:6px}
 .wc-row{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 10px 8px 8px;border:1px solid var(--line);border-radius:var(--r-m);
   background:var(--surface);text-align:left;transition:border-color var(--t1),background var(--t1),scale var(--t1) var(--e-pop)}
-.wc-row:hover,.wc-row[aria-expanded=true]{border-color:var(--ink-3);background:var(--surface-2)}
+@media (hover:hover){.wc-row:hover{border-color:var(--ink-3);background:var(--surface-2)}}
+.wc-row[aria-expanded=true]{border-color:var(--ink-3);background:var(--surface-2)}
 .wc-row:active{scale:.98}
-.wc-row:hover .pg [class*="a-"]{animation-name:var(--an)}
+@media (hover:hover){.wc-row:hover .pg [class*="a-"]{animation-name:var(--an)}}
 .wc-sym{width:40px;height:40px;padding:4px;border-radius:10px;background:color-mix(in oklab,var(--philosophy) 12%,var(--surface));color:var(--philosophy)}
 .wc-t{display:flex;flex-direction:column;min-width:0}
 .wc-t b{font-weight:600;line-height:1.25}
@@ -112,9 +114,9 @@
 .wc-panel{display:flex;flex-wrap:wrap;gap:6px;padding:8px 0 2px;animation:rise var(--t2) var(--e-out)}
 .wc-panel .chip{height:auto;min-height:44px;white-space:normal;text-align:left;line-height:1.25}
 .wc-ev{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:10px;width:100%;min-height:52px;padding:4px 8px 4px 4px;border:0;border-radius:var(--r-s);background:transparent;text-align:left;font-size:14px}
-.wc-ev:hover{background:var(--surface-2)}
+@media (hover:hover){.wc-ev:hover{background:var(--surface-2)}}
 .welcome>.link{min-height:44px}
 @media (max-width:560px){
-  .welcome{position:fixed;left:8px;right:8px;bottom:8px;width:auto;max-height:72dvh}
+  .welcome{position:fixed;left:max(8px,env(safe-area-inset-left));right:max(8px,env(safe-area-inset-right));bottom:max(8px,env(safe-area-inset-bottom));width:auto;max-height:72dvh}
   .welcome p{margin-bottom:10px}
 }

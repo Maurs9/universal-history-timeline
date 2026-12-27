@@ -21,9 +21,15 @@ export async function suite() {
   const check = (name, ok, extra = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${name}${!ok && extra ? ' · ' + extra : ''}`); if (!ok) failed++; };
   const same = (name, got, want) => check(name, JSON.stringify(got) === JSON.stringify(want), `got ${JSON.stringify(got)}, wanted ${JSON.stringify(want)}`);
   // storage: values put under "uhlt:" before the page first loads
-  async function open({ locale = 'en-GB', viewport = { width: 1440, height: 900 }, hash = '', storage = {}, colorScheme = 'light' } = {}) {
-    const context = await browser.newContext({ locale, viewport, colorScheme }), page = await context.newPage(), errors = [];
-    await context.route('**/*', route => route.request().url().split('#')[0] === pageURL ? route.fulfill({ contentType: 'text/html; charset=utf-8', body }) : route.abort());
+  async function open({ locale = 'en-GB', viewport = { width: 1440, height: 900 }, hash = '', storage = {}, colorScheme = 'light', reducedMotion } = {}) {
+    const context = await browser.newContext({ locale, viewport, colorScheme, ...(reducedMotion ? { reducedMotion } : {}) }), page = await context.newPage(), errors = [];
+    await context.route('**/*', route => {
+      const u = route.request().url();
+      if (u.split('#')[0] === pageURL) return route.fulfill({ contentType: 'text/html; charset=utf-8', body });
+      if (/^(?:data|blob|about):/i.test(u)) return route.continue();
+      errors.push(`blocked external request: ${u}`);
+      return route.abort();
+    });
     page.on('pageerror', e => errors.push(e.message));
     page.on('console', m => ['error', 'warning'].includes(m.type()) && !/^Seed|^Import issues/.test(m.text()) && errors.push(m.text()));
     page.on('dialog', d => d.accept());

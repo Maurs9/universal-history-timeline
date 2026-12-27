@@ -8,6 +8,7 @@ function openPeek(btn) {
   if (peekEl.parentElement !== host) host.appendChild(peekEl);
   closePeek();
   peekList = (btn._ids || btn.dataset.ids.split(' ')).map(id => byId.get(id)).filter(Boolean).sort((a, b) => a.y - b.y);
+  if (!peekList.length) return;
   const spread = !onMap && peekList[peekList.length - 1].y - peekList[0].y > 0;
   const head = btn.dataset.places ? `${esc(placeOf(btn.dataset.places.split('.')))} · ${t('nEvents', { n: peekList.length })}`
     : btn.dataset.name ? `${esc(btn.dataset.name)} · ${t('nEvents', { n: peekList.length })}` : t('peekHead', { n: peekList.length });
@@ -199,6 +200,7 @@ function doAct(act) {
       } break;
     case 'reset-progress':
       if (confirm(t('confirmReset'))) {
+        clearTimeout(noteT);
         progress = dict(); notes = dict(); activity = []; pathAt = dict(); ['progress', 'notes', 'activity', 'paths', 'hubDay'].forEach(store.del); invalidate('filter', 'content', 'index'); toast(t('progressReset'));
       } break;
     case 'review': case 'review-again': startReview(); break;
@@ -218,13 +220,18 @@ $('.skip').addEventListener('click', ev => { ev.preventDefault(); (state.layout 
 
 /* ================= import ================= */
 async function importFiles(files) {
-  let added = 0, updated = 0, same = 0, prog = 0; const issues = [];
+  let added = 0, updated = 0, same = 0, prog = 0, recTotal = 0, recSaved = true; const issues = [];
   const customMap = new Map(customEvents.map(e => [e.id, e])), seedMap = new Map(seedEvents.map(e => [e.id, e]));
+  const importedIds = new Set(), countedAdded = new Set(), countedUpdated = new Set();
   for (const file of files) {
     let data;
     try { data = JSON.parse(await file.text()); } catch (err) { issues.push(`${file.name}: ${t('impBadJson')} (${err.message})`); continue; }
     const hasProgress = data && typeof data === 'object' && !Array.isArray(data) && (data.progress || data.notes || data.activity || data.paths);
-    if (hasProgress) prog += mergeRecord(data, file.name);
+    if (hasProgress) {
+      const m = mergeRecord(data, file.name);
+      if (typeof m === 'number') { prog += m; recTotal += m; }
+      else { prog += m.prog; recTotal += m.total; recSaved = m.saved && recSaved; }
+    }
     let list = Array.isArray(data) ? data : Array.isArray(data?.events) ? data.events : null;
     // a backup holds the whole catalogue: take back only what was imported, so built-in events keep their later corrections
     if (list && hasProgress && data.exported) {
@@ -236,20 +243,28 @@ async function importFiles(files) {
       try {
         const ev = normalizeEvent(raw), s = seedMap.get(ev.id);
         if (s && !customMap.has(ev.id) && JSON.stringify(exportShape(s)) === JSON.stringify(exportShape(ev))) { same++; return; }
-        if (customMap.has(ev.id) || byId.has(ev.id)) updated++; else added++;
+        if (!countedAdded.has(ev.id) && !countedUpdated.has(ev.id)) {
+          if (customMap.has(ev.id) || byId.has(ev.id)) { updated++; countedUpdated.add(ev.id); }
+          else { added++; countedAdded.add(ev.id); }
+        }
         customMap.set(ev.id, ev);
+        importedIds.add(ev.id);
       } catch (err) { issues.push(`${file.name} · ${t('impItem', { n: i + 1 })}: ${err.message}`); }
     });
   }
   customEvents = [...customMap.values()];
-  const saved = store.set('custom', customEvents.map(exportShape));
-  store.set('progress', progress); store.set('notes', notes);
+  const savedCustom = store.set('custom', customEvents.map(exportShape));
+  const savedProg = store.set('progress', progress);
+  const savedNotes = store.set('notes', notes);
+  const saved = savedCustom && savedProg && savedNotes && recSaved;
   buildCatalog(); if (motionOK()) popUntil = performance.now() + 900;
   invalidate('filter', 'content', 'index');
   if (hubEl.open) renderHub();
   const parts = [];
   if (added) parts.push(t('impAdded', { n: added })); if (updated) parts.push(t('impUpdated', { n: updated }));
-  if (same) parts.push(t('impSame', { n: same })); if (prog) parts.push(t('impProg', { n: prog }));
+  if (same) parts.push(t('impSame', { n: same }));
+  if (prog) parts.push(t('impProg', { n: prog }));
+  else if (recTotal) parts.push(t('impRec'));
   toast((parts.length ? parts.join(', ') : t('impNothing')) + (issues.length ? ' · ' + t('impSkipped', { n: issues.length }) : '') +
     (saved ? '' : ' · ' + t('impSession')));
   if (issues.length) {
@@ -258,6 +273,7 @@ async function importFiles(files) {
       `<ol class="issues">${issues.slice(0, 60).map(i => `<li>${esc(i)}</li>`).join('')}</ol>${issues.length > 60 ? `<p>${t('impMore', { n: issues.length - 60 })}</p>` : ''}`;
     if (!$('#notice').open) $('#notice').showModal();
   }
+  return { added, updated, same, skipped: issues.length, saved, merged: recTotal, importedIds };
 }
 
 /* ================= search ================= */
@@ -272,7 +288,7 @@ function renderSuggest() {
   sugEl.innerHTML = sugList.length ? (query?.corrected ? note(esc(t('sugFixed', { x: query.corrected }))) : '') +
     sugList.map((e, i) => `<li role="option" id="sg-${i}" data-open="${esc(e.id)}" aria-selected="${i === sugIdx}" style="--c:var(--${DOMAIN[e.domains[0]].cv})">` +
     `<span class="s-sym">${picto(artOf(e))}</span><span class="s-title">${hidesTitle() ? t('hiddenCard') : esc(e.title)}</span><span class="s-date">${hidesDate() ? '· · · ·' : esc(fmtSpan(e))}</span></li>`).join('')
-    : hiddenN ? note(esc(t('sugHidden', { n: hiddenN }))) + `<li role="option" id="sg-reset" class="s-act" data-reset>${t('resetFilters')}</li>`
+    : hiddenN ? note(esc(t('sugHidden', { n: hiddenN }))) + `<li role="option" id="sg-reset" class="s-act" aria-selected="false" data-reset>${t('resetFilters')}</li>`
     : note(t('sugEmpty')) + t('sugTry').split('|').map((x, i) => `<li role="option" id="sg-eg${i}" class="chip s-eg" aria-selected="false" data-q="${esc(x)}">${esc(x)}</li>`).join('');
   sugEl.hidden = false; qEl.setAttribute('aria-expanded', 'true');
   if (sugIdx >= 0) qEl.setAttribute('aria-activedescendant', 'sg-0'); else qEl.removeAttribute('aria-activedescendant');
@@ -296,7 +312,7 @@ qEl.addEventListener('keydown', ev => {
     ev.preventDefault();
     const eg = !sugEl.hidden && sugOptions()[sugIdx]?.dataset.q;
     if (eg) runSearch(eg);
-    else if (sugList[sugIdx]) { sugEl.hidden = true; openCard(sugList[sugIdx].id); }
+    else if (sugList[sugIdx]) { closeSuggest(); openCard(sugList[sugIdx].id); }
     else if (filtered.length) fitTo(filtered); else if (sugEl.querySelector('[data-reset]')) clearFilters();
   }
   else if (ev.key === 'Escape') { if (!sugEl.hidden) closeSuggest(); else if (qEl.value) { qEl.value = ''; state.f.q = ''; invalidate('filter'); syncHash(); } else qEl.blur(); }
@@ -307,6 +323,6 @@ sugEl.addEventListener('mousedown', ev => {
   const eg = ev.target.closest('[data-q]'); if (eg) return runSearch(eg.dataset.q);
   if (ev.target.closest('[data-reset]')) { clearFilters(); computeFiltered(); return renderSuggest(); }
   const li = ev.target.closest('[data-open]'); if (!li) return;
-  openCard(li.dataset.open, { from: li.querySelector('.s-sym') }); sugEl.hidden = true;
+  openCard(li.dataset.open, { from: li.querySelector('.s-sym') }); closeSuggest();
 });
 

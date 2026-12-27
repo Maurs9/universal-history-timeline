@@ -194,7 +194,7 @@
   "topics": [
    "states",
    "religion",
-   "arts"
+   "culture"
   ],
   "tags": [
    "Babur",
@@ -271,7 +271,7 @@
   "scope": "national",
   "topics": [
    "states",
-   "arts"
+   "culture"
   ],
   "tags": [
    "shogun",
@@ -341,7 +341,7 @@
   "scope": "continental",
   "topics": [
    "writing",
-   "arts"
+   "culture"
   ],
   "tags": [
    "Cervantes",
@@ -997,7 +997,7 @@
   ],
   "scope": "continental",
   "topics": [
-   "arts"
+   "culture"
   ],
   "tags": [
    "music",
@@ -1080,7 +1080,7 @@
   "scope": "global",
   "topics": [
    "technology",
-   "arts",
+   "culture",
    "chemistry"
   ],
   "tags": [
@@ -1158,7 +1158,7 @@
   ],
   "scope": "global",
   "topics": [
-   "arts",
+   "culture",
    "exploration"
   ],
   "tags": [
@@ -1842,7 +1842,7 @@
   ],
   "scope": "global",
   "topics": [
-   "arts",
+   "culture",
    "technology"
   ],
   "tags": [
@@ -1923,7 +1923,7 @@
   ],
   "scope": "global",
   "topics": [
-   "arts",
+   "culture",
    "rights"
   ],
   "tags": [
@@ -2420,7 +2420,7 @@
   "scope": "global",
   "topics": [
    "writing",
-   "arts",
+   "culture",
    "rights"
   ],
   "tags": [

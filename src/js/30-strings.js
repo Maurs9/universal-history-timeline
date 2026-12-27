@@ -84,6 +84,7 @@ const I18N = {
     ordCheck: 'Check order', ordAgain: 'New round', ordScore: '{n} of {m} in the right place. The dates are shown; try a new round.', ordPerfect: 'All in order. Well done!',
     ordUp: 'Move {x} earlier', ordDown: 'Move {x} later', ordRight: 'right place', ordWrong: 'wrong place', ordShould: 'belongs at {n}', ordNone: 'Too few events to order. Widen the filters.',
     ordFromFilters: 'From the events that match your filters', ordFromAll: 'From the whole timeline', ordFromReview: 'From your review session',
+    mOrder: 'Chronology quiz…', zoomAria: 'Zoom', impRec: 'study record merged',
   },
   ro: {
     docTitle: 'Istoria universală · Cronologie pentru învățare',
@@ -174,7 +175,7 @@ const I18N = {
     skipLink: 'Sari la cronologie', brand: 'Istoria universală <span>Cronologie pentru învățare</span>',
     searchPh: 'Caută evenimente, locuri, idei…', searchAria: 'Caută în cronologie', suggestAria: 'Evenimente potrivite',
     studyTitle: 'Modul studiu: ascunde titlurile, datele sau consecințele (S)', studyLbl: 'Modul studiu', reviewLbl: 'Recapitulează',
-    importTitle: 'Adaugă evenimente dintr-un fișier JSON', moreAria: 'Mai multe opțiuni',
+    moreAria: 'Mai multe opțiuni', zoomAria: 'Zoom', impRec: 'date de studiu îmbinate',
     mImport: 'Încarcă JSON propriu…', mExport: 'Exportă evenimentele și progresul', mTemplate: 'Descarcă șablonul JSON', mCopyLink: 'Copiază linkul către această vizualizare', mTheme: 'Temă',
     mAuto: 'Ca sistemul', mLight: 'Luminoasă', mDark: 'Întunecată', mHelp: 'Scurtături și cum funcționează',
     mClear: 'Șterge evenimentele importate', mReset: 'Resetează progresul',
@@ -197,8 +198,8 @@ const I18N = {
     <p>Fiecare rând este un domeniu și fiecare pictogramă un eveniment, așezat la momentul lui în timp. Treci cu mouse-ul peste o pictogramă ca să vezi titlul complet, cauzele și consecințele ei, desenate ca fire. Evenimentele prea apropiate ca să apară separat devin un șir de puncte sub rând: câte un punct pentru fiecare eveniment și un jeton „10” la fiecare zece. Apasă pe el ca să vezi lista sau mărește.</p>
     <h3>Categorii, lentile de carte și trasee de învățare</h3>
     <p><b>Categoriile</b> traversează cele șase rânduri: alege Biologie, Chimie, Fizică, Medicină, Descoperiri științifice, Invenții și tehnologie, Bani și comerț și altele; mai multe categorii se combină cu „sau”. <b>Lentila Sapiens</b> grupează evenimentele după perioadele din <i>Sapiens. Scurtă istorie a omenirii</i> de Yuval Noah Harari: înainte de oameni, speciile umane, revoluțiile cognitivă, agricolă și științifică și unificarea omenirii. Lentila <b>Nexus · Homo Deus</b> urmează cărțile lui ulterioare prin istoria rețelelor de informații: înainte de oameni, povești, documente, tipar, mass-media și rețele anorganice (calculatoare și IA). <b>Big History</b> urmează cele opt praguri de complexitate crescândă ale lui David Christian, de la Big Bang la revoluția modernă, iar <b>Drumurile mătăsii</b>, inspirată de cartea lui Peter Frankopan, adună evenimentele rețelelor de comerț, credință și putere care au legat Asia, Africa și Europa. <b>Traseele de învățare</b> te poartă pas cu pas prin evenimente legate și explică fiecare legătură; folosește ← și → ca să înaintezi. La „Evenimente legate”, fiecare legătură spune de ce cele două evenimente merg împreună.</p>
-    <h3>Perioade, hartă și linkuri</h3>
-    <p><b>Perioadele</b> (imperii, dinastii, state) apar ca bare gri deasupra rândurilor; filtrează după un loc ca să le vezi pe ale lui. Apasă pe una ca să o încadrezi. Fișa unui eveniment arată perioadele în care s-a petrecut. <b>Harta</b> arată unde au avut loc evenimentele potrivite din fereastra de timp curentă; bifează „Toată istoria” ca să le vezi pe toate. Adresa din browser duce mereu exact la ce vezi: copiaz-o din meniul ⋯ sau cu butonul de link al unui eveniment.</p>
+    <h3>Perioade, hartă, calendar și linkuri</h3>
+    <p><b>Perioadele</b> (imperii, dinastii, state) apar ca bare gri deasupra rândurilor; filtrează după un loc ca să le vezi pe ale lui. Apasă pe una ca să o încadrezi. Fișa unui eveniment arată perioadele în care s-a petrecut. <b>Harta</b> arată unde au avut loc evenimentele potrivite din fereastra de timp curentă; bifează „Toată istoria” ca să le vezi pe toate. Din meniul ⋯ poți schimba calendarul la <b>Era Umană (+10.000)</b> (unde 10.000 î.Hr. devine anul 0 HE) și poți porni turul <b>Redă prin timp</b>. Adresa din browser duce mereu exact la ce vezi: copiaz-o din meniul ⋯ sau cu butonul de link al unui eveniment.</p>
     <h3>Tastatură</h3>
     <dl class="keys">
       <dt><kbd>/</kbd></dt><dd>Căutare</dd>
@@ -209,8 +210,9 @@ const I18N = {
       <dt><kbd>P</kbd></dt><dd>Arată sau ascunde perioadele (imperii, dinastii, state)</dd>
       <dt><kbd>S</kbd> · <kbd>R</kbd></dt><dd>Comută modul studiu · începe o recapitulare</dd>
       <dt><kbd>E</kbd></dt><dd>Deschide „Învață”: sesiunea de azi, exercițiile și progresul</dd>
-      <dt><kbd>Spațiu</kbd></dt><dd>Dezvăluie un card ascuns</dd>
+      <dt><kbd>Spațiu</kbd></dt><dd>Dezvăluie un card ascuns sau pune pauză la turul „Redă prin timp”</dd>
       <dt><kbd>Backspace</kbd></dt><dd>Înapoi la evenimentul anterior pe care l-ai urmat</dd>
+      <dt><kbd>?</kbd> · <kbd>Esc</kbd></dt><dd>Deschide acest ajutor · închide fișa, panoul sau oprește turul</dd>
     </dl>
     <h3>Metoda de învățare</h3>
     <ul>

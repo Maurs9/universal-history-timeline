@@ -104,5 +104,5 @@ document.addEventListener('click', ev => {
   if (ev.target.closest('.ev, .stack, .pin, .path-card, #reviewBtn, #learnBtn, #studyBtn, [data-act=study]')) closeWelcome(false);
   else if (ev.target.closest('[data-lang-set]') && welcomeEl._lang !== LANG) openWelcome(welcomeFrom);
 });
-document.addEventListener('keydown', ev => { if ((ev.key === 's' || ev.key === 'r') && !ev.target.closest('input, textarea')) closeWelcome(false); });
+document.addEventListener('keydown', ev => { if (ev.metaKey || ev.ctrlKey || ev.altKey) return; if ((ev.key === 's' || ev.key === 'r') && !ev.target.closest('input, textarea, select, [contenteditable]')) closeWelcome(false); });
 if (NEWCOMER) setTimeout(() => { if (!document.querySelector('dialog[open]')) openWelcome(); }, 500);

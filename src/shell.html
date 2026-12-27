@@ -28,7 +28,7 @@
 -->
 <script>
   (function(){try{var p=JSON.parse(localStorage.getItem('uhlt:prefs')||'{}');var t=p.theme||'auto';
-  if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}})();
+  if(t==='auto')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}})();
 </script>
 <style>
 /*@css*/
@@ -114,7 +114,7 @@
       <button class="btn sm toggle" id="tourBtn" aria-pressed="false" title="Play through time" aria-label="Play through time" data-ia="title:tourPlayT;aria-label:tourPlayT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.2 16 10l-9.5 5.8Z"/></svg><span data-i="tourPlay">Play</span></button>
       <span class="readout" id="readout"></span>
       <span class="spacer"></span>
-      <div class="seg zoombar" id="zoomSeg" role="group" aria-label="Zoom">
+      <div class="seg zoombar" id="zoomSeg" role="group" aria-label="Zoom" data-ia="aria-label:zoomAria">
         <button data-zoom="out" aria-label="Zoom out" title="Zoom out (−)" data-ia="aria-label:zOut;title:zOutT">−</button>
         <button data-zoom="in" aria-label="Zoom in" title="Zoom in (+)" data-ia="aria-label:zIn;title:zInT">+</button>
         <button data-zoom="fit" aria-label="Fit all matching events" title="Fit all matching events (F)" data-ia="aria-label:zFit;title:zFitT"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -198,8 +198,8 @@
     <p>Each row is a domain and each pictogram an event, placed at its moment in time. Hover a pictogram to see its full title and its causes and consequences as threads. Events too close together to show one by one become a tally under the row: one dot per event and a "10" token for every ten. Click a tally to list them or zoom in.</p>
     <h3>Categories, book lenses and learning paths</h3>
     <p><b>Categories</b> cut across the six rows: pick Biology, Chemistry, Physics, Medicine, Scientific discoveries, Inventions &amp; technology, Money &amp; trade and more; several categories combine with “or”. The <b>Sapiens lens</b> groups events by the periods of Yuval Noah Harari's <i>Sapiens: A Brief History of Humankind</i>: before humans, the human species, the Cognitive, Agricultural and Scientific revolutions, and the unification of humankind. The <b>Nexus · Homo Deus</b> lens follows his later books through the history of information networks: before humans, stories, documents, print, mass media and inorganic (computer and AI) networks. <b>Big History</b> follows David Christian's eight thresholds of increasing complexity, from the Big Bang to the modern revolution, and <b>Silk Roads</b>, inspired by Peter Frankopan's book, gathers the events of the trade, faith and power networks that linked Asia, Africa and Europe. <b>Learning paths</b> walk you through linked events one step at a time, explaining each link; use ← and → to move. Under “Connected events”, each link says why the two events belong together.</p>
-    <h3>Periods, map and links</h3>
-    <p><b>Periods</b> (empires, dynasties, states) run as grey bars above the rows; filter by a place to see its own. Click one to zoom to it. An event's sheet lists the periods it happened in. <b>Map</b> shows where the matching events in the current time window took place; tick “All time” to see everything. The address bar always links back to exactly what you see: copy it from the ⋯ menu or an event's link button.</p>
+    <h3>Periods, map, calendar and links</h3>
+    <p><b>Periods</b> (empires, dynasties, states) run as grey bars above the rows; filter by a place to see its own. Click one to zoom to it. An event's sheet lists the periods it happened in. <b>Map</b> shows where the matching events in the current time window took place; tick “All time” to see everything. From the ⋯ menu you can switch to the <b>Human Era (+10,000)</b> calendar (where 10,000 BCE becomes year 0 HE) and start the <b>Play through time</b> tour. The address bar always links back to exactly what you see: copy it from the ⋯ menu or an event's link button.</p>
     <h3>Keyboard</h3>
     <dl class="keys">
       <dt><kbd>/</kbd></dt><dd>Search</dd>
@@ -210,8 +210,9 @@
       <dt><kbd>P</kbd></dt><dd>Show or hide periods (empires, dynasties, states)</dd>
       <dt><kbd>S</kbd> · <kbd>R</kbd></dt><dd>Toggle study mode · start a review session</dd>
       <dt><kbd>E</kbd></dt><dd>Open Learn: today's session, exercises and your progress</dd>
-      <dt><kbd>Space</kbd></dt><dd>Reveal a hidden card</dd>
+      <dt><kbd>Space</kbd></dt><dd>Reveal a hidden card or pause the “Play through time” tour</dd>
       <dt><kbd>Backspace</kbd></dt><dd>Back to the previous event you followed</dd>
+      <dt><kbd>?</kbd> · <kbd>Esc</kbd></dt><dd>Open this help · close sheet, panel or stop the tour</dd>
     </dl>
     <h3>The learning method</h3>
     <ul>

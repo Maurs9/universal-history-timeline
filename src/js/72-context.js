@@ -20,7 +20,7 @@ Object.assign(I18N.ro, {
   ctxSameYear: 'în același an', ctxBefore: v => `cu ${v.a} mai devreme`, ctxAfter: v => `cu ${v.a} mai târziu`, ctxYears: v => v.n === 1 ? 'un an' : `${nfmt(v.n)} ${PL(v.n, 'an', 'ani', 'de ani')}`,
   ctxNav: 'Înainte și după, în timp', ctxNavF: 'în filtrele tale', ctxPrev: '← Mai devreme', ctxNext: 'Mai târziu →',
   ctxScale: 'La scara aceasta', ctxScaleSub: 'toată istoria într-o zi',
-  ctxDay: 'Dacă toată istoria, de la Big Bang până azi, ar încăpea într-o singură zi, acest moment ar fi la ora', ctxDayNote: 'Miezul nopții de la capătul zilei este prezentul. O secundă ține locul a aproximativ 160 000 de ani.',
+  ctxDay: 'Dacă toată istoria, de la Big Bang până azi, ar încăpea într-o singură zi, acest moment ar fi la ora', ctxDayNote: 'Miezul nopții de la capătul zilei este prezentul. O secundă ține locul a aproximativ 160.000 de ani.',
   ctxHours: 'Fiecare pătrat = o oră, cam 575 de milioane de ani. Colorat: partea din zi scursă până la acest moment.',
   ctxScaleHumanSub: 'istoria umană și generații',
   ctxHumanLine: 'Într-o poveste de 300.000 de ani a lui Homo sapiens (00:00 = apariție, 24:00 = azi), acest moment ar fi la ora',
@@ -92,6 +92,7 @@ function meanwhileHTML(e) {
 
 // the events either side in time; with filters on, the neighbours inside them, so a filtered story can be stepped through
 function timeNeighbours(e) {
+  if (!e) return { prev: null, next: null, filtered: false };
   const inF = filtered.includes(e), list = inF ? filtered : events, i = list.indexOf(e);
   return { prev: list[i - 1], next: list[i + 1], filtered: inF && filtered.length < events.length };
 }

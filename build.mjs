@@ -11,13 +11,13 @@ const json = p => { try { return JSON.parse(read(p)); } catch (e) { throw new Er
 const inline = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const fill = (s, map) => s.replace(/\/\*@(\w+)\*\//g, (m, k) => k in map ? map[k]() : m);
 
-const js = fill(dir('js', '.js').map(read).join(''), {
+const js = fill(dir('js', '.js').map(read).join('\n'), {
   periods: () => inline(json('data/periods.json')),
   map: () => inline(json('data/map.json')),
   paths: () => inline(dir('data/paths', '.json').map(json)),
 });
 const html = fill(read('shell.html'), {
-  css: () => dir('css', '.css').map(read).join('').trimEnd(),
+  css: () => dir('css', '.css').map(read).join('\n').trimEnd(),
   events: () => inline({ schema: 'uhlt/1', name: 'Core catalog', events: dir('data/events', '.json').flatMap(json) }),
   js: () => js.trimEnd(),
 });

@@ -17,7 +17,7 @@ function layoutPeriods() {
   if (!state.periods) return;
   const places = state.f.places, filtered = places.size ? PERIODS.filter(p => periodMatches(p, places)) : PERIODS;
   const maxLanes = GEO.w < 560 ? 2 : places.size ? 4 : 3, laneEnd = [];
-  const order = filtered.slice().sort((a, b) => KIND_RANK[a.kind] - KIND_RANK[b.kind] || (b.end - b.start) - (a.end - a.start));
+  const order = filtered.slice().sort((a, b) => (KIND_RANK[a.kind] ?? 99) - (KIND_RANK[b.kind] ?? 99) || (b.end - b.start) - (a.end - a.start));
   const list = [];
   for (const p of order) {
     let lane = laneEnd.findIndex(end => end < p.start - (p.end - p.start) * .01);
@@ -43,9 +43,9 @@ function renderPeriods() {
       b = document.createElement('button'); b.type = 'button'; b.className = 'period'; b.dataset.period = p.id;
       periodPool.set(p.id, b); periodsEl.appendChild(b);
     }
-    const w = x1 - x0, label = w > 46 ? p.tag : '';
+    const w = x1 - x0, label = w > 46 ? p.tag : '', lk = LANG + '|' + state.cal;
     if (b._l !== label) { b.textContent = label; b._l = label; }
-    if (b._lang !== LANG) { b.setAttribute('aria-label', `${p.label.includes(p.tag) ? '' : p.tag + ', '}${p.label}, ${fmtYear(p.start)} – ${fmtYear(p.end)}`); b._lang = LANG; }
+    if (b._lang !== lk) { b.setAttribute('aria-label', `${p.label.includes(p.tag) ? '' : p.tag + ', '}${p.label}, ${fmtYear(p.start)} – ${fmtYear(p.end)}`); b._lang = lk; }
     b.style.transform = `translate(${x0.toFixed(1)}px,${(y0 + lane * PLANE).toFixed(1)}px)`;
     b.style.width = w.toFixed(1) + 'px';
     b.classList.toggle('narrow', w < 14);

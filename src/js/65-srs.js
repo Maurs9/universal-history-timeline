@@ -10,14 +10,16 @@ const fsrsD0 = g => Math.min(10, Math.max(1, FSRS_W[4] - Math.exp(FSRS_W[5] * (g
 const fsrsR = (t, S) => Math.pow(1 + FSRS_FACTOR * t / S, FSRS_DECAY);
 function fsrsState(p) {
   if (!p) return null;
-  if (p.fs && isFinite(p.fs.S) && isFinite(p.fs.D)) return p.fs;
-  const ivl = Math.max(0.5, p.ivl || 1);
+  if (p.fs && Number.isFinite(p.fs.S) && p.fs.S > 0 && Number.isFinite(p.fs.D) && p.fs.D >= 1 && p.fs.D <= 10 && Number.isFinite(p.fs.last)) return p.fs;
+  const ivl = Math.max(0.5, Number.isFinite(p.ivl) && p.ivl > 0 ? p.ivl : 1);
   return { S: ivl, D: p.s === 'difficult' ? 7.5 : p.s === 'review' ? 5.5 : 3.5, last: (p.due || Date.now()) - ivl * DAY };
 }
 function fsrsNext(fs, g, now) {
   const W = FSRS_W;
   if (!fs) return { S: W[g - 1], D: fsrsD0(g), last: now };
-  const t = Math.max(0, (now - fs.last) / DAY), { S, D } = fs;
+  const t = Math.max(0, Number.isFinite(fs.last) ? (now - fs.last) / DAY : 0);
+  const S = Math.max(0.1, Number.isFinite(fs.S) ? fs.S : W[g - 1]);
+  const D = clamp(Number.isFinite(fs.D) ? fs.D : fsrsD0(g), 1, 10);
   let S2;
   if (t < 1) S2 = S * Math.exp(W[17] * (g - 3 + W[18]));
   else {

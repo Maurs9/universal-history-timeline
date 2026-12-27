@@ -25,6 +25,8 @@ menuEl.addEventListener('keydown', ev => {
   const items = $$('button', menuEl), i = items.indexOf(document.activeElement);
   if (ev.key === 'ArrowDown') { ev.preventDefault(); items[(i + 1) % items.length].focus(); }
   else if (ev.key === 'ArrowUp') { ev.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+  else if (ev.key === 'Home') { ev.preventDefault(); items[0]?.focus(); }
+  else if (ev.key === 'End') { ev.preventDefault(); items[items.length - 1]?.focus(); }
   else if (ev.key === 'Escape') { ev.preventDefault(); setMenu(false); moreBtn.focus(); }
   else if (ev.key === 'Tab') setMenu(false);
 });
@@ -33,7 +35,11 @@ document.addEventListener('click', ev => {
   if (b && !b.closest('#pull') && !b.closest('.menu')) doAct(b.dataset.act);
   const c = ev.target.closest('dialog.modal [data-close]'); if (c) c.closest('dialog').close();
 });
-$$('dialog.modal').forEach(d => d.addEventListener('click', ev => { if (ev.target === d) d.close(); }));
+$$('dialog.modal').forEach(d => {
+  let downOnBackdrop = false;
+  d.addEventListener('pointerdown', ev => { downOnBackdrop = ev.target === d; });
+  d.addEventListener('click', ev => { if (ev.target === d && downOnBackdrop) d.close(); downOnBackdrop = false; });
+});
 $('.toolbar').addEventListener('click', ev => {
   const b = ev.target.closest('button'); if (!b) return;
   if (b.id === 'periodsBtn') { togglePeriods(); return; }
@@ -184,7 +190,9 @@ drawerEl.addEventListener('wheel', ev => {
 drawerEl.addEventListener('keydown', ev => {
   if (ev.target !== drawerEl) return;
   if (ev.key === 'ArrowLeft') panPx(GEO.w * .15); else if (ev.key === 'ArrowRight') panPx(-GEO.w * .15);
-  else if (ev.key === 'Home') setView(PRESETS.cosmic(), true, true); else return;
+  else if (ev.key === 'Home') setView(PRESETS.cosmic(), true, true);
+  else if (ev.key === 'End') setView(PRESETS.modern(), true, true);
+  else return;
   ev.preventDefault();
 });
 $('#zoomSeg').addEventListener('click', ev => {
@@ -251,8 +259,11 @@ ovEl.addEventListener('keydown', ev => {
 /* ================= the detail sheet: events ================= */
 let noteT = 0;
 pullEl.addEventListener('cancel', ev => { if (motionOK()) { ev.preventDefault(); closePull(); } });
+let pullDownOnBackdrop = false;
+pullEl.addEventListener('pointerdown', ev => { pullDownOnBackdrop = ev.target === pullEl; });
 pullEl.addEventListener('click', ev => {
-  if (ev.target === pullEl) { closePull(); return; }
+  if (ev.target === pullEl) { if (pullDownOnBackdrop) closePull(); pullDownOnBackdrop = false; return; }
+  pullDownOnBackdrop = false;
   const b = ev.target.closest('button'); if (!b) return;
   if (b.dataset.grade) return onGrade(b.dataset.grade);
   if (b.dataset.filterTopic || b.dataset.filterLens) {
@@ -298,11 +309,13 @@ pullEl.addEventListener('close', () => {
   const s = pull.session;
   if (s) { const n = s.tally.difficult + s.tally.review + s.tally.mastered; toast(t('paused', { n, m: s.queue.length })); }
   const last = pull.id;
-  pull.session = null; pull.path = null; pull.id = null; pull.trail = []; state.active = null;
+  pull.session = null; pull.path = null; pull.id = null; pull.trail = []; pull.lastSummary = null; state.active = null;
   invalidate('cards', 'canvas', 'chrome', 'status');
   syncHash(true);
   requestAnimationFrame(() => {
-    const el = last && (state.layout === 'index' ? $(`#index [data-open="${CSS.escape(last)}"]`) : pool.get(last));
+    const el = last && (state.layout === 'index' ? $(`#index [data-open="${CSS.escape(last)}"]`)
+      : state.layout === 'map' ? ($(`.pin[data-ids~="${CSS.escape(last)}"]`, mapEl) || $(`.tray-chip[data-ids~="${CSS.escape(last)}"]`, mapEl) || mapEl)
+      : pool.get(last));
     if (el) el.focus({ preventScroll: true });
   });
 });
@@ -331,11 +344,13 @@ document.addEventListener('keydown', ev => {
   else if (k === 'l') setMode(state.view.mode === 'log' ? 'lin' : 'log');
   else if (k === 'v') setLayout({ drawer: 'index', index: 'map', map: 'drawer' }[state.layout]);
   else if (k === 'f') doAct('fit');
-  else if (/^[123]$/.test(k)) { if (state.layout === 'index') setLayout('drawer'); setView(PRESETS[['cosmic', 'ancient', 'modern'][+k - 1]](), true, true); }
+  else if (/^[123]$/.test(k)) { if (state.layout !== 'drawer') setLayout('drawer'); setView(PRESETS[['cosmic', 'ancient', 'modern'][+k - 1]](), true, true); }
   else if ((k === '+' || k === '=') && drawer) zoomAt(GEO.w / 2, .6, true);
   else if ((k === '-' || k === '_') && drawer) zoomAt(GEO.w / 2, 1.7, true);
   else if (k === ' ' && typeof tourState !== 'undefined' && tourState.playing) pauseTour();
   else if (k === 'Escape' && railEl.classList.contains('open')) setRail(false);
+  else if (k === 'Escape' && !peekEl.hidden) closePeek(true);
+  else if (k === 'Escape' && typeof welcomeShown === 'function' && welcomeShown()) closeWelcome(true);
   else if (k === 'Escape' && typeof tourState !== 'undefined' && tourState.open) stopTour();
   else return;
   ev.preventDefault();
@@ -377,7 +392,7 @@ function setLang(l, announce = false) {
   buildCatalog(); lwCache.clear(); clearPool(); rowLabelEls.forEach(el => el.remove()); rowLabelEls.clear(); closePeek();
   if (motionOK()) popUntil = performance.now() + 700;
   invalidate('filter', 'content', 'rows', 'index', 'rail', 'chrome', 'status', 'canvas', 'mini');
-  if (pullEl.open) { if (pull.id) { const top = pullBody.scrollTop; pull.mode = 'calm'; renderPull(); pullBody.scrollTop = top; } else if (!pull.session) closePull(); }
+  if (pullEl.open) { if (pull.id) { const top = pullBody.scrollTop; pull.mode = 'calm'; renderPull(); pullBody.scrollTop = top; } else if (pull.lastSummary) renderSummary(pull.lastSummary); else if (!pull.session) closePull(); }
   if (state.f.q) renderSuggest();
   if (announce) toast(t('langChanged'));
 }
@@ -387,7 +402,7 @@ function setCal(c, announce = false, force = false) {
   state.cal = c; savePrefs();
   if (!changed) return;
   renderEras(); lwCache.clear(); clearPool(); closePeek();
-  invalidate('content', 'rows', 'cards', 'canvas', 'mini', 'index', 'rail', 'chrome', 'status');
+  invalidate('content', 'rows', 'cards', 'canvas', 'mini', 'index', 'rail', 'chrome', 'status', 'map');
   if (pullEl.open && pull.id) { const top = pullBody.scrollTop; pull.mode = 'calm'; renderPull(); pullBody.scrollTop = top; }
   if (typeof updateTourUI === 'function') updateTourUI();
   if (state.f.q) renderSuggest();

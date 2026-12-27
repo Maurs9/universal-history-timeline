@@ -8,7 +8,8 @@
 .ex-count{font-size:14px;font-weight:600;color:var(--ink-2);white-space:nowrap}
 .ex-progress{flex:1;height:8px;border-radius:999px;background:var(--line-2);overflow:hidden}
 .ex-progress i{display:block;width:100%;height:100%;border-radius:999px;background:var(--philosophy);transform:scaleX(0);transform-origin:left;transition:transform var(--t3) var(--e-out)}
-.ex .body:focus{outline:0}
+.ex .body:focus:not(:focus-visible){outline:0}
+.ex .body:focus-visible{outline:2px solid var(--focus);outline-offset:-3px}
 .ex-stage{padding-bottom:4px}
 .ex-card{animation:rise var(--t2) var(--e-out)}
 .ex-card.answered,.ex-stage.calm .ex-card,.ex-stage.calm .guess-result{animation:none}
@@ -32,7 +33,7 @@
 .ex .ex-opts li{max-width:none;line-height:1.3}
 .ex-opt{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;height:100%;padding:6px 12px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);
   text-align:left;transition:border-color var(--t1),background var(--t1),scale var(--t1) var(--e-pop)}
-.ex-opt:hover:not(:disabled){border-color:var(--ink-3)}
+@media (hover:hover){.ex-opt:hover:not(:disabled){border-color:var(--ink-3)}}
 .ex-opt:active:not(:disabled){scale:.98}
 .ex-opt:disabled{opacity:1;cursor:default}
 .ex-opt kbd{flex:none}
@@ -148,7 +149,8 @@
   .ex .ex-title{font-size:18px}
   .ex-opt kbd,.ex-keys{display:none}
   .ex-tick.minor span{display:none}
+  .ex-opts.two{grid-template-columns:1fr}
   .ex-nudge{flex-wrap:nowrap}
-  .ex-nudge .btn{min-width:0;flex:1;padding:0;height:40px}
+  .ex-nudge .btn{min-width:0;flex:1;padding:0;height:44px}
 }
 @media (prefers-reduced-motion:reduce){.ex-card,.ex-opt.ok,.ex-mark.truth,.ex-gap,.ex .ex-fb>*,.ex-stage :is(.ex-end,.ex-empty){animation:none!important}}

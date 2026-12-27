@@ -13,6 +13,8 @@ const DAY = 864e5;
     ['c. 1200 î.Hr.', -1200], ['1,000 BCE', -1000], ['44 BC', -44], ['66 Ma', 2026 - 66e6], ['13.8 Ga', 2026 - 13.8e9], ['300 ka', 2026 - 3e5],
     ['13,8 miliarde de ani', 2026 - 13.8e9], ['acum 4,6 miliarde de ani', 2026 - 4.6e9], ['2 milioane de ani', 2026 - 2e6], ['70 000 years ago', null], ['70,000 years ago', 2026 - 7e4],
     [{ year: 1918 }, 1918], [{ ma: 66 }, 2026 - 66e6], [{ ka: 300 }, 2026 - 3e5], [{ bce: 44 }, -44], [{ ago: 12000 }, 2026 - 12000], ['yesterday', null], ['', null],
+    ['4.543 Ga', 2026 - 4.543e9], ['1,500 million years ago', 2026 - 1.5e9], ['1.500 milioane de ani', 2026 - 1.5e9], ['1,5 milioane de ani', 2026 - 1.5e6], ['1.500 Ma', 2026 - 1.5e6],
+    ['0,125 ka', 1901], ['2,500,000 BCE', -2500000], ['AD 1,066', 1066], ['1.200 d.Hr.', 1200],
   ];
   const got = await t(`${JSON.stringify(read.map(r => r[0]))}.map(v => { const y = parseWhen(v); return Number.isFinite(y) ? y : null; })`);
   same('dates are read', got, read.map(r => r[1]));
@@ -161,6 +163,30 @@ const DAY = 864e5;
   await c.t(`(openCard('great-union'), grade('great-union', 'review'))`); await c.settle();
   check('full storage is reported, not fatal', /could not|storage|save/i.test(await c.page.locator('#toastHost').textContent()) && !c.errors.length, c.errors.join(' | '));
   await c.context.close();
+}
+
+/* ---------- study mode, Wikidata, map on a phone ---------- */
+{
+  const a = await open();
+  same('a clue hides inflected title words, not the middle of others', await a.t(`[redact('The Romans fought.', 'Roman wars'), redact('Imperiul Romanilor', 'Lumea: Roman'), redact('Warm lakes', 'The arms')]`),
+    ['The … fought.', 'Imperiul …', 'Warm lakes']);
+  await a.page.route('https://query.wikidata.org/**', () => {});   // never answers
+  await a.t('openWikidata()'); await a.page.click('#wdGo');
+  const during = await a.page.textContent('#wdStatus');
+  await a.t('wdEl.close()'); await a.settle(); await a.t('openWikidata()');
+  check('closing Wikidata mid-search leaves no stale status', !!during && await a.page.textContent('#wdStatus') === '' && await a.page.isEnabled('#wdGo'), during);
+  await a.context.close();
+
+  for (const width of [390, 560, 570, 1440]) {
+    const b = await open({ viewport: { width, height: 844 }, reducedMotion: 'reduce' });
+    await b.t(`(state.mapAll = true, setLayout('map'), invalidate('map'))`); await b.settle(); await b.settle();
+    const got = await b.page.evaluate(() => {
+      const c = [...document.querySelectorAll('.pin')].map(x => ({ x: parseFloat(x.style.left), y: parseFloat(x.style.top), w: x.offsetWidth }));
+      return { n: c.length, over: c.flatMap((p, i) => c.slice(i + 1).filter(q => Math.hypot(p.x - q.x, p.y - q.y) < p.w)).length };
+    });
+    check(`map pins do not overlap at ${width}px`, got.n > 3 && !got.over, JSON.stringify(got));
+    await b.context.close();
+  }
 }
 
 /* ---------- keyboard ---------- */

@@ -37,7 +37,7 @@ function applyHash(hash) {
   if (LAYOUT_KEY[h.get('view')]) state.layout = LAYOUT_KEY[h.get('view')];
   const t = (h.get('t') || '').split('_');
   if (SCALES[t[0]] && t.length === 3 && t.slice(1).every(x => x !== '' && isFinite(x))) state.view = clampView({ mode: t[0], u0: +t[1], u1: +t[2] });
-  if (h.has('d')) { const d = list('d').filter(k => DOMAIN[k]); if (d.length) f.domains = new Set(d); }
+  if (h.has('d')) { const rawD = h.get('d').trim(); if (!rawD) f.domains = new Set(); else { const d = list('d').filter(k => DOMAIN[k]); if (d.length) f.domains = new Set(d); } }
   if (h.has('p') || h.has('t')) f.places = new Set(list('p').map(placeKey).filter(Boolean));
   if (h.has('s') || h.has('t')) f.scopes = new Set(list('s').filter(k => SCOPE[k]));
   if (h.has('c') || h.has('t')) f.topics = new Set(list('c').filter(k => TOPIC[k]));
