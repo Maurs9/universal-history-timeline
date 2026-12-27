@@ -31,6 +31,7 @@ function localizeEvent(e) {
   e.count = en.count && b.count ? { ...en.count, unit: b.count.unit || en.count.unit, note: b.count.note || en.count.note,
     rows: en.count.rows.map((r, i) => ({ ...r, label: b.count.rows[i] || r.label })) } : en.count;
 }
+const evHashId = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return 'ev-' + (h >>> 0).toString(36); };
 function normalizeEvent(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error(t('errNotObj'));
   const title = String(raw.title ?? raw.name ?? '').trim();
@@ -66,7 +67,7 @@ function normalizeEvent(raw) {
   let topics = [...new Set(arr(raw.topics ?? raw.categories_detail ?? raw.subjects).map(x => fold(x).trim()).filter(k => TOPIC[k]))].slice(0, 5);
   if (!topics.length) topics = guessTopics([title, en.tags.join(' '), en.summary].join(' '), domains);
   const e = {
-    id: slug(raw.id || title) || slug(title), topics, icon: String(raw.icon || DOMAIN[domains[0]].icon).slice(0, 8),
+    id: slug(raw.id || title) || slug(title) || evHashId(title + '|' + y), topics, icon: String(raw.icon || DOMAIN[domains[0]].icon).slice(0, 8),
     y, y2, domains, places, scope, era: typeof raw.era === 'string' && ERA[raw.era] ? raw.era : null, connections, sources,
     art: /^[a-z0-9-]{1,40}$/.test(String(raw.art || '')) ? String(raw.art) : '',
     lenses: arr(raw.lenses).map(x => fold(String(x)).trim()).filter(k => k === 'silk'),
@@ -89,20 +90,27 @@ function exportShape(e) {
    What is stored may come from an older version, a half-written save or a hand-edited backup. */
 const RATED = ['difficult', 'review', 'mastered'];
 function cleanProgress(v) {
-  if (!v || typeof v !== 'object' || !RATED.includes(v.s) || !Number.isFinite(num(v.due))) return null;
+  if (!v || typeof v !== 'object' || !RATED.includes(v.s)) return null;
+  const due = num(v.due); if (!Number.isFinite(due) || due < 0) return null;
+  const ivlRaw = num(v.ivl), ivl = Number.isFinite(ivlRaw) && ivlRaw >= 0 ? ivlRaw : 0;
+  const nRaw = num(v.n), nBase = Number.isFinite(nRaw) && nRaw >= 0 ? Math.floor(nRaw) : 0;
   const h = arr(v.h).filter(x => Array.isArray(x) && Number.isFinite(x[0]) && RATED.includes(x[1])).slice(0, 12);
-  const p = { ...v, due: num(v.due), ivl: num(v.ivl) || 0, n: Math.max(num(v.n) || 0, h.length), h };
-  if (p.fs && !(p.fs.S > 0 && Number.isFinite(p.fs.D) && Number.isFinite(p.fs.last))) delete p.fs;
+  const p = { s: v.s, due, ivl, n: Math.max(nBase, h.length), h };
+  const fs = v.fs;
+  if (fs && typeof fs === 'object' && Number.isFinite(fs.S) && fs.S > 0 && Number.isFinite(fs.D) && fs.D >= 1 && fs.D <= 10 && Number.isFinite(fs.last)) {
+    p.fs = { S: fs.S, D: fs.D, last: fs.last };
+  }
   return p;
 }
 const readProgress = v => dict(Object.fromEntries(Object.entries(plain(v)).map(([k, p]) => [k, cleanProgress(p)]).filter(x => x[1])));
 const readNotes = v => dict(Object.fromEntries(Object.entries(plain(v)).filter(x => typeof x[1] === 'string')));
 
 /* ================= catalog ================= */
+const TOPIC_NAMES = dict(Object.fromEntries(TOPIC_GROUPS.flatMap(g => g.topics.map(x => [x[0], x.slice(1, 3).join(' ')]))));
 // everything an event can be found by; built on first search, not for the whole catalogue at boot
 const searchText = e => e._s ??= fold([...Object.values(e.tx).flatMap(b => [b.title, b.short, b.summary, b.significance, b.label, (b.tags || []).join(' ')]),
   e.places.map(placeName).join(' '), e.domains.map(d => DOMAIN[d].name).join(' '), ERA[e._era].name,
-  e.topics.map(k => fold(TOPIC[k].name) + ' ' + TOPIC_GROUPS.flatMap(g => g.topics).find(x => x[0] === k).slice(1, 3).join(' ')).join(' ')].join(' '));
+  e.topics.map(k => fold(TOPIC[k].name) + ' ' + (TOPIC_NAMES[k] || '')).join(' ')].join(' '));
 let seedEvents = [], customEvents = [], events = [], byId = new Map(), filtered = [];
 let progress = readProgress(store.get('progress', {})), notes = readNotes(store.get('notes', {}));
 function buildCatalog() {

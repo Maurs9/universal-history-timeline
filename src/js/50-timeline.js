@@ -36,7 +36,7 @@ const pool = new Map(), stackPool = new Map(), lwCache = new Map();
 // tiles still shrinking away, and tiles that have popped in the current entrance: neither plays twice
 const leaving = new Map(), popped = new Set();
 let placed = [], clusters = [], inView = 0, shown = 0, stacked = 0;
-function clearPool() { pool.forEach(el => el.remove()); pool.clear(); leaving.forEach(el => el.remove()); leaving.clear(); popped.clear(); stackPool.forEach(el => el.remove()); stackPool.clear(); }
+function clearPool() { pool.forEach(el => el.remove()); pool.clear(); leaving.forEach(el => { clearTimeout(el._gone); el.remove(); }); leaving.clear(); popped.clear(); stackPool.forEach(el => el.remove()); stackPool.clear(); }
 function leave(id, el) {
   el.classList.remove('pop'); el.classList.add('leaving'); el.tabIndex = -1; el.setAttribute('aria-hidden', 'true'); leaving.set(id, el);
   el._gone = setTimeout(() => { el.remove(); leaving.delete(id); }, 200);

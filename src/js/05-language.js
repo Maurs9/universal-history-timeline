@@ -1,5 +1,5 @@
 /* ================= language ================= */
-// interface strings live in I18N (04a); everything here only reads LANG at call time
+// interface strings live in I18N (30-strings.js); everything here only reads LANG at call time
 let LANG = 'en';
 const LANGS = ['en', 'ro'];
 const LOC = () => LANG === 'ro' ? 'ro-RO' : 'en-GB';

@@ -22,7 +22,7 @@ function loadPrefs() {
   if (LANGS.includes(p.lang)) state.lang = p.lang;
   if (LENSES[p.lens]) state.lens = p.lens;
   if (['index', 'drawer', 'map'].includes(p.layout)) state.layout = p.layout;
-  if (typeof p.region === 'string') state.region = p.region;
+  if (typeof p.region === 'string' && REGIONS.includes(p.region)) state.region = p.region;
   state.mapAll = !!p.mapAll;
   if (typeof p.periods === 'boolean') state.periods = p.periods;
   if (SCALES[p.view?.mode] && Number.isFinite(p.view.u0) && Number.isFinite(p.view.u1)) state.view = clampView(p.view);

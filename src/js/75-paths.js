@@ -6,7 +6,7 @@ let pathAt = dict(Object.fromEntries(Object.entries(plain(store.get('paths', {})
 function pathSeen(id, i, done) {
   const p = pathAt[id];
   pathAt[id] = { i: Math.max(p?.i || 0, i), done: !!(p?.done || done) };
-  store.set('paths', pathAt);
+  return store.set('paths', pathAt);
 }
 const BIG_SIX = { significance: '★', evidence: '⌕', continuity: '⇄', cause: '→', perspective: '◐', ethics: '⚖' };
 // the last step of a chapter of three or more steps gets an ordering quiz
@@ -23,7 +23,7 @@ function pathNoteHTML(pt, i) {
 }
 function startPath(id, i = 0) {
   const pt = PATH[id]; if (!pt) return;
-  i = clamp(i | 0, 0, pt.steps.length - 1);
+  i = clamp(Math.floor(i), 0, pt.steps.length - 1);
   pull.session = null; pull.path = { id, i };
   pathSeen(id, i);
   if (railEl.classList.contains('open')) setRail(false);
@@ -39,17 +39,21 @@ function pathStep(d) {
   openCard(pt.steps[i].id, { push: false, dir: d });
   pullBody.scrollTop = 0;
 }
-function renderSummary() {
-  const s = pull.session; if (!s) return;
-  const n = s.tally.difficult + s.tally.review + s.tally.mastered;
+function renderSummary(saved) {
+  const sum = saved || (pull.session && { tally: { ...pull.session.tally }, queue: pull.session.queue.slice() });
+  if (!sum) return;
+  const n = sum.tally.difficult + sum.tally.review + sum.tally.mastered;
   pullBar.innerHTML = `<span class="session">${t('rvComplete')}</span><button class="btn sm close" data-act="close">${t('close')} <kbd>Esc</kbd></button>`;
-  pullBody.innerHTML = `<div class="summary-card"><div class="live">${picto('ring-people')}</div><h2>${t('rvRound')}</h2><p>${t('rvRated', { n })}</p>` +
-    `<div class="tally">${GRADES.map(([k]) => `<span class="hdot" style="--gc:var(--${k === 'mastered' ? 'ok' : k === 'review' ? 'warn' : 'bad'})">${s.tally[k]} · ${gName(k)}</span>`).join('')}</div>` +
-    `<div class="sum-acts">${hubEl.open ? `<button class="btn primary" data-act="close">${t(hub.tab === 'today' ? 'hbBack' : 'back')}</button>` : `<button class="btn primary" data-act="review-again">${t('rvAgain')}</button>`}${s.queue.length >= 3 ? `<button class="btn" data-act="order-session">${t('rvOrder')}</button>` : ''}</div></div>`;
-  pull.lastQueue = s.queue.slice();
-  burst(pullBody.querySelector('.summary-card .pg'), 'var(--ok)');
-  pull.session = null; pull.id = null; state.active = null; invalidate('cards', 'canvas');
-  pullBody.querySelector('.sum-acts .primary')?.focus();
+  pullBody.innerHTML = `<div class="summary-card"><div class="live">${picto('ring-people')}</div><h2 id="pullTitle">${t('rvRound')}</h2><p>${t('rvRated', { n })}</p>` +
+    `<div class="tally">${GRADES.map(([k]) => `<span class="hdot" style="--gc:var(--${k === 'mastered' ? 'ok' : k === 'review' ? 'warn' : 'bad'})">${sum.tally[k]} · ${gName(k)}</span>`).join('')}</div>` +
+    `<div class="sum-acts">${hubEl.open ? `<button class="btn primary" data-act="close">${t(hub.tab === 'today' ? 'hbBack' : 'back')}</button>` : `<button class="btn primary" data-act="review-again">${t('rvAgain')}</button>`}${sum.queue.length >= 3 ? `<button class="btn" data-act="order-session">${t('rvOrder')}</button>` : ''}</div></div>`;
+  pull.lastQueue = sum.queue.slice();
+  pull.lastSummary = sum;
+  if (!saved) {
+    burst(pullBody.querySelector('.summary-card .pg'), 'var(--ok)');
+    pull.session = null; pull.id = null; state.active = null; invalidate('cards', 'canvas');
+    pullBody.querySelector('.sum-acts .primary')?.focus();
+  }
 }
 
 

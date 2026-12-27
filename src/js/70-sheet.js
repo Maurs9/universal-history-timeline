@@ -1,6 +1,6 @@
 /* ================= the detail sheet ================= */
 const pullEl = $('#pull'), pullBar = $('#pullBar'), pullBody = $('#pullBody');
-const pull = { id: null, trail: [], session: null, path: null, revealed: true, guess: '', fresh: null, lock: false, advT: 0, closeT: 0, mode: 'calm', step: '' };
+const pull = { id: null, trail: [], session: null, path: null, revealed: true, guess: '', fresh: null, lock: false, advT: 0, closeT: 0, mode: 'calm', step: '', lastSummary: null };
 const PROMPTS = () => t('prompts');
 const hashIdx = s => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
 const studying = () => !!pull.session || (state.study.on && (state.study.title || state.study.date || state.study.outcome));
@@ -12,7 +12,10 @@ function hideFlags() {
 }
 function redact(text, title) {
   let out = text;
-  title.split(/[\s:,'’()–-]+/).filter(w => w.length >= 4).forEach(w => { out = out.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), '…'); });
+  title.split(/[\s:,'’()–-]+/).filter(w => w.length >= 4).forEach(w => {
+    const escW = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out.replace(new RegExp(`(?<![\\p{L}\\p{N}])${escW}(?![\\p{L}\\p{N}])`, 'giu'), '…');
+  });
   return out;
 }
 function guessResult(e) {

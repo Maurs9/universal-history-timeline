@@ -767,7 +767,7 @@
   "connections": [
    {
     "id": "french-revolution",
-    "rel": "related",
+    "rel": "caused_by",
     "note": "During the revolutionary wars, Napoleon's Egypt expedition unearthed the Rosetta Stone in 1799.",
     "note_ro": "În timpul războaielor revoluționare, expediția lui Napoleon în Egipt a scos la iveală Piatra de la Rosetta în 1799."
    },
@@ -3045,7 +3045,7 @@
   "connections": [
    {
     "id": "neacsu-letter",
-    "rel": "related",
+    "rel": "caused_by",
     "note": "Eminescu perfected the literary Romanian first glimpsed in Neacșu's letter.",
     "note_ro": "Eminescu a desăvârșit româna literară întrezărită în scrisoarea lui Neacșu."
    },
@@ -4438,7 +4438,7 @@
    },
    {
     "id": "haitian-revolution",
-    "rel": "related",
+    "rel": "caused_by",
     "note": "Haiti sheltered and armed Bolívar on condition that he free slaves.",
     "note_ro": "Haiti l-a adăpostit și înarmat pe Bolívar, cu condiția să elibereze sclavii."
    },
@@ -8649,7 +8649,7 @@
    },
    {
     "id": "great-union",
-    "rel": "related",
+    "rel": "led_to",
     "note": "The first step toward the wider union of 1918.",
     "note_ro": "Primul pas spre unirea mai largă din 1918."
    }
@@ -9455,7 +9455,7 @@
    },
    {
     "id": "great-union",
-    "rel": "related",
+    "rel": "caused_by",
     "note": "It undid much of the territorial union achieved in 1918.",
     "note_ro": "A anulat o mare parte din unirea teritorială realizată în 1918."
    }

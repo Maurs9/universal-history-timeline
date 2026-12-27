@@ -410,9 +410,9 @@ The app is a full-height shell that never scrolls as a page: a header, then a fi
 - **Caption placement:** a caption sits right of its pictogram, flips to the left when the right is taken, drops under the pictogram in 12px type on the bottom lane when there is room, or is left off and the pictogram stands bare. Wider-scope events (cosmic, then planetary, global, down to local) claim caption space first.
 - **Detail sheet:** docked right at full height, min(760px, 100vw) wide; a bar with 12px 18px padding; a scrolling body with 20px 24px 56px padding (14px under 560px); sections 28px apart.
 - **Rhythm:** the CSS has no spacing tokens; the recurring steps are 2, 4, 6, 8, 12, 14, 18, 20, 24 and 28px (the frontmatter names the structural ones). Gutters are 20px, tightening to 14px for the toolbar and 12px around the plates under 900px.
-- **Under 1180px:** the wordmark's subtitle and the long "Load custom JSON" label drop; the rail narrows to 268px.
+- **Under 1180px:** the wordmark's subtitle drops and the rail narrows to 268px (the import button lives in the `⋯` menu).
 - **Under 900px:** the rail becomes an off-canvas drawer (min(340px, 88vw)) opened by a Filters button with a count pip; search moves to its own row; the readout, import button and keyboard hints hide; "In numbers" rows stack; list rows collapse to pictogram, title and date.
-- **Under 560px:** pictograms shrink to 36px; the header becomes a two-row grid (brand, Study, Review, More; then Filters and search) with icon-only Study and Review; row keys keep only their glyph; grade buttons stack; the hero scene drops to 180px.
+- **Under 560px:** pictograms shrink to 36px; the header stays a single row (brand, Search, Learn, Review, More); row keys keep only their glyph; grade buttons stack; the hero scene drops to 180px.
 
 ### Named Rules
 **The Frozen Key Rule.** Row keys live in a frozen column left of a 1px Rule; tiles, tallies, era washes and threads are clipped to the right of it, so panning never slides content under a key.
@@ -527,7 +527,7 @@ A halftone dot map (Equal Earth projection, three dot grids: 6, 3 and 1.5 units,
 
 ### Language Switch
 
-A two-option segmented control (EN · RO) sits in the header before the overflow menu, using the same `.seg` track and pressed state as the toolbar segments; the menu repeats it as a radio group, and it is the only path on phones (≤560px). Labels stay in their own language (`lang` attribute). Romanian strings run about 10–20% longer, so toolbar segment suffixes (`.long`) drop below 1320px and the toolbar wraps below 1100px instead of scrolling.
+A two-option segmented control (EN · RO) sits in the header before the overflow menu, using the same `.seg` track and pressed state as the toolbar segments; the menu repeats it as a radio group, and it is the only path on phones (≤560px). Labels stay in their own language (`lang` attribute). Romanian strings run about 10–20% longer, so toolbar segment suffixes (`.long`) drop below 1500px and the toolbar wraps below 1100px instead of scrolling.
 
 ### Tally
 The Isotype count for events too close to show one by one.

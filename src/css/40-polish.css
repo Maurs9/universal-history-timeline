@@ -11,7 +11,8 @@
 @media (hover:hover){.era-chip:hover{background:var(--surface-2)}}
 
 .period{font-weight:600;letter-spacing:.01em;color:var(--ink)}
-.period:hover,.period:focus-visible{color:var(--ink)}
+@media (hover:hover){.period:hover{color:var(--ink)}}
+.period:focus-visible{color:var(--ink)}
 .ev-date{color:var(--ink-2)}
 .ev-title{letter-spacing:-.008em}
 

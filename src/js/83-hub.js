@@ -201,7 +201,7 @@ function practiseHTML() {
     : hub.pool === 'era' ? `<label class="hub-era">${t('hbEraSel')} <select data-hk="era">${ERAS.map(er => `<option value="${er.key}"${er.key === hub.era ? ' selected' : ''}>${esc(er.name)}</option>`).join('')}</select></label>` : '';
   const cards = EXERCISES.map((x, i) => {
     const ok = pool.length >= x.min;
-    return `<li><button class="hub-card" data-hk="ex-${i}" data-hub="ex" data-i="${i}"${ok ? '' : ' aria-disabled="true"'}><span class="hub-art" aria-hidden="true">${picto(x.art)}</span>` +
+    return `<li><button class="hub-card" data-hk="ex-${i}" data-hub="ex" data-idx="${i}"${ok ? '' : ' aria-disabled="true"'}><span class="hub-art" aria-hidden="true">${picto(x.art)}</span>` +
       `<span><b>${esc(x.name())}</b><small>${esc(x.desc())}</small>${ok ? '' : `<em>${esc(t('hbNeed', { min: x.min, n: pool.length }))}</em>`}</span></button></li>`;
   }).join('');
   return hubHead(t('hbPool')) + `<div class="chips" role="group" aria-label="${t('hbPool')}">${chips}</div>${note}` +
@@ -257,7 +257,7 @@ function daysHTML() {
   return sect(t('hbDays'), t('hbDaysSub'), `<div class="hub-cal" role="img" aria-label="${esc(text)}">${names}${cells}</div><p>${esc(text)}</p>`);
 }
 function hardest() {
-  const wrong = {};
+  const wrong = dict();
   activity.forEach(a => { if (!a[3] && a[1] !== 'review') wrong[a[2]] = (wrong[a[2]] || 0) + 1; });
   return events.filter(e => progress[e.id] || wrong[e.id]).map(e => {
     const p = progress[e.id], hard = (p?.h || []).filter(x => x[1] === 'difficult').length, w = wrong[e.id] || 0;
@@ -279,13 +279,13 @@ function progressHTML() {
 function pathsHTML() {
   const ro = LANG === 'ro';
   return `<ul class="hub-paths">${PATHS.map(pt => {
-    const at = pathAt[pt.id], n = pt.steps.length, i = at ? clamp(at.i | 0, 0, n - 1) : 0, done = !!at?.done, title = ro ? pt.title_ro : pt.title;
+    const at = pathAt[pt.id], n = pt.steps.length, i = at ? clamp(Math.floor(at.i), 0, n - 1) : 0, done = !!at?.done, title = ro ? pt.title_ro : pt.title;
     let chap = ''; for (let j = i; at && !done && j >= 0 && !chap; j--) chap = (ro && pt.steps[j].chapter_ro) || pt.steps[j].chapter || '';
     const where = done ? t('hbPathDone') : at ? t('hbPathAt', { i: i + 1, n }) + (chap ? ' · ' + chap : '') : t('hbPathNew') + ' · ' + t('pathSteps', { n });
     const marks = pt.steps.map((_, k) => `<i class="${done || (at && k <= i) ? 'on' : ''}"></i>`).join('');
     const act = done ? t('hbPAgain') : at ? t('hbPCont') : t('hbPStart');
     return `<li><span class="hub-art" aria-hidden="true">${picto(pt.art)}</span><div><h3>${esc(title)}</h3><p>${esc(where)}</p><div class="hp-steps" aria-hidden="true">${marks}</div></div>` +
-      `<button class="btn sm" data-hk="path-${pt.id}" data-hub="path" data-id="${pt.id}" data-i="${done ? 0 : i}" aria-label="${esc(act + ': ' + title)}">${act}</button></li>`;
+      `<button class="btn sm" data-hk="path-${pt.id}" data-hub="path" data-id="${pt.id}" data-idx="${done ? 0 : i}" aria-label="${esc(act + ': ' + title)}">${act}</button></li>`;
   }).join('')}</ul>`;
 }
 
@@ -331,11 +331,11 @@ hubEl.addEventListener('click', ev => {
     case 'tab': hubTab(d.tab); break;
     case 'go': startToday(); break;
     case 'go-ex': { const { ex } = todayPlan(); if (ex) ex.x.start(ex.pool.slice(), ex.pool.length === events.length ? t('ordFromAll') : t('hbFromStudied')); break; }
-    case 'per': store.set('hubNew', +d.n); renderHub(); $('#hubLive', hubEl).textContent = t('hbPerSet', { n: d.n }); break;
-    case 'more-new': { const s = hubDay(), per = newPerDay(); s.extra = Math.max(s.extra, introducedSince(s.day, s.seen).length - per) + per; store.set('hubDay', s); renderHub(); $('[data-hk=go]', hubEl)?.focus(); break; }
+    case 'per': if (!store.set('hubNew', +d.n)) toast(t('saveFail')); renderHub(); $('#hubLive', hubEl).textContent = t('hbPerSet', { n: d.n }); break;
+    case 'more-new': { const s = hubDay(), per = newPerDay(); s.extra = Math.max(s.extra, introducedSince(s.day, s.seen).length - per) + per; if (!store.set('hubDay', s)) toast(t('saveFail')); renderHub(); $('[data-hk=go]', hubEl)?.focus(); break; }
     case 'more-rev': startReview(shuffle(dueList(Date.now()).slice(0, HUB_BATCH))); break;
     case 'pool': hub.pool = d.pool; renderHub(); break;
-    case 'ex': { const [pool, from] = hubPool(); EXERCISES[+d.i].start(pool.slice(), from); break; }
+    case 'ex': { const [pool, from] = hubPool(); EXERCISES[+d.idx].start(pool.slice(), from); break; }
     case 'order': { const [pool, from] = hubPool(); openOrder(pool.map(e => e.id), from); break; }
     case 'show-dom': showOnTimeline(d.dom); break;
     case 'show-era': showOnTimeline(null, d.era); break;
@@ -343,7 +343,7 @@ hubEl.addEventListener('click', ev => {
     case 'hard': startReview(shuffle(hardest())); break;
     case 'save': doAct('export'); break;
     case 'load': doAct('import'); break;
-    case 'path': startPath(d.id, +d.i); break;
+    case 'path': startPath(d.id, +d.idx); break;
   }
 });
 hubEl.addEventListener('change', ev => { if (ev.target.matches('select')) { hub.era = ev.target.value; renderHub(); } });
@@ -360,14 +360,15 @@ pullEl.addEventListener('click', ev => { if (hubEl.open && ev.target.closest('[d
 new MutationObserver(() => { if (hubEl.open) renderHub(); }).observe(document.documentElement, { attributeFilter: ['lang'] });
 
 /* ---------- moving the study record between browsers ---------- */
-// asks first; returns how many rated events came in. Merging the same file twice changes nothing.
+// asks first; returns counts of merged items and whether storage writes succeeded. Merging the same file twice changes nothing.
 function mergeRecord(data, file) {
   const prog = Object.entries(plain(data.progress)).map(([k, v]) => [k, cleanProgress(v)]).filter(x => x[1]);
   const nts = Object.entries(plain(data.notes)).filter(([, v]) => typeof v === 'string' && v.trim());
   const acts = arr(data.activity).filter(a => Array.isArray(a) && Number.isFinite(a[0]) && typeof a[1] === 'string' && typeof a[2] === 'string');
   const paths = Object.entries(plain(data.paths)).filter(([k, v]) => PATH[k] && v && Number.isFinite(v.i));
-  if (!prog.length && !nts.length && !acts.length && !paths.length) return 0;
-  if (!confirm(t('hbMerge', { f: file, r: prog.length, n: nts.length, a: acts.length }))) return 0;
+  const empty = { prog: 0, notes: 0, acts: 0, paths: 0, total: 0, saved: true };
+  if (!prog.length && !nts.length && !acts.length && !paths.length) return empty;
+  if (!confirm(t('hbMerge', { f: file, r: prog.length, n: nts.length, a: acts.length }))) return empty;
   for (const [id, theirs] of prog) {
     const mine = progress[id];
     if (!mine) { progress[id] = theirs; continue; }
@@ -379,7 +380,7 @@ function mergeRecord(data, file) {
     notes[id] = mine.includes(v) ? mine : v.includes(mine) ? v : mine + '\n\n' + v;
   }
   activity = [...new Map([...activity, ...acts].map(a => [a[0] + '|' + a[1] + '|' + a[2], [a[0], a[1], a[2], a[3] ? 1 : 0]])).values()].sort((a, b) => a[0] - b[0]).slice(-ACTIVITY_MAX);
-  store.set('activity', activity);
-  for (const [id, v] of paths) pathSeen(id, clamp(v.i | 0, 0, PATH[id].steps.length - 1), !!v.done);
-  return prog.length;
+  let saved = store.set('activity', activity);
+  for (const [id, v] of paths) saved = pathSeen(id, clamp(Math.floor(v.i), 0, PATH[id].steps.length - 1), !!v.done) && saved;
+  return { prog: prog.length, notes: nts.length, acts: acts.length, paths: paths.length, total: prog.length + nts.length + acts.length + paths.length, saved };
 }
